@@ -20,7 +20,8 @@ const byId = new Map(data.nodes.map(n => [n.id, n]));
 const degree = new Map(data.nodes.map(n => [n.id, 0]));
 for (const e of data.edges) { degree.set(e.s, degree.get(e.s) + 1); degree.set(e.t, degree.get(e.t) + 1); }
 
-// ---- レイアウト: 分野クラスタ中心を球面上に置き、内部はフォースで広げる ----
+// ---- レイアウト: 分野クラスタ中心は引き戻しの目標として球面上に置く。
+// ノード自体は全て原点付近から出現し、物理（反発・バネ・引き戻し）でクラスタへ流れ着く ----
 const groupNames = Object.keys(GROUP_COLORS);
 const groupCenter = new Map();
 groupNames.forEach((g, i) => {
@@ -30,39 +31,14 @@ groupNames.forEach((g, i) => {
   const theta = i * 2.399963; // 黄金角
   groupCenter.set(g, new THREE.Vector3(Math.cos(theta) * r, y, Math.sin(theta) * r).multiplyScalar(52));
 });
+// 初期配置: 全ノードが原点＋半径3以内のランダムオフセットから始まる。
+// 速度はゼロで、開幕は反発と分野中心への引き戻しによる「膨張」に任せる
+// （全ノード同時出現でも、反発の分母下限と速度上限で暴走せず数秒で落ち着く）。
 const pos = new Map();
 for (const n of data.nodes) {
-  const c = groupCenter.get(n.group) ?? new THREE.Vector3();
-  const off = new THREE.Vector3().randomDirection().multiplyScalar(6 + Math.random() * 16);
-  pos.set(n.id, c.clone().add(off));
+  pos.set(n.id, new THREE.Vector3().randomDirection().multiplyScalar(Math.random() * 3));
 }
 const vel = new Map(data.nodes.map(n => [n.id, new THREE.Vector3()]));
-for (let iter = 0; iter < 320; iter++) {
-  const nodes = data.nodes;
-  for (let i = 0; i < nodes.length; i++) {
-    for (let j = i + 1; j < nodes.length; j++) {
-      const a = pos.get(nodes[i].id), b = pos.get(nodes[j].id);
-      const d = a.clone().sub(b); const len = Math.max(d.length(), 0.01);
-      const f = d.normalize().multiplyScalar(900 / (len * len));
-      vel.get(nodes[i].id).add(f); vel.get(nodes[j].id).sub(f);
-    }
-  }
-  for (const e of data.edges) {
-    const a = pos.get(e.s), b = pos.get(e.t);
-    const d = b.clone().sub(a); const len = Math.max(d.length(), 0.01);
-    const f = d.normalize().multiplyScalar((len - 15) * 0.08);
-    vel.get(e.s).add(f); vel.get(e.t).sub(f);
-  }
-  for (const n of data.nodes) {
-    // 自分の分野の中心へ弱く引き戻し、塊としてのまとまりを保つ
-    const c = groupCenter.get(n.group);
-    if (c) vel.get(n.id).add(c.clone().sub(pos.get(n.id)).multiplyScalar(0.012));
-    const v = vel.get(n.id).multiplyScalar(0.85);
-    pos.get(n.id).add(v.clone().multiplyScalar(0.05));
-  }
-}
-// 初期配置は上記の settle で決め、速度はゼロからライブシミュレーションに引き継ぐ
-for (const v of vel.values()) v.set(0, 0, 0);
 
 // ---- シーン ----
 const stage = document.getElementById('stage');
@@ -216,7 +192,7 @@ const detail = document.getElementById('detail');
 const detailDefault = detail.innerHTML;
 let playing = false;
 let selectedId = null;
-let simStarted = false; // 初回 applyTime では出現インパルスを与えない（初期配置を壊さないため）
+let simStarted = false; // 初回 applyTime では spawnNode を呼ばない（初期配置は全ノード中心スタートで別に用意済みのため）
 
 function setupSlider() {
   if (modeSel.value === 'science') {
@@ -437,13 +413,17 @@ function physActive(n) {
   const o = nodeObjs.get(n.id);
   return o.timeVisible || o.appear > 0.02;
 }
-// 新規出現ノード: 分野中心付近に置き、ランダムな初速で飛び出させる。
+// 新規出現ノード: 原点＋半径3以内のランダムオフセットに置き、外向きの初速で飛び出させる。
+// 行き先は決めず、反発・バネと分野中心への引き戻しで自分のクラスタへ流れ着く。
 // 近くのノードにも外向きの速度を与え、出現が既存の配置を押し広げるようにする。
 function spawnNode(n) {
-  const c = groupCenter.get(n.group) ?? new THREE.Vector3();
   const p = pos.get(n.id);
-  p.copy(c).add(new THREE.Vector3().randomDirection().multiplyScalar(2 + Math.random() * 3));
-  vel.get(n.id).copy(new THREE.Vector3().randomDirection().multiplyScalar(16 + Math.random() * 12));
+  const off = new THREE.Vector3().randomDirection().multiplyScalar(Math.random() * 3);
+  p.copy(off);
+  // 初速の向きは「原点→出現点」の外向きを主成分に、ランダム方向を少し混ぜる
+  const dir = off.length() > 0.5 ? off.clone().normalize() : new THREE.Vector3().randomDirection();
+  dir.add(new THREE.Vector3().randomDirection().multiplyScalar(0.6)).normalize();
+  vel.get(n.id).copy(dir.multiplyScalar(18 + Math.random() * 14));
   for (const m of data.nodes) {
     if (m.id === n.id || !physActive(m)) continue;
     const q = pos.get(m.id);
