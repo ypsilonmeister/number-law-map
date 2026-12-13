@@ -145,6 +145,9 @@ function nodeVisible(n) {
 }
 function edgeVisible(e) {
   if (typeSel.value && e.type !== typeSel.value) return false;
+  // 科学史モード: 両端ノードが出現済み、かつ関係発見年（e.year）に到達したときだけ表示する。
+  // 関係発見年がノード発見年より早い逆転7件（RECONCILIATION.md §9.2）でも、
+  // ノード未出現のエッジが先に描かれることはない（描画年のクランプと等価）。
   if (!nodeVisible(byId.get(e.s)) || !nodeVisible(byId.get(e.t))) return false;
   if (modeSel.value === 'science') return e.year === null || e.year <= Number(slider.value);
   return e.step <= Number(slider.value);

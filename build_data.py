@@ -5,8 +5,8 @@
   元の「分野」欄は field としてそのまま保持する。
 - step: プロジェクト史モード用の出現順。出典 W 番号の最小値で決める
   （W-253=1, W-254=2, W-255=3, W-256=4）。
-- エッジの出現年は未付与のため、科学史モードでは両端ノードの発見年の
-  うち遅い方を暫定値とする（RECONCILIATION.md §5・§7-6 の未解決事項）。
+- エッジの year は edges_merged.csv の「関係発見年」（W-316 で全件付与、
+  RECONCILIATION.md §9.1）をそのまま使う。年確度は yearConf として出す。
 """
 import csv, json, re, sys
 
@@ -51,11 +51,12 @@ def main():
     with open("edges_merged.csv", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             s, t = r["始点"], r["終点"]
-            ys = [by_id[x]["year"] for x in (s, t) if by_id[x]["year"] is not None]
+            eyear = (r.get("関係発見年") or "").strip()
             edges.append({
                 "s": s, "t": t, "type": r["種別"], "basis": r["根拠"],
                 "source": r["出所W番号"],
-                "year": max(ys) if ys else None,
+                "year": int(eyear) if eyear.isdigit() else None,
+                "yearConf": (r.get("年確度（エッジ）") or "").strip(),
                 "step": max(by_id[s]["step"], by_id[t]["step"]),
             })
     missing = [e for e in edges if e["s"] not in by_id or e["t"] not in by_id]
