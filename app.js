@@ -386,16 +386,17 @@ function pickNode(ev) {
     [...nodeObjs.values()].filter(o => o.appear > 0.3).map(o => o.mesh));
   return hits.length ? hits[0].object.userData.node : null;
 }
+function clearSelection() {
+  selectedId = null;
+  wikiSeq++; // 進行中のWikipedia取得を無効化する（要約欄ごと消える）
+  detail.innerHTML = detailDefault;
+  detail.classList.remove('open');
+  applyTime();
+}
 renderer.domElement.addEventListener('click', ev => {
   if (Math.hypot(ev.clientX - downX, ev.clientY - downY) > 5) return; // ドラッグは選択にしない
   const picked = pickNode(ev);
-  if (!picked) {
-    selectedId = null;
-    wikiSeq++; // 進行中のWikipedia取得を無効化する（要約欄ごと消える）
-    detail.innerHTML = detailDefault;
-    applyTime();
-    return;
-  }
+  if (!picked) { clearSelection(); return; }
   const n = picked;
   selectedId = n.id;
   const rel = data.edges.filter(e => e.s === n.id || e.t === n.id)
@@ -403,12 +404,15 @@ renderer.domElement.addEventListener('click', ev => {
       const other = byId.get(e.s === n.id ? e.t : e.s);
       return `<li>${e.type} — ${other.name}（${e.basis}）</li>`;
     }).join('');
-  detail.innerHTML = `<h2>${n.name}</h2>
+  detail.innerHTML = `<button id="detailClose" class="close-btn" aria-label="閉じる">×</button>
+    <h2>${n.name}</h2>
     <p>${n.desc}</p>
     <p>分野: ${n.field}（${n.group}）<br>
     発見年: ${n.year ?? '—'}（${n.yearConf}）<br>出所: ${n.source} / ID: ${n.id}</p>
     <p>関係 ${rel ? '' : 'なし'}</p><ul>${rel}</ul>
     <div id="wikiSection" class="wiki"></div>`;
+  detail.classList.add('open');
+  document.getElementById('detailClose').addEventListener('click', clearSelection);
   loadWiki(n);
   applyTime();
 });

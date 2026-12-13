@@ -43,6 +43,9 @@ label { font-size: 13px; color: #c6cbdd; }
   border-radius: 14px; padding: 14px 16px; font-size: 13px;
   backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
   box-shadow: 0 10px 30px rgba(0, 0, 0, .4); }
+#detail .close-btn { float: right; border: none; background: transparent; color: #9aa3bd;
+  font-size: 18px; line-height: 1; cursor: pointer; padding: 2px 4px; }
+#detail .close-btn:hover { color: #fff; }
 #detail h2 { font-size: 15px; margin: 0 0 6px; }
 #detail .note { color: #9aa3bd; font-size: 12px; }
 #detail ul { padding-left: 16px; margin: 6px 0; }
@@ -64,5 +67,9 @@ label { font-size: 13px; color: #c6cbdd; }
 @media (max-width: 720px) {
   #timeLabel { font-size: 20px; }
   #stage { height: calc(100vh - 300px); min-height: 320px; }
-  #detail { position: static; width: auto; margin: 8px; max-height: none; }
+  /* モバイルでは詳細を下からせり出すシートにする（未選択時は隠す） */
+  #detail { position: fixed; left: 8px; right: 8px; bottom: 8px; top: auto; width: auto;
+    margin: 0; max-height: 44vh; z-index: 40;
+    transform: translateY(calc(100% + 16px)); transition: transform .25s ease; }
+  #detail.open { transform: none; }
 }
