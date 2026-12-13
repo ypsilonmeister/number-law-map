@@ -47,6 +47,18 @@ label { font-size: 13px; color: #c6cbdd; }
 #detail .note { color: #9aa3bd; font-size: 12px; }
 #detail ul { padding-left: 16px; margin: 6px 0; }
 #detail li { margin: 3px 0; }
+#detail .wiki { margin-top: 12px; padding-top: 10px;
+  border-top: 1px solid rgba(120, 140, 200, .28); }
+#detail .wiki-head { font-size: 11px; font-weight: 700; letter-spacing: .12em;
+  color: #9aa3bd; text-transform: uppercase; margin-bottom: 6px; }
+#detail .wiki-thumb { float: right; max-width: 96px; max-height: 96px; margin: 0 0 6px 10px;
+  border-radius: 8px; background: rgba(255, 255, 255, .08); }
+#detail .wiki-extract { margin: 0; line-height: 1.65; }
+#detail .wiki-loading { margin: 0; color: #9aa3bd; font-size: 12px; }
+#detail .wiki-none { margin: 0; color: #9aa3bd; }
+#detail .wiki-links { margin: 8px 0 0; clear: both; }
+#detail .wiki-links a { color: #6ee7d8; text-decoration: none; font-weight: 600; }
+#detail .wiki-links a:hover { text-decoration: underline; }
 .label-sprite { pointer-events: none; }
 
 @media (max-width: 720px) {

@@ -296,6 +296,72 @@ setInterval(() => {
   applyTime();
 }, 60);
 
+// ---- Wikipedia要約（ノード選択時に詳細パネルへ表示） ----
+const wikiCache = new Map(); // ノードID -> {status:'found',...} | {status:'notfound'}
+let wikiSeq = 0;             // 取得の世代番号。古い取得結果で新しい表示を上書きしないため
+
+function escHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+  }[c]));
+}
+function wikiSearchUrl(name) {
+  return 'https://ja.wikipedia.org/w/index.php?search=' + encodeURIComponent(name);
+}
+function renderWiki(section, n, result) {
+  if (result.status === 'found') {
+    let extract = result.extract;
+    if (extract.length > 320) extract = extract.slice(0, 320) + '…';
+    const thumb = result.thumb
+      ? `<img class="wiki-thumb" src="${escHtml(result.thumb)}" alt="">` : '';
+    section.innerHTML = `<div class="wiki-head">Wikipedia</div>${thumb}
+      <p class="wiki-extract">${escHtml(extract)}</p>
+      <p class="wiki-links"><a href="${escHtml(result.url)}" target="_blank" rel="noopener">Wikipediaで読む</a></p>`;
+  } else if (result.status === 'notfound') {
+    section.innerHTML = `<div class="wiki-head">Wikipedia</div>
+      <p class="wiki-none">Wikipediaでは見つかりませんでした</p>
+      <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(n.name))}" target="_blank" rel="noopener">Wikipediaで『${escHtml(n.name)}』を検索</a></p>`;
+  } else { // error: パネルは壊さず、検索リンクだけ出す
+    section.innerHTML = `<div class="wiki-head">Wikipedia</div>
+      <p class="wiki-none">Wikipediaの要約を取得できませんでした</p>
+      <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(n.name))}" target="_blank" rel="noopener">Wikipediaで『${escHtml(n.name)}』を検索</a></p>`;
+  }
+}
+async function loadWiki(n) {
+  const seq = ++wikiSeq;
+  const section = document.getElementById('wikiSection');
+  if (!section) return;
+  const cached = wikiCache.get(n.id);
+  if (cached) { renderWiki(section, n, cached); return; }
+  section.innerHTML = '<p class="wiki-loading">Wikipediaを検索中…</p>';
+  let result;
+  try {
+    const api = 'https://ja.wikipedia.org/w/api.php?action=query&generator=search'
+      + '&gsrsearch=' + encodeURIComponent(n.name)
+      + '&gsrlimit=1&prop=extracts|pageimages|info&inprop=url&exintro=1&explaintext=1'
+      + '&exsentences=3&piprop=thumbnail&pithumbsize=200&format=json&origin=*';
+    const res = await fetch(api);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const json = await res.json();
+    const pages = json && json.query && json.query.pages
+      ? Object.values(json.query.pages).sort((a, b) => (a.index ?? 99) - (b.index ?? 99)) : [];
+    const page = pages[0];
+    if (page && page.extract) {
+      result = { status: 'found', extract: page.extract, url: page.fullurl,
+                 thumb: page.thumbnail ? page.thumbnail.source : null };
+    } else {
+      result = { status: 'notfound' };
+    }
+  } catch (err) {
+    result = { status: 'error' };
+  }
+  if (result.status !== 'error') wikiCache.set(n.id, result);
+  // 取得中に別のノードが選ばれた／選択解除された場合は、古い結果を表示しない
+  if (seq !== wikiSeq || selectedId !== n.id) return;
+  const el = document.getElementById('wikiSection');
+  if (el) renderWiki(el, n, result);
+}
+
 // ---- クリックで詳細＋選択ハイライト ----
 const ray = new THREE.Raycaster();
 let downX = 0, downY = 0;
@@ -310,6 +376,7 @@ renderer.domElement.addEventListener('click', ev => {
     [...nodeObjs.values()].filter(o => o.appear > 0.3).map(o => o.mesh));
   if (!hits.length) {
     selectedId = null;
+    wikiSeq++; // 進行中のWikipedia取得を無効化する（要約欄ごと消える）
     detail.innerHTML = detailDefault;
     applyTime();
     return;
@@ -325,7 +392,9 @@ renderer.domElement.addEventListener('click', ev => {
     <p>${n.desc}</p>
     <p>分野: ${n.field}（${n.group}）<br>
     発見年: ${n.year ?? '—'}（${n.yearConf}）<br>出所: ${n.source} / ID: ${n.id}</p>
-    <p>関係 ${rel ? '' : 'なし'}</p><ul>${rel}</ul>`;
+    <p>関係 ${rel ? '' : 'なし'}</p><ul>${rel}</ul>
+    <div id="wikiSection" class="wiki"></div>`;
+  loadWiki(n);
   applyTime();
 });
 
