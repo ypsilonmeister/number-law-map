@@ -1231,6 +1231,270 @@
    "yearConf": "確実",
    "source": "W-315",
    "step": 63
+  },
+  {
+   "id": "qcd",
+   "name": "量子色力学 QCD",
+   "field": "場の量子論",
+   "group": "物理",
+   "desc": "SU(3) 非可換ゲージ理論",
+   "year": 1973,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "asymfree",
+   "name": "漸近的自由",
+   "field": "場の量子論",
+   "group": "物理",
+   "desc": "β₀=11−2n_f/3>0 で高エネルギーほど結合が弱い",
+   "year": 1973,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "alphas",
+   "name": "強い結合定数 αs(M_Z)",
+   "field": "無次元定数",
+   "group": "物理",
+   "desc": "≈0.1180（PDG 2024・要照合）。走る結合",
+   "year": 1973,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "dimtrans",
+   "name": "次元転移",
+   "field": "場の量子論",
+   "group": "物理",
+   "desc": "無次元の結合から質量の尺度が生まれる",
+   "year": 1973,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "LQCD",
+   "name": "QCD スケール ΛQCD",
+   "field": "粒子",
+   "group": "物理",
+   "desc": "約0.2 GeV（MS-bar・n_f=5・要照合）。スキーム依存",
+   "year": 1973,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "latqcd",
+   "name": "格子 QCD",
+   "field": "計算物理",
+   "group": "物理",
+   "desc": "時空を格子にして QCD を数値計算",
+   "year": 1974,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "ew",
+   "name": "電弱理論 SU(2)×U(1)",
+   "field": "場の量子論",
+   "group": "物理",
+   "desc": "グラショウ・ワインバーグ・サラム",
+   "year": 1967,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "fermi4",
+   "name": "フェルミの4体相互作用",
+   "field": "弱い力",
+   "group": "物理",
+   "desc": "β崩壊の低エネルギー有効理論",
+   "year": 1934,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "GF",
+   "name": "フェルミ結合定数 G_F",
+   "field": "基本定数",
+   "group": "物理",
+   "desc": "≈1.166379e-5 GeV⁻²（ミューオン寿命から・要照合）",
+   "year": 1934,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "thetaW",
+   "name": "弱混合角 sin²θ_W",
+   "field": "無次元定数",
+   "group": "物理",
+   "desc": "MS-bar で約0.231・オンシェルで約0.223（要照合）",
+   "year": 1961,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "MW",
+   "name": "W ボソン質量",
+   "field": "粒子",
+   "group": "物理",
+   "desc": "≈80.37 GeV（要照合）",
+   "year": 1983,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "MZ",
+   "name": "Z ボソン質量",
+   "field": "粒子",
+   "group": "物理",
+   "desc": "≈91.188 GeV（要照合）",
+   "year": 1983,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "higgsmech",
+   "name": "ヒッグス機構",
+   "field": "場の量子論",
+   "group": "物理",
+   "desc": "自発的対称性の破れでゲージ粒子が質量を得る",
+   "year": 1964,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "vev",
+   "name": "ヒッグス真空期待値 v",
+   "field": "粒子",
+   "group": "物理",
+   "desc": "(√2 G_F)^(−1/2)≈246.22 GeV",
+   "year": 1967,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "MH",
+   "name": "ヒッグス粒子質量",
+   "field": "粒子",
+   "group": "物理",
+   "desc": "≈125.2 GeV（要照合）",
+   "year": 2012,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "lamH",
+   "name": "ヒッグス自己結合 λ",
+   "field": "無次元定数",
+   "group": "物理",
+   "desc": "木レベルで M_H²/(2v²)≈0.129。直接測定は未",
+   "year": 1964,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "yukawa",
+   "name": "湯川結合 y_f",
+   "field": "無次元定数",
+   "group": "物理",
+   "desc": "m_f=y_f v/√2。各フェルミオンで入力値",
+   "year": 1967,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "ytop",
+   "name": "トップ湯川 y_t",
+   "field": "無次元定数",
+   "group": "物理",
+   "desc": "≈0.99。なぜ1に近いかは不明",
+   "year": 1995,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "numass",
+   "name": "ニュートリノ質量",
+   "field": "粒子",
+   "group": "物理",
+   "desc": "標準模型ではゼロ。振動でゼロでないと確定。絶対値は上限のみ（KATRIN <0.45 eV・要照合）",
+   "year": 1998,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "dmsq",
+   "name": "質量二乗差 Δm²₂₁・Δm²₃₂",
+   "field": "粒子",
+   "group": "物理",
+   "desc": "約7.5e-5 と約2.5e-3 eV²（要照合）",
+   "year": 1998,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "pmns",
+   "name": "PMNS 混合行列",
+   "field": "粒子",
+   "group": "物理",
+   "desc": "ニュートリノの世代混合（牧・中川・坂田）",
+   "year": 1962,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "seesaw",
+   "name": "シーソー機構",
+   "field": "理論仮説",
+   "group": "物理",
+   "desc": "重い右巻きで軽い質量を説明。未確認",
+   "year": 1977,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "koide",
+   "name": "小出公式 Q=2/3",
+   "field": "数秘術",
+   "group": "数学",
+   "desc": "(m_e+m_μ+m_τ)/(√m_e+√m_μ+√m_τ)²≈2/3",
+   "year": 1981,
+   "yearConf": "確実",
+   "source": "W-314",
+   "step": 62
+  },
+  {
+   "id": "hierarchy",
+   "name": "階層問題",
+   "field": "未解決問題",
+   "group": "物理",
+   "desc": "v≪m_P がなぜ保たれるか",
+   "year": 1979,
+   "yearConf": "推定",
+   "source": "W-314",
+   "step": 62
   }
  ],
  "edges": [
@@ -2358,7 +2622,7 @@
    "s": "lenz",
    "t": "mu",
    "type": "数字の一致のみ",
-   "basis": "6π⁵=1836.118、5桁目でずれる。導出なし",
+   "basis": "6π⁵=1836.118、6桁目（小数第2位）でずれる。導出なし",
    "source": "W-254",
    "year": 1951,
    "yearConf": "確実",
@@ -2853,6 +3117,346 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "step": 63
+  },
+  {
+   "s": "qcd",
+   "t": "asymfree",
+   "type": "導出",
+   "basis": "SU(3) と n_f≤16 の1ループ β 関数から出る",
+   "source": "W-314",
+   "year": 1973,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "asymfree",
+   "t": "alphas",
+   "type": "導出",
+   "basis": "αs の走り方を与える",
+   "source": "W-314",
+   "year": 1973,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "alphas",
+   "t": "LQCD",
+   "type": "定義",
+   "basis": "ΛQCD は αs の走りの積分定数（スキーム込み）",
+   "source": "W-314",
+   "year": 1973,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "dimtrans",
+   "t": "LQCD",
+   "type": "導出",
+   "basis": "Λ=μ exp(−2π/(β₀ αs(μ)))",
+   "source": "W-314",
+   "year": 1973,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "qcd",
+   "t": "latqcd",
+   "type": "定義",
+   "basis": "格子 QCD は QCD の非摂動的な定義の一つ",
+   "source": "W-314",
+   "year": 1974,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "latqcd",
+   "t": "mp",
+   "type": "導出",
+   "basis": "クォーク質量と1尺度から m_p を約1%で再現（数値計算）",
+   "source": "W-314",
+   "year": 2008,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "LQCD",
+   "t": "mp",
+   "type": "近似",
+   "basis": "m_p は ΛQCD の数倍。質量の大半は結合エネルギー",
+   "source": "W-314",
+   "year": 1973,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "LQCD",
+   "t": "mu",
+   "type": "近似",
+   "basis": "μ は ΛQCD 由来÷y_e v 由来。比の値は導けない",
+   "source": "W-314",
+   "year": 1973,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "dimtrans",
+   "t": "aG",
+   "type": "近似",
+   "basis": "ΛQCD/m_P が対数走行で指数的に小さいことから α_G の桁（m_p 側）が出る",
+   "source": "W-314",
+   "year": 1973,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "alphas",
+   "t": "alpha",
+   "type": "類比",
+   "basis": "どちらも走る結合で β の符号が逆",
+   "source": "W-314",
+   "year": 1973,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "qcd",
+   "t": "qed",
+   "type": "類比",
+   "basis": "同じゲージ理論の枠組み。非可換か可換か",
+   "source": "W-314",
+   "year": 1973,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "fermi4",
+   "t": "GF",
+   "type": "定義",
+   "basis": "G_F は4体相互作用の結合定数",
+   "source": "W-314",
+   "year": 1934,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "ew",
+   "t": "fermi4",
+   "type": "導出",
+   "basis": "W 交換の低エネルギー極限",
+   "source": "W-314",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "ew",
+   "t": "GF",
+   "type": "導出",
+   "basis": "G_F/√2=g²/(8M_W²)",
+   "source": "W-314",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "GF",
+   "t": "vev",
+   "type": "導出",
+   "basis": "木レベルで v=(√2 G_F)^(−1/2)",
+   "source": "W-314",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "ew",
+   "t": "thetaW",
+   "type": "定義",
+   "basis": "tanθ_W=g′/g",
+   "source": "W-314",
+   "year": 1961,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "thetaW",
+   "t": "MW",
+   "type": "定義",
+   "basis": "オンシェル定義 sin²θ_W≡1−M_W²/M_Z²",
+   "source": "W-314",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "higgsmech",
+   "t": "MW",
+   "type": "導出",
+   "basis": "M_W=g v/2",
+   "source": "W-314",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "higgsmech",
+   "t": "MZ",
+   "type": "導出",
+   "basis": "M_Z=√(g²+g′²) v/2",
+   "source": "W-314",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "ew",
+   "t": "qed",
+   "type": "導出",
+   "basis": "破れずに残る U(1) が QED。e=g sinθ_W",
+   "source": "W-314",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "thetaW",
+   "t": "alpha",
+   "type": "定義",
+   "basis": "α=g² sin²θ_W/(4π)",
+   "source": "W-314",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "ew",
+   "t": "higgsmech",
+   "type": "定義",
+   "basis": "電弱理論はヒッグス機構で破れる形で定める",
+   "source": "W-314",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "MH",
+   "t": "lamH",
+   "type": "定義",
+   "basis": "木レベルで λ=M_H²/(2v²)",
+   "source": "W-314",
+   "year": 1964,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "vev",
+   "t": "lamH",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-314",
+   "year": 1964,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "yukawa",
+   "t": "me",
+   "type": "定義",
+   "basis": "m_e=y_e v/√2。y_e は入力値",
+   "source": "W-314",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "ytop",
+   "t": "yukawa",
+   "type": "定義",
+   "basis": "y_t はトップの湯川結合",
+   "source": "W-314",
+   "year": 1995,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "koide",
+   "t": "me",
+   "type": "数字の一致のみ",
+   "basis": "Q が 2/3 に約1e-5で合う。導出なし",
+   "source": "W-314",
+   "year": 1981,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "dmsq",
+   "t": "numass",
+   "type": "定義",
+   "basis": "振動が測るのは質量差の二乗",
+   "source": "W-314",
+   "year": 1998,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "pmns",
+   "t": "dmsq",
+   "type": "導出",
+   "basis": "振動確率 ∝ sin²2θ·sin²(Δm²L/4E)",
+   "source": "W-314",
+   "year": 1962,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "seesaw",
+   "t": "numass",
+   "type": "近似",
+   "basis": "m_ν~y²v²/M_R。M_R 未知の仮説",
+   "source": "W-314",
+   "year": 1977,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "numass",
+   "t": "ew",
+   "type": "類比",
+   "basis": "湯川の拡張で入るが標準模型には無い",
+   "source": "W-314",
+   "year": 1998,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "vev",
+   "t": "Lambda",
+   "type": "近似",
+   "basis": "ヒッグス真空エネルギーの見積もりは観測 Λ を約55桁上回る",
+   "source": "W-314",
+   "year": 1989,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "hierarchy",
+   "t": "vev",
+   "type": "定義",
+   "basis": "v/m_P の小ささを指す問い",
+   "source": "W-314",
+   "year": 1979,
+   "yearConf": "推定",
+   "step": 62
+  },
+  {
+   "s": "hierarchy",
+   "t": "mP",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-314",
+   "year": 1979,
+   "yearConf": "推定",
+   "step": 62
   }
  ]
 }
