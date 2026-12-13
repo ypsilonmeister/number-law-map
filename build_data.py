@@ -10,21 +10,85 @@
 """
 import csv, json, re, sys
 
-MATH_KEYS = ["数論", "モジュラー", "格子", "解析", "群", "ホモトピー", "符号",
-             "幾何", "代数", "トポロジー", "数秘術", "離散", "関数", "頂点作用素"]
-CHEM_KEYS = ["化学"]
-PROJ_KEYS = ["プロジェクト", "HQC", "巻時論", "磔理論"]
+DEFAULT_GROUP = "物理"
 
-def group_of(field, conf):
+FIELD_TO_GROUP: dict[str, str] = {
+    # プロジェクト
+    "プロジェクト内部_巻時論": "プロジェクト",
+    "プロジェクト内部_磔理論v2": "プロジェクト",
+    "プロジェクト物理": "プロジェクト",
+    "量子トポロジー（プロジェクト）": "プロジェクト",
+    # 化学
+    "化学_反応速度論": "化学",
+    "化学_平衡論": "化学",
+    "化学_構造分光": "化学",
+    "化学_溶液化学": "化学",
+    "化学_無機構造": "化学",
+    "化学_物理化学": "化学",
+    "化学_量子化学": "化学",
+    "化学物理_量子化学": "化学",
+    "物理化学_量子化学": "化学",
+    # 数学
+    "モジュラー形式": "数学",
+    "モジュラー関数": "数学",
+    "安定ホモトピー": "数学",
+    "安定ホモトピー／数論": "数学",
+    "安定ホモトピー／格子": "数学",
+    "幾何トポロジー": "数学",
+    "数学_代数学": "数学",
+    "数学_群CFT": "数学",
+    "数学_解析学": "数学",
+    "数学物理": "数学",
+    "数学物理_トポロジー": "数学",
+    "数学物理_幾何QFT": "数学",
+    "数秘術": "数学",
+    "数論": "数学",
+    "有限群": "数学",
+    "格子理論": "数学",
+    "格子／モジュラー形式": "数学",
+    "準モジュラー形式": "数学",
+    "物理数学_トポロジー": "数学",
+    "符号理論": "数学",
+    "群コホモロジー／TQFT": "数学",
+    "解析": "数学",
+    "解析数論": "数学",
+    "量子トポロジー": "数学",
+    "離散幾何": "数学",
+    "頂点作用素代数": "数学",
+    # 物理
+    "QED": "物理",
+    "共形場理論": "物理",
+    "原子物理": "物理",
+    "基本定数": "物理",
+    "場の量子論": "物理",
+    "宇宙論": "物理",
+    "弦理論": "物理",
+    "弱い力": "物理",
+    "数学物理_変分法": "物理",
+    "未解決問題": "物理",
+    "無次元定数": "物理",
+    "熱放射": "物理",
+    "物理_場の量子論": "物理",
+    "物理_情報理論": "物理",
+    "物理_統計力学": "物理",
+    "物理_量子力学": "物理",
+    "物理数学_統計QFT": "物理",
+    "理論仮説": "物理",
+    "粒子": "物理",
+    "次元解析": "物理",
+    "観測量": "物理",
+    "計算物理": "物理",
+    "重力": "物理",
+    "電磁気": "物理",
+}
+
+def group_of(field, conf) -> tuple[str, bool]:
     if conf == "表示用ハブ":
-        return "ハブ"
-    if any(k in field for k in CHEM_KEYS):
-        return "化学"
-    if any(k in field for k in PROJ_KEYS):
-        return "プロジェクト"
-    if any(k in field for k in MATH_KEYS):
-        return "数学"
-    return "物理"
+        return "ハブ", False
+    key = (field or "").strip()
+    if key in FIELD_TO_GROUP:
+        return FIELD_TO_GROUP[key], False
+    return DEFAULT_GROUP, True
 
 def step_of(source):
     ws = [int(x) for x in re.findall(r"W-(\d+)", source or "")]
@@ -32,20 +96,28 @@ def step_of(source):
 
 def main():
     nodes = []
+    fallback_nodes = []
     with open("nodes_merged.csv", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             year = r["発見年"].strip()
+            group, fell_back = group_of(r["分野"], r["年確度"])
+            if fell_back:
+                fallback_nodes.append((r["id"], r["名前"], r["分野"]))
             nodes.append({
                 "id": r["id"],
                 "name": r["名前"],
                 "field": r["分野"],
-                "group": group_of(r["分野"], r["年確度"]),
+                "group": group,
                 "desc": r["一言"],
                 "year": int(year) if year.isdigit() else None,
                 "yearConf": r["年確度"],
                 "source": r["出所W番号"],
                 "step": step_of(r["出所W番号"]),
             })
+    if fallback_nodes:
+        print(f"既定値（{DEFAULT_GROUP}）に落ちたノード ({len(fallback_nodes)}件):", file=sys.stderr)
+        for nid, name, field in fallback_nodes:
+            print(f"  - {nid} ({name}): 分野={field!r}", file=sys.stderr)
     by_id = {n["id"]: n for n in nodes}
     edges = []
     with open("edges_merged.csv", encoding="utf-8") as f:
