@@ -61,6 +61,8 @@ for (let iter = 0; iter < 320; iter++) {
     pos.get(n.id).add(v.clone().multiplyScalar(0.05));
   }
 }
+// 初期配置は上記の settle で決め、速度はゼロからライブシミュレーションに引き継ぐ
+for (const v of vel.values()) v.set(0, 0, 0);
 
 // ---- シーン ----
 const stage = document.getElementById('stage');
@@ -214,6 +216,7 @@ const detail = document.getElementById('detail');
 const detailDefault = detail.innerHTML;
 let playing = false;
 let selectedId = null;
+let simStarted = false; // 初回 applyTime では出現インパルスを与えない（初期配置を壊さないため）
 
 function setupSlider() {
   if (modeSel.value === 'science') {
@@ -252,7 +255,10 @@ function applyTime() {
   let shown = 0;
   for (const n of data.nodes) {
     const o = nodeObjs.get(n.id);
+    const wasVisible = o.timeVisible;
     o.timeVisible = nodeVisible(n);
+    // 再生・スライダーで新たに出現したノードは、中心付近から飛び出して配置に影響する
+    if (o.timeVisible && !wasVisible && simStarted) spawnNode(n);
     if (o.timeVisible) shown++;
     const hit = !q || n.name.toLowerCase().includes(q) || n.id.toLowerCase().includes(q);
     let dim = hit ? 1 : 0.18;
@@ -269,6 +275,7 @@ function applyTime() {
   timeLabel.textContent = modeSel.value === 'science'
     ? `${slider.value} 年まで` : STEP_LABELS[Number(slider.value)];
   countLabel.textContent = `ノード ${shown} / ${data.nodes.length}`;
+  simStarted = true;
 }
 slider.addEventListener('input', applyTime);
 modeSel.addEventListener('change', setupSlider);
@@ -366,22 +373,27 @@ async function loadWiki(n) {
 const ray = new THREE.Raycaster();
 let downX = 0, downY = 0;
 renderer.domElement.addEventListener('pointerdown', ev => { downX = ev.clientX; downY = ev.clientY; });
-renderer.domElement.addEventListener('click', ev => {
-  if (Math.hypot(ev.clientX - downX, ev.clientY - downY) > 5) return; // ドラッグは選択にしない
+// ポインタ位置からノードを拾う（クリック選択とノードドラッグで共用）
+function pickNode(ev) {
   const r = renderer.domElement.getBoundingClientRect();
   const p = new THREE.Vector2(((ev.clientX - r.left) / r.width) * 2 - 1,
                               -((ev.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(p, camera);
   const hits = ray.intersectObjects(
     [...nodeObjs.values()].filter(o => o.appear > 0.3).map(o => o.mesh));
-  if (!hits.length) {
+  return hits.length ? hits[0].object.userData.node : null;
+}
+renderer.domElement.addEventListener('click', ev => {
+  if (Math.hypot(ev.clientX - downX, ev.clientY - downY) > 5) return; // ドラッグは選択にしない
+  const picked = pickNode(ev);
+  if (!picked) {
     selectedId = null;
     wikiSeq++; // 進行中のWikipedia取得を無効化する（要約欄ごと消える）
     detail.innerHTML = detailDefault;
     applyTime();
     return;
   }
-  const n = hits[0].object.userData.node;
+  const n = picked;
   selectedId = n.id;
   const rel = data.edges.filter(e => e.s === n.id || e.t === n.id)
     .map(e => {
@@ -400,6 +412,182 @@ renderer.domElement.addEventListener('click', ev => {
 
 setupSlider();
 
+// ---- 物理シミュレーション（常時ライブ） ----
+// パラメータの考え方:
+// - 反発はクーロン型（距離の2乗に反比例）。近距離で発散しないよう分母に下限を置き、
+//   遠距離はカットオフで計算を省く。バネの縮む力と釣り合って自然な間隔を作る。
+// - バネ（エッジ）は自然長15。k=2.4 の固有振動数は ω≈1.55 rad/s（周期約4秒）で、
+//   ゆったりと大きく揺れる。
+// - 減衰は速度に exp(-0.55*dt) を掛ける方式。減衰比に換算すると ζ≈0.18 の
+//   アンダーダンプで、行き過ぎて戻る「ビヨーン」というオーバーシュートが出つつ、
+//   数秒でゆるやかな微振動に落ち着く。
+// - 分野中心への引き戻しと全体中心への求心力はどちらも弱く、塊の形を保つ程度。
+const PHYS = {
+  repulsion: 1500,  // 反発の強さ
+  cutoff: 80,       // 反発を計算する距離の上限
+  springK: 2.4,     // エッジバネの強さ
+  restLen: 15,      // バネの自然長
+  groupPull: 0.35,  // 分野中心への引き戻し
+  centerPull: 0.05, // 全体中心への求心力
+  damping: 0.55,    // 減衰（1秒あたり）
+  maxSpeed: 70,     // 速度の上限（暴走防止）
+};
+const force = new Map(data.nodes.map(n => [n.id, new THREE.Vector3()]));
+function physActive(n) {
+  const o = nodeObjs.get(n.id);
+  return o.timeVisible || o.appear > 0.02;
+}
+// 新規出現ノード: 分野中心付近に置き、ランダムな初速で飛び出させる。
+// 近くのノードにも外向きの速度を与え、出現が既存の配置を押し広げるようにする。
+function spawnNode(n) {
+  const c = groupCenter.get(n.group) ?? new THREE.Vector3();
+  const p = pos.get(n.id);
+  p.copy(c).add(new THREE.Vector3().randomDirection().multiplyScalar(2 + Math.random() * 3));
+  vel.get(n.id).copy(new THREE.Vector3().randomDirection().multiplyScalar(16 + Math.random() * 12));
+  for (const m of data.nodes) {
+    if (m.id === n.id || !physActive(m)) continue;
+    const q = pos.get(m.id);
+    const d = q.clone().sub(p);
+    const len = d.length();
+    if (len > 0.01 && len < 26) vel.get(m.id).add(d.normalize().multiplyScalar((26 - len) * 0.55));
+  }
+}
+let dragId = null; // ドラッグ中のノードID（物理積分から外し、ポインタで直接動かす）
+function stepPhysics(dt) {
+  const nodes = data.nodes;
+  for (const n of nodes) force.get(n.id).set(0, 0, 0);
+  // 反発（O(n^2)、カットオフつき）
+  for (let i = 0; i < nodes.length; i++) {
+    const a = nodes[i];
+    if (!physActive(a)) continue;
+    const pa = pos.get(a.id);
+    const fa = force.get(a.id);
+    for (let j = i + 1; j < nodes.length; j++) {
+      const b = nodes[j];
+      if (!physActive(b)) continue;
+      const pb = pos.get(b.id);
+      const dx = pa.x - pb.x, dy = pa.y - pb.y, dz = pa.z - pb.z;
+      const d2 = dx * dx + dy * dy + dz * dz;
+      if (d2 > PHYS.cutoff * PHYS.cutoff || d2 < 1e-6) continue;
+      const s = (PHYS.repulsion / Math.max(d2, 9)) / Math.sqrt(d2);
+      const fb = force.get(b.id);
+      fa.x += dx * s; fa.y += dy * s; fa.z += dz * s;
+      fb.x -= dx * s; fb.y -= dy * s; fb.z -= dz * s;
+    }
+  }
+  // エッジのバネ
+  for (const e of data.edges) {
+    if (!physActive(byId.get(e.s)) || !physActive(byId.get(e.t))) continue;
+    const pa = pos.get(e.s), pb = pos.get(e.t);
+    const dx = pb.x - pa.x, dy = pb.y - pa.y, dz = pb.z - pa.z;
+    const d = Math.max(Math.sqrt(dx * dx + dy * dy + dz * dz), 0.01);
+    const f = PHYS.springK * (d - PHYS.restLen) / d;
+    const fa = force.get(e.s), fb = force.get(e.t);
+    fa.x += dx * f; fa.y += dy * f; fa.z += dz * f;
+    fb.x -= dx * f; fb.y -= dy * f; fb.z -= dz * f;
+  }
+  // 引き戻し・求心力を加えて積分
+  const dampF = Math.exp(-PHYS.damping * dt);
+  for (const n of nodes) {
+    if (!physActive(n)) continue;
+    const p = pos.get(n.id), v = vel.get(n.id), f = force.get(n.id);
+    const c = groupCenter.get(n.group);
+    if (c) {
+      f.x += (c.x - p.x) * PHYS.groupPull;
+      f.y += (c.y - p.y) * PHYS.groupPull;
+      f.z += (c.z - p.z) * PHYS.groupPull;
+    }
+    f.x -= p.x * PHYS.centerPull; f.y -= p.y * PHYS.centerPull; f.z -= p.z * PHYS.centerPull;
+    if (n.id === dragId) { v.set(0, 0, 0); continue; } // ドラッグ中はポインタが位置を決める
+    v.addScaledVector(f, dt);
+    v.multiplyScalar(dampF);
+    const sp = v.length();
+    if (sp > PHYS.maxSpeed) v.multiplyScalar(PHYS.maxSpeed / sp);
+    p.addScaledVector(v, dt);
+  }
+}
+// 物理座標を描画オブジェクトへ反映する
+function syncPositions() {
+  for (const n of data.nodes) nodeObjs.get(n.id).group.position.copy(pos.get(n.id));
+  for (const rec of edgeObjs) {
+    const e = rec.line.userData.edge;
+    const a = pos.get(e.s), b = pos.get(e.t);
+    const attr = rec.line.geometry.attributes.position;
+    attr.setXYZ(0, a.x, a.y, a.z);
+    attr.setXYZ(1, b.x, b.y, b.z);
+    attr.needsUpdate = true;
+    if (rec.line.material.isLineDashedMaterial) rec.line.computeLineDistances();
+  }
+}
+
+// ---- ノードのドラッグ ----
+// capture フェーズで先に拾い、ノードを掴んだら OrbitControls を無効化して回転と競合させない。
+// 5px 以内の動きはタップとして扱い、従来の click 選択に任せる。
+let dragCandidate = null;
+let dragMoved = false;
+const dragPlane = new THREE.Plane();
+const dragOffset = new THREE.Vector3();
+const dragHit = new THREE.Vector3();
+let dragSample = null; // { p: Vector3, t: number } 離すときの初速計算用
+const dragVel = new THREE.Vector3();
+function dragPoint(ev) {
+  const r = renderer.domElement.getBoundingClientRect();
+  const p = new THREE.Vector2(((ev.clientX - r.left) / r.width) * 2 - 1,
+                              -((ev.clientY - r.top) / r.height) * 2 + 1);
+  ray.setFromCamera(p, camera);
+  return ray.ray.intersectPlane(dragPlane, dragHit) ? dragHit : null;
+}
+stage.addEventListener('pointerdown', ev => {
+  const n = pickNode(ev);
+  if (!n) return;
+  dragCandidate = n.id;
+  dragMoved = false;
+  dragSample = null;
+  dragVel.set(0, 0, 0);
+  controls.enabled = false;      // この押下ではカメラを回さない
+  controls.autoRotate = false;
+  const camDir = camera.getWorldDirection(new THREE.Vector3());
+  dragPlane.setFromNormalAndCoplanarPoint(camDir, pos.get(n.id));
+  const hit = dragPoint(ev);
+  if (hit) dragOffset.copy(pos.get(n.id)).sub(hit);
+  else dragOffset.set(0, 0, 0);
+}, true);
+window.addEventListener('pointermove', ev => {
+  if (!dragCandidate) return;
+  if (!dragMoved) {
+    if (Math.hypot(ev.clientX - downX, ev.clientY - downY) <= 5) return; // タップ判定の範囲
+    dragMoved = true;
+    dragId = dragCandidate;
+    renderer.domElement.style.cursor = 'grabbing';
+  }
+  const hit = dragPoint(ev);
+  if (!hit) return;
+  const p = pos.get(dragId);
+  const now = performance.now();
+  const target = hit.clone().add(dragOffset);
+  if (dragSample) {
+    const dt = (now - dragSample.t) / 1000;
+    if (dt > 0.01) dragVel.copy(target).sub(dragSample.p).divideScalar(dt);
+  }
+  dragSample = { p: target.clone(), t: now };
+  p.lerp(target, 0.55); // ポインタへ滑らかに追随させる
+});
+window.addEventListener('pointerup', () => {
+  if (dragId) {
+    // 離した瞬間のポインタ速度を初速として渡し、バネでビヨーンと戻らせる
+    const v = vel.get(dragId);
+    v.copy(dragVel);
+    const sp = v.length();
+    const cap = PHYS.maxSpeed * 1.2;
+    if (sp > cap) v.multiplyScalar(cap / sp);
+    dragId = null;
+    renderer.domElement.style.cursor = '';
+  }
+  dragCandidate = null;
+  dragMoved = false;
+  controls.enabled = true;
+});
+
 // ---- アニメーションループ（出現アニメーション＋フェード） ----
 const clock = new THREE.Clock();
 function easeOutBack(x) {
@@ -408,6 +596,10 @@ function easeOutBack(x) {
 }
 renderer.setAnimationLoop(() => {
   const dt = Math.min(clock.getDelta(), 0.05);
+  // 物理は1フレーム2サブステップまで（モバイルでも軽い範囲に抑える）
+  const sub = 2, sdt = dt / sub;
+  for (let s = 0; s < sub; s++) stepPhysics(sdt);
+  syncPositions();
   const k = 1 - Math.exp(-dt * 5.5);
   for (const [id, o] of nodeObjs) {
     const target = o.timeVisible ? 1 : 0;
