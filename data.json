@@ -1,0 +1,2399 @@
+{
+ "nodes": [
+  {
+   "id": "B2",
+   "name": "Bernoulli B₂=1/6",
+   "field": "数論",
+   "group": "数学",
+   "desc": "生成関数の二次係数から得る有理数（W-255のベルヌーイ数_B2も同値）",
+   "year": 1713,
+   "yearConf": "推定",
+   "source": "W-253;W-255",
+   "step": 1
+  },
+  {
+   "id": "BERN",
+   "name": "Bernoulli数 Bₙ",
+   "field": "数論",
+   "group": "数学",
+   "desc": "t/(e^t−1) の指数型生成関数の係数",
+   "year": 1713,
+   "yearConf": "確実",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "ZETA",
+   "name": "Riemann ζ(s)",
+   "field": "解析数論",
+   "group": "数学",
+   "desc": "Dirichlet級数の解析接続",
+   "year": 1859,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "ZETA2",
+   "name": "ζ(2)=π²/6",
+   "field": "解析数論",
+   "group": "数学",
+   "desc": "正の偶数特殊値",
+   "year": 1735,
+   "yearConf": "確実",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "ZETAM1",
+   "name": "ζ(−1)=−1/12",
+   "field": "解析数論",
+   "group": "数学",
+   "desc": "解析接続値であり通常の無限和ではない（W-255のリーマンゼータ_負整数を統合、ζ(−3)=1/120を含む）",
+   "year": 1859,
+   "yearConf": "推定",
+   "source": "W-253;W-255",
+   "step": 1
+  },
+  {
+   "id": "EM",
+   "name": "Euler–Maclaurin公式",
+   "field": "解析",
+   "group": "数学",
+   "desc": "和と積分の差をBernoulli数で記述",
+   "year": 1735,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "E2",
+   "name": "E₂",
+   "field": "準モジュラー形式",
+   "group": "数学",
+   "desc": "重み2の正規化Eisenstein級数",
+   "year": 1847,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "E4",
+   "name": "E₄",
+   "field": "モジュラー形式",
+   "group": "数学",
+   "desc": "重み4のEisenstein級数",
+   "year": 1847,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "E6",
+   "name": "E₆",
+   "field": "モジュラー形式",
+   "group": "数学",
+   "desc": "重み6のEisenstein級数",
+   "year": 1847,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "MOD",
+   "name": "SL₂(Z)モジュラー形式環",
+   "field": "数論",
+   "group": "数学",
+   "desc": "正則な整数重みの環 C[E₄,E₆]",
+   "year": 1877,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "ETA",
+   "name": "Dedekind η(τ)",
+   "field": "モジュラー形式",
+   "group": "数学",
+   "desc": "q^(1/24)∏(1−qⁿ)；q=e^(2πiτ)",
+   "year": 1877,
+   "yearConf": "確実",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "ETA24",
+   "name": "ηのT位相の位数24",
+   "field": "モジュラー形式",
+   "group": "数学",
+   "desc": "τ→τ+1で exp(2πi/24) 倍",
+   "year": 1877,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "DELTA",
+   "name": "Δ=η²⁴",
+   "field": "モジュラー形式",
+   "group": "数学",
+   "desc": "重み12のカスプ形式",
+   "year": 1916,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "J",
+   "name": "j(τ)",
+   "field": "モジュラー関数",
+   "group": "数学",
+   "desc": "E₄³/Δ=q⁻¹+744+…",
+   "year": 1879,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "CFTVAC",
+   "name": "自由ボソン真空エネルギー −1/24",
+   "field": "共形場理論",
+   "group": "物理",
+   "desc": "1本のカイラル振動子の円筒規格化",
+   "year": 1971,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "CFTRANK",
+   "name": "24自由ボソン／c=24",
+   "field": "共形場理論",
+   "group": "物理",
+   "desc": "振動子数24と中心電荷24",
+   "year": 1985,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "STRING26",
+   "name": "臨界ボソン弦 D=26",
+   "field": "弦理論",
+   "group": "物理",
+   "desc": "平坦時空の標準量子化",
+   "year": 1973,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "STRING24",
+   "name": "ボソン弦の横方向24",
+   "field": "弦理論",
+   "group": "物理",
+   "desc": "光円錐ゲージでD−2",
+   "year": 1973,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "GOLAY",
+   "name": "拡張二元Golay符号 [24,12,8]",
+   "field": "符号理論",
+   "group": "数学",
+   "desc": "長さ24の自己双対二重偶符号",
+   "year": 1949,
+   "yearConf": "確実",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "E8",
+   "name": "E₈格子",
+   "field": "格子理論",
+   "group": "数学",
+   "desc": "ランク8の偶ユニモジュラー格子",
+   "year": 1888,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "NIEM",
+   "name": "Niemeier格子",
+   "field": "格子理論",
+   "group": "数学",
+   "desc": "ランク24の正定値偶ユニモジュラー格子の24同型類",
+   "year": 1973,
+   "yearConf": "確実",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "LEECH",
+   "name": "Leech格子 Λ₂₄",
+   "field": "格子理論",
+   "group": "数学",
+   "desc": "ノルム2の根を持たない唯一のNiemeier格子",
+   "year": 1965,
+   "yearConf": "確実",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "THETA",
+   "name": "Leech theta級数",
+   "field": "格子／モジュラー形式",
+   "group": "数学",
+   "desc": "Σq^(||v||²/2)=E₄³−720Δ",
+   "year": 1965,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "PACK",
+   "name": "24次元球充填最適性",
+   "field": "離散幾何",
+   "group": "数学",
+   "desc": "Leech格子の充填が最適",
+   "year": 2016,
+   "yearConf": "確実",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "LATCFT",
+   "name": "Leech格子VOA",
+   "field": "頂点作用素代数",
+   "group": "数学",
+   "desc": "中心電荷24；指標ΘΛ/η²⁴",
+   "year": 1988,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "MOON",
+   "name": "Moonshine VOA V♮",
+   "field": "頂点作用素代数",
+   "group": "数学",
+   "desc": "Leech格子VOAのZ₂オービフォールド構成",
+   "year": 1988,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "MONSTER",
+   "name": "Monster群",
+   "field": "有限群",
+   "group": "数学",
+   "desc": "V♮の自己同型群",
+   "year": 1973,
+   "yearConf": "推定",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "PI3",
+   "name": "π₃ˢ≅Ω₃^fr≅Z/24",
+   "field": "安定ホモトピー",
+   "group": "数学",
+   "desc": "3次元の安定フレーム付きボルディズム（W-255の安定ホモトピー群_pi3Sを統合）",
+   "year": 1951,
+   "yearConf": "推定",
+   "source": "W-253;W-255",
+   "step": 1
+  },
+  {
+   "id": "HQC",
+   "name": "HQC c₁∼c₁+n/24",
+   "field": "量子トポロジー（プロジェクト）",
+   "group": "プロジェクト",
+   "desc": "k=1の摂動係数の規格化不定性（W-255のHQC_24集約ノードを統合、c∈24Z・(1/24)Z等を含む）",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "source": "W-253;W-255",
+   "step": 1
+  },
+  {
+   "id": "HQC6",
+   "name": "HQC c₁代表元1/6",
+   "field": "量子トポロジー（プロジェクト）",
+   "group": "プロジェクト",
+   "desc": "図8結び目で現れた実部の代表元の一つ",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "BPERI",
+   "name": "旧B枝の近日点比1/6",
+   "field": "プロジェクト物理",
+   "group": "プロジェクト",
+   "desc": "β=3/2,γ=0の弱場比（W-255の磔理論_1_6を統合）",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "source": "W-253;W-255",
+   "step": 1
+  },
+  {
+   "id": "BNEW",
+   "name": "新B枝の近日点比1/3",
+   "field": "プロジェクト物理",
+   "group": "プロジェクト",
+   "desc": "β=1,γ=0の候補仕様",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "NUM24",
+   "name": "整数24",
+   "field": "数値参照",
+   "group": "ハブ",
+   "desc": "異なる型の24を同一視しないための数値ハブ（表示用）",
+   "year": null,
+   "yearConf": "表示用ハブ",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "NUM6",
+   "name": "有理数1/6",
+   "field": "数値参照",
+   "group": "ハブ",
+   "desc": "値だけの一致を記録するハブ（表示用）",
+   "year": null,
+   "yearConf": "表示用ハブ",
+   "source": "W-253",
+   "step": 1
+  },
+  {
+   "id": "c",
+   "name": "光速 c",
+   "field": "基本定数",
+   "group": "物理",
+   "desc": "2019 SI で定義値（m を定める）",
+   "year": 1983,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "h",
+   "name": "プランク定数 h（ħ=h/2π）",
+   "field": "基本定数",
+   "group": "物理",
+   "desc": "2019 SI で定義値（kg を定める）",
+   "year": 1900,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "G",
+   "name": "重力定数 G",
+   "field": "基本定数",
+   "group": "物理",
+   "desc": "測定値。相対不確かさ約2e-5で最も粗い",
+   "year": 1798,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "kB",
+   "name": "ボルツマン定数 k_B",
+   "field": "基本定数",
+   "group": "物理",
+   "desc": "2019 SI で定義値（K を定める）",
+   "year": 1877,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "e",
+   "name": "電気素量 e",
+   "field": "基本定数",
+   "group": "物理",
+   "desc": "2019 SI で定義値（A を定める）",
+   "year": 1909,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "eps0",
+   "name": "真空の誘電率 ε0",
+   "field": "電磁気",
+   "group": "物理",
+   "desc": "2019 SI 以降は測定値（αを通じて決まる）",
+   "year": 1873,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "alpha",
+   "name": "微細構造定数 α",
+   "field": "無次元定数",
+   "group": "物理",
+   "desc": "e²/(4πε0ħc)≈1/137.036。測定値",
+   "year": 1916,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "me",
+   "name": "電子質量 m_e",
+   "field": "粒子",
+   "group": "物理",
+   "desc": "測定値",
+   "year": 1897,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "mp",
+   "name": "陽子質量 m_p",
+   "field": "粒子",
+   "group": "物理",
+   "desc": "測定値。大半はQCDの結合エネルギー",
+   "year": 1919,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "mu",
+   "name": "陽子電子質量比 μ=m_p/m_e",
+   "field": "無次元定数",
+   "group": "物理",
+   "desc": "≈1836.15。理論的導出なし",
+   "year": 1927,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "aG",
+   "name": "重力結合定数 α_G=Gm_p²/(ħc)",
+   "field": "無次元定数",
+   "group": "物理",
+   "desc": "≈5.9e-39",
+   "year": 1937,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "a0",
+   "name": "ボーア半径 a0",
+   "field": "原子物理",
+   "group": "物理",
+   "desc": "ħ/(m_e c α)",
+   "year": 1913,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "Rinf",
+   "name": "リュードベリ定数 R∞",
+   "field": "原子物理",
+   "group": "物理",
+   "desc": "α²m_e c/(2h)",
+   "year": 1890,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "ae",
+   "name": "電子異常磁気モーメント a_e",
+   "field": "QED",
+   "group": "物理",
+   "desc": "α の最精密決定に使う",
+   "year": 1948,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "lP",
+   "name": "プランク長 l_P",
+   "field": "次元解析",
+   "group": "数学",
+   "desc": "√(ħG/c³)",
+   "year": 1899,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "mP",
+   "name": "プランク質量 m_P",
+   "field": "次元解析",
+   "group": "数学",
+   "desc": "√(ħc/G)",
+   "year": 1899,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "Lambda",
+   "name": "宇宙定数 Λ",
+   "field": "宇宙論",
+   "group": "物理",
+   "desc": "観測値。真空エネルギー推定と約120桁ずれる",
+   "year": 1917,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "sigmaSB",
+   "name": "シュテファン・ボルツマン定数 σ",
+   "field": "熱放射",
+   "group": "物理",
+   "desc": "π²k_B⁴/(60ħ³c²)",
+   "year": 1884,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "planck_law",
+   "name": "プランクの放射則",
+   "field": "熱放射",
+   "group": "物理",
+   "desc": "黒体スペクトル",
+   "year": 1900,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "newton",
+   "name": "ニュートンの重力法則",
+   "field": "重力",
+   "group": "物理",
+   "desc": "F=GMm/r²",
+   "year": 1687,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "gr",
+   "name": "一般相対論（アインシュタイン方程式）",
+   "field": "重力",
+   "group": "物理",
+   "desc": "計量理論",
+   "year": 1915,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "schw",
+   "name": "シュワルツシルト解",
+   "field": "重力",
+   "group": "物理",
+   "desc": "球対称真空解",
+   "year": 1916,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "rs",
+   "name": "シュワルツシルト半径 r_s=2GM/c²",
+   "field": "重力",
+   "group": "物理",
+   "desc": "シュワルツシルト解のパラメータ",
+   "year": 1916,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "ppn",
+   "name": "PPN 形式",
+   "field": "重力",
+   "group": "物理",
+   "desc": "計量理論を弱場で比べる枠組み（W-253の静的弱場PPN β,γノードを統合）",
+   "year": 1968,
+   "yearConf": "推定",
+   "source": "W-254;W-253",
+   "step": 1
+  },
+  {
+   "id": "gammaPPN",
+   "name": "PPN γ",
+   "field": "重力",
+   "group": "物理",
+   "desc": "単位質量あたりの空間曲率。GR=1",
+   "year": 1968,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "betaPPN",
+   "name": "PPN β",
+   "field": "重力",
+   "group": "物理",
+   "desc": "重力の非線形性。GR=1",
+   "year": 1968,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "alpha1",
+   "name": "PPN α₁",
+   "field": "重力",
+   "group": "物理",
+   "desc": "優先系効果。GR=0",
+   "year": 1972,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "xi",
+   "name": "PPN ξ",
+   "field": "重力",
+   "group": "物理",
+   "desc": "優先位置効果。GR=0",
+   "year": 1971,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "defl",
+   "name": "光の偏向",
+   "field": "観測量",
+   "group": "物理",
+   "desc": "(1+γ)/2×4GM/(c²b)",
+   "year": 1915,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "shapiro",
+   "name": "Shapiro 遅延",
+   "field": "観測量",
+   "group": "物理",
+   "desc": "(1+γ)/2×GR値",
+   "year": 1964,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "peri",
+   "name": "近日点移動",
+   "field": "観測量",
+   "group": "物理",
+   "desc": "(2+2γ−β)/3×6πGM/(c²p)（W-255のPPN_近日点公式を統合）",
+   "year": 1859,
+   "yearConf": "推定",
+   "source": "W-254;W-255",
+   "step": 2
+  },
+  {
+   "id": "zgrav",
+   "name": "重力赤方偏移",
+   "field": "観測量",
+   "group": "物理",
+   "desc": "一次で ΔU/c²。β・γに依存しない",
+   "year": 1907,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "etaN",
+   "name": "Nordtvedt 係数 η_N",
+   "field": "重力",
+   "group": "物理",
+   "desc": "4β−γ−3−(10/3)ξ−α₁+…（W-255のPPN_Nordtvedt式を統合）",
+   "year": 1968,
+   "yearConf": "確実",
+   "source": "W-254;W-255",
+   "step": 2
+  },
+  {
+   "id": "nordt",
+   "name": "Nordtvedt 効果（月レーザー測距）",
+   "field": "観測量",
+   "group": "物理",
+   "desc": "強い等価原理の破れ",
+   "year": 1968,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "gpb",
+   "name": "測地歳差・慣性系の引きずり（GP-B）",
+   "field": "観測量",
+   "group": "物理",
+   "desc": "測地は(1+2γ)/3×GR値",
+   "year": 2011,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "maxwell",
+   "name": "マクスウェル方程式",
+   "field": "電磁気",
+   "group": "物理",
+   "desc": "電磁場の基礎方程式",
+   "year": 1865,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "coulomb",
+   "name": "クーロンの法則",
+   "field": "電磁気",
+   "group": "物理",
+   "desc": "静電力の法則",
+   "year": 1785,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "qed",
+   "name": "量子電磁力学 QED",
+   "field": "場の量子論",
+   "group": "物理",
+   "desc": "電磁相互作用の量子論",
+   "year": 1948,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "eddington137",
+   "name": "「1/α=137」整数説（エディントン）",
+   "field": "数秘術",
+   "group": "数学",
+   "desc": "否定済み",
+   "year": 1929,
+   "yearConf": "推定",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "lenz",
+   "name": "μ≈6π⁵（Lenz 1951）",
+   "field": "数秘術",
+   "group": "数学",
+   "desc": "1836.118 対 1836.153",
+   "year": 1951,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "dirac_ln",
+   "name": "ディラックの大数仮説",
+   "field": "数秘術",
+   "group": "数学",
+   "desc": "宇宙年齢/原子時間 ~ 力の比 ~1e39〜40",
+   "year": 1937,
+   "yearConf": "確実",
+   "source": "W-254",
+   "step": 2
+  },
+  {
+   "id": "HARITSUKE_5_6",
+   "name": "磔理論_5_6",
+   "field": "プロジェクト内部_磔理論v2",
+   "group": "プロジェクト",
+   "desc": "A枝(γ=1,β=3/2)の近日点移動比 (2+2γ−β)/3 = 5/6",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "HARITSUKE_17_3",
+   "name": "磔理論_17_3",
+   "field": "プロジェクト内部_磔理論v2",
+   "group": "プロジェクト",
+   "desc": "現行M1〜M4でのB枝 Nordtvedt係数 η_N = 17/3",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "HARITSUKE_29_3",
+   "name": "磔理論_29_3",
+   "field": "プロジェクト内部_磔理論v2",
+   "group": "プロジェクト",
+   "desc": "現行M1〜M4でのA枝 Nordtvedt係数 η_N = 29/3",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "HARITSUKE_0_893",
+   "name": "磔理論_0_893",
+   "field": "プロジェクト内部_磔理論v2",
+   "group": "プロジェクト",
+   "desc": "m=0.3,σ=2 での中心ラプス N(0)≈0.893（座標最高速度上限）",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "KANJIRON_GAMMA",
+   "name": "巻時論_Gamma24_73",
+   "field": "プロジェクト内部_巻時論",
+   "group": "プロジェクト",
+   "desc": "Soft核の静的座屈臨界 Γ_cont ≈ 24.733414",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "CASIMIR",
+   "name": "Casimir効果",
+   "field": "物理_場の量子論",
+   "group": "物理",
+   "desc": "真空エネルギーの境界条件依存シフト（1D周期 −1/24、3D平行板 −π²ħc/(240d⁴)）",
+   "year": 1948,
+   "yearConf": "確実",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "CS_FRAMING",
+   "name": "CS_2framing位相",
+   "field": "物理数学_トポロジー",
+   "group": "数学",
+   "desc": "3次元Chern-Simons分配関数のフレーミング位相 exp(2πics/24)",
+   "year": 1989,
+   "yearConf": "推定",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "MONSTER_ANOMALY",
+   "name": "Monster_H3異常",
+   "field": "数学_群CFT",
+   "group": "数学",
+   "desc": "モンスター群のV♮作用コホモロジー異常 ω♮∈H³(M,U(1)) の位数24（群そのものMONSTERとは区別）",
+   "year": 1988,
+   "yearConf": "推定",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "NOETHER",
+   "name": "ネーターの定理",
+   "field": "数学物理_変分法",
+   "group": "物理",
+   "desc": "連続対称性から保存則を導く橋渡し定理",
+   "year": 1918,
+   "yearConf": "確実",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "ATIYAH_SINGER",
+   "name": "アティヤ・シンガー指数定理",
+   "field": "数学物理_幾何QFT",
+   "group": "数学",
+   "desc": "楕円型作用素の解析指数＝位相指数（カイラル異常の橋）",
+   "year": 1963,
+   "yearConf": "確実",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "PATH_INTEGRAL",
+   "name": "経路積分_分配関数",
+   "field": "物理数学_統計QFT",
+   "group": "物理",
+   "desc": "Wick回転 it/ħ ↔ β による量子力学と統計力学の接続",
+   "year": 1948,
+   "yearConf": "推定",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "ENTROPY_INFO",
+   "name": "情報_熱力学エントロピー",
+   "field": "物理_情報理論",
+   "group": "物理",
+   "desc": "ShannonエントロピーとBoltzmann-Gibbsエントロピー S = k_B ln W",
+   "year": 1948,
+   "yearConf": "推定",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "WITTEN_CS",
+   "name": "Witten_CS結び目不変量",
+   "field": "数学物理_トポロジー",
+   "group": "数学",
+   "desc": "3次元CS理論のWilsonループ期待値＝量子結び目不変量",
+   "year": 1989,
+   "yearConf": "確実",
+   "source": "W-255",
+   "step": 3
+  },
+  {
+   "id": "C01",
+   "name": "シュレーディンガー方程式",
+   "field": "物理_量子力学",
+   "group": "物理",
+   "desc": "原子・分子の波動関数とエネルギー固有値を決める基礎方程式",
+   "year": 1926,
+   "yearConf": "確実",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C02",
+   "name": "量子数_nlm_s",
+   "field": "物理化学_量子化学",
+   "group": "化学",
+   "desc": "主量子数n・方位l・磁気m_lとスピンm_s（2(2l+1)縮退）",
+   "year": 1925,
+   "yearConf": "推定",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C03",
+   "name": "パウリ排他原理_スピン統計",
+   "field": "物理_量子力学",
+   "group": "物理",
+   "desc": "フェルミオン波動関数の反対称性（同一量子状態の占有禁止）",
+   "year": 1925,
+   "yearConf": "確実",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C04",
+   "name": "周期表_ブロック構造",
+   "field": "化学_無機構造",
+   "group": "化学",
+   "desc": "s(2),p(6),d(10),f(14)殻構造による元素の周期律（Aufbau則含む）",
+   "year": 1869,
+   "yearConf": "確実",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C05",
+   "name": "Born_Oppenheimer近似",
+   "field": "化学物理_量子化学",
+   "group": "化学",
+   "desc": "原子核と電子の質量比（~1836倍以上）による運動分離",
+   "year": 1927,
+   "yearConf": "確実",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C06",
+   "name": "分子軌道法_LCAO_DFT",
+   "field": "化学_量子化学",
+   "group": "化学",
+   "desc": "原子軌道の線形結合や電子密度汎関数による化学結合・エネルギー計算",
+   "year": 1929,
+   "yearConf": "推定",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C07",
+   "name": "点群_空間群_群論",
+   "field": "数学_代数学",
+   "group": "数学",
+   "desc": "対称操作の群構造と表現論・指標表（結晶230空間群含む）",
+   "year": 1891,
+   "yearConf": "推定",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C08",
+   "name": "分光選択律_結晶対称性",
+   "field": "化学_構造分光",
+   "group": "化学",
+   "desc": "分子軌道対称性・IR/Raman禁制則・Woodward-Hoffmann則・結晶構造",
+   "year": 1965,
+   "yearConf": "推定",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C09",
+   "name": "統計力学_分配関数Z",
+   "field": "物理_統計力学",
+   "group": "物理",
+   "desc": "ミクロ状態のBoltzmann重み和 Z = Σ exp(−E_i / k_B T)",
+   "year": 1902,
+   "yearConf": "推定",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C10",
+   "name": "化学熱力学_Gibbs自由エネルギー",
+   "field": "化学_物理化学",
+   "group": "化学",
+   "desc": "ΔG = ΔH − TΔS による自発変化・相平衡の判定基準",
+   "year": 1876,
+   "yearConf": "推定",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C11",
+   "name": "化学平衡定数_K",
+   "field": "化学_平衡論",
+   "group": "化学",
+   "desc": "ΔG° = −RT ln K による生成物・反応物の平衡比",
+   "year": 1884,
+   "yearConf": "推定",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C12",
+   "name": "指数関数_対数関数",
+   "field": "数学_解析学",
+   "group": "数学",
+   "desc": "exp(x)とln(x)/log₁₀(x)の逆関数・微分方程式解",
+   "year": 1614,
+   "yearConf": "推定",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C13",
+   "name": "反応速度式_Arrhenius_Eyring",
+   "field": "化学_反応速度論",
+   "group": "化学",
+   "desc": "k = A exp(−E_a/RT) および一次減衰 [A]_t = [A]_0 exp(−kt)",
+   "year": 1889,
+   "yearConf": "確実",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C14",
+   "name": "pH_酸塩基平衡",
+   "field": "化学_溶液化学",
+   "group": "化学",
+   "desc": "水素イオン活量の負常用対数 pH = −log₁₀ a_{H+} と Henderson-Hasselbalch式",
+   "year": 1909,
+   "yearConf": "確実",
+   "source": "W-256",
+   "step": 4
+  },
+  {
+   "id": "C15",
+   "name": "電気化学_Nernst式",
+   "field": "化学_物理化学",
+   "group": "化学",
+   "desc": "電極電位 E = E° − (RT/nF) ln Q による酸化還元と自由エネルギーの接続",
+   "year": 1889,
+   "yearConf": "確実",
+   "source": "W-256",
+   "step": 4
+  }
+ ],
+ "edges": [
+  {
+   "s": "ATIYAH_SINGER",
+   "t": "PI3",
+   "type": "導出",
+   "basis": "APS η不変量と転送項∫Â~を介してAdams e不変量(∈(1/24)Z/Z)を計算",
+   "source": "W-255",
+   "year": 1963,
+   "step": 3
+  },
+  {
+   "s": "B2",
+   "t": "HQC",
+   "type": "導出",
+   "basis": "境界CFTの-c/24や摂動規格化不定性(1/24)Zの算術的源泉",
+   "source": "W-255",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "B2",
+   "t": "NUM6",
+   "type": "定義",
+   "basis": "値1/6",
+   "source": "W-253",
+   "year": 1713,
+   "step": 1
+  },
+  {
+   "s": "B2",
+   "t": "PI3",
+   "type": "導出",
+   "basis": "Adams J(X) IVにより位数=B2/4=1/24の分母24",
+   "source": "W-255",
+   "year": 1951,
+   "step": 1
+  },
+  {
+   "s": "B2",
+   "t": "ZETA2",
+   "type": "導出",
+   "basis": "ζ(2)=π²B₂",
+   "source": "W-253",
+   "year": 1735,
+   "step": 1
+  },
+  {
+   "s": "B2",
+   "t": "ZETAM1",
+   "type": "導出",
+   "basis": "ζ(1-2k) = -B_{2k}/(2k) (k=1でζ(-1)=-1/12)",
+   "source": "W-255",
+   "year": 1859,
+   "step": 1
+  },
+  {
+   "s": "BERN",
+   "t": "B2",
+   "type": "導出",
+   "basis": "生成関数のt²/2!係数",
+   "source": "W-253",
+   "year": 1713,
+   "step": 1
+  },
+  {
+   "s": "BERN",
+   "t": "E2",
+   "type": "導出",
+   "basis": "E₂=1−4/B₂ Σσ₁(n)qⁿ",
+   "source": "W-253",
+   "year": 1847,
+   "step": 1
+  },
+  {
+   "s": "BERN",
+   "t": "E4",
+   "type": "導出",
+   "basis": "E₄=1−8/B₄ Σσ₃(n)qⁿ；B₄=−1/30",
+   "source": "W-253",
+   "year": 1847,
+   "step": 1
+  },
+  {
+   "s": "BERN",
+   "t": "E6",
+   "type": "導出",
+   "basis": "E₆=1−12/B₆ Σσ₅(n)qⁿ；B₆=1/42",
+   "source": "W-253",
+   "year": 1847,
+   "step": 1
+  },
+  {
+   "s": "BERN",
+   "t": "EM",
+   "type": "導出",
+   "basis": "補正項B₂ₖ/(2k)!",
+   "source": "W-253",
+   "year": 1735,
+   "step": 1
+  },
+  {
+   "s": "BERN",
+   "t": "ZETAM1",
+   "type": "導出",
+   "basis": "ζ(1−2k)=−B₂ₖ/(2k)；k=1",
+   "source": "W-253",
+   "year": 1859,
+   "step": 1
+  },
+  {
+   "s": "BPERI",
+   "t": "B2",
+   "type": "数字の一致のみ",
+   "basis": "両者1/6だがPPN導出にBernoulli数は現れない ／ 値がともに1/6なだけで数学的・物理的接続は皆無",
+   "source": "W-253;W-255",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "BPERI",
+   "t": "HQC",
+   "type": "数字の一致のみ",
+   "basis": "1/6=4/24という算術関係だけ；写像も作用も未定義",
+   "source": "W-253",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "BPERI",
+   "t": "HQC6",
+   "type": "数字の一致のみ",
+   "basis": "値は同じだがHQC代表元は規格化依存、近日点は観測量比",
+   "source": "W-253",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "BPERI",
+   "t": "NUM6",
+   "type": "定義",
+   "basis": "旧仕様の比1/6",
+   "source": "W-253",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "C01",
+   "t": "C02",
+   "type": "導出",
+   "basis": "中心力場(水素様原子)の変数分離でn,l,m_lが出現(m_sは相対論/スピン仮定)",
+   "source": "W-256",
+   "year": 1926,
+   "step": 4
+  },
+  {
+   "s": "C01",
+   "t": "C05",
+   "type": "近似",
+   "basis": "核-電子質量比による断熱分離(ポテンシャルエネルギー面の定義)",
+   "source": "W-256",
+   "year": 1927,
+   "step": 4
+  },
+  {
+   "s": "C02",
+   "t": "C04",
+   "type": "導出",
+   "basis": "2(2l+1)でl=0,1,2,3が2,6,10,14に対応し周期律の枠組みを作る",
+   "source": "W-256",
+   "year": 1925,
+   "step": 4
+  },
+  {
+   "s": "C02",
+   "t": "C06",
+   "type": "導出",
+   "basis": "基底関数(s,p,d軌道)の対称性・節構造が結合性/反結合性軌道を決める",
+   "source": "W-256",
+   "year": 1929,
+   "step": 4
+  },
+  {
+   "s": "C03",
+   "t": "C04",
+   "type": "導出",
+   "basis": "1軌道あたり電子2個(m_s=±1/2)の制限がないと閉殻構造が立たない",
+   "source": "W-256",
+   "year": 1925,
+   "step": 4
+  },
+  {
+   "s": "C05",
+   "t": "C06",
+   "type": "近似",
+   "basis": "多電子問題の1電子平均場(Hartree-Fock)・LCAO・Kohn-Sham近似",
+   "source": "W-256",
+   "year": 1929,
+   "step": 4
+  },
+  {
+   "s": "C07",
+   "t": "C06",
+   "type": "導出",
+   "basis": "対称適合線形結合(SALC)により永年方程式をブロック対角化",
+   "source": "W-256",
+   "year": 1929,
+   "step": 4
+  },
+  {
+   "s": "C07",
+   "t": "C08",
+   "type": "導出",
+   "basis": "表現の直積分解と指標表から遷移双極子モーメントのゼロ/非ゼロが厳密に決まる",
+   "source": "W-256",
+   "year": 1965,
+   "step": 4
+  },
+  {
+   "s": "C09",
+   "t": "C10",
+   "type": "導出",
+   "basis": "F = −k_B T ln Z、G = F + PV によりマクロ熱力学量をミクロから導出",
+   "source": "W-256",
+   "year": 1902,
+   "step": 4
+  },
+  {
+   "s": "C09",
+   "t": "C13",
+   "type": "近似",
+   "basis": "遷移状態理論(Eyring式)は擬平衡仮定と透過係数κの近似を介して分配関数比から導く",
+   "source": "W-256",
+   "year": 1902,
+   "step": 4
+  },
+  {
+   "s": "C10",
+   "t": "C11",
+   "type": "導出",
+   "basis": "化学ポテンシャル μ_i = μ_i° + RT ln a_i と平衡条件 Σν_iμ_i=0 から ΔG° = −RT ln K",
+   "source": "W-256",
+   "year": 1884,
+   "step": 4
+  },
+  {
+   "s": "C10",
+   "t": "C13",
+   "type": "近似",
+   "basis": "Arrhenius式は経験則だがEyringのΔG‡ = ΔH‡ − TΔS‡ で活性化自由エネルギーと接続",
+   "source": "W-256",
+   "year": 1889,
+   "step": 4
+  },
+  {
+   "s": "C10",
+   "t": "C15",
+   "type": "導出",
+   "basis": "ΔG = −nFE と ΔG = ΔG° + RT ln Q から Nernst式を導出",
+   "source": "W-256",
+   "year": 1889,
+   "step": 4
+  },
+  {
+   "s": "C11",
+   "t": "C14",
+   "type": "導出",
+   "basis": "酸解離定数K_aの平衡式に対数をとるとHenderson-Hasselbalch式が得られる",
+   "source": "W-256",
+   "year": 1909,
+   "step": 4
+  },
+  {
+   "s": "C11",
+   "t": "C15",
+   "type": "導出",
+   "basis": "平衡時 E = 0, Q = K より E° = (RT/nF) ln K",
+   "source": "W-256",
+   "year": 1889,
+   "step": 4
+  },
+  {
+   "s": "C12",
+   "t": "C09",
+   "type": "導出",
+   "basis": "最大エントロピー原理(ラグランジュ未定乗数)の解として Boltzmann 因子 exp(−βE) が出現",
+   "source": "W-256",
+   "year": 1902,
+   "step": 4
+  },
+  {
+   "s": "C12",
+   "t": "C11",
+   "type": "導出",
+   "basis": "化学ポテンシャルの対数項 ln a_i と平衡定数 K の指数関係",
+   "source": "W-256",
+   "year": 1884,
+   "step": 4
+  },
+  {
+   "s": "C12",
+   "t": "C13",
+   "type": "導出",
+   "basis": "一次反応 d[A]/dt = −k[A] の厳密解および活性化因子の exp",
+   "source": "W-256",
+   "year": 1889,
+   "step": 4
+  },
+  {
+   "s": "C12",
+   "t": "C14",
+   "type": "定義",
+   "basis": "pH = −log₁₀ a_{H+}（何桁もの濃度変化を扱いやすい数値へ写す人間の定義）",
+   "source": "W-256",
+   "year": 1909,
+   "step": 4
+  },
+  {
+   "s": "CASIMIR",
+   "t": "HQC",
+   "type": "導出",
+   "basis": "1D周期ボソンの基底エネルギー-c/24(ただし境界条件・規格化依存)",
+   "source": "W-255",
+   "year": 2026,
+   "step": 3
+  },
+  {
+   "s": "CFTRANK",
+   "t": "NUM24",
+   "type": "定義",
+   "basis": "中心電荷24",
+   "source": "W-253",
+   "year": 1985,
+   "step": 1
+  },
+  {
+   "s": "CFTVAC",
+   "t": "CFTRANK",
+   "type": "導出",
+   "basis": "24本の自由ボソンの円筒真空エネルギーは−1；本数自体は仮定",
+   "source": "W-253",
+   "year": 1985,
+   "step": 1
+  },
+  {
+   "s": "CFTVAC",
+   "t": "ETA",
+   "type": "導出",
+   "basis": "円筒振動子指標q^(−1/24)∏(1−qⁿ)⁻¹=1/η",
+   "source": "W-253",
+   "year": 1971,
+   "step": 1
+  },
+  {
+   "s": "CFTVAC",
+   "t": "STRING26",
+   "type": "導出",
+   "basis": "横振動子の切片(D−2)/24=1をLorentz整合性が要求する標準導出；他の仮定あり",
+   "source": "W-253",
+   "year": 1973,
+   "step": 1
+  },
+  {
+   "s": "DELTA",
+   "t": "J",
+   "type": "定義",
+   "basis": "j=E₄³/Δ",
+   "source": "W-253",
+   "year": 1916,
+   "step": 1
+  },
+  {
+   "s": "DELTA",
+   "t": "THETA",
+   "type": "導出",
+   "basis": "E₄³−720Δ；両項が必要",
+   "source": "W-253",
+   "year": 1965,
+   "step": 1
+  },
+  {
+   "s": "E4",
+   "t": "DELTA",
+   "type": "導出",
+   "basis": "Δ=(E₄³−E₆²)/1728",
+   "source": "W-253",
+   "year": 1916,
+   "step": 1
+  },
+  {
+   "s": "E4",
+   "t": "MOD",
+   "type": "定義",
+   "basis": "環の生成元の一つ",
+   "source": "W-253",
+   "year": 1877,
+   "step": 1
+  },
+  {
+   "s": "E6",
+   "t": "DELTA",
+   "type": "導出",
+   "basis": "同上；E₄とE₆の両方を要する",
+   "source": "W-253",
+   "year": 1916,
+   "step": 1
+  },
+  {
+   "s": "E6",
+   "t": "MOD",
+   "type": "定義",
+   "basis": "環の生成元の一つ",
+   "source": "W-253",
+   "year": 1877,
+   "step": 1
+  },
+  {
+   "s": "E8",
+   "t": "NIEM",
+   "type": "導出",
+   "basis": "E₈の3直和はNiemeier格子の一例でLeechではない",
+   "source": "W-253",
+   "year": 1973,
+   "step": 1
+  },
+  {
+   "s": "ENTROPY_INFO",
+   "t": "PATH_INTEGRAL",
+   "type": "導出",
+   "basis": "統計力学的分配関数Zからカノニカル分布・エントロピーを導出",
+   "source": "W-255",
+   "year": 1948,
+   "step": 3
+  },
+  {
+   "s": "ETA",
+   "t": "DELTA",
+   "type": "定義",
+   "basis": "ηを24乗して重み12のカスプ形式",
+   "source": "W-253",
+   "year": 1916,
+   "step": 1
+  },
+  {
+   "s": "ETA",
+   "t": "E2",
+   "type": "導出",
+   "basis": "24q d(log η)/dq=E₂",
+   "source": "W-253",
+   "year": 1877,
+   "step": 1
+  },
+  {
+   "s": "ETA",
+   "t": "ETA24",
+   "type": "導出",
+   "basis": "q^(1/24) のT変換位相",
+   "source": "W-253",
+   "year": 1877,
+   "step": 1
+  },
+  {
+   "s": "ETA",
+   "t": "LATCFT",
+   "type": "導出",
+   "basis": "振動子部分η⁻²⁴を含む指標ΘΛ/η²⁴",
+   "source": "W-253",
+   "year": 1988,
+   "step": 1
+  },
+  {
+   "s": "ETA24",
+   "t": "NUM24",
+   "type": "定義",
+   "basis": "位相の位数24",
+   "source": "W-253",
+   "year": 1877,
+   "step": 1
+  },
+  {
+   "s": "ETA24",
+   "t": "PI3",
+   "type": "数字の一致のみ",
+   "basis": "位数が一致；この台帳では自然写像・共通生成機構を示していない",
+   "source": "W-253",
+   "year": 1951,
+   "step": 1
+  },
+  {
+   "s": "GOLAY",
+   "t": "LEECH",
+   "type": "導出",
+   "basis": "Golay符号からの格子構成；追加のtwist等が必要",
+   "source": "W-253",
+   "year": 1965,
+   "step": 1
+  },
+  {
+   "s": "HARITSUKE_0_893",
+   "t": "peri",
+   "type": "定義",
+   "basis": "両者とも模型B N=(1+a)^-1を使うが0.893は特定パラメータ(m=0.3;σ=2)の座標値",
+   "source": "W-255",
+   "year": 2026,
+   "step": 3
+  },
+  {
+   "s": "HQC",
+   "t": "HQC6",
+   "type": "導出",
+   "basis": "1/6=4/24は同じ商類の代表元の一つ；数値は不変でない",
+   "source": "W-253",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "HQC",
+   "t": "NUM24",
+   "type": "定義",
+   "basis": "規格化不定性の単位1/24の分母",
+   "source": "W-253",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "HQC6",
+   "t": "NUM6",
+   "type": "定義",
+   "basis": "代表元の値1/6",
+   "source": "W-253",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "KANJIRON_GAMMA",
+   "t": "HQC",
+   "type": "数字の一致のみ",
+   "basis": "Soft核座屈の数値近似約24.73と24は無関係",
+   "source": "W-255",
+   "year": 2026,
+   "step": 3
+  },
+  {
+   "s": "LATCFT",
+   "t": "MOON",
+   "type": "導出",
+   "basis": "Z₂オービフォールド構成",
+   "source": "W-253",
+   "year": 1988,
+   "step": 1
+  },
+  {
+   "s": "LEECH",
+   "t": "LATCFT",
+   "type": "導出",
+   "basis": "格子VOA構成；c=rank Λ",
+   "source": "W-253",
+   "year": 1988,
+   "step": 1
+  },
+  {
+   "s": "LEECH",
+   "t": "NUM24",
+   "type": "定義",
+   "basis": "格子ランク24",
+   "source": "W-253",
+   "year": 1965,
+   "step": 1
+  },
+  {
+   "s": "LEECH",
+   "t": "PACK",
+   "type": "導出",
+   "basis": "モジュラー形式を用いる最適球充填定理",
+   "source": "W-253",
+   "year": 2016,
+   "step": 1
+  },
+  {
+   "s": "LEECH",
+   "t": "THETA",
+   "type": "定義",
+   "basis": "格子ベクトルのノルム別母関数",
+   "source": "W-253",
+   "year": 1965,
+   "step": 1
+  },
+  {
+   "s": "Lambda",
+   "t": "lP",
+   "type": "近似",
+   "basis": "真空エネルギーをプランク尺度で打ち切ると約120桁過大。導出は失敗している",
+   "source": "W-254",
+   "year": 1917,
+   "step": 2
+  },
+  {
+   "s": "MOD",
+   "t": "THETA",
+   "type": "導出",
+   "basis": "重み12空間と定数項・根なし条件から一意に決まる",
+   "source": "W-253",
+   "year": 1965,
+   "step": 1
+  },
+  {
+   "s": "MOON",
+   "t": "MONSTER",
+   "type": "導出",
+   "basis": "自己同型群の同定定理",
+   "source": "W-253",
+   "year": 1988,
+   "step": 1
+  },
+  {
+   "s": "NIEM",
+   "t": "LEECH",
+   "type": "定義",
+   "basis": "根なしの唯一の同型類として特徴づける",
+   "source": "W-253",
+   "year": 1973,
+   "step": 1
+  },
+  {
+   "s": "NIEM",
+   "t": "NUM24",
+   "type": "定義",
+   "basis": "同型類の個数24；ランクとは別の事実",
+   "source": "W-253",
+   "year": 1973,
+   "step": 1
+  },
+  {
+   "s": "NOETHER",
+   "t": "KANJIRON_GAMMA",
+   "type": "定義",
+   "basis": "巻時論の保存則(n;k)自体は対称性由来だが座屈数値24.73とは直接無関係",
+   "source": "W-255",
+   "year": 2026,
+   "step": 3
+  },
+  {
+   "s": "PATH_INTEGRAL",
+   "t": "CASIMIR",
+   "type": "類比",
+   "basis": "虚時間周期トーラス上の分配関数として2D CFT真空シフトと接続",
+   "source": "W-255",
+   "year": 1948,
+   "step": 3
+  },
+  {
+   "s": "PI3",
+   "t": "CS_FRAMING",
+   "type": "類比",
+   "basis": "W-193検証: 2倍写像でWの符号数補正σ(W)/8が入りc∈8Z以外で同型にならない",
+   "source": "W-255",
+   "year": 1989,
+   "step": 3
+  },
+  {
+   "s": "PI3",
+   "t": "HQC",
+   "type": "数字の一致のみ",
+   "basis": "Z/24と(1/24)Zの異なる構造；商の同一視禁止",
+   "source": "W-253",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "PI3",
+   "t": "MONSTER_ANOMALY",
+   "type": "数字の一致のみ",
+   "basis": "W-192/W-197検証: ともに位数24だが自然な写像・同型は未確認",
+   "source": "W-255",
+   "year": 1988,
+   "step": 3
+  },
+  {
+   "s": "PI3",
+   "t": "NUM24",
+   "type": "定義",
+   "basis": "群の位数24；次元ではない",
+   "source": "W-253",
+   "year": 1951,
+   "step": 1
+  },
+  {
+   "s": "Rinf",
+   "t": "alpha",
+   "type": "定義",
+   "basis": "R∞=α²m_e c/(2h)",
+   "source": "W-254",
+   "year": 1916,
+   "step": 2
+  },
+  {
+   "s": "Rinf",
+   "t": "me",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1897,
+   "step": 2
+  },
+  {
+   "s": "STRING24",
+   "t": "CFTRANK",
+   "type": "類比",
+   "basis": "同じ24本の自由横振動子のCFT；コンパクト化やカイラルVOAとの同一視不可",
+   "source": "W-253",
+   "year": 1985,
+   "step": 1
+  },
+  {
+   "s": "STRING24",
+   "t": "NUM24",
+   "type": "定義",
+   "basis": "横方向の数24",
+   "source": "W-253",
+   "year": 1973,
+   "step": 1
+  },
+  {
+   "s": "STRING26",
+   "t": "STRING24",
+   "type": "導出",
+   "basis": "光円錐でD−2=24",
+   "source": "W-253",
+   "year": 1973,
+   "step": 1
+  },
+  {
+   "s": "THETA",
+   "t": "LATCFT",
+   "type": "導出",
+   "basis": "指標=j−720",
+   "source": "W-253",
+   "year": 1988,
+   "step": 1
+  },
+  {
+   "s": "WITTEN_CS",
+   "t": "CS_FRAMING",
+   "type": "導出",
+   "basis": "3次元CS分配関数の位相不変性を保つために2-framing補正が必要",
+   "source": "W-255",
+   "year": 1989,
+   "step": 3
+  },
+  {
+   "s": "WITTEN_CS",
+   "t": "HQC",
+   "type": "導出",
+   "basis": "複素CS摂動展開の2ループ不定性(1/24)Zの文脈(W-195/W-196)",
+   "source": "W-255",
+   "year": 2026,
+   "step": 3
+  },
+  {
+   "s": "ZETA",
+   "t": "ZETA2",
+   "type": "定義",
+   "basis": "s=2での値",
+   "source": "W-253",
+   "year": 1859,
+   "step": 1
+  },
+  {
+   "s": "ZETA",
+   "t": "ZETAM1",
+   "type": "定義",
+   "basis": "解析接続のs=−1での値",
+   "source": "W-253",
+   "year": 1859,
+   "step": 1
+  },
+  {
+   "s": "ZETAM1",
+   "t": "CASIMIR",
+   "type": "導出",
+   "basis": "ゼロ点エネルギー和のゼータ正則化(1D: ζ(-1)/2=-1/24; 3D: ζ(-3)=1/120)",
+   "source": "W-255",
+   "year": 1948,
+   "step": 3
+  },
+  {
+   "s": "ZETAM1",
+   "t": "CFTVAC",
+   "type": "導出",
+   "basis": "標準の振動子正則化で½ζ(−1)=−1/24",
+   "source": "W-253",
+   "year": 1971,
+   "step": 1
+  },
+  {
+   "s": "a0",
+   "t": "alpha",
+   "type": "定義",
+   "basis": "a0=ħ/(m_e c α)",
+   "source": "W-254",
+   "year": 1916,
+   "step": 2
+  },
+  {
+   "s": "a0",
+   "t": "me",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1913,
+   "step": 2
+  },
+  {
+   "s": "aG",
+   "t": "G",
+   "type": "定義",
+   "basis": "α_G=Gm_p²/(ħc)",
+   "source": "W-254",
+   "year": 1937,
+   "step": 2
+  },
+  {
+   "s": "aG",
+   "t": "mp",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1937,
+   "step": 2
+  },
+  {
+   "s": "ae",
+   "t": "alpha",
+   "type": "導出",
+   "basis": "QED 摂動級数 a_e=α/2π+… から α を逆算",
+   "source": "W-254",
+   "year": 1948,
+   "step": 2
+  },
+  {
+   "s": "alpha",
+   "t": "c",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1983,
+   "step": 2
+  },
+  {
+   "s": "alpha",
+   "t": "e",
+   "type": "定義",
+   "basis": "α=e²/(4πε0ħc)",
+   "source": "W-254",
+   "year": 1916,
+   "step": 2
+  },
+  {
+   "s": "alpha",
+   "t": "eps0",
+   "type": "定義",
+   "basis": "2019 SI 以降 ε0 は α の測定から決まる",
+   "source": "W-254",
+   "year": 1916,
+   "step": 2
+  },
+  {
+   "s": "alpha",
+   "t": "h",
+   "type": "定義",
+   "basis": "同上（ħ を含む）",
+   "source": "W-254",
+   "year": 1916,
+   "step": 2
+  },
+  {
+   "s": "defl",
+   "t": "gammaPPN",
+   "type": "導出",
+   "basis": "(1+γ)/2 倍",
+   "source": "W-254",
+   "year": 1968,
+   "step": 2
+  },
+  {
+   "s": "defl",
+   "t": "gr",
+   "type": "導出",
+   "basis": "GR では比 1",
+   "source": "W-254",
+   "year": 1915,
+   "step": 2
+  },
+  {
+   "s": "dirac_ln",
+   "t": "aG",
+   "type": "数字の一致のみ",
+   "basis": "1/α_G と宇宙年齢の比がともに~1e39〜40。G の時間変化は観測で否定",
+   "source": "W-254",
+   "year": 1937,
+   "step": 2
+  },
+  {
+   "s": "eddington137",
+   "t": "alpha",
+   "type": "数字の一致のみ",
+   "basis": "1/α=137.036 で整数ではない",
+   "source": "W-254",
+   "year": 1929,
+   "step": 2
+  },
+  {
+   "s": "etaN",
+   "t": "HARITSUKE_17_3",
+   "type": "導出",
+   "basis": "M1-M4(γ=0;β=3/2;α1=-4;α2=-1;ζ2=2)の代入値",
+   "source": "W-255",
+   "year": 2026,
+   "step": 3
+  },
+  {
+   "s": "etaN",
+   "t": "HARITSUKE_29_3",
+   "type": "導出",
+   "basis": "M1-M4(γ=1;β=3/2;α1=-8;α2=-1;ζ2=-1)の代入値",
+   "source": "W-255",
+   "year": 2026,
+   "step": 3
+  },
+  {
+   "s": "etaN",
+   "t": "alpha1",
+   "type": "導出",
+   "basis": "同上（一般の形で入る）",
+   "source": "W-254",
+   "year": 1972,
+   "step": 2
+  },
+  {
+   "s": "etaN",
+   "t": "betaPPN",
+   "type": "導出",
+   "basis": "η_N=4β−γ−3−…（完全保存理論の形）",
+   "source": "W-254",
+   "year": 1968,
+   "step": 2
+  },
+  {
+   "s": "etaN",
+   "t": "gammaPPN",
+   "type": "導出",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1968,
+   "step": 2
+  },
+  {
+   "s": "etaN",
+   "t": "xi",
+   "type": "導出",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1971,
+   "step": 2
+  },
+  {
+   "s": "gpb",
+   "t": "gammaPPN",
+   "type": "導出",
+   "basis": "測地歳差は (1+2γ)/3 倍",
+   "source": "W-254",
+   "year": 2011,
+   "step": 2
+  },
+  {
+   "s": "gr",
+   "t": "newton",
+   "type": "近似",
+   "basis": "弱場・低速極限",
+   "source": "W-254",
+   "year": 1915,
+   "step": 2
+  },
+  {
+   "s": "gr",
+   "t": "schw",
+   "type": "導出",
+   "basis": "真空・球対称の厳密解",
+   "source": "W-254",
+   "year": 1916,
+   "step": 2
+  },
+  {
+   "s": "lP",
+   "t": "G",
+   "type": "定義",
+   "basis": "次元解析で組んだ量",
+   "source": "W-254",
+   "year": 1899,
+   "step": 2
+  },
+  {
+   "s": "lP",
+   "t": "h",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1900,
+   "step": 2
+  },
+  {
+   "s": "lenz",
+   "t": "mu",
+   "type": "数字の一致のみ",
+   "basis": "6π⁵=1836.118、5桁目でずれる。導出なし",
+   "source": "W-254",
+   "year": 1951,
+   "step": 2
+  },
+  {
+   "s": "mP",
+   "t": "G",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1899,
+   "step": 2
+  },
+  {
+   "s": "maxwell",
+   "t": "coulomb",
+   "type": "導出",
+   "basis": "静電場の場合",
+   "source": "W-254",
+   "year": 1865,
+   "step": 2
+  },
+  {
+   "s": "mp",
+   "t": "qed",
+   "type": "類比",
+   "basis": "陽子質量の大半は QCD 由来で、QED とは同じゲージ理論の型というだけ",
+   "source": "W-254",
+   "year": 1948,
+   "step": 2
+  },
+  {
+   "s": "mu",
+   "t": "me",
+   "type": "定義",
+   "basis": "比の定義",
+   "source": "W-254",
+   "year": 1927,
+   "step": 2
+  },
+  {
+   "s": "mu",
+   "t": "mp",
+   "type": "定義",
+   "basis": "比の定義",
+   "source": "W-254",
+   "year": 1927,
+   "step": 2
+  },
+  {
+   "s": "nordt",
+   "t": "etaN",
+   "type": "導出",
+   "basis": "月の軌道の分極量は η_N に比例",
+   "source": "W-254",
+   "year": 1968,
+   "step": 2
+  },
+  {
+   "s": "peri",
+   "t": "BPERI",
+   "type": "導出",
+   "basis": "γ=0; β=3/2 を代入した厳密値",
+   "source": "W-255",
+   "year": 2026,
+   "step": 2
+  },
+  {
+   "s": "peri",
+   "t": "HARITSUKE_5_6",
+   "type": "導出",
+   "basis": "γ=1; β=3/2 を代入した厳密値",
+   "source": "W-255",
+   "year": 2026,
+   "step": 3
+  },
+  {
+   "s": "peri",
+   "t": "betaPPN",
+   "type": "導出",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1968,
+   "step": 2
+  },
+  {
+   "s": "peri",
+   "t": "gammaPPN",
+   "type": "導出",
+   "basis": "(2+2γ−β)/3",
+   "source": "W-254",
+   "year": 1968,
+   "step": 2
+  },
+  {
+   "s": "peri",
+   "t": "gr",
+   "type": "導出",
+   "basis": "GR では比 1（水星43″/世紀）",
+   "source": "W-254",
+   "year": 1915,
+   "step": 2
+  },
+  {
+   "s": "planck_law",
+   "t": "h",
+   "type": "定義",
+   "basis": "式に ħ が入る",
+   "source": "W-254",
+   "year": 1900,
+   "step": 2
+  },
+  {
+   "s": "ppn",
+   "t": "BNEW",
+   "type": "近似",
+   "basis": "弱場1PN、β=1 γ=0より(2−1)/3",
+   "source": "W-253",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "ppn",
+   "t": "BPERI",
+   "type": "近似",
+   "basis": "弱場1PN、β=3/2 γ=0より(2−3/2)/3",
+   "source": "W-253",
+   "year": 2026,
+   "step": 1
+  },
+  {
+   "s": "ppn",
+   "t": "alpha1",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1972,
+   "step": 2
+  },
+  {
+   "s": "ppn",
+   "t": "betaPPN",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1968,
+   "step": 2
+  },
+  {
+   "s": "ppn",
+   "t": "gammaPPN",
+   "type": "定義",
+   "basis": "枠組みのパラメータ",
+   "source": "W-254",
+   "year": 1968,
+   "step": 2
+  },
+  {
+   "s": "ppn",
+   "t": "gr",
+   "type": "近似",
+   "basis": "GR を弱場で展開すると γ=β=1",
+   "source": "W-254",
+   "year": 1968,
+   "step": 2
+  },
+  {
+   "s": "ppn",
+   "t": "xi",
+   "type": "定義",
+   "basis": "同上",
+   "source": "W-254",
+   "year": 1971,
+   "step": 2
+  },
+  {
+   "s": "qed",
+   "t": "ae",
+   "type": "導出",
+   "basis": "ループ計算で a_e を予言",
+   "source": "W-254",
+   "year": 1948,
+   "step": 2
+  },
+  {
+   "s": "qed",
+   "t": "maxwell",
+   "type": "近似",
+   "basis": "古典極限",
+   "source": "W-254",
+   "year": 1948,
+   "step": 2
+  },
+  {
+   "s": "rs",
+   "t": "G",
+   "type": "定義",
+   "basis": "r_s=2GM/c²",
+   "source": "W-254",
+   "year": 1916,
+   "step": 2
+  },
+  {
+   "s": "schw",
+   "t": "rs",
+   "type": "定義",
+   "basis": "解のパラメータ",
+   "source": "W-254",
+   "year": 1916,
+   "step": 2
+  },
+  {
+   "s": "shapiro",
+   "t": "gammaPPN",
+   "type": "導出",
+   "basis": "(1+γ)/2 倍",
+   "source": "W-254",
+   "year": 1968,
+   "step": 2
+  },
+  {
+   "s": "sigmaSB",
+   "t": "kB",
+   "type": "導出",
+   "basis": "同上（k_B⁴ を含む）",
+   "source": "W-254",
+   "year": 1884,
+   "step": 2
+  },
+  {
+   "s": "sigmaSB",
+   "t": "planck_law",
+   "type": "導出",
+   "basis": "プランク則を全周波数で積分",
+   "source": "W-254",
+   "year": 1900,
+   "step": 2
+  },
+  {
+   "s": "zgrav",
+   "t": "newton",
+   "type": "導出",
+   "basis": "一次では等価原理とニュートンポテンシャルだけで決まる",
+   "source": "W-254",
+   "year": 1907,
+   "step": 2
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数と法則の関連地図 — 3D試作</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+</head>
+<body>
+<header>
+  <h1>数と法則の関連地図</h1>
+  <p class="sub">数学・化学・物理学の数・定数・法則をノードに、関係をエッジに。数字が同じでも仕組みが別のものは点線で正直に引く。</p>
+</header>
+
+<div id="controls">
+  <div class="row">
+    <button id="playBtn">▶ 再生</button>
+    <input id="timeSlider" type="range" min="0" max="1000" value="1000">
+    <span id="timeLabel"></span>
+  </div>
+  <div class="row">
+    <label>モード:
+      <select id="modeSel">
+        <option value="science">科学史（発見年順）</option>
+        <option value="project">プロジェクト史（棚卸し順）</option>
+      </select>
+    </label>
+    <label>種別フィルタ:
+      <select id="typeSel">
+        <option value="">すべて</option>
+        <option>導出</option><option>定義</option><option>近似</option>
+        <option>類比</option><option>数字の一致のみ</option>
+      </select>
+    </label>
+    <input id="searchBox" type="search" placeholder="ノード検索（名前・ID）">
+    <span id="countLabel"></span>
+  </div>
+  <div class="row legend" id="legend"></div>
+</div>
+
+<div id="stage"></div>
+
+<aside id="detail">
+  <h2>ノードを選んでください</h2>
+  <p>球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小。</p>
+  <p class="note">エッジの出現年は未付与のため、両端ノードの発見年の遅い方で暫定表示しています（未解決事項）。発見年の「推定」は文献照合前の候補です。</p>
+</aside>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
