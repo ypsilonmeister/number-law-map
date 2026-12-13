@@ -7,7 +7,7 @@
    "group": "数学",
    "desc": "生成関数の二次係数から得る有理数（W-255のベルヌーイ数_B2も同値）",
    "year": 1713,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-253;W-255",
    "step": 1
   },
@@ -29,7 +29,7 @@
    "group": "数学",
    "desc": "Dirichlet級数の解析接続",
    "year": 1859,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-253",
    "step": 1
   },
@@ -51,7 +51,7 @@
    "group": "数学",
    "desc": "解析接続値であり通常の無限和ではない（W-255のリーマンゼータ_負整数を統合、ζ(−3)=1/120を含む）",
    "year": 1859,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-253;W-255",
    "step": 1
   },
@@ -61,8 +61,8 @@
    "field": "解析",
    "group": "数学",
    "desc": "和と積分の差をBernoulli数で記述",
-   "year": 1735,
-   "yearConf": "推定",
+   "year": 1738,
+   "yearConf": "確実",
    "source": "W-253",
    "step": 1
   },
@@ -183,7 +183,7 @@
    "group": "物理",
    "desc": "平坦時空の標準量子化",
    "year": 1973,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-253",
    "step": 1
   },
@@ -194,7 +194,7 @@
    "group": "物理",
    "desc": "光円錐ゲージでD−2",
    "year": 1973,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-253",
    "step": 1
   },
@@ -215,8 +215,8 @@
    "field": "格子理論",
    "group": "数学",
    "desc": "ランク8の偶ユニモジュラー格子",
-   "year": 1888,
-   "yearConf": "推定",
+   "year": 1873,
+   "yearConf": "確実",
    "source": "W-253",
    "step": 1
   },
@@ -282,7 +282,7 @@
    "group": "数学",
    "desc": "Leech格子VOAのZ₂オービフォールド構成",
    "year": 1988,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-253",
    "step": 1
   },
@@ -292,8 +292,8 @@
    "field": "有限群",
    "group": "数学",
    "desc": "V♮の自己同型群",
-   "year": 1973,
-   "yearConf": "推定",
+   "year": 1982,
+   "yearConf": "確実",
    "source": "W-253",
    "step": 1
   },
@@ -303,8 +303,8 @@
    "field": "安定ホモトピー",
    "group": "数学",
    "desc": "3次元の安定フレーム付きボルディズム（W-255の安定ホモトピー群_pi3Sを統合）",
-   "year": 1951,
-   "yearConf": "推定",
+   "year": 1952,
+   "yearConf": "確実",
    "source": "W-253;W-255",
    "step": 1
   },
@@ -634,7 +634,7 @@
    "group": "物理",
    "desc": "計量理論を弱場で比べる枠組み（W-253の静的弱場PPN β,γノードを統合）",
    "year": 1968,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-254;W-253",
    "step": 1
   },
@@ -898,7 +898,7 @@
    "group": "数学",
    "desc": "3次元Chern-Simons分配関数のフレーミング位相 exp(2πics/24)",
    "year": 1989,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-255",
    "step": 3
   },
@@ -908,8 +908,8 @@
    "field": "数学_群CFT",
    "group": "数学",
    "desc": "モンスター群のV♮作用コホモロジー異常 ω♮∈H³(M,U(1)) の位数24（群そのものMONSTERとは区別）",
-   "year": 1988,
-   "yearConf": "推定",
+   "year": 2017,
+   "yearConf": "確実",
    "source": "W-255",
    "step": 3
   },
@@ -1132,6 +1132,105 @@
    "yearConf": "確実",
    "source": "W-256",
    "step": 4
+  },
+  {
+   "id": "TMF",
+   "name": "位相的モジュラー形式 tmf",
+   "field": "安定ホモトピー",
+   "group": "数学",
+   "desc": "接続的E∞環スペクトラム。通常の整数モジュラー形式へのエッジ準同型を持つ",
+   "year": 1994,
+   "yearConf": "推定",
+   "source": "W-315",
+   "step": 63
+  },
+  {
+   "id": "TMF_PI3",
+   "name": "π₃tmf≅Z/24",
+   "field": "安定ホモトピー",
+   "group": "数学",
+   "desc": "球スペクトラムからの単位写像が3次元で同型",
+   "year": 2002,
+   "yearConf": "確実",
+   "source": "W-315",
+   "step": 63
+  },
+  {
+   "id": "TMF_DELTA",
+   "name": "tmfのΔ持ち上げの24可除性",
+   "field": "安定ホモトピー／数論",
+   "group": "数学",
+   "desc": "π₂₄tmf→MF₁₂の像に24Δが入るがΔ単独は入らない。整係数・接続的tmfの主張",
+   "year": 2002,
+   "yearConf": "確実",
+   "source": "W-315",
+   "step": 63
+  },
+  {
+   "id": "TMF_THETA",
+   "name": "偶ユニモジュラー格子のtopological theta",
+   "field": "安定ホモトピー／格子",
+   "group": "数学",
+   "desc": "偶ユニモジュラー格子Lのtheta級数がtmfの元へ持ち上がる存在定理",
+   "year": 2002,
+   "yearConf": "確実",
+   "source": "W-315",
+   "step": 63
+  },
+  {
+   "id": "ADAMS_E",
+   "name": "Adams e不変量（3次元）",
+   "field": "安定ホモトピー",
+   "group": "数学",
+   "desc": "Ω₃^fr→Q/Zの単射、像(1/24)Z/Z。3次元の実e規約",
+   "year": 1966,
+   "yearConf": "確実",
+   "source": "W-315",
+   "step": 63
+  },
+  {
+   "id": "CS_2FRAME",
+   "name": "3多様体の正準2-framing",
+   "field": "幾何トポロジー",
+   "group": "数学",
+   "desc": "TM⊕TMの自明化のホモトピー類。Atiyahの正準選択、安定フレーム付きボルディズムとは別",
+   "year": 1990,
+   "yearConf": "確実",
+   "source": "W-315",
+   "step": 63
+  },
+  {
+   "id": "DW_MONSTER",
+   "name": "Monster背景束の異常流入",
+   "field": "群コホモロジー／TQFT",
+   "group": "数学",
+   "desc": "閉3多様体Yと分類写像f:Y→BMでexp(2πi〈f*ω♮,[Y]〉)を評価（加法表記）",
+   "year": 2017,
+   "yearConf": "推定",
+   "source": "W-315",
+   "step": 63
+  },
+  {
+   "id": "MOON_TMF_DIV",
+   "name": "Monsterオービフォールドのtmf型可除性",
+   "field": "数学物理",
+   "group": "物理",
+   "desc": "対称・部分群オービフォールド等における分配関数の可除性の検証。ω♮とπ₃tmfの同一視ではない",
+   "year": 2022,
+   "yearConf": "確実",
+   "source": "W-315",
+   "step": 63
+  },
+  {
+   "id": "GSW_NORM",
+   "name": "GSW複素CS形式級数の規格化商",
+   "field": "量子トポロジー",
+   "group": "数学",
+   "desc": "k=1・指定の形式摂動級数の2ループ係数の加法的不定性(1/24)Z。一般レベルや物理量への写像は別問題",
+   "year": 2023,
+   "yearConf": "確実",
+   "source": "W-315",
+   "step": 63
   }
  ],
  "edges": [
@@ -2574,6 +2673,186 @@
    "year": 1986,
    "yearConf": "推定",
    "step": 3
+  },
+  {
+   "s": "TMF",
+   "t": "TMF_PI3",
+   "type": "導出",
+   "basis": "Hopkins 2002 §4.3の低次ホモトピー群計算",
+   "source": "W-315",
+   "year": 2002,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "PI3",
+   "t": "TMF_PI3",
+   "type": "導出",
+   "basis": "球スペクトラムS→tmfの単位写像は次元≤6で同型（§4.3）。単なる位数一致でない",
+   "source": "W-315",
+   "year": 2002,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "TMF",
+   "t": "TMF_DELTA",
+   "type": "導出",
+   "basis": "Hopkins–Mahowald像定理 Prop.4.6；Δ^kの純項の最小係数24/gcd(24,k)",
+   "source": "W-315",
+   "year": 2002,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "DELTA",
+   "t": "TMF_DELTA",
+   "type": "定義",
+   "basis": "c₄=E₄、c₆=E₆、c₄³−c₆²=1728Δ。同じ整係数判別式の持ち上げ問題",
+   "source": "W-315",
+   "year": 2002,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "TMF",
+   "t": "TMF_THETA",
+   "type": "導出",
+   "basis": "Hopkins Prop.5.12、偶ユニモジュラー格子のtheta級数の持ち上げ存在",
+   "source": "W-315",
+   "year": 2002,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "THETA",
+   "t": "TMF_THETA",
+   "type": "導出",
+   "basis": "Leechは正定値偶ユニモジュラー格子。E₄³−720Δの720=30×24は像条件を満たす",
+   "source": "W-315",
+   "year": 2002,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "TMF_DELTA",
+   "t": "TMF_THETA",
+   "type": "導出",
+   "basis": "Prop.4.6とThm.5.10の可除性を用いるProp.5.12；格子の仮定が必要",
+   "source": "W-315",
+   "year": 2002,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "PI3",
+   "t": "ADAMS_E",
+   "type": "導出",
+   "basis": "3次元の実eはZ/24をQ/Zの24分点へ単射。W-193とAdams J(X) IV",
+   "source": "W-315",
+   "year": 1966,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "ADAMS_E",
+   "t": "CS_FRAMING",
+   "type": "類比",
+   "basis": "W-193では2倍フレーミングに符号数補正が入り一般にはボルディズム不変でない。c∈8Zの条件付き比較も同型ではない",
+   "source": "W-315",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "step": 63
+  },
+  {
+   "s": "CS_2FRAME",
+   "t": "CS_FRAMING",
+   "type": "定義",
+   "basis": "2-framingの単位変更に対するWittenの位相。Atiyahは正準選択を与える",
+   "source": "W-315",
+   "year": 1990,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "MOON",
+   "t": "MONSTER_ANOMALY",
+   "type": "導出",
+   "basis": "V♮上のMonster作用の異常類、Johnson-Freydの位数24の定理（2017初稿）",
+   "source": "W-315",
+   "year": 2017,
+   "yearConf": "確実",
+   "step": 3
+  },
+  {
+   "s": "MONSTER_ANOMALY",
+   "t": "DW_MONSTER",
+   "type": "導出",
+   "basis": "背景束fの引き戻しを閉3多様体で評価。境界では異常流入のため相対理論として扱う",
+   "source": "W-315",
+   "year": 2017,
+   "yearConf": "推定",
+   "step": 63
+  },
+  {
+   "s": "MONSTER_ANOMALY",
+   "t": "NUM24",
+   "type": "定義",
+   "basis": "特定のω♮の位数。H³全体の位数・群のサイズ・中心電荷ではない",
+   "source": "W-315",
+   "year": 2017,
+   "yearConf": "確実",
+   "step": 3
+  },
+  {
+   "s": "MOON",
+   "t": "MOON_TMF_DIV",
+   "type": "導出",
+   "basis": "Lin 2022の対称オービフォールド・部分群等の追加構成で分配関数の可除性を検証",
+   "source": "W-315",
+   "year": 2022,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "TMF_DELTA",
+   "t": "MOON_TMF_DIV",
+   "type": "類比",
+   "basis": "同じ可除性の物差しで比較する研究。実際のtmfクラスやω♮→π₃tmfの写像をこの辺で主張しない",
+   "source": "W-315",
+   "year": 2022,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "TMF_PI3",
+   "t": "NUM24",
+   "type": "定義",
+   "basis": "π₃tmfの位数24",
+   "source": "W-315",
+   "year": 2002,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "TMF_DELTA",
+   "t": "NUM24",
+   "type": "定義",
+   "basis": "Δ純項の持ち上げに必要な最小正係数24（k=1）",
+   "source": "W-315",
+   "year": 2002,
+   "yearConf": "確実",
+   "step": 63
+  },
+  {
+   "s": "GSW_NORM",
+   "t": "HQC",
+   "type": "定義",
+   "basis": "GSW 2023の規格化不定性をW-195でk=1のc₁商として採用しW-196で再現",
+   "source": "W-315",
+   "year": 2026,
+   "yearConf": "プロジェクト",
+   "step": 63
   }
  ]
 }

@@ -1,0 +1,146 @@
+W-315｜数と法則の関連地図 第2ラウンド
+数学拡張・発見年照合　2026-12-13 JST
+1. 結論
+Monster異常（MONSTER_ANOMALY）とCSのフレーミング位相（CS_FRAMING）は統合版に既収録。重複追加しない。新規9ノード・18エッジの差分を提案。とくにπ₃ˢ→π₃tmfは単位写像による同型であり、24の数字の一致を超えた厳密な橋である。tmfのΔの持ち上げの可除性、偶ユニモジュラー格子thetaの持ち上げも明確な数学的接続。HQCの1/24とMonster異常・tmfの間には対応写像を確認できない。HQCのSTOP判断は維持し、プロジェクト物理の近日点比との結びつきを主張しない。
+参照正本: https://github.com/ypsilonmeister/number-law-map/blob/main/nodes_merged.csv (blob 8c899a5e1efe9aaebd4740846d6605738643d1c3) ／ https://github.com/ypsilonmeister/number-law-map/blob/main/edges_merged.csv (blob 08a3e711ab420210a95c04cc659f28ec1df28292) ／ https://github.com/ypsilonmeister/number-law-map/blob/main/RECONCILIATION.md §7-8・§9 ／ W-253 https://docs.google.com/document/d/1IiRJlaNxGJXQKyVGgumiRP7g8YvepAIxSfLd7nQEAmY/edit
+2. 接続判定（読みやすい一覧）
+Monster異常｜既存ノード維持｜ω♮∈H³(M,U(1))の位数24はJohnson-Freyd 2017（A1）で定理。V♮の構成年1988ではない。背景束のある3次元異常流入ノードを分離。自明束への制限では正次数類は消え、背景束の忘却では異常情報を失う（A7）。π₃ˢと直接同一視しない。
+フレーミング｜既存CS_FRAMING維持＋CS_2FRAME・ADAMS_E｜Witten 1989のZの位相変換exp(2πics/24)とAtiyah 1990の正準2-framingを分ける。安定フレーム付き3次元ボルディズムの実eはQ/Zの24分点に単射（A8,A9,A10,Y17）。2-framingは整数のtorsorであってボルディズム群ではない。W-193の比較は符号数補正とc∈8Zの条件、安定フレーミングへの拡張仮定と符号規約の留保あり。普遍的同型に昇格しない。
+tmf｜新規4ノード｜Hopkins ICM 2002（A2）の§4.3では球スペクトラムからの単位写像が6次元以下で同型、π₃tmf=Z/24。Prop.4.6の整係数像は純Δ^kの係数24/gcd(24,k)。k=1で24Δ、k=24でΔ²⁴。Δの重み12とホモトピー次数24、Δ²⁴の次数576、位数24を混同しない。Prop.5.12では偶ユニモジュラー格子thetaがtmfへ持ち上がる。Leechのtheta=E₄³−720Δ、720=30×24はこの条件に適合。Theorem 5.10の可除性にはBorcherds 1995の先行結果あり。tmfの成立はHopkins本人が1994頃と記すためTMFは推定1994、確認可能な定理の年は2002。
+Monsterとtmf｜条件付き接点｜Lin 2022（A3）の部分群・対称オービフォールド等における可除性検証は実在する研究。Supermoonshineのelliptic genusについてもAlbert–Kaidi–Lin 2022（A4）。ただし純ボソンV♮をそのまま超対称QFTのTMFクラスとみなさず、Segal–Stolz–Teichnerの予想と確認済み可除性を区別。ω♮からπ₃tmfへ写す定理は確認できない。新しい類比辺は可除性の比較のみに限定。
+HQC｜GSW_NORM新規、既存HQCへ定義辺｜A5の既知不変量、A6の内部実験を区別。HQCはk=1のc₁代表元の差を(1/24)Zで商にした仕様であり、物理的普遍係数や最小生成元が常に実現するという主張ではない。GSW原典の定理文と規格化の細部はHQC停止記録の留保のとおり、今回は再証明していない。B2→HQC、CASIMIR→HQCの既存「導出」は直接の写像が提示されていないため再裁定を推奨（現時点では数字の一致のみ、文脈共有の主張なら類比）。WITTEN_CS→HQCも一般のWitten実CSから複素CSの規格化を導くものではなく、GSW_NORM→HQCを直接の定義辺とし、旧辺の射程は要裁定。既存辺は削除・変更しない。
+3. 新規ノードとエッジ（表形式CSV）
+ノード差分（そのまま追加候補、既存列順）
+"id","名前","分野","一言","発見年","年確度","出所W番号"
+"TMF","位相的モジュラー形式 tmf","安定ホモトピー","接続的E∞環スペクトラム。通常の整数モジュラー形式へのエッジ準同型を持つ","1994","推定","W-315"
+"TMF_PI3","π₃tmf≅Z/24","安定ホモトピー","球スペクトラムからの単位写像が3次元で同型","2002","確実","W-315"
+"TMF_DELTA","tmfのΔ持ち上げの24可除性","安定ホモトピー／数論","π₂₄tmf→MF₁₂の像に24Δが入るがΔ単独は入らない。整係数・接続的tmfの主張","2002","確実","W-315"
+"TMF_THETA","偶ユニモジュラー格子のtopological theta","安定ホモトピー／格子","偶ユニモジュラー格子Lのtheta級数がtmfの元へ持ち上がる存在定理","2002","確実","W-315"
+"ADAMS_E","Adams e不変量（3次元）","安定ホモトピー","Ω₃^fr→Q/Zの単射、像(1/24)Z/Z。3次元の実e規約","1966","確実","W-315"
+"CS_2FRAME","3多様体の正準2-framing","幾何トポロジー","TM⊕TMの自明化のホモトピー類。Atiyahの正準選択、安定フレーム付きボルディズムとは別","1990","確実","W-315"
+"DW_MONSTER","Monster背景束の異常流入","群コホモロジー／TQFT","閉3多様体Yと分類写像f:Y→BMでexp(2πi〈f*ω♮,[Y]〉)を評価（加法表記）","2017","推定","W-315"
+"MOON_TMF_DIV","Monsterオービフォールドのtmf型可除性","数学物理","対称・部分群オービフォールド等における分配関数の可除性の検証。ω♮とπ₃tmfの同一視ではない","2022","確実","W-315"
+"GSW_NORM","GSW複素CS形式級数の規格化商","量子トポロジー","k=1・指定の形式摂動級数の2ループ係数の加法的不定性(1/24)Z。一般レベルや物理量への写像は別問題","2023","確実","W-315"
+
+エッジ差分（既存列順、全18件）
+"始点","終点","種別","根拠","出所","関係発見年","年確度（エッジ）"
+"TMF","TMF_PI3","導出","Hopkins 2002 §4.3の低次ホモトピー群計算","W-315","2002","確実"
+"PI3","TMF_PI3","導出","球スペクトラムS→tmfの単位写像は次元≤6で同型（§4.3）。単なる位数一致でない","W-315","2002","確実"
+"TMF","TMF_DELTA","導出","Hopkins–Mahowald像定理 Prop.4.6；Δ^kの純項の最小係数24/gcd(24,k)","W-315","2002","確実"
+"DELTA","TMF_DELTA","定義","c₄=E₄、c₆=E₆、c₄³−c₆²=1728Δ。同じ整係数判別式の持ち上げ問題","W-315","2002","確実"
+"TMF","TMF_THETA","導出","Hopkins Prop.5.12、偶ユニモジュラー格子のtheta級数の持ち上げ存在","W-315","2002","確実"
+"THETA","TMF_THETA","導出","Leechは正定値偶ユニモジュラー格子。E₄³−720Δの720=30×24は像条件を満たす","W-315","2002","確実"
+"TMF_DELTA","TMF_THETA","導出","Prop.4.6とThm.5.10の可除性を用いるProp.5.12；格子の仮定が必要","W-315","2002","確実"
+"PI3","ADAMS_E","導出","3次元の実eはZ/24をQ/Zの24分点へ単射。W-193とAdams J(X) IV","W-315","1966","確実"
+"ADAMS_E","CS_FRAMING","類比","W-193では2倍フレーミングに符号数補正が入り一般にはボルディズム不変でない。c∈8Zの条件付き比較も同型ではない","W-315","2026","プロジェクト"
+"CS_2FRAME","CS_FRAMING","定義","2-framingの単位変更に対するWittenの位相。Atiyahは正準選択を与える","W-315","1990","確実"
+"MOON","MONSTER_ANOMALY","導出","V♮上のMonster作用の異常類、Johnson-Freydの位数24の定理（2017初稿）","W-315","2017","確実"
+"MONSTER_ANOMALY","DW_MONSTER","導出","背景束fの引き戻しを閉3多様体で評価。境界では異常流入のため相対理論として扱う","W-315","2017","推定"
+"MONSTER_ANOMALY","NUM24","定義","特定のω♮の位数。H³全体の位数・群のサイズ・中心電荷ではない","W-315","2017","確実"
+"MOON","MOON_TMF_DIV","導出","Lin 2022の対称オービフォールド・部分群等の追加構成で分配関数の可除性を検証","W-315","2022","確実"
+"TMF_DELTA","MOON_TMF_DIV","類比","同じ可除性の物差しで比較する研究。実際のtmfクラスやω♮→π₃tmfの写像をこの辺で主張しない","W-315","2022","確実"
+"TMF_PI3","NUM24","定義","π₃tmfの位数24","W-315","2002","確実"
+"TMF_DELTA","NUM24","定義","Δ純項の持ち上げに必要な最小正係数24（k=1）","W-315","2002","確実"
+"GSW_NORM","HQC","定義","GSW 2023の規格化不定性をW-195でk=1のc₁商として採用しW-196で再現","W-315","2026","プロジェクト"
+
+4. 発見年の照合（28件、変更提案であり未反映）
+範囲：W-253由来の推定行（物理境界のppnを含む）、W-255の数学関連CS_FRAMING・MONSTER_ANOMALY・PATH_INTEGRAL・ENTROPY_INFO、W-256の数学ノードC07/C12。物理・化学の固有定数や観測量は今回対象外。年を推定から確実へ上げるのは、ノードの対象に対応した文献上の明確な刊行・公表マイルストーンがある場合に限る（原典の完全な逐語監査や世界最初の発見を保証しない）。発見と刊行が異なる場合は原則刊行年を表示用に提案し、先行年を根拠に残す。複合概念では無理に年を確定しない。既存年が根拠不明でもCSV上の暫定値を保持し、推定のまま要裁定。実際の歴史の優先権を断定しない。
+ID｜旧年→提案年｜確度｜根拠
+B2｜1713 → 1713｜確実｜Bernoulliの刊行年として。関孝和の独立した同数列は1712刊行。生成関数という現代表記の初出ではない［Y1］
+ZETA｜1859 → 1859｜確実｜複素変数への解析接続・関数等式のRiemann論文。Eulerの級数・積は先行［Y2］
+ZETAM1｜1859 → 1859｜確実｜解析接続値というノード定義に従う。Eulerの負整数の形式計算（1749、刊行1768）は別段階［Y2;Y3］
+EM｜1735 → 1738｜確実｜発見は1730年代初頭、Euler論文は巻年1732・実刊1738、Maclaurin刊行1742。刊行年統一案［Y4］
+E2｜1847 → 1847｜推定｜Eisensteinの条件付き和・楕円関数研究の刊行年。正規化E₂と準モジュラー性の正確な初出は未照合［Y5］
+E4｜1847 → 1847｜推定｜Eisenstein級数の源流は確認。現在の正規化・個別の式の初出までは未照合［Y5］
+E6｜1847 → 1847｜推定｜E4と同じ。固有の初出を確定したわけではない［Y5］
+MOD｜1877 → 1877｜推定｜C[E₄,E₆]の環構造の現代定理は確認。1877の初出根拠がないため維持保留（年不明の表示を推奨）［Y6］
+ETA24｜1877 → 1877｜推定｜Dedekind η導入・変換則の年。T変換の位数24は式から即導出できるがこの明示の初出は未照合［Y7］
+DELTA｜1916 → 1877｜推定｜η^24としてのノードなのでη導入年を候補に。Eisensteinの1847研究に判別式が先行。1916はRamanujan τ研究として別節点候補［Y7;Y8］
+J｜1879 → 1877｜推定｜Dedekindの不変量vの1877導入、Kleinの1878–79研究。現在のj正規化と同一視の初出は未照合［Y7;Y9］
+CFTVAC｜1971 → 1971｜推定｜現代の−c/24有限サイズ規格化との関連は1986の論文で確認。自由カイラル振動子−1/24の最初の文献は未確定［Y10］
+CFTRANK｜1985 → 1985｜推定｜24横振動子は1973、Moonshineの構成は1984/88。24自由ボソンのc=24という主張の初出として1985を特定できず保留［Y11;Y12］
+STRING26｜1973 → 1973｜確実｜Goddard–Goldstone–Rebbi–Thorn 1973のLorentz整合性によるD=26を刊行基準に採用。Lovelace 1971の先行は別［Y11］
+STRING24｜1973 → 1973｜確実｜同論文のD−2個の独立成分とD=26の組合せ。現代の自由ボソンCFTと自動的に同一ではない［Y11］
+E8｜1888 → 1873｜確実｜Korkine–Zolotareffの明示的Gram行列。Smithの1867存在結果は先行［Y13］
+THETA｜1965 → 1965｜推定｜式自体と現代文献は確認。1965の初出は未確認、Leech構成の公刊は1967。年を無理に確定しない［Y13;Y14］
+LATCFT｜1988 → 1988｜推定｜FLMの書籍は1988、格子頂点作用素構成には先行研究あり。Leech格子VOAという個別ノードの初出は未照合［Y12］
+MOON｜1988 → 1988｜確実｜FLMの1988書籍でVOAとしての構成と自己同型群の同定。1984の自然表現の公刊は前段階［Y12］
+MONSTER｜1973 → 1982｜確実｜1973頃は予想、1980構成発表、1982 Griessの構成論文。実在する群の刊行年を採用［Y15］
+PI3｜1951 → 1952｜確実｜Rokhlinの初期12という誤りの訂正、位数24への1952文献を基準。Pontryagin–Thomの一般対応は別年代［Y16］
+CS_FRAMING｜1989 → 1989｜確実｜Witten 1989 §2の位相。正準2-framingのAtiyah 1990とは区別［Y17］
+MONSTER_ANOMALY｜1988 → 2017｜確実｜Johnson-Freyd初稿2017、雑誌掲載2019。V♮の構成1988は異常位数の証明年ではない［A1］
+PATH_INTEGRAL｜1948 → 1948｜推定｜Feynmanの経路積分刊行は1948と確認。熱的分配関数へのWick回転までの接続は同一論文では確定せず保留［Y18］
+ENTROPY_INFO｜1948 → 1957｜推定｜Shannonの1948論文は情報エントロピー、Jaynes 1957は統計力学との明示的接続。混合ノードのため単一初出ではない［Y19］
+C07｜1891 → 1891｜推定｜230空間群分類の完成期としてFedorov/Schoenfliesを照合。群論・点群・表現論の最初の年ではない［Y20］
+C12｜1614 → 1614｜推定｜Napier対数刊行は1614、指数・対数の逆関数としての近代的整備はEuler 1748等。複合ノードにつき維持保留［Y21］
+ppn｜1968 → 1968｜確実｜W-253統合先の境界例。Nordtvedt–Willの枠組み1968–72の開始年、Eddington 1922先行［Y22］
+
+機械可読な年更新パッチ候補（idで照合、年と確度のみ。根拠・出典欄は監査用で既存CSVの列追加を指示しない）
+"id","旧発見年","提案発見年","提案年確度","根拠","出典ID"
+"B2","1713","1713","確実","Bernoulliの刊行年として。関孝和の独立した同数列は1712刊行。生成関数という現代表記の初出ではない","Y1"
+"ZETA","1859","1859","確実","複素変数への解析接続・関数等式のRiemann論文。Eulerの級数・積は先行","Y2"
+"ZETAM1","1859","1859","確実","解析接続値というノード定義に従う。Eulerの負整数の形式計算（1749、刊行1768）は別段階","Y2;Y3"
+"EM","1735","1738","確実","発見は1730年代初頭、Euler論文は巻年1732・実刊1738、Maclaurin刊行1742。刊行年統一案","Y4"
+"E2","1847","1847","推定","Eisensteinの条件付き和・楕円関数研究の刊行年。正規化E₂と準モジュラー性の正確な初出は未照合","Y5"
+"E4","1847","1847","推定","Eisenstein級数の源流は確認。現在の正規化・個別の式の初出までは未照合","Y5"
+"E6","1847","1847","推定","E4と同じ。固有の初出を確定したわけではない","Y5"
+"MOD","1877","1877","推定","C[E₄,E₆]の環構造の現代定理は確認。1877の初出根拠がないため維持保留（年不明の表示を推奨）","Y6"
+"ETA24","1877","1877","推定","Dedekind η導入・変換則の年。T変換の位数24は式から即導出できるがこの明示の初出は未照合","Y7"
+"DELTA","1916","1877","推定","η^24としてのノードなのでη導入年を候補に。Eisensteinの1847研究に判別式が先行。1916はRamanujan τ研究として別節点候補","Y7;Y8"
+"J","1879","1877","推定","Dedekindの不変量vの1877導入、Kleinの1878–79研究。現在のj正規化と同一視の初出は未照合","Y7;Y9"
+"CFTVAC","1971","1971","推定","現代の−c/24有限サイズ規格化との関連は1986の論文で確認。自由カイラル振動子−1/24の最初の文献は未確定","Y10"
+"CFTRANK","1985","1985","推定","24横振動子は1973、Moonshineの構成は1984/88。24自由ボソンのc=24という主張の初出として1985を特定できず保留","Y11;Y12"
+"STRING26","1973","1973","確実","Goddard–Goldstone–Rebbi–Thorn 1973のLorentz整合性によるD=26を刊行基準に採用。Lovelace 1971の先行は別","Y11"
+"STRING24","1973","1973","確実","同論文のD−2個の独立成分とD=26の組合せ。現代の自由ボソンCFTと自動的に同一ではない","Y11"
+"E8","1888","1873","確実","Korkine–Zolotareffの明示的Gram行列。Smithの1867存在結果は先行","Y13"
+"THETA","1965","1965","推定","式自体と現代文献は確認。1965の初出は未確認、Leech構成の公刊は1967。年を無理に確定しない","Y13;Y14"
+"LATCFT","1988","1988","推定","FLMの書籍は1988、格子頂点作用素構成には先行研究あり。Leech格子VOAという個別ノードの初出は未照合","Y12"
+"MOON","1988","1988","確実","FLMの1988書籍でVOAとしての構成と自己同型群の同定。1984の自然表現の公刊は前段階","Y12"
+"MONSTER","1973","1982","確実","1973頃は予想、1980構成発表、1982 Griessの構成論文。実在する群の刊行年を採用","Y15"
+"PI3","1951","1952","確実","Rokhlinの初期12という誤りの訂正、位数24への1952文献を基準。Pontryagin–Thomの一般対応は別年代","Y16"
+"CS_FRAMING","1989","1989","確実","Witten 1989 §2の位相。正準2-framingのAtiyah 1990とは区別","Y17"
+"MONSTER_ANOMALY","1988","2017","確実","Johnson-Freyd初稿2017、雑誌掲載2019。V♮の構成1988は異常位数の証明年ではない","A1"
+"PATH_INTEGRAL","1948","1948","推定","Feynmanの経路積分刊行は1948と確認。熱的分配関数へのWick回転までの接続は同一論文では確定せず保留","Y18"
+"ENTROPY_INFO","1948","1957","推定","Shannonの1948論文は情報エントロピー、Jaynes 1957は統計力学との明示的接続。混合ノードのため単一初出ではない","Y19"
+"C07","1891","1891","推定","230空間群分類の完成期としてFedorov/Schoenfliesを照合。群論・点群・表現論の最初の年ではない","Y20"
+"C12","1614","1614","推定","Napier対数刊行は1614、指数・対数の逆関数としての近代的整備はEuler 1748等。複合ノードにつき維持保留","Y21"
+"ppn","1968","1968","確実","W-253統合先の境界例。Nordtvedt–Willの枠組み1968–72の開始年、Eddington 1922先行","Y22"
+
+5. 文献一覧（参照先・資料種別）
+"id","資料","URL"
+"A1","Johnson-Freyd, The Moonshine Anomaly (2017初稿、2019雑誌), §1・定理1","https://arxiv.org/abs/1707.08388"
+"A2","Hopkins, Algebraic topology and modular forms (ICM 2002), §4.3, Prop.4.6, Thm.5.10, Prop.5.12","https://arxiv.org/abs/math/0212397"
+"A3","Lin, Topological modularity of Monstrous Moonshine (2022初稿, 2023改訂)","https://arxiv.org/abs/2207.14076"
+"A4","Albert–Kaidi–Lin, Topological modularity of Supermoonshine (2022初稿, 2023改訂)","https://arxiv.org/abs/2210.14923"
+"A5","Garoufalidis–Storzer–Wheeler, Perturbative invariants of cusped hyperbolic 3-manifolds (2023初稿)","https://arxiv.org/abs/2305.14884"
+"A6","HQC停止記録（内部。数学文献の代替ではない）","https://docs.google.com/document/d/1_lWtQVbk_-SfSaBC9Cr1LPiPqrjOPLzku2cDI6QlXu8/edit"
+"A7","W-192 背景束・異常流入・tmf検討（内部）","https://docs.google.com/document/d/14CT8yAcZhPDsydhvGtlRKsnXaSJ3EzVj9rWvHtB5iwk/edit"
+"A8","W-193 フレーミング検討（内部、安定フレーミングの一般化仮定・符号規約未確認）","https://docs.google.com/document/d/1TYdQP_BuaO9EJTS3ZfrJ4KDzw8YEYOzYehjpYTuTDZE/edit"
+"A9","Adams, On the groups J(X) IV (1966)","https://www.cambridge.org/core/books/abs/algebraic-topology/on-the-groups-jx-iv/7A3C922288551FCC4FCCEBB3BE94E614"
+"A10","Atiyah, On framings of 3-manifolds (1990)（著作一覧・文献抄録を照合）","https://celebratio.org/Atiyah_MF/article/43/"
+"Y1","Kitagawa, The Origin of the Bernoulli Numbers: Mathematics in Basel and Edo (2021/2022)","https://link.springer.com/article/10.1007/s00283-021-10072-y"
+"Y2","Clay Mathematics Institute, Riemann’s 1859 Manuscript","https://www.claymath.org/collections/riemanns-1859-manuscript/"
+"Y3","Eulerの負整数評価の史的整理（学術Q&A、初出原本未照合）","https://mathoverflow.net/questions/13130/historical-question-in-analytic-number-theory/13379"
+"Y4","Encyclopedia of Mathematics, Euler–Maclaurin formula（文献欄）","https://encyclopediaofmath.org/wiki/Euler-Maclaurin_formula"
+"Y5","MacTutor, Gotthold Eisenstein（1847原著の書誌・研究内容）","https://mathshistory.st-andrews.ac.uk/Biographies/Eisenstein/"
+"Y6","Automorphic Lie Algebras and Modular Forms（現代の環構造、初出年ではない）","https://doi.org/10.1093/imrn/rnab376"
+"Y7","Hofer, Elliptic p-units and the equivariant Tamagawa Number Conjecture (2019), §1.1（検索抽出で歴史記述確認）","https://edoc.ub.uni-muenchen.de/24647/"
+"Y8","Ramanujan, On certain arithmetical functions (1916)","https://ramanujan.sirinudi.org/Volumes/published/ram18.html"
+"Y9","Klein's Absolute Invariant（Klein 1878–79の参照）、現代定義","https://mathworld.wolfram.com/KleinsAbsoluteInvariant.html"
+"Y10","Blöte–Cardy–Nightingale, Conformal invariance, the central charge, and universal finite-size amplitudes (1986)","https://doi.org/10.1103/PhysRevLett.56.742"
+"Y11","Goddard–Goldstone–Rebbi–Thorn, Quantum dynamics of a massless relativistic string (1973)；書誌と本文抽出","https://doi.org/10.1016/0550-3213(73)90223-X"
+"Y12","FLM, A natural representation of the Fischer-Griess Monster (1984)；Vertex Operator Algebras and the Monster (1988)","https://pmc.ncbi.nlm.nih.gov/articles/PMC345262/ ; https://search.worldcat.org/title/316568589"
+"Y13","Viazovska, Almost impossible E₈ and Leech lattices（1873・1967の原著書誌）","https://euromathsoc.org/magazine/articles/47"
+"Y14","OEIS A008408, Leech theta series（現代式・Conway–Sloane参照、初出年ではない）","https://oeis.org/A008408"
+"Y15","LMS, John Keith Stuart McKay 1939–2022（Monsterの予想と1982構成）","https://doi.org/10.1112/blms.70245"
+"Y16","EMS Stable homotopy groups（Rokhlin 1952書誌）およびScorpan, The Wild World of 4-Manifolds, π₃計算の歴史（検索抽出）","https://euromathsoc.org/magazine/articles/142 ; https://webhomes.maths.ed.ac.uk/~v1ranick/papers/scorpan3%2B4.pdf#page=124"
+"Y17","Witten, Quantum field theory and the Jones polynomial (1989)","https://doi.org/10.1007/BF01217730"
+"Y18","Feynman, Space-Time Approach to Non-Relativistic Quantum Mechanics (1948)","https://doi.org/10.1103/RevModPhys.20.367"
+"Y19","Jaynes, Information Theory and Statistical Mechanics (1957)","https://doi.org/10.1103/PhysRev.106.620"
+"Y20","IUCr, Fedorov / Schoenflies（歴史・原著年代）","https://www.iucr.org/what-we-do/publications/books/Fifty-Years-of-X-ray-Diffraction/fedorov ; https://www.iucr.org/what-we-do/publications/books/Fifty-Years-of-X-ray-Diffraction/schoenflies"
+"Y21","MacTutor, Napier / The number e","https://mathshistory.st-andrews.ac.uk/Biographies/Napier/ ; https://mathshistory.st-andrews.ac.uk/HistTopics/e/"
+"Y22","Will, On the unreasonable effectiveness of the post-Newtonian approximation (2011)","https://pmc.ncbi.nlm.nih.gov/articles/PMC3076827/"
+
+6. 検査・留保
+取得した正本のIDに対して新規ノード9件の一意性・既存との衝突なし・18エッジの端点存在・既存三つ組重複なし・種別5値・年更新28件の既存ID対応と重複なしを機械検査した。新規ノード／辺の年は文献上の公表時点またはプロジェクト記録日。既存の科学史モードは両端出現かつ辺の年到達で表示する仕様を維持。年変更に伴う逆転・表示順はマージ時に再検査する。数学系推定のうち初出を確認できない行は推定のまま残した。既存の「確実」行は今回の全面監査対象外だが、LEECHの1965に対しLeechのNotes on sphere packingsは1967刊行（Y13）、PACKの2016はプレプリント、2017は出版という区分に注意。必要なら別途裁定。今回の照合には一次文献の書誌・抄録、本文抽出、歴史研究・二次資料を併用し、各PDFの全ページを直接照合したわけではない。新規数学的定理、HQC研究の再開、物理的統一の主張はなし。GitHubのCSV・旧Docsは未編集。採否はオーナー裁定。
+
