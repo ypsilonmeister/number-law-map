@@ -1,0 +1,297 @@
+数と法則の関連地図 全136ノード 日本語版Wikipedia記事名対応表（W-326）
+
+1. 確認できた事実
+
+正本（ypsilonmeister/number-law-map リポジトリの nodes_merged.csv および data.json）に含まれる全136件のノードを対象に、日本語版Wikipedia API（https://ja.wikipedia.org/w/api.php、redirects=1 指定）で記事の実在・リダイレクト解決・曖昧さ回避の有無・正規URLを検証しました。
+
+記事あり（87件）: いずれも曖昧さ回避ページではなく、実在する日本語版Wikipediaの正規記事タイトルおよびURLを取得済みです。リダイレクト元や文字種の正規化（例: J-不変量、ボルン–オッペンハイマー近似 のenダッシュ）がある場合は備考に明記しています。
+
+「なし」（49件）: プロジェクト内部ノード（HQC・磔理論・巻時論など）、数式・数値混じりの個別ノード（例: Bernoulli B₂=1/6）、および日本語版Wikipediaに独立記事が存在しない概念（例: Niemeier格子、Leech格子 Λ₂₄、位相的モジュラー形式 tmf、PPN 形式 など）は無理に当てず「なし」としています。
+
+2. 不明点・判断の前提
+
+複合ノードや上位・関連概念への対応（備考に「確度: 中」と記載）: たとえば 臨界ボソン弦 D=26 → 弦理論、陽子質量 m_p → 陽子、SL₂(Z)モジュラー形式環 → モジュラー形式、点群_空間群_群論 → 空間群、弱混合角 sin²θ_W → ワインバーグ＝サラム理論 などは、日本語版に完全一致の単独記事がないため、要約表示に最も近い上位・関連の正規記事を割り当てています。運用上「完全一致のみ表示したい」場合は、備考に「確度: 中」とある行を「なし」へ切り替えてください。
+
+3. 提案
+
+地図アプリ側では、Wikipedia記事名 が「なし」でないノードは Wikipedia REST API（https://ja.wikipedia.org/api/rest_v1/page/summary/<記事名>）を直接叩き、「なし」のノードはノード内の 一言（desc）のみを表示する分岐にすると検索ブレがなくなります。
+
+Leech lattice や Topological modular forms、Parametrized post-Newtonian formalism など英語版Wikipediaには独立記事がある項目が多いため、将来的に英語版フォールバック（en.wikipedia.org）を設けるとさらにカバレッジを上げられます。
+
+4. 全136件 CSV形式の表
+
+ノードID,ノード名,Wikipedia記事名,記事URL,備考
+
+B2,Bernoulli B₂=1/6,なし,なし,数式混じりの特定値ノードのため「なし」（関連一般記事: ベルヌーイ数）
+
+BERN,Bernoulli数 Bₙ,ベルヌーイ数,https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%83%8C%E3%83%BC%E3%82%A4%E6%95%B0,
+
+ZETA,Riemann ζ(s),リーマンゼータ関数,https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%BC%E3%83%BC%E3%82%BF%E9%96%A2%E6%95%B0,
+
+ZETA2,ζ(2)=π²/6,バーゼル問題,https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%BC%E3%82%BC%E3%83%AB%E5%95%8F%E9%A1%8C,ζ(2)=π²/6 の証明問題として独立記事あり
+
+ZETAM1,ζ(−1)=−1/12,1+2+3+4+…,https://ja.wikipedia.org/wiki/1%2B2%2B3%2B4%2B%E2%80%A6,「1+2+3+4+...」からのリダイレクト。ζ(-1)=-1/12 の背景となる発散級数記事
+
+EM,Euler–Maclaurin公式,オイラーの和公式,https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%A4%E3%83%A9%E3%83%BC%E3%81%AE%E5%92%8C%E5%85%AC%E5%BC%8F,「オイラー・マクローリンの公式」からのリダイレクト
+
+E2,E₂,なし,なし,個別の重み2準モジュラー形式の独立記事なし（関連一般記事: アイゼンシュタイン級数）
+
+E4,E₄,なし,なし,個別の重み4アイゼンシュタイン級数の独立記事なし（関連一般記事: アイゼンシュタイン級数）
+
+E6,E₆,なし,なし,個別の重み6アイゼンシュタイン級数の独立記事なし（関連一般記事: アイゼンシュタイン級数）
+
+MOD,SL₂(Z)モジュラー形式環,モジュラー形式,https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%A9%E3%83%BC%E5%BD%A2%E5%BC%8F,SL₂(Z)モジュラー形式環の独立記事はなく、上位概念「モジュラー形式」を記載（確度: 中）
+
+ETA,Dedekind η(τ),デデキントのイータ関数,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%87%E3%82%AD%E3%83%B3%E3%83%88%E3%81%AE%E3%82%A4%E3%83%BC%E3%82%BF%E9%96%A2%E6%95%B0,
+
+ETA24,ηのT位相の位数24,なし,なし,ηのT変換位相という個別性質のため独立記事なし
+
+DELTA,Δ=η²⁴,ラマヌジャンのタウ函数,https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%9E%E3%83%8C%E3%82%B8%E3%83%A3%E3%83%B3%E3%81%AE%E3%82%BF%E3%82%A6%E5%87%BD%E6%95%B0,Δ=η²⁴ の展開係数 τ(n) の記事として記載（確度: 中・標題は「タウ函数」）
+
+J,j(τ),J-不変量,https://ja.wikipedia.org/wiki/J-%E4%B8%8D%E5%A4%89%E9%87%8F,API正規化により先頭大文字「J-不変量」
+
+CFTVAC,自由ボソン真空エネルギー −1/24,なし,なし,特定値を含む個別性質のため独立記事なし
+
+CFTRANK,24自由ボソン／c=24,なし,なし,c=24 自由ボソンCFTの個別ノードのため独立記事なし
+
+STRING26,臨界ボソン弦 D=26,弦理論,https://ja.wikipedia.org/wiki/%E5%BC%A6%E7%90%86%E8%AB%96,「ボソン弦理論」の独立記事が日本語版にないため上位記事「弦理論」を記載（確度: 中）
+
+STRING24,ボソン弦の横方向24,なし,なし,ボソン弦の横方向自由度24という個別性質のため独立記事なし
+
+GOLAY,"拡張二元Golay符号 [24,12,8]",ゴレイ符号,https://ja.wikipedia.org/wiki/%E3%82%B4%E3%83%AC%E3%82%A4%E7%AC%A6%E5%8F%B7,
+
+E8,E₈格子,なし,なし,E₈格子の独立記事なし（「E8」は新幹線等の曖昧さ回避、「E8 (数学)」は248次元リー群の記事）
+
+NIEM,Niemeier格子,なし,なし,日本語版Wikipediaに「ニーマイヤー格子」の独立記事なし
+
+LEECH,Leech格子 Λ₂₄,なし,なし,日本語版Wikipediaに「リーチ格子」の独立記事なし（関連: 球充填）
+
+THETA,Leech theta級数,テータ関数,https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%BC%E3%82%BF%E9%96%A2%E6%95%B0,Leech固有のtheta級数ではなく一般の「テータ関数」記事（確度: 中）
+
+PACK,24次元球充填最適性,球充填,https://ja.wikipedia.org/wiki/%E7%90%83%E5%85%85%E5%A1%AB,24次元球充填最適性そのものの独立記事はなく、上位記事「球充填」を記載（確度: 中）
+
+LATCFT,Leech格子VOA,なし,なし,日本語版Wikipediaに「Leech格子VOA」「頂点作用素代数」の独立記事なし
+
+MOON,Moonshine VOA V♮,モンストラス・ムーンシャイン,https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%B3%E3%82%B9%E3%83%88%E3%83%A9%E3%82%B9%E3%83%BB%E3%83%A0%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3,
+
+MONSTER,Monster群,モンスター群,https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E7%BE%A4,
+
+PI3,π₃ˢ≅Ω₃^fr≅Z/24,なし,なし,π₃ˢ≅Z/24 の個別計算結果のため独立記事なし（関連上位記事: ホモトピー群）
+
+HQC,HQC c₁∼c₁+n/24,なし,なし,プロジェクト内部ノード（HQC）のためなし
+
+HQC6,HQC c₁代表元1/6,なし,なし,プロジェクト内部ノード（HQC）のためなし
+
+BPERI,旧B枝の近日点比1/6,なし,なし,プロジェクト内部ノード（磔理論）のためなし
+
+BNEW,新B枝の近日点比1/3,なし,なし,プロジェクト内部ノード（磔理論）のためなし
+
+NUM24,整数24,24,https://ja.wikipedia.org/wiki/24,数学・物理以外の一般的な数「24」の記事
+
+NUM6,有理数1/6,1/6,https://ja.wikipedia.org/wiki/1/6,有理数「1/6」の記事
+
+c,光速 c,光速,https://ja.wikipedia.org/wiki/%E5%85%89%E9%80%9F,
+
+h,プランク定数 h（ħ=h/2π）,プランク定数,https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%83%B3%E3%82%AF%E5%AE%9A%E6%95%B0,
+
+G,重力定数 G,万有引力定数,https://ja.wikipedia.org/wiki/%E4%B8%87%E6%9C%89%E5%BC%95%E5%8A%9B%E5%AE%9A%E6%95%B0,記事名は「万有引力定数」（「重力定数」からのリダイレクト）
+
+kB,ボルツマン定数 k_B,ボルツマン定数,https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%AB%E3%83%84%E3%83%9E%E3%83%B3%E5%AE%9A%E6%95%B0,
+
+e,電気素量 e,電気素量,https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E7%B4%A0%E9%87%8F,
+
+eps0,真空の誘電率 ε0,電気定数,https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E5%AE%9A%E6%95%B0,「真空の誘電率」からのリダイレクト
+
+alpha,微細構造定数 α,微細構造定数,https://ja.wikipedia.org/wiki/%E5%BE%AE%E7%B4%B0%E6%A7%8B%E9%80%A0%E5%AE%9A%E6%95%B0,
+
+me,電子質量 m_e,電子質量,https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E8%B3%AA%E9%87%8F,
+
+mp,陽子質量 m_p,陽子,https://ja.wikipedia.org/wiki/%E9%99%BD%E5%AD%90,「陽子質量」の独立記事がないため「陽子」を記載（確度: 中）
+
+mu,陽子電子質量比 μ=m_p/m_e,なし,なし,日本語版Wikipediaに「陽子-電子質量比」の独立記事なし
+
+aG,重力結合定数 α_G=Gm_p²/(ħc),なし,なし,日本語版Wikipediaに「重力結合定数」の独立記事なし
+
+a0,ボーア半径 a0,ボーア半径,https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%BC%E3%82%A2%E5%8D%8A%E5%BE%84,
+
+Rinf,リュードベリ定数 R∞,リュードベリ定数,https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%A5%E3%83%BC%E3%83%89%E3%83%99%E3%83%AA%E5%AE%9A%E6%95%B0,
+
+ae,電子異常磁気モーメント a_e,異常磁気モーメント,https://ja.wikipedia.org/wiki/%E7%95%B0%E5%B8%B8%E7%A3%81%E6%B0%97%E3%83%A2%E3%83%BC%E3%83%A1%E3%83%B3%E3%83%88,
+
+lP,プランク長 l_P,プランク長,https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%83%B3%E3%82%AF%E9%95%B7,
+
+mP,プランク質量 m_P,プランク質量,https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%83%B3%E3%82%AF%E8%B3%AA%E9%87%8F,
+
+Lambda,宇宙定数 Λ,宇宙定数,https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%AE%9A%E6%95%B0,
+
+sigmaSB,シュテファン・ボルツマン定数 σ,シュテファン＝ボルツマンの法則,https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%86%E3%83%95%E3%82%A1%E3%83%B3%EF%BC%9D%E3%83%9C%E3%83%AB%E3%83%84%E3%83%9E%E3%83%B3%E3%81%AE%E6%B3%95%E5%89%87,「シュテファン＝ボルツマン定数」からのリダイレクト
+
+planck_law,プランクの放射則,プランクの法則,https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%83%B3%E3%82%AF%E3%81%AE%E6%B3%95%E5%89%87,
+
+newton,ニュートンの重力法則,万有引力,https://ja.wikipedia.org/wiki/%E4%B8%87%E6%9C%89%E5%BC%95%E5%8A%9B,「万有引力の法則」からのリダイレクト
+
+gr,一般相対論（アインシュタイン方程式）,一般相対性理論,https://ja.wikipedia.org/wiki/%E4%B8%80%E8%88%AC%E7%9B%B8%E5%AF%BE%E6%80%A7%E7%90%86%E8%AB%96,
+
+schw,シュワルツシルト解,シュワルツシルト解,https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%AF%E3%83%AB%E3%83%84%E3%82%B7%E3%83%AB%E3%83%88%E8%A7%A3,
+
+rs,シュワルツシルト半径 r_s=2GM/c²,シュワルツシルト半径,https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%AF%E3%83%AB%E3%83%84%E3%82%B7%E3%83%AB%E3%83%88%E5%8D%8A%E5%BE%84,
+
+ppn,PPN 形式,なし,なし,日本語版Wikipediaに「パラメトリック・ポスト・ニュートン形式（PPN形式）」の独立記事なし
+
+gammaPPN,PPN γ,なし,なし,PPN個別パラメータのため独立記事なし
+
+betaPPN,PPN β,なし,なし,PPN個別パラメータのため独立記事なし
+
+alpha1,PPN α₁,なし,なし,PPN個別パラメータのため独立記事なし
+
+xi,PPN ξ,なし,なし,PPN個別パラメータのため独立記事なし
+
+defl,光の偏向,重力レンズ,https://ja.wikipedia.org/wiki/%E9%87%8D%E5%8A%9B%E3%83%AC%E3%83%B3%E3%82%BA,光の偏向全般の主要記事として「重力レンズ」を記載（関連: 一般相対性理論の検証）
+
+shapiro,Shapiro 遅延,シャピロ遅延,https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%94%E3%83%AD%E9%81%85%E5%BB%B6,
+
+peri,近日点移動,近点移動,https://ja.wikipedia.org/wiki/%E8%BF%91%E7%82%B9%E7%A7%BB%E5%8B%95,近日点移動を含む一般記事「近点移動」
+
+zgrav,重力赤方偏移,赤方偏移,https://ja.wikipedia.org/wiki/%E8%B5%A4%E6%96%B9%E5%81%8F%E7%A7%BB,「重力赤方偏移」からのリダイレクト
+
+etaN,Nordtvedt 係数 η_N,なし,なし,Nordtvedt係数 η_N の独立記事なし
+
+nordt,Nordtvedt 効果（月レーザー測距）,なし,なし,日本語版Wikipediaに「ノルドトヴェット効果」の独立記事なし
+
+gpb,測地歳差・慣性系の引きずり（GP-B）,慣性系の引きずり,https://ja.wikipedia.org/wiki/%E6%85%A3%E6%80%A7%E7%B3%BB%E3%81%AE%E5%BC%95%E3%81%8D%E3%81%9A%E3%82%8A,GP-B・測地歳差の独立記事は日本語版にないため関連する「慣性系の引きずり」を記載（確度: 中）
+
+maxwell,マクスウェル方程式,マクスウェルの方程式,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%AB%E3%81%AE%E6%96%B9%E7%A8%8B%E5%BC%8F,
+
+coulomb,クーロンの法則,クーロンの法則,https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%BC%E3%83%AD%E3%83%B3%E3%81%AE%E6%B3%95%E5%89%87,
+
+qed,量子電磁力学 QED,量子電磁力学,https://ja.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E9%9B%BB%E7%A3%81%E5%8A%9B%E5%AD%A6,
+
+eddington137,「1/α=137」整数説（エディントン）,アーサー・エディントン,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E3%83%BB%E3%82%A8%E3%83%87%E3%82%A3%E3%83%B3%E3%83%88%E3%83%B3,整数説そのものの独立記事はなく提唱者記事（確度: 中。関連: 微細構造定数）
+
+lenz,μ≈6π⁵（Lenz 1951）,なし,なし,Lenz (1951) の近似式そのものの独立記事なし
+
+dirac_ln,ディラックの大数仮説,大数仮説,https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%95%B0%E4%BB%AE%E8%AA%AC,
+
+HARITSUKE_5_6,磔理論_5_6,なし,なし,プロジェクト内部ノード（磔理論v2）のためなし
+
+HARITSUKE_17_3,磔理論_17_3,なし,なし,プロジェクト内部ノード（磔理論v2）のためなし
+
+HARITSUKE_29_3,磔理論_29_3,なし,なし,プロジェクト内部ノード（磔理論v2）のためなし
+
+HARITSUKE_0_893,磔理論_0_893,なし,なし,プロジェクト内部ノード（磔理論v2）のためなし
+
+KANJIRON_GAMMA,巻時論_Gamma24_73,なし,なし,プロジェクト内部ノード（巻時論）のためなし
+
+CASIMIR,Casimir効果,カシミール効果,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%B7%E3%83%9F%E3%83%BC%E3%83%AB%E5%8A%B9%E6%9E%9C,
+
+CS_FRAMING,CS_2framing位相,なし,なし,Chern-Simons 2-framing位相の個別性質のため独立記事なし（関連: チャーン・サイモンズ理論）
+
+MONSTER_ANOMALY,Monster_H3異常,なし,なし,モンスター群コホモロジー異常の個別性質のため独立記事なし
+
+NOETHER,ネーターの定理,ネーターの定理,https://ja.wikipedia.org/wiki/%E3%83%8D%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AE%E5%AE%9A%E7%90%86,
+
+ATIYAH_SINGER,アティヤ・シンガー指数定理,アティヤ＝シンガーの指数定理,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%86%E3%82%A3%E3%83%A4%EF%BC%9D%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%81%AE%E6%8C%87%E6%95%B0%E5%AE%9A%E7%90%86,
+
+PATH_INTEGRAL,経路積分_分配関数,経路積分,https://ja.wikipedia.org/wiki/%E7%B5%8C%E8%B7%AF%E7%A9%8D%E5%88%86,経路積分量子化の記事（分配関数との対応は本文内）
+
+ENTROPY_INFO,情報_熱力学エントロピー,エントロピー,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AD%E3%83%94%E3%83%BC,熱力学・情報理論双方を扱う「エントロピー」（関連: 情報量）
+
+WITTEN_CS,Witten_CS結び目不変量,チャーン・サイモンズ理論,https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%B3%E3%83%BB%E3%82%B5%E3%82%A4%E3%83%A2%E3%83%B3%E3%82%BA%E7%90%86%E8%AB%96,Wittenによる結び目不変量への応用を含む記事
+
+C01,シュレーディンガー方程式,シュレーディンガー方程式,https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%AC%E3%83%BC%E6%96%B9%E7%A8%8B%E5%BC%8F,
+
+C02,量子数_nlm_s,量子数,https://ja.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E6%95%B0,
+
+C03,パウリ排他原理_スピン統計,パウリの排他原理,https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%A6%E3%83%AA%E3%81%AE%E6%8E%92%E4%BB%96%E5%8E%9F%E7%90%86,
+
+C04,周期表_ブロック構造,周期表,https://ja.wikipedia.org/wiki/%E5%91%A8%E6%9C%9F%E8%A1%A8,
+
+C05,Born_Oppenheimer近似,ボルン–オッペンハイマー近似,https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%AB%E3%83%B3%E2%80%93%E3%82%AA%E3%83%83%E3%83%9A%E3%83%B3%E3%83%8F%E3%82%A4%E3%83%9E%E3%83%BC%E8%BF%91%E4%BC%BC,区切り文字は半角enダッシュ「–」（全角等号ではない）
+
+C06,分子軌道法_LCAO_DFT,分子軌道法,https://ja.wikipedia.org/wiki/%E5%88%86%E5%AD%90%E8%BB%8C%E9%81%93%E6%B3%95,
+
+C07,点群_空間群_群論,空間群,https://ja.wikipedia.org/wiki/%E7%A9%BA%E9%96%93%E7%BE%A4,「点群」も別記事として存在。結晶230空間群を含む「空間群」を代表として記載（確度: 中）
+
+C08,分光選択律_結晶対称性,選択律,https://ja.wikipedia.org/wiki/%E9%81%B8%E6%8A%9E%E5%BE%8B,
+
+C09,統計力学_分配関数Z,分配関数,https://ja.wikipedia.org/wiki/%E5%88%86%E9%85%8D%E9%96%A2%E6%95%B0,
+
+C10,化学熱力学_Gibbs自由エネルギー,ギブズの自由エネルギー,https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%96%E3%82%BA%E3%81%AE%E8%87%AA%E7%94%B1%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC,「ギブズエネルギー」からのリダイレクト
+
+C11,化学平衡定数_K,平衡定数,https://ja.wikipedia.org/wiki/%E5%B9%B3%E8%A1%A1%E5%AE%9A%E6%95%B0,
+
+C12,指数関数_対数関数,指数関数,https://ja.wikipedia.org/wiki/%E6%8C%87%E6%95%B0%E9%96%A2%E6%95%B0,「対数」は別記事。代表として「指数関数」を記載（確度: 中）
+
+C13,反応速度式_Arrhenius_Eyring,アレニウスの式,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AC%E3%83%8B%E3%82%A6%E3%82%B9%E3%81%AE%E5%BC%8F,Eyring式との複合ノードだが代表として「アレニウスの式」を記載（確度: 中）
+
+C14,pH_酸塩基平衡,水素イオン指数,https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%B4%A0%E3%82%A4%E3%82%AA%E3%83%B3%E6%8C%87%E6%95%B0,pHの正式記事名
+
+C15,電気化学_Nernst式,ネルンストの式,https://ja.wikipedia.org/wiki/%E3%83%8D%E3%83%AB%E3%83%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%BC%8F,
+
+TMF,位相的モジュラー形式 tmf,なし,なし,日本語版Wikipediaに「位相的モジュラー形式（tmf）」の独立記事なし
+
+TMF_PI3,π₃tmf≅Z/24,なし,なし,tmfの個別ホモトピー群計算のため独立記事なし
+
+TMF_DELTA,tmfのΔ持ち上げの24可除性,なし,なし,tmfの個別定理のため独立記事なし
+
+TMF_THETA,偶ユニモジュラー格子のtopological theta,なし,なし,tmfの個別定理のため独立記事なし
+
+ADAMS_E,Adams e不変量（3次元）,なし,なし,日本語版Wikipediaに「Adams e不変量」の独立記事なし
+
+CS_2FRAME,3多様体の正準2-framing,なし,なし,3多様体の正準2-framingの独立記事なし
+
+DW_MONSTER,Monster背景束の異常流入,なし,なし,Monster背景束の異常流入の独立記事なし
+
+MOON_TMF_DIV,Monsterオービフォールドのtmf型可除性,なし,なし,個別検証命題のため独立記事なし
+
+GSW_NORM,GSW複素CS形式級数の規格化商,なし,なし,個別論文（GSW）の規格化商のため独立記事なし
+
+qcd,量子色力学 QCD,量子色力学,https://ja.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E8%89%B2%E5%8A%9B%E5%AD%A6,
+
+asymfree,漸近的自由,漸近的自由性,https://ja.wikipedia.org/wiki/%E6%BC%B8%E8%BF%91%E7%9A%84%E8%87%AA%E7%94%B1%E6%80%A7,
+
+alphas,強い結合定数 αs(M_Z),結合定数 (物理学),https://ja.wikipedia.org/wiki/%E7%B5%90%E5%90%88%E5%AE%9A%E6%95%B0_(%E7%89%A9%E7%90%86%E5%AD%A6),「結合定数」は曖昧さ回避ページのため括弧付き記事名を指定（確度: 中・一般記事）
+
+dimtrans,次元転移,なし,なし,日本語版Wikipediaに「次元転移（dimensional transmutation）」の独立記事なし
+
+LQCD,QCD スケール ΛQCD,なし,なし,QCDスケール ΛQCD の独立記事なし（関連: 量子色力学）
+
+latqcd,格子 QCD,格子ゲージ理論,https://ja.wikipedia.org/wiki/%E6%A0%BC%E5%AD%90%E3%82%B2%E3%83%BC%E3%82%B8%E7%90%86%E8%AB%96,「格子QCD」からのリダイレクト
+
+ew,電弱理論 SU(2)×U(1),電弱相互作用,https://ja.wikipedia.org/wiki/%E9%8BB%BB%E5%BC%B1%E7%9B%B8%E4%BA%92%E4%BD%9C%E7%94%A8,
+
+fermi4,フェルミの4体相互作用,フェルミ相互作用,https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E7%9B%B8%E4%BA%92%E4%BD%9C%E7%94%A8,
+
+GF,フェルミ結合定数 G_F,なし,なし,フェルミ結合定数 G_F の独立記事なし（関連: フェルミ相互作用）
+
+thetaW,弱混合角 sin²θ_W,ワインバーグ＝サラム理論,https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%A4%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B0%EF%BC%9D%E3%82%B5%E3%83%A9%E3%83%A0%E7%90%86%E8%AB%96,「ワインバーグ角」の独立記事が日本語版にないため関連理論記事を記載（確度: 中）
+
+MW,W ボソン質量,ウィークボソン,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9C%E3%82%BD%E3%83%B3,「Wボソン」からのリダイレクト（粒子記事）
+
+MZ,Z ボソン質量,ウィークボソン,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%9C%E3%82%BD%E3%83%B3,「Zボソン」からのリダイレクト（粒子記事）
+
+higgsmech,ヒッグス機構,ヒッグス機構,https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%83%E3%82%B0%E3%82%B9%E6%A9%9F%E6%A7%8B,
+
+vev,ヒッグス真空期待値 v,真空期待値,https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%A9%BA%E6%9C%9F%E5%BE%85%E5%80%A4,
+
+MH,ヒッグス粒子質量,ヒッグス粒子,https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%83%E3%82%B0%E3%82%B9%E7%B2%92%E5%AD%90,
+
+lamH,ヒッグス自己結合 λ,なし,なし,ヒッグス自己結合 λ の独立記事なし
+
+yukawa,湯川結合 y_f,湯川相互作用,https://ja.wikipedia.org/wiki/%E6%B9%AF%E5%B7%9D%E7%9B%B8%E4%BA%92%E4%BD%9C%E7%94%A8,
+
+ytop,トップ湯川 y_t,なし,なし,トップ湯川結合 y_t の独立記事なし（関連: トップクォーク）
+
+numass,ニュートリノ質量,ニュートリノ振動,https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%83%8E%E6%8C%AF%E5%8B%95,ニュートリノ質量がゼロでない根拠となる主要記事（別候補: ニュートリノ）
+
+dmsq,質量二乗差 Δm²₂₁・Δm²₃₂,なし,なし,質量二乗差 Δm² の個別パラメータ記事なし（関連: ニュートリノ振動）
+
+pmns,PMNS 混合行列,ポンテコルボ・牧・中川・坂田行列,https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%B3%E3%83%86%E3%82%B3%E3%83%AB%E3%83%9C%E3%83%BB%E7%89%A7%E3%83%BB%E4%B8%AD%E5%B7%9D%E3%83%BB%E5%9D%82%E7%94%B0%E8%A1%8C%E5%88%97,「PMNS行列」からのリダイレクト
+
+seesaw,シーソー機構,シーソー機構,https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%82%BD%E3%83%BC%E6%A9%9F%E6%A7%8B,
+
+koide,小出公式 Q=2/3,小出の質量公式,https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%87%BA%E3%81%AE%E8%B3%AA%E9%87%8F%E5%85%AC%E5%BC%8F,「小出の公式」からのリダイレクト
+
+hierarchy,階層問題,階層性問題,https://ja.wikipedia.org/wiki/%E9%9A%8E%E5%B1%A4%E6%80%A7%E5%95%8F%E9%A1%8C,
+
+
