@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { LABEL, isMajor, labelEmphasis, labelOpacity } from './label_opacity.js';
 
 const GROUP_COLORS = {
   '数学': 0x4da3ff, '物理': 0xffb84d, '化学': 0x7dd87d,
@@ -112,7 +113,8 @@ function makeGlowTexture() {
 const glowTex = makeGlowTexture();
 
 // ノード: グループ（位置）の中に球・ラベル・グローを入れる
-const nodeObjs = new Map();   // id -> { group, mesh, label, glow, baseR, appear, timeVisible, dim }
+// id -> { group, mesh, label, glow, baseR, deg, major, appear, timeVisible, dim, spawnLeft, searchHit }
+const nodeObjs = new Map();
 const sphereGeo = new THREE.SphereGeometry(1, 26, 18);
 for (const n of data.nodes) {
   const deg = degree.get(n.id) ?? 0;
@@ -128,13 +130,10 @@ for (const n of data.nodes) {
   m.scale.setScalar(0.0001);
   m.userData.node = n;
   grp.add(m);
-  let label = null;
-  if (deg >= 3 || n.group === 'ハブ') {
-    label = makeLabel(n.name);
-    label.position.set(0, baseR + 1.5, 0);
-    label.material.opacity = 0;
-    grp.add(label);
-  }
+  const label = makeLabel(n.name);
+  label.position.set(0, baseR + 1.5, 0);
+  label.material.opacity = 0;
+  grp.add(label);
   let glow = null;
   if (deg >= 6) {
     glow = new THREE.Sprite(new THREE.SpriteMaterial({
@@ -146,7 +145,10 @@ for (const n of data.nodes) {
   }
   grp.visible = false;
   scene.add(grp);
-  nodeObjs.set(n.id, { group: grp, mesh: m, label, glow, baseR, appear: 0, timeVisible: false, dim: 1 });
+  nodeObjs.set(n.id, {
+    group: grp, mesh: m, label, glow, baseR, deg, major: isMajor(deg, n.group),
+    appear: 0, timeVisible: false, dim: 1, spawnLeft: 0, searchHit: false,
+  });
 }
 
 const edgeObjs = [];
@@ -234,9 +236,14 @@ function applyTime() {
     const wasVisible = o.timeVisible;
     o.timeVisible = nodeVisible(n);
     // 再生・スライダーで新たに出現したノードは、中心付近から飛び出して配置に影響する
-    if (o.timeVisible && !wasVisible && simStarted) spawnNode(n);
+    if (o.timeVisible && !wasVisible && simStarted) {
+      spawnNode(n);
+      o.spawnLeft = LABEL.spawnHold; // 出現直後はしばらく名前をはっきり見せる
+    }
     if (o.timeVisible) shown++;
+    else o.spawnLeft = 0;
     const hit = !q || n.name.toLowerCase().includes(q) || n.id.toLowerCase().includes(q);
+    o.searchHit = q !== '' && hit; // 選択中は dim が検索結果を上書きするので別に持つ
     let dim = hit ? 1 : 0.18;
     if (nbrs) dim = nbrs.has(n.id) ? 1 : 0.1;
     o.dim = dim;
@@ -416,6 +423,24 @@ renderer.domElement.addEventListener('click', ev => {
   loadWiki(n);
   applyTime();
 });
+
+// ---- ホバー（ラベル強調用） ----
+// ノードもカメラも動くので、ここではポインタの状態だけを覚え、対象はアニメーションループで判定する
+let hoverPointer = null; // { clientX, clientY }。canvas 外とタッチ操作では null
+let pointerButtons = 0;  // 押下中のボタン。回転中などはホバー扱いにしない
+let hoveredId = null;
+renderer.domElement.addEventListener('pointermove', ev => {
+  if (ev.pointerType === 'touch') { hoverPointer = null; return; }
+  hoverPointer = { clientX: ev.clientX, clientY: ev.clientY };
+  pointerButtons = ev.buttons;
+});
+renderer.domElement.addEventListener('pointerdown', ev => {
+  if (ev.pointerType === 'touch') hoverPointer = null;
+  else pointerButtons = ev.buttons;
+});
+window.addEventListener('pointerup', ev => { pointerButtons = ev.buttons; });
+renderer.domElement.addEventListener('pointerleave', () => { hoverPointer = null; });
+renderer.domElement.addEventListener('pointercancel', () => { hoverPointer = null; pointerButtons = 0; });
 
 setupSlider();
 
@@ -611,6 +636,9 @@ renderer.setAnimationLoop(() => {
   const sub = 2, sdt = dt / sub;
   for (let s = 0; s < sub; s++) stepPhysics(sdt);
   syncPositions();
+  if (dragId) hoveredId = dragId;
+  else if (pointerButtons !== 0 || !hoverPointer) hoveredId = null;
+  else hoveredId = pickNode(hoverPointer)?.id ?? null;
   const k = 1 - Math.exp(-dt * 5.5);
   for (const [id, o] of nodeObjs) {
     const target = o.timeVisible ? 1 : 0;
@@ -618,13 +646,27 @@ renderer.setAnimationLoop(() => {
     if (Math.abs(target - o.appear) < 0.005) o.appear = target;
     const vis = o.appear > 0.01;
     o.group.visible = vis;
+    o.spawnLeft = Math.max(o.spawnLeft - dt, 0);
     if (vis) {
       const boost = id === selectedId ? 1.45 : 1;
       o.mesh.scale.setScalar(Math.max(o.baseR * easeOutBack(Math.min(o.appear, 1)) * boost, 0.0001));
       o.mesh.material.opacity = o.appear * o.dim;
       o.mesh.material.emissiveIntensity = id === selectedId ? 0.75 : 0.22;
-      if (o.label) o.label.material.opacity = 0.95 * o.appear * Math.max(o.dim, 0.35);
       if (o.glow) o.glow.material.opacity = 0.5 * o.appear * o.dim;
+      const hovered = id === hoveredId, selected = id === selectedId;
+      o.label.position.y = o.baseR * boost + 1.5; // 選択で膨らんだ自分の球に隠れない高さ
+      o.label.material.opacity = labelOpacity({
+        major: o.major, deg: o.deg, dist: camera.position.distanceTo(o.group.position),
+        dim: o.dim, appear: o.appear,
+        emphasis: labelEmphasis({ hovered, selected, searchHit: o.searchHit, spawnLeft: o.spawnLeft }),
+      });
+      // 操作で指したノードの名前は球より手前に描く。出現直後だけのノードは深度テストを残す
+      o.label.material.depthTest = !(hovered || selected || o.searchHit);
+      o.label.renderOrder = hovered || selected ? 2 : o.searchHit ? 1 : 0;
+    } else {
+      o.label.material.opacity = 0;
+      o.label.material.depthTest = true;
+      o.label.renderOrder = 0;
     }
   }
   for (const rec of edgeObjs) {
