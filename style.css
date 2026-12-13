@@ -1,29 +1,56 @@
 * { box-sizing: border-box; }
 body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
-  background: #0b0e17; color: #e8eaf2; }
-header { padding: 12px 16px 4px; }
-header h1 { margin: 0; font-size: 20px; }
+  background: #070a14; color: #e8eaf2; }
+header { padding: 14px 18px 6px; }
+header h1 { margin: 0; font-size: 22px; letter-spacing: .04em;
+  background: linear-gradient(90deg, #9fc6ff, #e8eaf2 55%, #ffc98a);
+  -webkit-background-clip: text; background-clip: text; color: transparent; }
 header .sub { margin: 4px 0 0; color: #9aa3bd; font-size: 13px; }
-#controls { padding: 8px 16px; display: flex; flex-direction: column; gap: 6px; }
+
+#controls { margin: 6px 12px 0; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px;
+  background: rgba(18, 23, 42, .62); border: 1px solid rgba(120, 140, 200, .22);
+  border-radius: 14px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .35); }
 #controls .row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-#timeSlider { flex: 1; min-width: 200px; }
-#playBtn { padding: 4px 14px; font-size: 14px; cursor: pointer; }
-select, input[type="search"] { padding: 4px; font-size: 13px; }
-.legend span { font-size: 12px; color: #c6cbdd; margin-right: 10px; }
+#timeSlider { flex: 1; min-width: 200px; accent-color: #4da3ff; height: 22px; cursor: pointer; }
+#playBtn { padding: 9px 26px; font-size: 15px; font-weight: 700; cursor: pointer; color: #081018;
+  background: linear-gradient(135deg, #6ee7d8, #4da3ff); border: none; border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(77, 163, 255, .45); transition: transform .12s, box-shadow .12s; }
+#playBtn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(77, 163, 255, .6); }
+#timeLabel { font-size: 26px; font-weight: 800; letter-spacing: .03em; color: #fff;
+  text-shadow: 0 0 18px rgba(110, 231, 216, .45); white-space: nowrap; }
+#countLabel { color: #9aa3bd; font-size: 13px; white-space: nowrap; }
+select, input[type="search"] { padding: 6px 8px; font-size: 13px; color: #e8eaf2;
+  background: rgba(10, 13, 24, .8); border: 1px solid rgba(120, 140, 200, .3); border-radius: 8px; }
+label { font-size: 13px; color: #c6cbdd; }
+
+.legend { gap: 6px; }
+.legend .chip { display: inline-flex; align-items: center; font-size: 12px; color: #d5daea;
+  background: rgba(255, 255, 255, .06); border: 1px solid rgba(120, 140, 200, .25);
+  border-radius: 999px; padding: 3px 10px; }
 .legend .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%;
-  margin-right: 4px; vertical-align: middle; }
-.legend .ln { display: inline-block; width: 22px; margin-right: 4px; vertical-align: middle;
+  margin-right: 5px; box-shadow: 0 0 6px rgba(255, 255, 255, .35); }
+.legend .ln { display: inline-block; width: 22px; margin-right: 5px;
   border-top: 3px solid #ccc; }
 .legend .ln.dash { border-top-style: dashed; }
 .legend .ln.dot { border-top-style: dotted; }
-#stage { position: relative; height: calc(100vh - 240px); min-height: 380px; }
+
+#stage { position: relative; height: calc(100vh - 258px); min-height: 380px; }
 #stage canvas { display: block; }
-#detail { position: absolute; right: 12px; top: 190px; width: 290px; max-height: 55vh;
-  overflow: auto; background: rgba(16,20,34,.92); border: 1px solid #2c3450;
-  border-radius: 8px; padding: 12px 14px; font-size: 13px; }
+
+#detail { position: absolute; right: 12px; top: 216px; width: 292px; max-height: 55vh;
+  overflow: auto; background: rgba(14, 18, 32, .68); border: 1px solid rgba(120, 140, 200, .28);
+  border-radius: 14px; padding: 14px 16px; font-size: 13px;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .4); }
 #detail h2 { font-size: 15px; margin: 0 0 6px; }
 #detail .note { color: #9aa3bd; font-size: 12px; }
 #detail ul { padding-left: 16px; margin: 6px 0; }
 #detail li { margin: 3px 0; }
 .label-sprite { pointer-events: none; }
-@media (max-width: 720px) { #detail { position: static; width: auto; margin: 8px; } }
+
+@media (max-width: 720px) {
+  #timeLabel { font-size: 20px; }
+  #stage { height: calc(100vh - 300px); min-height: 320px; }
+  #detail { position: static; width: auto; margin: 8px; max-height: none; }
+}

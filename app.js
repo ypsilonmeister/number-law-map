@@ -20,14 +20,24 @@ const byId = new Map(data.nodes.map(n => [n.id, n]));
 const degree = new Map(data.nodes.map(n => [n.id, 0]));
 for (const e of data.edges) { degree.set(e.s, degree.get(e.s) + 1); degree.set(e.t, degree.get(e.t) + 1); }
 
-// ---- 簡易フォースレイアウト（反発＋バネ、初期配置のみ計算） ----
+// ---- レイアウト: 分野クラスタ中心を球面上に置き、内部はフォースで広げる ----
+const groupNames = Object.keys(GROUP_COLORS);
+const groupCenter = new Map();
+groupNames.forEach((g, i) => {
+  // フィボナッチ球で中心方向を決め、分野の塊が重ならないように配置する
+  const y = 1 - (i / Math.max(groupNames.length - 1, 1)) * 2;
+  const r = Math.sqrt(Math.max(0, 1 - y * y));
+  const theta = i * 2.399963; // 黄金角
+  groupCenter.set(g, new THREE.Vector3(Math.cos(theta) * r, y, Math.sin(theta) * r).multiplyScalar(52));
+});
 const pos = new Map();
 for (const n of data.nodes) {
-  const v = new THREE.Vector3().randomDirection().multiplyScalar(30 + Math.random() * 30);
-  pos.set(n.id, v);
+  const c = groupCenter.get(n.group) ?? new THREE.Vector3();
+  const off = new THREE.Vector3().randomDirection().multiplyScalar(6 + Math.random() * 16);
+  pos.set(n.id, c.clone().add(off));
 }
 const vel = new Map(data.nodes.map(n => [n.id, new THREE.Vector3()]));
-for (let iter = 0; iter < 260; iter++) {
+for (let iter = 0; iter < 320; iter++) {
   const nodes = data.nodes;
   for (let i = 0; i < nodes.length; i++) {
     for (let j = i + 1; j < nodes.length; j++) {
@@ -40,10 +50,13 @@ for (let iter = 0; iter < 260; iter++) {
   for (const e of data.edges) {
     const a = pos.get(e.s), b = pos.get(e.t);
     const d = b.clone().sub(a); const len = Math.max(d.length(), 0.01);
-    const f = d.normalize().multiplyScalar((len - 16) * 0.08);
+    const f = d.normalize().multiplyScalar((len - 15) * 0.08);
     vel.get(e.s).add(f); vel.get(e.t).sub(f);
   }
   for (const n of data.nodes) {
+    // 自分の分野の中心へ弱く引き戻し、塊としてのまとまりを保つ
+    const c = groupCenter.get(n.group);
+    if (c) vel.get(n.id).add(c.clone().sub(pos.get(n.id)).multiplyScalar(0.012));
     const v = vel.get(n.id).multiplyScalar(0.85);
     pos.get(n.id).add(v.clone().multiplyScalar(0.05));
   }
@@ -55,15 +68,44 @@ const renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(devicePixelRatio);
 stage.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x0b0e17);
-const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 2000);
-camera.position.set(0, 30, 120);
+scene.background = new THREE.Color(0x070a14);
+scene.fog = new THREE.FogExp2(0x070a14, 0.0013);
+const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 4000);
+camera.position.set(0, 34, 128);
 const controls = new OrbitControls(camera, renderer.domElement);
+controls.autoRotate = true;
+controls.autoRotateSpeed = 0.55;
+controls.addEventListener('start', () => { controls.autoRotate = false; });
 function resize() {
   const w = stage.clientWidth, h = stage.clientHeight;
   renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix();
 }
 new ResizeObserver(resize).observe(stage); resize();
+
+// ライティング（立体感）
+scene.add(new THREE.AmbientLight(0x8899bb, 0.55));
+const keyLight = new THREE.DirectionalLight(0xffffff, 1.6);
+keyLight.position.set(80, 120, 60);
+scene.add(keyLight);
+const rimLight = new THREE.DirectionalLight(0x6ea8ff, 0.7);
+rimLight.position.set(-90, -40, -80);
+scene.add(rimLight);
+
+// 星空
+{
+  const starCount = 1600;
+  const starPos = new Float32Array(starCount * 3);
+  for (let i = 0; i < starCount; i++) {
+    const v = new THREE.Vector3().randomDirection().multiplyScalar(500 + Math.random() * 900);
+    starPos.set([v.x, v.y, v.z], i * 3);
+  }
+  const starGeo = new THREE.BufferGeometry();
+  starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+  const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({
+    color: 0xcdd8ff, size: 1.6, sizeAttenuation: false, transparent: true, opacity: 0.75, fog: false,
+  }));
+  scene.add(stars);
+}
 
 function makeLabel(text) {
   const c = document.createElement('canvas'); const ctx = c.getContext('2d');
@@ -71,63 +113,107 @@ function makeLabel(text) {
   c.width = Math.ceil(ctx.measureText(text).width) + 16; c.height = 40;
   const g = c.getContext('2d');
   g.font = '28px sans-serif'; g.fillStyle = '#e8eaf2'; g.textBaseline = 'middle';
+  g.shadowColor = 'rgba(0,0,0,0.85)'; g.shadowBlur = 6;
   g.fillText(text, 8, 21);
   const tex = new THREE.CanvasTexture(c);
-  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, opacity: 0.9 }));
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, opacity: 0.95, depthWrite: false }));
   sp.scale.set(c.width / 14, c.height / 14, 1);
   return sp;
 }
 
-const nodeObjs = new Map();
-const sphereGeo = new THREE.SphereGeometry(1.15, 20, 14);
+function makeGlowTexture() {
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const g = c.getContext('2d');
+  const grad = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  grad.addColorStop(0, 'rgba(255,255,255,0.55)');
+  grad.addColorStop(0.35, 'rgba(255,255,255,0.16)');
+  grad.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = grad; g.fillRect(0, 0, 128, 128);
+  return new THREE.CanvasTexture(c);
+}
+const glowTex = makeGlowTexture();
+
+// ノード: グループ（位置）の中に球・ラベル・グローを入れる
+const nodeObjs = new Map();   // id -> { group, mesh, label, glow, baseR, appear, timeVisible, dim }
+const sphereGeo = new THREE.SphereGeometry(1, 26, 18);
 for (const n of data.nodes) {
-  const mat = new THREE.MeshBasicMaterial({ color: GROUP_COLORS[n.group] ?? 0xffffff });
+  const deg = degree.get(n.id) ?? 0;
+  const baseR = 1.0 + Math.sqrt(deg) * 0.5;
+  const color = GROUP_COLORS[n.group] ?? 0xffffff;
+  const grp = new THREE.Group();
+  grp.position.copy(pos.get(n.id));
+  const mat = new THREE.MeshStandardMaterial({
+    color, roughness: 0.32, metalness: 0.15,
+    emissive: color, emissiveIntensity: 0.22, transparent: true, opacity: 0,
+  });
   const m = new THREE.Mesh(sphereGeo, mat);
-  m.position.copy(pos.get(n.id)); m.userData.node = n;
-  scene.add(m); nodeObjs.set(n.id, m);
-  if ((degree.get(n.id) ?? 0) >= 3 || n.group === 'ハブ') {
-    const label = makeLabel(n.name);
-    label.position.copy(pos.get(n.id)).add(new THREE.Vector3(0, 2.4, 0));
-    scene.add(label); m.userData.label = label;
+  m.scale.setScalar(0.0001);
+  m.userData.node = n;
+  grp.add(m);
+  let label = null;
+  if (deg >= 3 || n.group === 'ハブ') {
+    label = makeLabel(n.name);
+    label.position.set(0, baseR + 1.5, 0);
+    label.material.opacity = 0;
+    grp.add(label);
   }
+  let glow = null;
+  if (deg >= 6) {
+    glow = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: glowTex, color, transparent: true, opacity: 0,
+      blending: THREE.AdditiveBlending, depthWrite: false,
+    }));
+    glow.scale.setScalar(baseR * 6.5);
+    grp.add(glow);
+  }
+  grp.visible = false;
+  scene.add(grp);
+  nodeObjs.set(n.id, { group: grp, mesh: m, label, glow, baseR, appear: 0, timeVisible: false, dim: 1 });
 }
 
 const edgeObjs = [];
 for (const e of data.edges) {
   const st = EDGE_STYLES[e.type] ?? EDGE_STYLES['導出'];
   const geo = new THREE.BufferGeometry().setFromPoints([pos.get(e.s), pos.get(e.t)]);
-  const opts = { color: st.color, transparent: true, opacity: st.opacity };
+  const opts = { color: st.color, transparent: true, opacity: 0 };
   const mat = st.dash
     ? new THREE.LineDashedMaterial({ ...opts, dashSize: st.dash[0], gapSize: st.dash[1] })
     : new THREE.LineBasicMaterial(opts);
   const line = new THREE.Line(geo, mat);
   if (st.dash) line.computeLineDistances();
   line.userData.edge = e;
-  scene.add(line); edgeObjs.push(line);
+  line.visible = false;
+  scene.add(line);
+  edgeObjs.push({ line, appear: 0, timeVisible: false, dim: 1 });
 }
 
 // ---- 凡例 ----
 const legend = document.getElementById('legend');
 for (const [g, col] of Object.entries(GROUP_COLORS)) {
   const s = document.createElement('span');
+  s.className = 'chip';
   s.innerHTML = `<span class="sw" style="background:#${col.toString(16).padStart(6, '0')}"></span>${g}`;
   legend.appendChild(s);
 }
 for (const [t, st] of Object.entries(EDGE_STYLES)) {
   const s = document.createElement('span');
+  s.className = 'chip';
   const cls = t === '数字の一致のみ' ? 'ln dot' : (st.dash ? 'ln dash' : 'ln');
   s.innerHTML = `<span class="${cls}" style="border-top-color:#${st.color.toString(16).padStart(6, '0')}"></span>${t}`;
   legend.appendChild(s);
 }
 
-// ---- 時間・モード・フィルタ ----
+// ---- 時間・モード・フィルタ・選択 ----
 const slider = document.getElementById('timeSlider');
 const timeLabel = document.getElementById('timeLabel');
 const modeSel = document.getElementById('modeSel');
 const typeSel = document.getElementById('typeSel');
 const searchBox = document.getElementById('searchBox');
 const countLabel = document.getElementById('countLabel');
+const detail = document.getElementById('detail');
+const detailDefault = detail.innerHTML;
 let playing = false;
+let selectedId = null;
 
 function setupSlider() {
   if (modeSel.value === 'science') {
@@ -146,24 +232,40 @@ function nodeVisible(n) {
 function edgeVisible(e) {
   if (typeSel.value && e.type !== typeSel.value) return false;
   // 科学史モード: 両端ノードが出現済み、かつ関係発見年（e.year）に到達したときだけ表示する。
-  // 関係発見年がノード発見年より早い逆転7件（RECONCILIATION.md §9.2）でも、
+  // 関係発見年がノード発見年より早い逆転（RECONCILIATION.md §9.2）でも、
   // ノード未出現のエッジが先に描かれることはない（描画年のクランプと等価）。
   if (!nodeVisible(byId.get(e.s)) || !nodeVisible(byId.get(e.t))) return false;
   if (modeSel.value === 'science') return e.year === null || e.year <= Number(slider.value);
   return e.step <= Number(slider.value);
 }
+function neighborSet(id) {
+  const set = new Set([id]);
+  for (const e of data.edges) {
+    if (e.s === id) set.add(e.t);
+    if (e.t === id) set.add(e.s);
+  }
+  return set;
+}
 function applyTime() {
-  const q = searchBox.value.trim();
+  const q = searchBox.value.trim().toLowerCase();
+  const nbrs = selectedId ? neighborSet(selectedId) : null;
   let shown = 0;
   for (const n of data.nodes) {
     const o = nodeObjs.get(n.id);
-    const vis = nodeVisible(n);
-    o.visible = vis; if (o.userData.label) o.userData.label.visible = vis;
-    if (vis) shown++;
-    const hit = !q || n.name.includes(q) || n.id.toLowerCase().includes(q.toLowerCase());
-    o.material.opacity = hit ? 1 : 0.25; o.material.transparent = !hit;
+    o.timeVisible = nodeVisible(n);
+    if (o.timeVisible) shown++;
+    const hit = !q || n.name.toLowerCase().includes(q) || n.id.toLowerCase().includes(q);
+    let dim = hit ? 1 : 0.18;
+    if (nbrs) dim = nbrs.has(n.id) ? 1 : 0.1;
+    o.dim = dim;
   }
-  for (const l of edgeObjs) l.visible = edgeVisible(l.userData.edge);
+  for (const rec of edgeObjs) {
+    const e = rec.line.userData.edge;
+    rec.timeVisible = edgeVisible(e);
+    let dim = 1;
+    if (selectedId) dim = (e.s === selectedId || e.t === selectedId) ? 1.5 : 0.06;
+    rec.dim = dim;
+  }
   timeLabel.textContent = modeSel.value === 'science'
     ? `${slider.value} 年まで` : STEP_LABELS[Number(slider.value)];
   countLabel.textContent = `ノード ${shown} / ${data.nodes.length}`;
@@ -194,17 +296,26 @@ setInterval(() => {
   applyTime();
 }, 60);
 
-// ---- クリックで詳細 ----
+// ---- クリックで詳細＋選択ハイライト ----
 const ray = new THREE.Raycaster();
-const detail = document.getElementById('detail');
+let downX = 0, downY = 0;
+renderer.domElement.addEventListener('pointerdown', ev => { downX = ev.clientX; downY = ev.clientY; });
 renderer.domElement.addEventListener('click', ev => {
+  if (Math.hypot(ev.clientX - downX, ev.clientY - downY) > 5) return; // ドラッグは選択にしない
   const r = renderer.domElement.getBoundingClientRect();
   const p = new THREE.Vector2(((ev.clientX - r.left) / r.width) * 2 - 1,
                               -((ev.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(p, camera);
-  const hits = ray.intersectObjects([...nodeObjs.values()].filter(o => o.visible));
-  if (!hits.length) return;
+  const hits = ray.intersectObjects(
+    [...nodeObjs.values()].filter(o => o.appear > 0.3).map(o => o.mesh));
+  if (!hits.length) {
+    selectedId = null;
+    detail.innerHTML = detailDefault;
+    applyTime();
+    return;
+  }
   const n = hits[0].object.userData.node;
+  selectedId = n.id;
   const rel = data.edges.filter(e => e.s === n.id || e.t === n.id)
     .map(e => {
       const other = byId.get(e.s === n.id ? e.t : e.s);
@@ -215,7 +326,43 @@ renderer.domElement.addEventListener('click', ev => {
     <p>分野: ${n.field}（${n.group}）<br>
     発見年: ${n.year ?? '—'}（${n.yearConf}）<br>出所: ${n.source} / ID: ${n.id}</p>
     <p>関係 ${rel ? '' : 'なし'}</p><ul>${rel}</ul>`;
+  applyTime();
 });
 
 setupSlider();
-renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+
+// ---- アニメーションループ（出現アニメーション＋フェード） ----
+const clock = new THREE.Clock();
+function easeOutBack(x) {
+  const c1 = 1.2, c3 = c1 + 1;
+  return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+}
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(clock.getDelta(), 0.05);
+  const k = 1 - Math.exp(-dt * 5.5);
+  for (const [id, o] of nodeObjs) {
+    const target = o.timeVisible ? 1 : 0;
+    o.appear += (target - o.appear) * k;
+    if (Math.abs(target - o.appear) < 0.005) o.appear = target;
+    const vis = o.appear > 0.01;
+    o.group.visible = vis;
+    if (vis) {
+      const boost = id === selectedId ? 1.45 : 1;
+      o.mesh.scale.setScalar(Math.max(o.baseR * easeOutBack(Math.min(o.appear, 1)) * boost, 0.0001));
+      o.mesh.material.opacity = o.appear * o.dim;
+      o.mesh.material.emissiveIntensity = id === selectedId ? 0.75 : 0.22;
+      if (o.label) o.label.material.opacity = 0.95 * o.appear * Math.max(o.dim, 0.35);
+      if (o.glow) o.glow.material.opacity = 0.5 * o.appear * o.dim;
+    }
+  }
+  for (const rec of edgeObjs) {
+    const target = rec.timeVisible ? 1 : 0;
+    rec.appear += (target - rec.appear) * k;
+    if (Math.abs(target - rec.appear) < 0.005) rec.appear = target;
+    const st = EDGE_STYLES[rec.line.userData.edge.type] ?? EDGE_STYLES['導出'];
+    rec.line.visible = rec.appear > 0.01;
+    rec.line.material.opacity = Math.min(st.opacity * rec.appear * rec.dim, 1);
+  }
+  controls.update();
+  renderer.render(scene, camera);
+});
