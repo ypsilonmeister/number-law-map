@@ -299,15 +299,15 @@ function renderWiki(section, n, result) {
       ? `<img class="wiki-thumb" src="${escHtml(result.thumb)}" alt="">` : '';
     section.innerHTML = `<div class="wiki-head">Wikipedia</div>${thumb}
       <p class="wiki-extract">${escHtml(extract)}</p>
-      <p class="wiki-links"><a href="${escHtml(result.url)}" target="_blank" rel="noopener">Wikipediaで読む</a></p>`;
+      <p class="wiki-links"><a href="${escHtml(result.url)}">Wikipediaで読む</a></p>`;
   } else if (result.status === 'notfound') {
     section.innerHTML = `<div class="wiki-head">Wikipedia</div>
       <p class="wiki-none">Wikipediaでは見つかりませんでした</p>
-      <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(n.name))}" target="_blank" rel="noopener">Wikipediaで『${escHtml(n.name)}』を検索</a></p>`;
+      <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(n.name))}">Wikipediaで『${escHtml(n.name)}』を検索</a></p>`;
   } else { // error: パネルは壊さず、検索リンクだけ出す
     section.innerHTML = `<div class="wiki-head">Wikipedia</div>
       <p class="wiki-none">Wikipediaの要約を取得できませんでした</p>
-      <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(n.name))}" target="_blank" rel="noopener">Wikipediaで『${escHtml(n.name)}』を検索</a></p>`;
+      <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(n.name))}">Wikipediaで『${escHtml(n.name)}』を検索</a></p>`;
   }
 }
 // 記事名が分かっているノードは REST API で直接引く（W-326 の対応表が正本）
