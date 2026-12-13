@@ -1,0 +1,72 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Build data.json (fail on unregistered field labels)
+        run: |
+          python3 build_data.py 2> build-stderr.txt
+          if [ -s build-stderr.txt ]; then
+            echo "build_data.py reported fallback nodes:"
+            cat build-stderr.txt
+            exit 1
+          fi
+
+      - name: data.json is in sync with the CSVs
+        run: git diff --exit-code data.json
+
+      - name: Data integrity (IDs, edge endpoints, wiki titles)
+        run: |
+          python3 - <<'PYEOF'
+          import json, csv, sys
+
+          errors = []
+          nodes_csv = list(csv.DictReader(open('nodes_merged.csv', encoding='utf-8')))
+          edges_csv = list(csv.DictReader(open('edges_merged.csv', encoding='utf-8')))
+          data = json.load(open('data.json', encoding='utf-8'))
+          nodes, edges = data['nodes'], data['edges']
+
+          if len(nodes) != len(nodes_csv):
+              errors.append(f"node count mismatch: data.json={len(nodes)} csv={len(nodes_csv)}")
+          if len(edges) != len(edges_csv):
+              errors.append(f"edge count mismatch: data.json={len(edges)} csv={len(edges_csv)}")
+
+          ids = [n['id'] for n in nodes]
+          if len(set(ids)) != len(ids):
+              errors.append('duplicate node ids')
+          idset = set(ids)
+          for e in edges:
+              for end in ('s', 't'):
+                  if e[end] not in idset:
+                      errors.append(f"edge endpoint not found: {e[end]}")
+          groups = {'数学', '物理', '化学', 'プロジェクト', 'ハブ'}
+          for n in nodes:
+              if n['group'] not in groups:
+                  errors.append(f"unknown group: {n['id']} -> {n['group']}")
+              if n.get('wiki') is not None and (not n['wiki'] or ',' in n['wiki']):
+                  errors.append(f"suspicious wiki title: {n['id']} -> {n['wiki']!r}")
+
+          if errors:
+              print('\n'.join(errors))
+              sys.exit(1)
+          print(f"integrity OK: nodes={len(nodes)} edges={len(edges)}")
+          PYEOF
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: app.js syntax
+        run: node --check app.js
