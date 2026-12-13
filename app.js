@@ -310,6 +310,40 @@ function renderWiki(section, n, result) {
       <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(n.name))}" target="_blank" rel="noopener">Wikipediaで『${escHtml(n.name)}』を検索</a></p>`;
   }
 }
+// 記事名が分かっているノードは REST API で直接引く（W-326 の対応表が正本）
+async function fetchWikiByTitle(title) {
+  const api = 'https://ja.wikipedia.org/api/rest_v1/page/summary/'
+    + encodeURIComponent(title.replace(/ /g, '_'));
+  const res = await fetch(api);
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  const json = await res.json();
+  if (json && json.extract) {
+    return { status: 'found', extract: json.extract,
+             url: json.content_urls && json.content_urls.desktop
+               ? json.content_urls.desktop.page
+               : 'https://ja.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')),
+             thumb: json.thumbnail ? json.thumbnail.source : null };
+  }
+  return { status: 'notfound' };
+}
+// 名前検索（記事名が無いノード、または直接取得に失敗したときのフォールバック）
+async function fetchWikiBySearch(n) {
+  const api = 'https://ja.wikipedia.org/w/api.php?action=query&generator=search'
+    + '&gsrsearch=' + encodeURIComponent(n.name)
+    + '&gsrlimit=1&prop=extracts|pageimages|info&inprop=url&exintro=1&explaintext=1'
+    + '&exsentences=3&piprop=thumbnail&pithumbsize=200&format=json&origin=*';
+  const res = await fetch(api);
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  const json = await res.json();
+  const pages = json && json.query && json.query.pages
+    ? Object.values(json.query.pages).sort((a, b) => (a.index ?? 99) - (b.index ?? 99)) : [];
+  const page = pages[0];
+  if (page && page.extract) {
+    return { status: 'found', extract: page.extract, url: page.fullurl,
+             thumb: page.thumbnail ? page.thumbnail.source : null };
+  }
+  return { status: 'notfound' };
+}
 async function loadWiki(n) {
   const seq = ++wikiSeq;
   const section = document.getElementById('wikiSection');
@@ -319,21 +353,14 @@ async function loadWiki(n) {
   section.innerHTML = '<p class="wiki-loading">Wikipediaを検索中…</p>';
   let result;
   try {
-    const api = 'https://ja.wikipedia.org/w/api.php?action=query&generator=search'
-      + '&gsrsearch=' + encodeURIComponent(n.name)
-      + '&gsrlimit=1&prop=extracts|pageimages|info&inprop=url&exintro=1&explaintext=1'
-      + '&exsentences=3&piprop=thumbnail&pithumbsize=200&format=json&origin=*';
-    const res = await fetch(api);
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const json = await res.json();
-    const pages = json && json.query && json.query.pages
-      ? Object.values(json.query.pages).sort((a, b) => (a.index ?? 99) - (b.index ?? 99)) : [];
-    const page = pages[0];
-    if (page && page.extract) {
-      result = { status: 'found', extract: page.extract, url: page.fullurl,
-                 thumb: page.thumbnail ? page.thumbnail.source : null };
+    if (n.wiki) {
+      try {
+        result = await fetchWikiByTitle(n.wiki);
+      } catch (err) {
+        result = await fetchWikiBySearch(n); // 直接取得に失敗したら名前検索へ
+      }
     } else {
-      result = { status: 'notfound' };
+      result = await fetchWikiBySearch(n);
     }
   } catch (err) {
     result = { status: 'error' };

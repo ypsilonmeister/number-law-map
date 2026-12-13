@@ -113,6 +113,7 @@ def main():
                 "yearConf": r["年確度"],
                 "source": r["出所W番号"],
                 "step": step_of(r["出所W番号"]),
+                "wiki": (r.get("wiki") or "").strip() or None,
             })
     if fallback_nodes:
         print(f"既定値（{DEFAULT_GROUP}）に落ちたノード ({len(fallback_nodes)}件):", file=sys.stderr)

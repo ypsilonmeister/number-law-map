@@ -9,7 +9,8 @@
    "year": 1713,
    "yearConf": "確実",
    "source": "W-253;W-255",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "BERN",
@@ -20,7 +21,8 @@
    "year": 1713,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "ベルヌーイ数"
   },
   {
    "id": "ZETA",
@@ -31,7 +33,8 @@
    "year": 1859,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "リーマンゼータ関数"
   },
   {
    "id": "ZETA2",
@@ -42,7 +45,8 @@
    "year": 1735,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "バーゼル問題"
   },
   {
    "id": "ZETAM1",
@@ -53,7 +57,8 @@
    "year": 1859,
    "yearConf": "確実",
    "source": "W-253;W-255",
-   "step": 1
+   "step": 1,
+   "wiki": "1+2+3+4+…"
   },
   {
    "id": "EM",
@@ -64,7 +69,8 @@
    "year": 1738,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "オイラーの和公式"
   },
   {
    "id": "E2",
@@ -75,7 +81,8 @@
    "year": 1847,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "E4",
@@ -86,7 +93,8 @@
    "year": 1847,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "E6",
@@ -97,7 +105,8 @@
    "year": 1847,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "MOD",
@@ -108,7 +117,8 @@
    "year": 1877,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "モジュラー形式"
   },
   {
    "id": "ETA",
@@ -119,7 +129,8 @@
    "year": 1877,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "デデキントのイータ関数"
   },
   {
    "id": "ETA24",
@@ -130,7 +141,8 @@
    "year": 1877,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "DELTA",
@@ -141,7 +153,8 @@
    "year": 1916,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "ラマヌジャンのタウ函数"
   },
   {
    "id": "J",
@@ -152,7 +165,8 @@
    "year": 1879,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "J-不変量"
   },
   {
    "id": "CFTVAC",
@@ -163,7 +177,8 @@
    "year": 1971,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "CFTRANK",
@@ -174,7 +189,8 @@
    "year": 1985,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "STRING26",
@@ -185,7 +201,8 @@
    "year": 1973,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "弦理論"
   },
   {
    "id": "STRING24",
@@ -196,7 +213,8 @@
    "year": 1973,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "GOLAY",
@@ -207,7 +225,8 @@
    "year": 1949,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "ゴレイ符号"
   },
   {
    "id": "E8",
@@ -218,7 +237,8 @@
    "year": 1873,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "NIEM",
@@ -229,7 +249,8 @@
    "year": 1973,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "LEECH",
@@ -240,7 +261,8 @@
    "year": 1965,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "THETA",
@@ -251,7 +273,8 @@
    "year": 1965,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "テータ関数"
   },
   {
    "id": "PACK",
@@ -262,7 +285,8 @@
    "year": 2016,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "球充填"
   },
   {
    "id": "LATCFT",
@@ -273,7 +297,8 @@
    "year": 1988,
    "yearConf": "推定",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "MOON",
@@ -284,7 +309,8 @@
    "year": 1988,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "モンストラス・ムーンシャイン"
   },
   {
    "id": "MONSTER",
@@ -295,7 +321,8 @@
    "year": 1982,
    "yearConf": "確実",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "モンスター群"
   },
   {
    "id": "PI3",
@@ -306,7 +333,8 @@
    "year": 1952,
    "yearConf": "確実",
    "source": "W-253;W-255",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "HQC",
@@ -317,7 +345,8 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "source": "W-253;W-255",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "HQC6",
@@ -328,7 +357,8 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "BPERI",
@@ -339,7 +369,8 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "source": "W-253;W-255",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "BNEW",
@@ -350,7 +381,8 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "NUM24",
@@ -361,7 +393,8 @@
    "year": null,
    "yearConf": "表示用ハブ",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "24"
   },
   {
    "id": "NUM6",
@@ -372,7 +405,8 @@
    "year": null,
    "yearConf": "表示用ハブ",
    "source": "W-253",
-   "step": 1
+   "step": 1,
+   "wiki": "1/6"
   },
   {
    "id": "c",
@@ -383,7 +417,8 @@
    "year": 1983,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "光速"
   },
   {
    "id": "h",
@@ -394,7 +429,8 @@
    "year": 1900,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "プランク定数"
   },
   {
    "id": "G",
@@ -405,7 +441,8 @@
    "year": 1798,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "万有引力定数"
   },
   {
    "id": "kB",
@@ -416,7 +453,8 @@
    "year": 1877,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "ボルツマン定数"
   },
   {
    "id": "e",
@@ -427,7 +465,8 @@
    "year": 1909,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "電気素量"
   },
   {
    "id": "eps0",
@@ -438,7 +477,8 @@
    "year": 1873,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "電気定数"
   },
   {
    "id": "alpha",
@@ -449,7 +489,8 @@
    "year": 1916,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "微細構造定数"
   },
   {
    "id": "me",
@@ -460,7 +501,8 @@
    "year": 1897,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "電子質量"
   },
   {
    "id": "mp",
@@ -471,7 +513,8 @@
    "year": 1919,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "陽子"
   },
   {
    "id": "mu",
@@ -482,7 +525,8 @@
    "year": 1927,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": null
   },
   {
    "id": "aG",
@@ -493,7 +537,8 @@
    "year": 1937,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": null
   },
   {
    "id": "a0",
@@ -504,7 +549,8 @@
    "year": 1913,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "ボーア半径"
   },
   {
    "id": "Rinf",
@@ -515,7 +561,8 @@
    "year": 1890,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "リュードベリ定数"
   },
   {
    "id": "ae",
@@ -526,7 +573,8 @@
    "year": 1948,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "異常磁気モーメント"
   },
   {
    "id": "lP",
@@ -537,7 +585,8 @@
    "year": 1899,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "プランク長"
   },
   {
    "id": "mP",
@@ -548,7 +597,8 @@
    "year": 1899,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "プランク質量"
   },
   {
    "id": "Lambda",
@@ -559,7 +609,8 @@
    "year": 1917,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "宇宙定数"
   },
   {
    "id": "sigmaSB",
@@ -570,7 +621,8 @@
    "year": 1884,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "シュテファン＝ボルツマンの法則"
   },
   {
    "id": "planck_law",
@@ -581,7 +633,8 @@
    "year": 1900,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "プランクの法則"
   },
   {
    "id": "newton",
@@ -592,7 +645,8 @@
    "year": 1687,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "万有引力"
   },
   {
    "id": "gr",
@@ -603,7 +657,8 @@
    "year": 1915,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "一般相対性理論"
   },
   {
    "id": "schw",
@@ -614,7 +669,8 @@
    "year": 1916,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "シュワルツシルト解"
   },
   {
    "id": "rs",
@@ -625,7 +681,8 @@
    "year": 1916,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "シュワルツシルト半径"
   },
   {
    "id": "ppn",
@@ -636,7 +693,8 @@
    "year": 1968,
    "yearConf": "確実",
    "source": "W-254;W-253",
-   "step": 1
+   "step": 1,
+   "wiki": null
   },
   {
    "id": "gammaPPN",
@@ -647,7 +705,8 @@
    "year": 1968,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": null
   },
   {
    "id": "betaPPN",
@@ -658,7 +717,8 @@
    "year": 1968,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": null
   },
   {
    "id": "alpha1",
@@ -669,7 +729,8 @@
    "year": 1972,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": null
   },
   {
    "id": "xi",
@@ -680,7 +741,8 @@
    "year": 1971,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": null
   },
   {
    "id": "defl",
@@ -691,7 +753,8 @@
    "year": 1915,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "重力レンズ"
   },
   {
    "id": "shapiro",
@@ -702,7 +765,8 @@
    "year": 1964,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "シャピロ遅延"
   },
   {
    "id": "peri",
@@ -713,7 +777,8 @@
    "year": 1859,
    "yearConf": "推定",
    "source": "W-254;W-255",
-   "step": 2
+   "step": 2,
+   "wiki": "近点移動"
   },
   {
    "id": "zgrav",
@@ -724,7 +789,8 @@
    "year": 1907,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "赤方偏移"
   },
   {
    "id": "etaN",
@@ -735,7 +801,8 @@
    "year": 1968,
    "yearConf": "確実",
    "source": "W-254;W-255",
-   "step": 2
+   "step": 2,
+   "wiki": null
   },
   {
    "id": "nordt",
@@ -746,7 +813,8 @@
    "year": 1968,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": null
   },
   {
    "id": "gpb",
@@ -757,7 +825,8 @@
    "year": 2011,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "慣性系の引きずり"
   },
   {
    "id": "maxwell",
@@ -768,7 +837,8 @@
    "year": 1865,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "マクスウェルの方程式"
   },
   {
    "id": "coulomb",
@@ -779,7 +849,8 @@
    "year": 1785,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "クーロンの法則"
   },
   {
    "id": "qed",
@@ -790,7 +861,8 @@
    "year": 1948,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "量子電磁力学"
   },
   {
    "id": "eddington137",
@@ -801,7 +873,8 @@
    "year": 1929,
    "yearConf": "推定",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "アーサー・エディントン"
   },
   {
    "id": "lenz",
@@ -812,7 +885,8 @@
    "year": 1951,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": null
   },
   {
    "id": "dirac_ln",
@@ -823,7 +897,8 @@
    "year": 1937,
    "yearConf": "確実",
    "source": "W-254",
-   "step": 2
+   "step": 2,
+   "wiki": "大数仮説"
   },
   {
    "id": "HARITSUKE_5_6",
@@ -834,7 +909,8 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": null
   },
   {
    "id": "HARITSUKE_17_3",
@@ -845,7 +921,8 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": null
   },
   {
    "id": "HARITSUKE_29_3",
@@ -856,7 +933,8 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": null
   },
   {
    "id": "HARITSUKE_0_893",
@@ -867,7 +945,8 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": null
   },
   {
    "id": "KANJIRON_GAMMA",
@@ -878,7 +957,8 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": null
   },
   {
    "id": "CASIMIR",
@@ -889,7 +969,8 @@
    "year": 1948,
    "yearConf": "確実",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": "カシミール効果"
   },
   {
    "id": "CS_FRAMING",
@@ -900,7 +981,8 @@
    "year": 1989,
    "yearConf": "確実",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": null
   },
   {
    "id": "MONSTER_ANOMALY",
@@ -911,7 +993,8 @@
    "year": 2017,
    "yearConf": "確実",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": null
   },
   {
    "id": "NOETHER",
@@ -922,7 +1005,8 @@
    "year": 1918,
    "yearConf": "確実",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": "ネーターの定理"
   },
   {
    "id": "ATIYAH_SINGER",
@@ -933,7 +1017,8 @@
    "year": 1963,
    "yearConf": "確実",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": "アティヤ＝シンガーの指数定理"
   },
   {
    "id": "PATH_INTEGRAL",
@@ -944,7 +1029,8 @@
    "year": 1948,
    "yearConf": "推定",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": "経路積分"
   },
   {
    "id": "ENTROPY_INFO",
@@ -955,7 +1041,8 @@
    "year": 1948,
    "yearConf": "推定",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": "エントロピー"
   },
   {
    "id": "WITTEN_CS",
@@ -966,7 +1053,8 @@
    "year": 1989,
    "yearConf": "確実",
    "source": "W-255",
-   "step": 3
+   "step": 3,
+   "wiki": "チャーン・サイモンズ理論"
   },
   {
    "id": "C01",
@@ -977,7 +1065,8 @@
    "year": 1926,
    "yearConf": "確実",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "シュレーディンガー方程式"
   },
   {
    "id": "C02",
@@ -988,7 +1077,8 @@
    "year": 1925,
    "yearConf": "推定",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "量子数"
   },
   {
    "id": "C03",
@@ -999,7 +1089,8 @@
    "year": 1925,
    "yearConf": "確実",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "パウリの排他原理"
   },
   {
    "id": "C04",
@@ -1010,7 +1101,8 @@
    "year": 1869,
    "yearConf": "確実",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "周期表"
   },
   {
    "id": "C05",
@@ -1021,7 +1113,8 @@
    "year": 1927,
    "yearConf": "確実",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "ボルン–オッペンハイマー近似"
   },
   {
    "id": "C06",
@@ -1032,7 +1125,8 @@
    "year": 1929,
    "yearConf": "推定",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "分子軌道法"
   },
   {
    "id": "C07",
@@ -1043,7 +1137,8 @@
    "year": 1891,
    "yearConf": "推定",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "空間群"
   },
   {
    "id": "C08",
@@ -1054,7 +1149,8 @@
    "year": 1965,
    "yearConf": "推定",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "選択律"
   },
   {
    "id": "C09",
@@ -1065,7 +1161,8 @@
    "year": 1902,
    "yearConf": "推定",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "分配関数"
   },
   {
    "id": "C10",
@@ -1076,7 +1173,8 @@
    "year": 1876,
    "yearConf": "推定",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "ギブズの自由エネルギー"
   },
   {
    "id": "C11",
@@ -1087,7 +1185,8 @@
    "year": 1884,
    "yearConf": "推定",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "平衡定数"
   },
   {
    "id": "C12",
@@ -1098,7 +1197,8 @@
    "year": 1614,
    "yearConf": "推定",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "指数関数"
   },
   {
    "id": "C13",
@@ -1109,7 +1209,8 @@
    "year": 1889,
    "yearConf": "確実",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "アレニウスの式"
   },
   {
    "id": "C14",
@@ -1120,7 +1221,8 @@
    "year": 1909,
    "yearConf": "確実",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "水素イオン指数"
   },
   {
    "id": "C15",
@@ -1131,7 +1233,8 @@
    "year": 1889,
    "yearConf": "確実",
    "source": "W-256",
-   "step": 4
+   "step": 4,
+   "wiki": "ネルンストの式"
   },
   {
    "id": "TMF",
@@ -1142,7 +1245,8 @@
    "year": 1994,
    "yearConf": "推定",
    "source": "W-315",
-   "step": 63
+   "step": 63,
+   "wiki": null
   },
   {
    "id": "TMF_PI3",
@@ -1153,7 +1257,8 @@
    "year": 2002,
    "yearConf": "確実",
    "source": "W-315",
-   "step": 63
+   "step": 63,
+   "wiki": null
   },
   {
    "id": "TMF_DELTA",
@@ -1164,7 +1269,8 @@
    "year": 2002,
    "yearConf": "確実",
    "source": "W-315",
-   "step": 63
+   "step": 63,
+   "wiki": null
   },
   {
    "id": "TMF_THETA",
@@ -1175,7 +1281,8 @@
    "year": 2002,
    "yearConf": "確実",
    "source": "W-315",
-   "step": 63
+   "step": 63,
+   "wiki": null
   },
   {
    "id": "ADAMS_E",
@@ -1186,7 +1293,8 @@
    "year": 1966,
    "yearConf": "確実",
    "source": "W-315",
-   "step": 63
+   "step": 63,
+   "wiki": null
   },
   {
    "id": "CS_2FRAME",
@@ -1197,7 +1305,8 @@
    "year": 1990,
    "yearConf": "確実",
    "source": "W-315",
-   "step": 63
+   "step": 63,
+   "wiki": null
   },
   {
    "id": "DW_MONSTER",
@@ -1208,7 +1317,8 @@
    "year": 2017,
    "yearConf": "推定",
    "source": "W-315",
-   "step": 63
+   "step": 63,
+   "wiki": null
   },
   {
    "id": "MOON_TMF_DIV",
@@ -1219,7 +1329,8 @@
    "year": 2022,
    "yearConf": "確実",
    "source": "W-315",
-   "step": 63
+   "step": 63,
+   "wiki": null
   },
   {
    "id": "GSW_NORM",
@@ -1230,7 +1341,8 @@
    "year": 2023,
    "yearConf": "確実",
    "source": "W-315",
-   "step": 63
+   "step": 63,
+   "wiki": null
   },
   {
    "id": "qcd",
@@ -1241,7 +1353,8 @@
    "year": 1973,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "量子色力学"
   },
   {
    "id": "asymfree",
@@ -1252,7 +1365,8 @@
    "year": 1973,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "漸近的自由性"
   },
   {
    "id": "alphas",
@@ -1263,7 +1377,8 @@
    "year": 1973,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "結合定数 (物理学)"
   },
   {
    "id": "dimtrans",
@@ -1274,7 +1389,8 @@
    "year": 1973,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": null
   },
   {
    "id": "LQCD",
@@ -1285,7 +1401,8 @@
    "year": 1973,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": null
   },
   {
    "id": "latqcd",
@@ -1296,7 +1413,8 @@
    "year": 1974,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "格子ゲージ理論"
   },
   {
    "id": "ew",
@@ -1307,7 +1425,8 @@
    "year": 1967,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "電弱相互作用"
   },
   {
    "id": "fermi4",
@@ -1318,7 +1437,8 @@
    "year": 1934,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "フェルミ相互作用"
   },
   {
    "id": "GF",
@@ -1329,7 +1449,8 @@
    "year": 1934,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": null
   },
   {
    "id": "thetaW",
@@ -1340,7 +1461,8 @@
    "year": 1961,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "ワインバーグ＝サラム理論"
   },
   {
    "id": "MW",
@@ -1351,7 +1473,8 @@
    "year": 1983,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "ウィークボソン"
   },
   {
    "id": "MZ",
@@ -1362,7 +1485,8 @@
    "year": 1983,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "ウィークボソン"
   },
   {
    "id": "higgsmech",
@@ -1373,7 +1497,8 @@
    "year": 1964,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "ヒッグス機構"
   },
   {
    "id": "vev",
@@ -1384,7 +1509,8 @@
    "year": 1967,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "真空期待値"
   },
   {
    "id": "MH",
@@ -1395,7 +1521,8 @@
    "year": 2012,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "ヒッグス粒子"
   },
   {
    "id": "lamH",
@@ -1406,7 +1533,8 @@
    "year": 1964,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": null
   },
   {
    "id": "yukawa",
@@ -1417,7 +1545,8 @@
    "year": 1967,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "湯川相互作用"
   },
   {
    "id": "ytop",
@@ -1428,7 +1557,8 @@
    "year": 1995,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": null
   },
   {
    "id": "numass",
@@ -1439,7 +1569,8 @@
    "year": 1998,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "ニュートリノ振動"
   },
   {
    "id": "dmsq",
@@ -1450,7 +1581,8 @@
    "year": 1998,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": null
   },
   {
    "id": "pmns",
@@ -1461,7 +1593,8 @@
    "year": 1962,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "ポンテコルボ・牧・中川・坂田行列"
   },
   {
    "id": "seesaw",
@@ -1472,7 +1605,8 @@
    "year": 1977,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "シーソー機構"
   },
   {
    "id": "koide",
@@ -1483,7 +1617,8 @@
    "year": 1981,
    "yearConf": "確実",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "小出の質量公式"
   },
   {
    "id": "hierarchy",
@@ -1494,7 +1629,8 @@
    "year": 1979,
    "yearConf": "推定",
    "source": "W-314",
-   "step": 62
+   "step": 62,
+   "wiki": "階層性問題"
   }
  ],
  "edges": [
