@@ -1,0 +1,447 @@
+﻿数と法則の関連地図（Issue #9）英語版データパック（W-355）
+* 作成者：みお
+* 作成日：2026-12-14
+* 対象リポジトリ：ypsilonmeister/number-law-map（main @ 46c7eb99、全147ノード・分野61種・エッジ204件）
+* 対象依頼：AI仕事板 W-355
+概要・検証サマリー
+* field_en（分野ラベル英訳）：現行 nodes_merged.csv の全61種を1対1・重複なしで英語化済み。
+* wiki_en（英語版Wikipedia記事名）：全147ノードを日本語版Wikipediaの言語間リンクAPIおよび英語版Wikipedia APIで全件検証済み（記事あり 110件、なし 37件、欠落・曖昧さ回避 0件）。日本語版で なし だった57件のうち 21件 で英語版の対応記事を新たに特定（一覧は末尾セクション4に収録）。
+* UI文字列：index.html と app.js の表示テキスト・aria-label・meta/OGP・種別ラベル等を網羅して対訳表化。
+* 未決2点への提案：エッジ『根拠』文の英語化方針と、プロジェクト固有名詞（磔理論・巻時論等）の英訳方針を整理。
+1. 分野ラベル英訳（field_en：全61種・1対1対応）
+分野,field_en
+QED,QED
+プロジェクト物理,Project Physics
+モジュラー形式,Modular Forms
+モジュラー関数,Modular Functions
+代数学,Algebra
+共形場理論,Conformal Field Theory
+原子物理,Atomic Physics
+反応速度論,Chemical Kinetics
+基本定数,Fundamental Constants
+場の量子論,Quantum Field Theory
+宇宙論,Cosmology
+安定ホモトピー,Stable Homotopy Theory
+安定ホモトピー／数論,Stable Homotopy / Number Theory
+安定ホモトピー／格子,Stable Homotopy / Lattices
+巻時論（プロジェクト）,Kanjiron (Project)
+平衡論,Chemical Equilibrium
+幾何トポロジー,Geometric Topology
+弦理論,String Theory
+弱い力,Weak Interaction
+情報理論,Information Theory
+数値参照,Numerical Reference
+数学基礎論,Foundations of Mathematics
+数学物理,Mathematical Physics
+数学物理／トポロジー,Mathematical Physics / Topology
+数学物理／変分法,Mathematical Physics / Calculus of Variations
+数学物理／幾何QFT,Mathematical Physics / Geometric QFT
+数学物理／統計QFT,Mathematical Physics / Statistical QFT
+数秘術,Numerology
+数論,Number Theory
+有限群,Finite Groups
+未解決問題,Open Problems
+格子理論,Lattice Theory
+格子／モジュラー形式,Lattices / Modular Forms
+構造分光,Structural Spectroscopy
+次元解析,Dimensional Analysis
+準モジュラー形式,Quasimodular Forms
+溶液化学,Solution Chemistry
+無機構造,Inorganic Structure
+無次元定数,Dimensionless Constants
+熱力学,Thermodynamics
+熱放射,Thermal Radiation
+物理化学,Physical Chemistry
+理論仮説,Theoretical Hypotheses
+磔理論v2（プロジェクト）,Haritsuke Theory v2 (Project)
+符号理論,Coding Theory
+粒子,Particle Physics
+統計力学,Statistical Mechanics
+群コホモロジー／TQFT,Group Cohomology / TQFT
+群／CFT,Groups / CFT
+観測量,Observables
+解析,Analysis
+解析数論,Analytic Number Theory
+計算物理,Computational Physics
+重力,Gravitation
+量子トポロジー,Quantum Topology
+量子トポロジー（プロジェクト）,Quantum Topology (Project)
+量子力学,Quantum Mechanics
+量子化学,Quantum Chemistry
+離散幾何,Discrete Geometry
+電磁気,Electromagnetism
+頂点作用素代数,Vertex Operator Algebras
+2. UI文字列の英訳ドラフト（index.html / app.js）
+2-1. index.html
+場所・ID
+	日本語（現行）
+	英語訳（案）
+	title / h1 / og:title / intro-title
+	数と法則の関連地図
+	Map of Numbers and Laws
+	meta description / og:description
+	離れた数が、法則でつながる。同じ数字でも、理由が違えば点線で。数学・化学・物理学の数・定数・法則をたどる3D関連地図。
+	Distant numbers, connected by laws. Same number, different reason—shown with a dotted line. A 3D map of numbers, constants, and laws across math, chemistry, and physics.
+	og:image:alt / twitter:image:alt
+	数と法則の関連地図。左にタイトルとコピー「同じ数字に、同じ理由があるとは限らない。」、右に星空の地図とベルヌーイ数から位数24へ至る導出の鎖。
+	Map of Numbers and Laws. Title and tagline "Same number, not necessarily the same reason." on the left; a starry 3D map showing the derivation chain from Bernoulli numbers to order 24 on the right.
+	#guideBtn
+	ガイド
+	Guide
+	#aboutBtn (.label-wide / aria-label)
+	この地図について
+	About this map
+	#aboutBtn (.label-compact)
+	説明
+	About
+	#playBtn (停止中)
+	再生
+	Play
+	#playBtn (再生中 / app.js)
+	停止
+	Pause
+	#timeSlider (aria-label)
+	表示する時期
+	Timeline position
+	#settingsBtn
+	表示設定
+	Display settings
+	モードラベル
+	モード:
+	Mode:
+	option[value="science"]
+	科学史（発見年順）
+	History of Science (by year)
+	option[value="project"]
+	プロジェクト史（棚卸し順）
+	Project History (by catalog step)
+	種別フィルタラベル
+	種別フィルタ:
+	Relation filter:
+	option[value=""]
+	すべて
+	All
+	#searchBox (placeholder)
+	ノード検索（名前・ID）
+	Search nodes (name or ID)
+	#searchBox (aria-label)
+	ノード検索
+	Search nodes
+	#overviewBtn
+	全体へ戻る
+	Reset view
+	#guideError
+	ガイドのデータが地図と一致しません
+	Guide data does not match the map
+	#intro (aria-label)
+	導入
+	Introduction
+	.intro-copy
+	離れた数が、法則でつながる。
+	Distant numbers, connected by laws.
+	.intro-sub
+	同じ数字でも、理由が違えば点線で。
+	Same number, different reason—shown with a dotted line.
+	#introStartBtn
+	発端の鎖を見る
+	Watch the origin chain
+	#introExploreBtn
+	自由に探索
+	Explore freely
+	#guidePanel (aria-label)
+	ストーリーガイド
+	Story guide
+	.guide-stories (aria-label)
+	ストーリー選択
+	Select a story
+	#guidePrev
+	前へ
+	Prev
+	#guidePause (再生中)
+	一時停止
+	Pause
+	#guidePause (一時停止中 / app.js)
+	再開
+	Resume
+	#guideNext
+	次へ
+	Next
+	#guideExit
+	終了
+	Exit
+	#detail 初期h2
+	ノードを選んでください
+	Select a node
+	#detail 初期p
+	球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小。
+	Click a sphere to view details. Drag to rotate, scroll to zoom.
+	#aboutTitle
+	この地図について
+	About this map
+	#aboutDialog 本文1
+	数学・化学・物理学の数・定数・法則をノードに、関係をエッジに結んだ 3D 関連地図です。数字が同じでも仕組みが別のものは点線で正直に引き、つながりの根拠を見分けられるようにしています。
+	A 3D map connecting numbers, constants, and laws across mathematics, chemistry, and physics as nodes and relations as edges. Coincidences that share a number without a shared mechanism are honestly drawn as dotted lines so you can tell why two nodes connect.
+	#aboutDialog 本文2
+	エッジは関係の種別ごとに描き分けています：導出（白・実線）／定義（青緑・実線）／近似（黄・破線）／類比（紫・破線）／数字の一致のみ（灰・点線）。
+	Edges are styled by relation type: Derivation (white, solid) / Definition (teal, solid) / Approximation (yellow, dashed) / Analogy (purple, dashed) / Numerical coincidence only (gray, dotted).
+	#aboutDialog 注記1
+	エッジは関係発見年に到達し、かつ両端のノードが出現した後に表示されます。関係発見年がノード発見年より先行する場合も、このルールで安全に扱います。「推定」の年は文献照合前の候補です。
+	An edge appears once its discovery year is reached and both endpoint nodes have appeared. Even when a relation's year precedes a node's year, this rule handles it safely. Years marked "Estimated" are preliminary prior to literature verification.
+	#aboutDialog 注記2
+	操作: 球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小、球をドラッグして離すとバネで戻ります。「ガイド」では有名な鎖を順になぞれます。
+	Controls: Click a sphere for details. Drag to rotate, scroll to zoom, and drag-and-release a sphere to see it spring back. Use "Guide" to follow famous chains step by step.
+	#aboutDialog 閉じる / #detailClose
+	閉じる
+	Close
+	2-2. app.js・共通ラベル
+場所・キー
+	日本語（現行）
+	英語訳（案）
+	STEP_LABELS[0]
+	（まだ何もない）
+	(Empty)
+	STEP_LABELS[1]
+	W-253 数学の棚卸し
+	W-253 Math catalog
+	STEP_LABELS[2]
+	W-254 物理の棚卸し
+	W-254 Physics catalog
+	STEP_LABELS[3]
+	W-255 橋とプロジェクト内部の数
+	W-255 Bridges & project numbers
+	STEP_LABELS[4]
+	W-256 化学の棚卸し
+	W-256 Chemistry catalog
+	時刻表示（科学史）
+	${year} 年まで
+	Up to ${year}
+	ノード数表示
+	ノード ${shown} / ${total}
+	Nodes: ${shown} / ${total}
+	ガイド読み上げ（guideLive）
+	${step} / ${total}、${type}、${nameA}と${nameB}
+	Step ${step} of ${total}: ${type} between ${nameA} and ${nameB}
+	ガイド根拠ラベル
+	根拠: ${basis}
+	Basis: ${basis}
+	Wikipedia 読込中
+	Wikipediaを検索中…
+	Searching Wikipedia…
+	Wikipedia リンク
+	Wikipediaで読む
+	Read on Wikipedia
+	Wikipedia 未発見
+	Wikipediaでは見つかりませんでした
+	No Wikipedia article found
+	Wikipedia 取得失敗
+	Wikipediaの要約を取得できませんでした
+	Could not load Wikipedia summary
+	Wikipedia 検索リンク
+	Wikipediaで『${name}』を検索
+	Search Wikipedia for "${name}"
+	詳細：紀元前
+	紀元前${y}年
+	${y} BCE
+	詳細：分野
+	分野:
+	Field:
+	詳細：発見年
+	発見年:
+	Discovered:
+	詳細：出所
+	出所:
+	Source:
+	詳細：関係（あり／なし）
+	関係 / 関係 なし
+	Relations / Relations: none
+	エッジ種別：導出
+	導出
+	Derivation
+	エッジ種別：定義
+	定義
+	Definition
+	エッジ種別：近似
+	近似
+	Approximation
+	エッジ種別：類比
+	類比
+	Analogy
+	エッジ種別：数字の一致のみ
+	数字の一致のみ
+	Numerical coincidence only
+	年確度：確実 / 推定 / プロジェクト
+	確実 / 推定 / プロジェクト
+	Verified / Estimated / Project
+	大分類 group（参考）
+	数学 / 物理 / 化学 / プロジェクト
+	Math / Physics / Chemistry / Project
+	3. 未決2点への提案
+(a) エッジの「根拠」文（204件・計5,119文字・平均25.1文字）の英語化方針
+* 推奨案：段階導入（フェーズ1は全件の簡潔な英語訳 basis_en を CSV 追加、初手だけ急ぐならガイド登場エッジのみ先行翻訳＋残りは暫定で非表示または (JA) 注記付き表示）
+* 理由：
+   1. エッジ全204件の根拠文は合計5,119文字（1件あたり平均約25文字）と非常に短く、全訳しても翻訳コスト・データ肥大化ともに小さい。
+   2. この地図の売りは「同じ数字でも理由が違えば点線で正直に引く」点にあり、ノード詳細やガイド画面で Basis: の中身が日本語のままだと英語圏ユーザーに一番大事な「なぜ繋がっているか」が伝わらない。
+   3. まずはガイドに登場するエッジだけ先行訳し、次バッチで全204件へ basis_en 列を追加して埋める2段階なら、Issue #9 の公開を遅らせずに品質も担保できる。
+(b) プロジェクト固有名詞（磔理論・巻時論など）の英訳方針
+* 推奨案：音訳を正式名とし、初出や説明文に短い意味訳・役割説明を添えるハイブリッド方式
+   * 磔理論 / 時間への磔理論 → Haritsuke Theory（説明補足: Crucifixion-to-Time Theory, an original speculative physics model in this project）
+   * 巻時論 → Kanjiron（説明補足: Winding-Time Theory, an original speculative physics model in this project）
+   * HQC → HQC（略称のまま維持。説明補足にプロジェクト固有の量子トポロジー仮説である旨を明記）
+* 理由：
+   1. 既存の nodes_merged.csv（W-332反映済み）で既に Haritsuke Theory 5/6、Kanjiron Gamma 24.73 が入っており、音訳ベースで統一すると既存データと矛盾しない。
+   2. 意味訳だけ（例: Crucifixion Theory）を単独で出すと、英語圏の初見読者には宗教的・比喩的な用語と誤解されやすい。一方、音訳だけだと何の理論か見当がつかない。
+   3. 音訳（Haritsuke Theory / Kanjiron）をラベル名に固定し、desc_en や About で「プロジェクト独自の仮説モデル」と短く補うのが、識別性・既存データ整合・誤解防止のバランスが最も良い。
+
+
+4. 全147ノード英語版Wikipedia対応表（wiki_en）
+* 検証方法：日本語版 wiki あり90件は日本語版Wikipedia API の langlinks（英語）で照合し、日本語版 なし 57件は英語版Wikipedia API で実在・リダイレクト・曖昧さ回避の有無を全件検証。
+* 集計：全147ノード中、英語版記事あり 110件（うち日本語版 なし から新規に特定 21件）、なし 37件（プロジェクト固有ノード・個別パラメータ・専門補題等）。実在しない記事名・曖昧さ回避ページは 0件。
+id,名前,wiki_ja,wiki_en,備考
+B2,Bernoulli B₂=1/6,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+BERN,Bernoulli数 Bₙ,ベルヌーイ数,Bernoulli number,日本語版からの言語間リンク
+ZETA,Riemann ζ(s),リーマンゼータ関数,Riemann zeta function,日本語版からの言語間リンク
+ZETA2,ζ(2)=π²/6,バーゼル問題,Basel problem,日本語版からの言語間リンク
+ZETAM1,ζ(−1)=−1/12,1+2+3+4+…,1 + 2 + 3 + 4 + ⋯,日本語版からの言語間リンク
+EM,Euler–Maclaurin公式,オイラーの和公式,Euler–Maclaurin formula,日本語版からの言語間リンク
+E2,E₂,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+E4,E₄,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+E6,E₆,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+MOD,SL₂(Z)モジュラー形式環,モジュラー形式,Modular form,日本語版からの言語間リンク
+ETA,Dedekind η(τ),デデキントのイータ関数,Dedekind eta function,日本語版からの言語間リンク
+ETA24,ηのT位相の位数24,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+DELTA,Δ=η²⁴,ラマヌジャンのタウ函数,Ramanujan tau function,日本語版からの言語間リンク
+J,j(τ),J-不変量,J-invariant,日本語版からの言語間リンク
+CFTVAC,自由ボソン真空エネルギー −1/24,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+CFTRANK,24自由ボソン／c=24,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+STRING26,臨界ボソン弦 D=26,弦理論,String theory,日本語版からの言語間リンク
+STRING24,ボソン弦の横方向24,なし,Bosonic string theory,上位・関連概念（確度: 中）
+GOLAY,"拡張二元Golay符号 [24,12,8]",ゴレイ符号,Binary Golay code,日本語版からの言語間リンク
+E8,E₈格子,なし,E8 lattice,英語版の単独記事あり
+NIEM,Niemeier格子,なし,Niemeier lattice,英語版の単独記事あり
+LEECH,Leech格子 Λ₂₄,なし,Leech lattice,英語版の単独記事あり
+THETA,Leech theta級数,テータ関数,Theta function,日本語版からの言語間リンク
+PACK,24次元球充填最適性,球充填,Sphere packing,日本語版からの言語間リンク
+LATCFT,Leech格子VOA,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+MOON,Moonshine VOA V♮,モンストラス・ムーンシャイン,Monstrous moonshine,日本語版からの言語間リンク
+MONSTER,Monster群,モンスター群,Monster group,日本語版からの言語間リンク
+PI3,π₃ˢ≅Ω₃^fr≅Z/24,なし,Homotopy groups of spheres,上位・関連概念（確度: 中）
+HQC,HQC c₁∼c₁+n/24,なし,なし,プロジェクト固有ノード
+HQC6,HQC c₁代表元1/6,なし,なし,プロジェクト固有ノード
+BPERI,旧B枝の近日点比1/6,なし,なし,プロジェクト固有ノード
+BNEW,新B枝の近日点比1/3,なし,なし,プロジェクト固有ノード
+NUM24,整数24,24,24 (number),日本語版からの言語間リンク
+NUM6,有理数1/6,1/6,なし,日本語版記事あり・英語版対応なし
+c,光速 c,光速,Speed of light,日本語版からの言語間リンク
+h,プランク定数 h（ħ=h/2π）,プランク定数,Planck constant,日本語版からの言語間リンク
+G,重力定数 G,万有引力定数,Gravitational constant,日本語版からの言語間リンク
+kB,ボルツマン定数 k_B,ボルツマン定数,Boltzmann constant,日本語版からの言語間リンク
+e,電気素量 e,電気素量,Elementary charge,日本語版からの言語間リンク
+eps0,真空の誘電率 ε0,電気定数,Vacuum permittivity,日本語版からの言語間リンク
+alpha,微細構造定数 α,微細構造定数,Fine-structure constant,日本語版からの言語間リンク
+me,電子質量 m_e,電子質量,Electron mass,日本語版からの言語間リンク
+mp,陽子質量 m_p,陽子,Proton,日本語版からの言語間リンク
+mu,陽子電子質量比 μ=m_p/m_e,なし,Proton-to-electron mass ratio,英語版の単独記事あり
+aG,重力結合定数 α_G=Gm_p²/(ħc),なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+a0,ボーア半径 a0,ボーア半径,Bohr radius,日本語版からの言語間リンク
+Rinf,リュードベリ定数 R∞,リュードベリ定数,Rydberg constant,日本語版からの言語間リンク
+ae,電子異常磁気モーメント a_e,異常磁気モーメント,Anomalous magnetic dipole moment,日本語版からの言語間リンク
+lP,プランク長 l_P,プランク長,Planck length,日本語版からの言語間リンク
+mP,プランク質量 m_P,プランク質量,Planck mass,日本語版からの言語間リンク
+Lambda,宇宙定数 Λ,宇宙定数,Cosmological constant,日本語版からの言語間リンク
+sigmaSB,シュテファン・ボルツマン定数 σ,シュテファン＝ボルツマンの法則,Stefan–Boltzmann law,日本語版からの言語間リンク
+planck_law,プランクの放射則,プランクの法則,Planck's law,日本語版からの言語間リンク
+newton,ニュートンの重力法則,万有引力,Newton's law of universal gravitation,日本語版からの言語間リンク
+gr,一般相対論（アインシュタイン方程式）,一般相対性理論,General relativity,日本語版からの言語間リンク
+schw,シュワルツシルト解,シュワルツシルト解,Schwarzschild metric,日本語版からの言語間リンク
+rs,シュワルツシルト半径 r_s=2GM/c²,シュワルツシルト半径,Schwarzschild radius,日本語版からの言語間リンク
+ppn,PPN 形式,なし,Parameterized post-Newtonian formalism,英語版の単独記事あり
+gammaPPN,PPN γ,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+betaPPN,PPN β,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+alpha1,PPN α₁,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+xi,PPN ξ,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+defl,光の偏向,重力レンズ,Gravitational lens,日本語版からの言語間リンク
+shapiro,Shapiro 遅延,シャピロ遅延,Shapiro time delay,日本語版からの言語間リンク
+peri,近日点移動,近点移動,Apsidal precession,日本語版からの言語間リンク
+zgrav,重力赤方偏移,赤方偏移,Redshift,日本語版からの言語間リンク
+etaN,Nordtvedt 係数 η_N,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+nordt,Nordtvedt 効果（月レーザー測距）,なし,Nordtvedt effect,英語版の単独記事あり
+gpb,測地歳差・慣性系の引きずり（GP-B）,慣性系の引きずり,Frame-dragging,日本語版からの言語間リンク
+maxwell,マクスウェル方程式,マクスウェルの方程式,Maxwell's equations,日本語版からの言語間リンク
+coulomb,クーロンの法則,クーロンの法則,Coulomb's law,日本語版からの言語間リンク
+qed,量子電磁力学 QED,量子電磁力学,Quantum electrodynamics,日本語版からの言語間リンク
+eddington137,「1/α=137」整数説（エディントン）,アーサー・エディントン,Arthur Eddington,日本語版からの言語間リンク
+lenz,μ≈6π⁵（Lenz 1951）,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+dirac_ln,ディラックの大数仮説,大数仮説,Dirac large numbers hypothesis,日本語版からの言語間リンク
+HARITSUKE_5_6,磔理論_5_6,なし,なし,プロジェクト固有ノード
+HARITSUKE_17_3,磔理論_17_3,なし,なし,プロジェクト固有ノード
+HARITSUKE_29_3,磔理論_29_3,なし,なし,プロジェクト固有ノード
+HARITSUKE_0_893,磔理論_0_893,なし,なし,プロジェクト固有ノード
+KANJIRON_GAMMA,巻時論_Gamma24_73,なし,なし,プロジェクト固有ノード
+CASIMIR,Casimir効果,カシミール効果,Casimir effect,日本語版からの言語間リンク
+CS_FRAMING,CS_2framing位相,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+MONSTER_ANOMALY,Monster_H3異常,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+NOETHER,ネーターの定理,ネーターの定理,Noether's theorem,日本語版からの言語間リンク
+ATIYAH_SINGER,アティヤ・シンガー指数定理,アティヤ＝シンガーの指数定理,Atiyah–Singer index theorem,日本語版からの言語間リンク
+PATH_INTEGRAL,経路積分_分配関数,経路積分,Path-integral formulation,日本語版からの言語間リンク
+ENTROPY_INFO,情報_熱力学エントロピー,エントロピー,Entropy,日本語版からの言語間リンク
+WITTEN_CS,Witten_CS結び目不変量,チャーン・サイモンズ理論,Chern–Simons theory,日本語版からの言語間リンク
+C01,シュレーディンガー方程式,シュレーディンガー方程式,Schrödinger equation,日本語版からの言語間リンク
+C02,量子数_nlm_s,量子数,Quantum number,日本語版からの言語間リンク
+C03,パウリ排他原理_スピン統計,パウリの排他原理,Pauli exclusion principle,日本語版からの言語間リンク
+C04,周期表_ブロック構造,周期表,Periodic table,日本語版からの言語間リンク
+C05,Born_Oppenheimer近似,ボルン–オッペンハイマー近似,Born–Oppenheimer approximation,日本語版からの言語間リンク
+C06,分子軌道法_LCAO_DFT,分子軌道法,Molecular orbital theory,日本語版からの言語間リンク
+C07,点群_空間群_群論,空間群,Space group,日本語版からの言語間リンク
+C08,分光選択律_結晶対称性,選択律,Selection rule,日本語版からの言語間リンク
+C09,統計力学_分配関数Z,分配関数,Partition function (statistical mechanics),日本語版からの言語間リンク
+C10,化学熱力学_Gibbs自由エネルギー,ギブズの自由エネルギー,Gibbs free energy,日本語版からの言語間リンク
+C11,化学平衡定数_K,平衡定数,Equilibrium constant,日本語版からの言語間リンク
+C12,指数関数_対数関数,指数関数,Natural exponential function,日本語版からの言語間リンク
+C13,反応速度式_Arrhenius_Eyring,アレニウスの式,Arrhenius equation,日本語版からの言語間リンク
+C14,pH_酸塩基平衡,水素イオン指数,PH,日本語版からの言語間リンク
+C15,電気化学_Nernst式,ネルンストの式,Nernst equation,日本語版からの言語間リンク
+TMF,位相的モジュラー形式 tmf,なし,Topological modular forms,英語版の単独記事あり
+TMF_PI3,π₃tmf≅Z/24,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+TMF_DELTA,tmfのΔ持ち上げの24可除性,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+TMF_THETA,偶ユニモジュラー格子のtopological theta,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+ADAMS_E,Adams e不変量（3次元）,なし,J-homomorphism,リダイレクト先・上位概念（確度: 中）
+CS_2FRAME,3多様体の正準2-framing,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+DW_MONSTER,Monster背景束の異常流入,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+MOON_TMF_DIV,Monsterオービフォールドのtmf型可除性,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+GSW_NORM,GSW複素CS形式級数の規格化商,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+qcd,量子色力学 QCD,量子色力学,Quantum chromodynamics,日本語版からの言語間リンク
+asymfree,漸近的自由,漸近的自由性,Asymptotic freedom,日本語版からの言語間リンク
+alphas,強い結合定数 αs(M_Z),結合定数 (物理学),Coupling constant,日本語版からの言語間リンク
+dimtrans,次元転移,なし,Dimensional transmutation,英語版の単独記事あり
+LQCD,QCD スケール ΛQCD,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+latqcd,格子 QCD,格子ゲージ理論,Lattice gauge theory,日本語版からの言語間リンク
+ew,電弱理論 SU(2)×U(1),電弱相互作用,Electroweak interaction,日本語版からの言語間リンク
+fermi4,フェルミの4体相互作用,フェルミ相互作用,Fermi's interaction,日本語版からの言語間リンク
+GF,フェルミ結合定数 G_F,なし,Fermi's interaction,英語版の単独記事あり（Fermi coupling constant の転送先）
+thetaW,弱混合角 sin²θ_W,ワインバーグ＝サラム理論,Weinberg–Salam theory,日本語版からの言語間リンク
+MW,W ボソン質量,ウィークボソン,W and Z bosons,日本語版からの言語間リンク
+MZ,Z ボソン質量,ウィークボソン,W and Z bosons,日本語版からの言語間リンク
+higgsmech,ヒッグス機構,ヒッグス機構,Higgs mechanism,日本語版からの言語間リンク
+vev,ヒッグス真空期待値 v,真空期待値,Vacuum expectation value,日本語版からの言語間リンク
+MH,ヒッグス粒子質量,ヒッグス粒子,Higgs boson,日本語版からの言語間リンク
+lamH,ヒッグス自己結合 λ,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+yukawa,湯川結合 y_f,湯川相互作用,Yukawa coupling,日本語版からの言語間リンク
+ytop,トップ湯川 y_t,なし,なし,英語版にも独立記事なし（個別値・専門補題等）
+numass,ニュートリノ質量,ニュートリノ振動,Neutrino oscillation,日本語版からの言語間リンク
+dmsq,質量二乗差 Δm²₂₁・Δm²₃₂,なし,Neutrino oscillation,上位・関連概念（確度: 中）
+pmns,PMNS 混合行列,ポンテコルボ・牧・中川・坂田行列,Pontecorvo–Maki–Nakagawa–Sakata matrix,日本語版からの言語間リンク
+seesaw,シーソー機構,シーソー機構,Seesaw mechanism,日本語版からの言語間リンク
+koide,小出公式 Q=2/3,小出の質量公式,Koide formula,日本語版からの言語間リンク
+hierarchy,階層問題,階層性問題,Hierarchy problem,日本語版からの言語間リンク
+PLACE_VALUE,位取り記数法,なし,Positional notation,英語版の単独記事あり
+ZERO_NEG,0と負の数,なし,Negative number,関連概念：負の数（確度: 中）
+IMAGINARY,虚数,なし,Imaginary number,英語版の単独記事あり
+GODEL,ゲーデル不完全性定理,なし,Gödel's incompleteness theorems,英語版の単独記事あり
+YUKAWA_MESON,湯川の中間子論,なし,Yukawa potential,関連概念：湯川の中間子論・ポテンシャル（確度: 中）
+HABER_BOSCH,ハーバー・ボッシュ法,なし,Haber–Bosch process,英語版の単独記事あり
+CARNOT,カルノーサイクル,なし,Carnot cycle,英語版の単独記事あり
+REFRIGERATOR,冷蔵庫,なし,Refrigerator,英語版の単独記事あり
+INTEGERS,整数 ℤ,整数,Integer,日本語版からの言語間リンク
+COMPLEX,複素数,複素数,Complex number,日本語版からの言語間リンク
+EULER_FORMULA,オイラーの公式,オイラーの公式,Euler's formula,日本語版からの言語間リンク
+
