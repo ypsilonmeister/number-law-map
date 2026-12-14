@@ -903,7 +903,7 @@
    "group": "物理",
    "desc": "シュワルツシルト解のパラメータ",
    "year": 1916,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-254",
    "step": 2,
    "wiki": "シュワルツシルト半径",
@@ -1031,7 +1031,7 @@
    "group": "物理",
    "desc": "(2+2γ−β)/3×6πGM/(c²p)（W-255のPPN_近日点公式を統合）",
    "year": 1859,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-254;W-255",
    "step": 2,
    "wiki": "近点移動",
@@ -1079,7 +1079,7 @@
    "group": "物理",
    "desc": "強い等価原理の破れ",
    "year": 1968,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-254",
    "step": 2,
    "wiki": null,
@@ -1095,7 +1095,7 @@
    "group": "物理",
    "desc": "測地は(1+2γ)/3×GR値",
    "year": 2011,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-254",
    "step": 2,
    "wiki": "慣性系の引きずり",
@@ -1543,7 +1543,7 @@
    "group": "物理",
    "desc": "ミクロ状態のBoltzmann重み和 Z = Σ exp(−E_i / k_B T)",
    "year": 1902,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-256",
    "step": 4,
    "wiki": "分配関数",
@@ -1829,7 +1829,7 @@
    "name": "強い結合定数 αs(M_Z)",
    "field": "無次元定数",
    "group": "物理",
-   "desc": "≈0.1180（PDG 2024・要照合）。走る結合",
+   "desc": "≈0.1180±0.0009（PDG 2026）。走る結合",
    "year": 1973,
    "yearConf": "推定",
    "source": "W-314",
@@ -1847,7 +1847,7 @@
    "group": "物理",
    "desc": "無次元の結合から質量の尺度が生まれる",
    "year": 1973,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-314",
    "step": 62,
    "wiki": null,
@@ -1861,7 +1861,7 @@
    "name": "QCD スケール ΛQCD",
    "field": "粒子",
    "group": "物理",
-   "desc": "約0.2 GeV（MS-bar・n_f=5・要照合）。スキーム依存",
+   "desc": "約0.2 GeV（MS-bar・n_f=5・概算）。スキーム依存",
    "year": 1973,
    "yearConf": "推定",
    "source": "W-314",
@@ -1925,7 +1925,7 @@
    "name": "フェルミ結合定数 G_F",
    "field": "基本定数",
    "group": "物理",
-   "desc": "≈1.166379e-5 GeV⁻²（ミューオン寿命から・要照合）",
+   "desc": "≈1.1663785e-5 GeV⁻²（ミューオン寿命から）",
    "year": 1934,
    "yearConf": "推定",
    "source": "W-314",
@@ -1941,7 +1941,7 @@
    "name": "弱混合角 sin²θ_W",
    "field": "無次元定数",
    "group": "物理",
-   "desc": "MS-bar で約0.231・オンシェルで約0.223（要照合）",
+   "desc": "sin²θ_W： MS-bar で約0.23122・オンシェルで約0.223（定義で異なる）",
    "year": 1961,
    "yearConf": "推定",
    "source": "W-314",
@@ -1957,7 +1957,7 @@
    "name": "W ボソン質量",
    "field": "粒子",
    "group": "物理",
-   "desc": "≈80.37 GeV（要照合）",
+   "desc": "≈80.3625 GeV（PDG 2026推奨値）",
    "year": 1983,
    "yearConf": "確実",
    "source": "W-314",
@@ -1973,7 +1973,7 @@
    "name": "Z ボソン質量",
    "field": "粒子",
    "group": "物理",
-   "desc": "≈91.188 GeV（要照合）",
+   "desc": "≈91.188 GeV",
    "year": 1983,
    "yearConf": "確実",
    "source": "W-314",
@@ -2021,7 +2021,7 @@
    "name": "ヒッグス粒子質量",
    "field": "粒子",
    "group": "物理",
-   "desc": "≈125.2 GeV（要照合）",
+   "desc": "≈125.13 GeV（PDG 2026）",
    "year": 2012,
    "yearConf": "確実",
    "source": "W-314",
@@ -2085,7 +2085,7 @@
    "name": "ニュートリノ質量",
    "field": "粒子",
    "group": "物理",
-   "desc": "標準模型ではゼロ。振動でゼロでないと確定。絶対値は上限のみ（KATRIN <0.45 eV・要照合）",
+   "desc": "標準模型ではゼロ。振動でゼロでないと確定。絶対値は上限のみ（KATRIN： 有効電子ニュートリノ質量 mβ<0.45 eV）",
    "year": 1998,
    "yearConf": "確実",
    "source": "W-314",
@@ -2101,7 +2101,7 @@
    "name": "質量二乗差 Δm²₂₁・Δm²₃₂",
    "field": "粒子",
    "group": "物理",
-   "desc": "約7.5e-5 と約2.5e-3 eV²（要照合）",
+   "desc": "Δm²₂₁≈7.49e-5、Δm²₃₂≈2.44e-3 eV²（正常順序・PDG 2026）",
    "year": 1998,
    "yearConf": "推定",
    "source": "W-314",
@@ -2135,7 +2135,7 @@
    "group": "物理",
    "desc": "重い右巻きで軽い質量を説明。未確認",
    "year": 1977,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "source": "W-314",
    "step": 62,
    "wiki": "シーソー機構",
@@ -3051,7 +3051,7 @@
    "basis": "同型類の個数24；ランクとは別の事実",
    "source": "W-253",
    "year": 1973,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "step": 1
   },
   {
@@ -3151,7 +3151,7 @@
    "basis": "横方向の数24",
    "source": "W-253",
    "year": 1973,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "step": 1
   },
   {
@@ -3161,7 +3161,7 @@
    "basis": "光円錐でD−2=24",
    "source": "W-253",
    "year": 1973,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "step": 1
   },
   {
@@ -3981,7 +3981,7 @@
    "basis": "SU(3) と n_f≤16 の1ループ β 関数から出る",
    "source": "W-314",
    "year": 1973,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "step": 62
   },
   {
@@ -3991,7 +3991,7 @@
    "basis": "αs の走り方を与える",
    "source": "W-314",
    "year": 1973,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "step": 62
   },
   {
@@ -4021,7 +4021,7 @@
    "basis": "格子 QCD は QCD の非摂動的な定義の一つ",
    "source": "W-314",
    "year": 1974,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "step": 62
   },
   {
@@ -4251,7 +4251,7 @@
    "basis": "振動が測るのは質量差の二乗",
    "source": "W-314",
    "year": 1998,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "step": 62
   },
   {
@@ -4271,7 +4271,7 @@
    "basis": "m_ν~y²v²/M_R。M_R 未知の仮説",
    "source": "W-314",
    "year": 1977,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "step": 62
   },
   {
@@ -4381,7 +4381,7 @@
    "basis": "複素数の範囲で指数関数を級数展開すると三角関数と結びつく",
    "source": "2026-12-14補遺",
    "year": 1748,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "step": 1
   },
   {
@@ -4391,7 +4391,7 @@
    "basis": "実指数関数の級数を複素引数へ拡張して得られる",
    "source": "2026-12-14補遺",
    "year": 1748,
-   "yearConf": "推定",
+   "yearConf": "確実",
    "step": 4
   }
  ]

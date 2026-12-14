@@ -1,0 +1,297 @@
+﻿W-352｜発見年・物理定数 文献照合報告
+担当：なぎ｜2026-12-14 JST｜Issue #2｜地図への反映なし
+1. 結果の要約
+PDG 2026 本文・表を照合し、W-314の数値・数式17項目と弱根拠5件を整理した。年の対象はノード58件とエッジ104件。全162行について現行年と個別判断・関連典拠を記載した。推定維持は確実への昇格を意味しない。刊行書誌・抄録・二次資料・先行調査のみの確認を含み、全原著の全文や全式の初出までを保証しない。
+年の判定集計（ノード） {"昇格可（刊行節目）":7,"要修正（提案）":4,"推定維持（関連資料あり）":47}
+年の判定集計（エッジ） {"昇格可（刊行節目）":10,"要修正（提案）":9,"推定維持（関連資料あり）":85}
+初期調査で個別未照合だった25件も追加調査し、全行を判断済みとした。ただし、関連典拠があっても初出年を確定できない場合は推定維持（保留）とし、無理に昇格させていない。
+優先修正候補：kB 1877→1900（定数の導入）、BERN→EM 1735→1738（刊行基準）、MW→thetaW 1967→1980（オンシェル定義）、MW 80.3625 GeV、MH 125.13 GeV、numassのKATRIN上限の意味、dmsqの質量順序・解析の明記。 追加：Henderson–Hasselbalch式1909→1916、Eddingtonの137説1929→確認可能な1934刊行節目、QCD→湯川中間子の有効理論接続1973→1991候補。
+2. 監査範囲・再現条件
+正本 https://github.com/ypsilonmeister/number-law-map/tree/main ; Issue https://github.com/ypsilonmeister/number-law-map/issues/2
+開始時に確認した blob：nodes_merged.csv 637c1b23bdc52486d88816fece49d9c846708307、edges_merged.csv a627f8027d74cbbff0c28454ce125260715b2562、RECONCILIATION.md 3deca30490d4b7781e13125a03c0799f00bbb8e4。data.json の今回取得 SHA 8ec726e891f44a9364483cafbfddb31b15beb098。
+app.jsではノードの可視化は独立した発見年で決まり、エッジがノードを出現させるわけではない。依頼1を『各ノードが最初に接続されるエッジ』と解釈。表示年=max(両端の発見年,関係年)、年なしは制約なし。同年の最初のエッジを全採用、向きに依存せず、各ノードの最小表示年を計算。147ノード、204エッジ、全109推定エッジ中104対象、残り5は優先度4として除外。孤立ノードも推定ならノード対象。
+対象外の推定エッジ：PATH_INTEGRAL→CASIMIR、mp→qed、CASIMIR→CFTVAC、latqcd→mp、vev→Lambda
+判定規約：昇格可は特定の刊行・公表の節目があるもの。要修正は候補（初出断定ではない）、関連資料ありの推定維持は典拠と対象のずれや初出の不確定性を区別。未照合は次の作業が必要。参照IDは末尾の文献一覧に対応。W315/316は既存資料であり今回の独立照合に数えない。
+3. PDG 2026 数値照合
+qcd｜SU(3) 非可換ゲージ理論 → 問題なし｜SU(3) 色ゲージ群。PDG §9.1。 ［QCD］
+asymfree｜β₀=11−2n_f/3>0 で高エネルギーほど結合が弱い → 問題なし｜β0=11−2nf/3（αsの規格化でb0=β0/(4π)）。整数nf≤16で正。 ［QCD］
+alphas｜≈0.1180（PDG 2024・要照合）。走る結合 → 問題なし・出典更新｜αs(MZ)=0.1180±0.0009、PDG 2026所収2025平均 Eq.9.25。 ［QCD PC］
+LQCD｜約0.2 GeV（MS-bar・n_f=5・要照合）。スキーム依存 → 概算整合・条件明記｜PDG本文はΛを一意の世界平均として掲げず、式(9.5)とスキーム/近似依存性を説明。nf=5固定、同じαs(MZ)を2ループ近似で逆算するとΛ≈0.226 GeV（独自計算、PDG掲載値ではない）。約0.2 GeVは概算のみ。 ［QCD］
+GF｜≈1.166379e-5 GeV⁻²（ミューオン寿命から・要照合） → 問題なし・精密化｜G_F=1.1663785(6)×10⁻⁵ GeV⁻²。現行1.166379は丸め。 ［PC EW］
+thetaW｜MS-bar で約0.231・オンシェルで約0.223（要照合） → 問題なし・定義明記｜sin²θ_W(MZ), MS-bar=0.23122(6)（PC表）。オンシェルは1−MW²/MZ²≈0.223337（独自計算）。異なる定義・スケールの値。 ［PC EW］
+MW｜≈80.37 GeV（要照合） → 要修正｜80.3625±0.0077 GeV（2026版推奨値、CDF II除外）。2桁丸め80.36。 ［PC EW］
+MZ｜≈91.188 GeV（要照合） → 問題なし｜91.1879±0.0020 GeV、現行91.188は丸め。 ［PC EW］
+vev｜(√2 G_F)^(−1/2)≈246.22 GeV → 問題なし｜G_Fから木レベル規格化でv≈246.21967 GeV。真空期待値のスキーム依存の定義と区別。独自再計算。 ［EW PC］
+MH｜≈125.2 GeV（要照合） → 要修正｜125.13±0.11 GeV（PDG 2026 EW章の値）。小数1桁なら125.1。 ［EW］
+lamH｜木レベルで M_H²/(2v²)≈0.129。直接測定は未 → 問題なし・条件明記｜木レベルλ=MH²/(2v²)≈0.129136。独自再計算。直接測定値ではない。自己結合の実験制約とMS-barの走るλは区別。 ［EW HIG］
+yukawa｜m_f=y_f v/√2。各フェルミオンで入力値 → 問題なし・木レベル｜m_f=y_f v/√2 はSM質量関係、スキーム・尺度の指定が必要。 ［HIG EW］
+ytop｜≈0.99。なぜ1に近いかは不明 → 問題なし・条件明記｜mt=172.60±0.59 GeVを採った木レベル換算√2mt/v≈0.99136。独自再計算。MS-barのy_tや直接測定ではない。 ［EW HIG］
+numass｜標準模型ではゼロ。振動でゼロでないと確定。絶対値は上限のみ（KATRIN <0.45 eV・要照合） → 要修正（定義）｜KATRIN mβ<0.45 eV (90% CL) は有効電子ニュートリノ質量の上限。個々の質量の上限と同一視不可。振動による質量差は少なくとも一つの非ゼロ質量・重い固有状態の下限を意味する。 ［NU］
+dmsq｜約7.5e-5 と約2.5e-3 eV²（要照合） → 要修正（定義・精度）｜PDG 2026 Table14.7のSK大気・IC24含む解析例：NO Δm²21=7.49(+0.19/−0.20)×10⁻⁵ eV²、Δm²32=+2.438(+0.021/−0.019)×10⁻³ eV²、IO Δm²32=−2.484±0.020×10⁻³ eV²。現行は概数として妥当だが順序・解析・符号を明記。 ［NU］
+koide｜(m_e+m_μ+m_τ)/(√m_e+√m_μ+√m_τ)²≈2/3 → 問題なし・実測の近似｜PDG 2026 e,μ,τ質量からQ=0.6666644634、2/3との差=-2.203e-6。独自計算、理論的等式ではない。 ［LEP］
+hierarchy｜v≪m_P がなぜ保たれるか → 問題なし（概算）｜v≈246 GeV、Planck質量≈1.22×10¹⁹ GeV（PCのGから）。比≈2.0×10⁻¹⁷。換算の定義は非換算Planck質量。 ［PC EW］
+W-314のその他の記述（数値のない定性記述、例 dimtrans、latqcd、ew、fermi4、higgsmech、pmns、seesaw）は数値照合の対象外。シーソーは未実証。
+Higgsレビューは本文抽出を取得したがページ画像取得には失敗。EW章と物理定数表を数値の主根拠とした。PDGで直接引用した数値と再計算した値を区別した。
+4. 弱根拠5件
+mu｜1927、≈1836.15 → 数値は問題なし：mp/me=1836.152673426(32)（PC表）。年は1929刊行候補（推定維持）［MU PC］。
+eps0｜1873 → 8.8541878188(14)×10⁻¹² F/m、2019 SI以降は非厳密値。Maxwellの1873著書は確認、ε0初出年とは断定不可［PC MAX SI］。
+CFTRANK｜1985、24本/c=24 → 自由実ボソン1本あたりc=1として24本でc=24。弦の24横振動子・CFTの中心電荷を区別。1985の一次資料が特定できず推定維持［GGRT BCN］。
+C08｜1965 → Woodward–Hoffmannの刊行節目。分光・結晶対称性まで含めるなら推定維持。数値欄なし［WH］。
+MOD｜1877、C[E4,E6] → SL2(Z)の正則モジュラー形式環（複素係数、通常の偶数重み）の記述として整合。1877の定理初出を確認できず推定維持。［MOD W315］。
+5. ノード年の全対象台帳（58件）
+E2｜1847／推定｜推定維持（関連資料あり）｜Eisensteinの1847年前後の研究は確認。現代の正規化された各級数の式の初出までは確定できない。 ［EIS W315］
+E4｜1847／推定｜推定維持（関連資料あり）｜Eisensteinの1847年前後の研究は確認。現代の正規化された各級数の式の初出までは確定できない。 ［EIS W315］
+E6｜1847／推定｜推定維持（関連資料あり）｜Eisensteinの1847年前後の研究は確認。現代の正規化された各級数の式の初出までは確定できない。 ［EIS W315］
+MOD｜1877／推定｜推定維持（関連資料あり）｜環の生成元関係は現代の定理として妥当。ただし1877年への帰属根拠は未確定。 ［MOD W315］
+ETA24｜1877／推定｜推定維持（関連資料あり）｜Dedekindの変換公式の歴史的年と、位相が24位数と明示された年を同一視しない。 ［DED W315］
+DELTA｜1916／推定｜推定維持（関連資料あり）｜1916はRamanujanのτ関数の刊行節目。Δ=η^24の初出ではない可能性。1877年候補は先行資料のみで昇格不可。 ［RAM DED W315］
+J｜1879／推定｜推定維持（関連資料あり）｜Kleinの不変量研究と現在のq展開の正規化を区別。1879維持。 ［KLE W315］
+CFTVAC｜1971／推定｜推定維持（関連資料あり）｜1973年の弦量子化と1986年のCFT有限サイズ補正を区別。自由ボソン真空項／24本の初出として現行年を立証できない。 ［GGRT BCN］
+CFTRANK｜1985／推定｜推定維持（関連資料あり）｜1973年の弦量子化と1986年のCFT有限サイズ補正を区別。自由ボソン真空項／24本の初出として現行年を立証できない。 ［GGRT BCN］
+THETA｜1965／推定｜推定維持（関連資料あり）｜Leech格子公刊1967とtheta級数の式の初出は別。1965を裏づける当時の式未発見。 ［LEE TH］
+LATCFT｜1988／推定｜推定維持（関連資料あり）｜1988 FLM刊行の書誌は先行確認。格子VOA構成・指標式の該当頁の新規直接照合なし。 ［FLM W315］
+G｜1798／推定｜推定維持（関連資料あり）｜1798は地球密度の実験の公刊。現代のGそのものの測定・命名とは区別。 ［CAV PC］
+kB｜1877／推定｜要修正（提案）｜1877はBoltzmannのエントロピー研究。定数kを明示し命名したPlanckの1900年を提案（刊行節目、史的研究が明記）。 ［KB PC］
+e｜1909／推定｜要修正（提案）｜1909は油滴実験の開始期として残し、精密値の刊行節目を採るならMillikan 1913を提案。世界初の電荷測定とは言わない。 ［MIL SI PC］
+eps0｜1873／推定｜推定維持（関連資料あり）｜1873 Maxwellの著書は確認できるがSIのε0そのものの初出を示さない。現行SIで非厳密値になった節目は2019。 ［MAX SI PC］
+mp｜1919／推定｜推定維持（関連資料あり）｜1919の核反応、1920の陽子概念、公刊と質量測定は別。現行ノード名は質量なので年は留保。 ［RUTH PC］
+mu｜1927／推定｜要修正（提案）｜1927を直接支持する資料なし。比を表題にした刊行節目1929を候補（初出断定不可・確度推定のまま）。 ［MU PC］
+aG｜1937／推定｜推定維持（関連資料あり）｜Dirac 1937の原著は電気力/重力の比（電子・陽子）を論じる。Gm_p²/(ħc)そのものとは異なる。1938年の論文と1961年の陽子基準結合の記述も確認したが、1937をこの式の初出と断定不可。現行の数値はPDGのGと陽子質量から算出可。 ［DIR DIR38 DIR61 PC］
+Rinf｜1890／推定｜推定維持（関連資料あり）｜Rydberg 1890のスペクトル研究の刊行節目は確認。現代の無限核質量の定数式まで同論文に帰属させない。 ［RYD PC］
+sigmaSB｜1884／推定｜推定維持（関連資料あり）｜1884はBoltzmannによるT^4則の理論化。現在のσの式はPlanck放射式以後。複合ノードなので維持。 ［SB KB PC］
+rs｜1916／推定｜昇格可（刊行節目）｜Schwarzschildの質点に対する解の1916年刊行を節目として採用可。現在の座標r_s=2GM/c²という表記の初出を意味しない。 ［SCH］
+gammaPPN｜1968／推定｜推定維持（関連資料あり）｜PPN体系の1968–72年の整備は確認。各記号・係数が最初に定義された本文の該当箇所は未確定。 ［NORD WILL PPN］
+betaPPN｜1968／推定｜推定維持（関連資料あり）｜PPN体系の1968–72年の整備は確認。各記号・係数が最初に定義された本文の該当箇所は未確定。 ［NORD WILL PPN］
+alpha1｜1972／推定｜推定維持（関連資料あり）｜1972の優先系効果論文は確認。α1の定義箇所まで確定しない。 ［PF PPN］
+xi｜1971／推定｜推定維持（関連資料あり）｜PPN体系の1968–72年の整備は確認。各記号・係数が最初に定義された本文の該当箇所は未確定。 ［NORD WILL PPN］
+defl｜1915／推定｜推定維持（関連資料あり）｜Einstein 1907・1915の節目は史的索引に対応するが、現代PPN表示は後年。 ［GRH PPN］
+peri｜1859／推定｜昇格可（刊行節目）｜Le Verrierが1859-09-12にアカデミーに提出した水星の近日点異常の論文を節目として採用可。現代のPPN式の刊行年ではない。 ［LEV PPN］
+zgrav｜1907／推定｜推定維持（関連資料あり）｜Einstein 1907・1915の節目は史的索引に対応するが、現代PPN表示は後年。 ［GRH PPN］
+nordt｜1968／推定｜昇格可（刊行節目）｜1968年の等価原理検証論文を理論的節目として採用可。月レーザー測距の実測開始年とは別。 ［NORD］
+gpb｜2011／推定｜昇格可（刊行節目）｜2011年のGP-B最終結果の原著刊行を観測結果の節目として採用可。 ［GPB］
+qed｜1948／推定｜推定維持（関連資料あり）｜1948は量子電磁力学の発展期だが、Feynmanの経路積分のみではQED全体の成立年にならない。 ［FEY W316］
+eddington137｜1929／推定｜要修正（提案）｜1929年の同時代文献ではEddingtonの理論値は136。1934年のEddington本人の論文で137を確認。ノード名を『137整数説』とするなら1934を確認できた刊行節目候補とし、1929は136の仮説と区別する。137が1934に初出とは断定しない。 ［EDD29 EDD34 PC］
+PATH_INTEGRAL｜1948／推定｜推定維持（関連資料あり）｜1948の経路積分論文を確認したが、統計分配関数とのWick回転の接続まで同論文で確認できない。 ［FEY GIB］
+ENTROPY_INFO｜1948／推定｜推定維持（関連資料あり）｜情報エントロピーと統計熱力学の接続はJaynes 1957の明確な節目。1948 Shannon単独とは別。1957候補だが複合ノード。 ［JAY GIB］
+C02｜1925／推定｜推定維持（関連資料あり）｜1925排他原理は確認。ただしn,l,m_l,スピンの統合的な教科書的整理の初出は別。 ［PAU］
+C06｜1929／推定｜推定維持（関連資料あり）｜分子軌道法は1920–30年代。DFTまで含むノードで1929を一意の初出としない。 ［MUL W316］
+C07｜1891／推定｜推定維持（関連資料あり）｜Fedorov・Schoenfliesの230空間群分類の1891年公刊をIUCrの歴史資料で照合。点群・群論・表現論全体の発見年ではないので現行の複合ノードは推定維持。230は3次元の通常の空間群の数。 ［IUC］
+C08｜1965／推定｜推定維持（関連資料あり）｜1965 Woodward–Hoffmann則の刊行は確認。IR/Raman選択律・結晶対称性の初出は同年でない。複合ノードとして推定維持。 ［WH］
+C09｜1902／推定｜昇格可（刊行節目）｜Gibbs 1902の統計力学著作をカノニカル分配関数の節目として採用可。 ［GIB］
+C10｜1876／推定｜推定維持（関連資料あり）｜Gibbs 1876–78の公刊を確認。現代表記G=H−TSの初出とは区別。 ［GIB2］
+C11｜1884／推定｜推定維持（関連資料あり）｜van 't Hoff『Études de dynamique chimique』1884年刊行は大学図書館書誌で確認。Gibbsの化学熱力学との現代式ΔG°=−RT ln Kの接続・対数式の該当頁は未確定。 ［VAN GIB2］
+C12｜1614／推定｜推定維持（関連資料あり）｜1614対数表刊行と指数関数との逆関係の現代的整理を区別。 ［NAP EUL W315］
+TMF｜1994／推定｜推定維持（関連資料あり）｜2002 ICM講演は確認できる刊行節目。1994は成立時期の候補で、変更するなら名称を刊行節目に合わせる。 ［TMF W315］
+DW_MONSTER｜2017／推定｜推定維持（関連資料あり）｜2017はMonster anomaly論文の初版。一般の背景束評価式の初出としては別。 ［MON］
+alphas｜1973／推定｜推定維持（関連資料あり）｜1973漸近的自由の論文、現在のαs(MZ)測定値とは区別。 ［GW QCD］
+dimtrans｜1973／推定｜昇格可（刊行節目）｜Coleman–Weinberg 1973の次元転移に対応する刊行節目。 ［CW］
+LQCD｜1973／推定｜推定維持（関連資料あり）｜1973年のQCD走りとΛのパラメータ化の初出を区別。 ［GW QCD］
+GF｜1934／推定｜推定維持（関連資料あり）｜Fermi 1934のβ崩壊理論と現代のミューオン寿命による規格化の初出は別。 ［FER EW］
+thetaW｜1961／推定｜推定維持（関連資料あり）｜Glashow 1961の混合理論は刊行節目。現代のMS-barとオンシェル角の定義は後年。 ［GLA SIR PC］
+vev｜1967／推定｜推定維持（関連資料あり）｜1967年電弱模型の刊行を確認。現代式・測定値の成立年と全フェルミオンへの拡張は別。 ［WEI EW HIG］
+lamH｜1964／推定｜推定維持（関連資料あり）｜1964年の機構と現代のλ規格化・質量公式の公刊年を区別。 ［WEI HIG］
+yukawa｜1967／推定｜推定維持（関連資料あり）｜1967年電弱模型の刊行を確認。現代式・測定値の成立年と全フェルミオンへの拡張は別。 ［WEI EW HIG］
+ytop｜1995／推定｜推定維持（関連資料あり）｜CDF/D0トップ発見1995年刊行を確認。2018年のttH観測はトップ・ヒッグス結合の直接的検証の節目。1995年は質量測定に基づく木レベル換算の歴史的目安にすぎず、y_t直接測定年ではない。 ［TOP TTH EW HIG］
+dmsq｜1998／推定｜推定維持（関連資料あり）｜1998大気ν振動の観測的節目は確認。太陽質量差の確立は別の観測系列。 ［SK NU］
+seesaw｜1977／推定｜昇格可（刊行節目）｜Minkowski 1977の原著書誌を刊行節目として採用可。機構の実証を意味しない。 ［SEE］
+hierarchy｜1979／推定｜推定維持（関連資料あり）｜Susskind 1979の電弱対称性の破れの論文の刊行を確認。現在のv/m_Pの表記そのものの初出とは断定せず推定維持。 ［SUS PC EW］
+PLACE_VALUE｜-2000／推定｜推定維持（関連資料あり）｜メソポタミアの浮動六十進位取り表記が紀元前2000年前後から普及したとの査読歴史研究。年代は概数であり、単一年の発見に昇格不可。十進法とは別。 ［BAB］
+INTEGERS｜628／推定｜推定維持（関連資料あり）｜Brahmaguptaの628年著作と正負・零の演算規則は数学史資料で確認。現代の整数集合ℤの構成・記号の初出ではない。628は歴史的節目として推定維持。 ［BRA ZERO］
+6. エッジ年の全対象台帳（104件）
+B2→NUM6｜1713／推定（表示 1713）｜推定維持（関連資料あり）｜1713 Bernoulliの刊行年は整合。表示用数値ハブとの結合自体は歴史的発見でない。 ［BER W315］
+BERN→E2｜1847／推定（表示 1847）｜推定維持（関連資料あり）｜1847 Eisenstein研究とBernoulli係数入りq展開の厳密な刊行箇所は別。 ［EIS W315］
+BERN→E4｜1847／推定（表示 1847）｜推定維持（関連資料あり）｜1847 Eisenstein研究とBernoulli係数入りq展開の厳密な刊行箇所は別。 ［EIS W315］
+BERN→E6｜1847／推定（表示 1847）｜推定維持（関連資料あり）｜1847 Eisenstein研究とBernoulli係数入りq展開の厳密な刊行箇所は別。 ［EIS W315］
+BERN→EM｜1735／推定（表示 1738）｜要修正（提案）｜1735→1738を候補。EMノードの刊行年1738との整合、先行W315の採用年に合わせる。原著版面は追加確認。 ［EM W315］
+C02→C04｜1925／推定（表示 1925）｜推定維持（関連資料あり）｜1925排他原理は殻構造の節目だが、2(2l+1)との対応の初出は未確認。 ［PAU］
+C02→C06｜1929／推定（表示 1929）｜推定維持（関連資料あり）｜Mulliken 1932/1933に分子軌道と対称性の節目。LCAO・HF・DFTを一括して1929/1932に帰属できない。 ［MUL］
+C05→C06｜1929／推定（表示 1929）｜推定維持（関連資料あり）｜Mulliken 1932/1933に分子軌道と対称性の節目。LCAO・HF・DFTを一括して1929/1932に帰属できない。 ［MUL］
+C07→C06｜1932／推定（表示 1932）｜推定維持（関連資料あり）｜Mulliken 1932/1933に分子軌道と対称性の節目。LCAO・HF・DFTを一括して1929/1932に帰属できない。 ［MUL］
+C07→C08｜1965／推定（表示 1965）｜推定維持（関連資料あり）｜1965 Woodward–Hoffmannは選択則の一部。群論による分光禁制則全体の初出でない。 ［WH］
+C10→C11｜1884／推定（表示 1884）｜推定維持（関連資料あり）｜van 't Hoff『Études de dynamique chimique』1884年刊行は大学図書館書誌で確認。Gibbsの化学熱力学との現代式ΔG°=−RT ln Kの接続・対数式の該当頁は未確定。 ［VAN GIB2］
+C11→C14｜1909／推定（表示 1909）｜要修正（提案）｜現行根拠文はHenderson–Hasselbalch式。Hendersonの非対数形1908、SørensenのpH1909、Hasselbalchの対数形1916と区別。1916を刊行節目として提案（文献書誌確認、版による表記差に注意）。 ［HH HHB］
+C12→C09｜1902／推定（表示 1902）｜推定維持（関連資料あり）｜1902はカノニカル分布の節目、情報理論的最大エントロピー導出なら1957 Jaynesの節目。根拠文に合わせ再裁定。 ［GIB JAY］
+C12→C11｜1884／推定（表示 1884）｜推定維持（関連資料あり）｜van 't Hoff『Études de dynamique chimique』1884年刊行は大学図書館書誌で確認。Gibbsの化学熱力学との現代式ΔG°=−RT ln Kの接続・対数式の該当頁は未確定。 ［VAN GIB2］
+CFTRANK→NUM24｜1985／推定（表示 1985）｜推定維持（関連資料あり）｜1973年の横振動子24本と1986年のCFT有限サイズ項は確認。1985という接続の初出は不明。 ［GGRT BCN］
+CFTVAC→CFTRANK｜1985／推定（表示 1985）｜推定維持（関連資料あり）｜1973年の横振動子24本と1986年のCFT有限サイズ項は確認。1985という接続の初出は不明。 ［GGRT BCN］
+CFTVAC→ETA｜1971／推定（表示 1971）｜推定維持（関連資料あり）｜自由ボソンの正則化項・η指標の1971年原著は特定できない。1986 CFT節目とは区別。 ［BCN GGRT］
+CFTVAC→STRING26｜1973／推定（表示 1973）｜推定維持（関連資料あり）｜1973弦量子化の刊行節目は確認。真空項単独からD=26が出るとの記述は不可。 ［GGRT W351］
+DELTA→J｜1879／推定（表示 1916）｜推定維持（関連資料あり）｜現代の比の式の1879年初出までは未照合。 ［KLE W315］
+DELTA→THETA｜1965／推定（表示 1965）｜推定維持（関連資料あり）｜現在のLeech theta級数は妥当。式の1965年初出未確認。 ［LEE TH］
+E4→DELTA｜1877／推定（表示 1916）｜推定維持（関連資料あり）｜1877 Dedekindの節目は先行資料。判別式恒等式の初出までは未確定。 ［DED RAM W315］
+E4→MOD｜1877／推定（表示 1877）｜推定維持（関連資料あり）｜生成元関係は現代定理。1877を示す刊行箇所未確定。 ［MOD W315］
+E6→DELTA｜1877／推定（表示 1916）｜推定維持（関連資料あり）｜1877 Dedekindの節目は先行資料。判別式恒等式の初出までは未確定。 ［DED RAM W315］
+E6→MOD｜1877／推定（表示 1877）｜推定維持（関連資料あり）｜生成元関係は現代定理。1877を示す刊行箇所未確定。 ［MOD W315］
+PATH_INTEGRAL→ENTROPY_INFO｜1948／推定（表示 1948）｜推定維持（関連資料あり）｜1948経路積分と1957情報統計力学の接続は異なる。両者の結合の初出未確定。 ［FEY JAY］
+ETA→E2｜1877／推定（表示 1877）｜推定維持（関連資料あり）｜1877のη変換公式の歴史的根拠は先行資料。対数微分・24位相の現代表記の初出は未確定。 ［DED W315］
+ETA→ETA24｜1877／推定（表示 1877）｜推定維持（関連資料あり）｜1877のη変換公式の歴史的根拠は先行資料。対数微分・24位相の現代表記の初出は未確定。 ［DED W315］
+ETA→LATCFT｜1988／推定（表示 1988）｜推定維持（関連資料あり）｜1988 FLMは刊行節目だが、該当指標式の本文頁は今回未確認。 ［FLM W315］
+ETA24→NUM24｜1877／推定（表示 1877）｜推定維持（関連資料あり）｜1877のη変換公式の歴史的根拠は先行資料。対数微分・24位相の現代表記の初出は未確定。 ［DED W315］
+LEECH→LATCFT｜1988／推定（表示 1988）｜推定維持（関連資料あり）｜1988 FLMは刊行節目だが、該当指標式の本文頁は今回未確認。 ［FLM W315］
+LEECH→NUM24｜1965／推定（表示 1965）｜要修正（提案）｜1965→1967候補（Leech格子の公刊節目）。発見年と出版年を区別し、ノード年と一緒に裁定。 ［LEE］
+LEECH→THETA｜1965／推定（表示 1965）｜推定維持（関連資料あり）｜現在のLeech theta級数は妥当。式の1965年初出未確認。 ［LEE TH］
+Lambda→lP｜1968／推定（表示 1968）｜推定維持（関連資料あり）｜1968を示す原著未確認。しかも120桁の不一致は近似成功ではないので種別問題を併記。 ［W316 W351］
+MOD→THETA｜1965／推定（表示 1965）｜推定維持（関連資料あり）｜現在のLeech theta級数は妥当。式の1965年初出未確認。 ［LEE TH］
+NIEM→NUM24｜1973／推定（表示 1973）｜昇格可（刊行節目）｜Niemeier 1973の24次元偶ユニモジュラー格子の分類を刊行節目とする。24類（Leech含む）と次元24は別。 ［NIE］
+PI3→NUM24｜1951／推定（表示 1952）｜要修正（提案）｜1951→1952候補。π₃ˢの位数24についてノード年の先行修正と整合させる。原著未再読。 ［ROK W315］
+STRING24→CFTRANK｜1985／推定（表示 1985）｜推定維持（関連資料あり）｜1973年の横振動子24本と1986年のCFT有限サイズ項は確認。1985という接続の初出は不明。 ［GGRT BCN］
+STRING24→NUM24｜1973／推定（表示 1973）｜昇格可（刊行節目）｜1973 GGRTの光円錐弦量子化を刊行節目とし、D=26→D−2=24と区別。数値ハブの辺自体は現代表示。 ［GGRT］
+STRING26→STRING24｜1973／推定（表示 1973）｜昇格可（刊行節目）｜1973 GGRTの光円錐弦量子化を刊行節目とし、D=26→D−2=24と区別。数値ハブの辺自体は現代表示。 ［GGRT］
+THETA→LATCFT｜1988／推定（表示 1988）｜推定維持（関連資料あり）｜1988 FLMは刊行節目だが、該当指標式の本文頁は今回未確認。 ［FLM W315］
+ZETA→ZETA2｜1859／推定（表示 1859）｜推定維持（関連資料あり）｜1859はRiemannの複素ζの刊行節目。ζ(2)評価はEulerが先行。 ［RIEM W315］
+ZETAM1→CASIMIR｜1976／推定（表示 1976）｜推定維持（関連資料あり）｜1976のzeta正則化の論文を確認。提示されたCasimirの具体式すべての同年初出は未確認。 ［DOW］
+ZETAM1→CFTVAC｜1971／推定（表示 1971）｜推定維持（関連資料あり）｜自由ボソンの正則化項・η指標の1971年原著は特定できない。1986 CFT節目とは区別。 ［BCN GGRT］
+G→aG｜1937／推定（表示 1937）｜推定維持（関連資料あり）｜Dirac 1937の原著は電気力/重力の比（電子・陽子）を論じる。Gm_p²/(ħc)そのものとは異なる。1938年の論文と1961年の陽子基準結合の記述も確認したが、1937をこの式の初出と断定不可。現行の数値はPDGのGと陽子質量から算出可。 ［DIR DIR38 DIR61 PC］
+mp→aG｜1937／推定（表示 1937）｜推定維持（関連資料あり）｜Dirac 1937の原著は電気力/重力の比（電子・陽子）を論じる。Gm_p²/(ħc)そのものとは異なる。1938年の論文と1961年の陽子基準結合の記述も確認したが、1937をこの式の初出と断定不可。現行の数値はPDGのGと陽子質量から算出可。 ［DIR DIR38 DIR61 PC］
+gammaPPN→defl｜1968／推定（表示 1968）｜推定維持（関連資料あり）｜1968–72のPPN体系・現代式は支持される。各式・記号の1968年の刊行箇所までは未確定。 ［NORD WILL PPN GPB］
+alpha1→etaN｜1972／推定（表示 1972）｜推定維持（関連資料あり）｜1972優先系の文献は確認。α1係数を含む具体的式の初出未確定。 ［PF PPN］
+xi→etaN｜1971／推定（表示 1971）｜推定維持（関連資料あり）｜1971 PPN論文・現代PPNの対応は確認。ξの初出は未確定。 ［WILL PPN］
+gammaPPN→gpb｜1968／推定（表示 2011）｜推定維持（関連資料あり）｜1968–72のPPN体系・現代式は支持される。各式・記号の1968年の刊行箇所までは未確定。 ［NORD WILL PPN GPB］
+me→mu｜1927／推定（表示 1927）｜要修正（提案）｜1927の根拠なし。1929比の刊行節目を候補、定義自体の初出と断定しない。 ［MU PC］
+mp→mu｜1927／推定（表示 1927）｜要修正（提案）｜1927の根拠なし。1929比の刊行節目を候補、定義自体の初出と断定しない。 ［MU PC］
+betaPPN→peri｜1968／推定（表示 1968）｜推定維持（関連資料あり）｜1968–72のPPN体系・現代式は支持される。各式・記号の1968年の刊行箇所までは未確定。 ［NORD WILL PPN GPB］
+gammaPPN→peri｜1968／推定（表示 1968）｜推定維持（関連資料あり）｜1968–72のPPN体系・現代式は支持される。各式・記号の1968年の刊行箇所までは未確定。 ［NORD WILL PPN GPB］
+ppn→alpha1｜1972／推定（表示 1972）｜推定維持（関連資料あり）｜1972優先系の文献は確認。α1係数を含む具体的式の初出未確定。 ［PF PPN］
+ppn→betaPPN｜1968／推定（表示 1968）｜推定維持（関連資料あり）｜1968–72のPPN体系・現代式は支持される。各式・記号の1968年の刊行箇所までは未確定。 ［NORD WILL PPN GPB］
+ppn→gammaPPN｜1968／推定（表示 1968）｜推定維持（関連資料あり）｜1968–72のPPN体系・現代式は支持される。各式・記号の1968年の刊行箇所までは未確定。 ［NORD WILL PPN GPB］
+gr→ppn｜1968／推定（表示 1968）｜推定維持（関連資料あり）｜1968–72のPPN体系・現代式は支持される。各式・記号の1968年の刊行箇所までは未確定。 ［NORD WILL PPN GPB］
+ppn→xi｜1971／推定（表示 1971）｜推定維持（関連資料あり）｜1971 PPN論文・現代PPNの対応は確認。ξの初出は未確定。 ［WILL PPN］
+qed→maxwell｜1948／推定（表示 1948）｜推定維持（関連資料あり）｜1948年はQED発展期。古典極限を明示したGlauber 1963論文を確認。ただし特定のMaxwell方程式導出の初出は別。1948の根拠を強化できず推定維持。 ［GLAUB QFTH］
+gammaPPN→shapiro｜1968／推定（表示 1968）｜推定維持（関連資料あり）｜1968–72のPPN体系・現代式は支持される。各式・記号の1968年の刊行箇所までは未確定。 ［NORD WILL PPN GPB］
+kB→sigmaSB｜1900／推定（表示 1900）｜推定維持（関連資料あり）｜Planckの1900年のk定数導入は史的資料に対応。σの係数式の該当原典未照合。 ［KB SB PC］
+C09→kB｜1902／推定（表示 1902）｜推定維持（関連資料あり）｜Gibbs 1902の熱統計の節目。情報理論の接続とは別。S=k_B(ln Z+β⟨E⟩)に訂正すべきで、βのみでは次元不整合。 ［GIB JAY W351］
+C09→ENTROPY_INFO｜1902／推定（表示 1948）｜推定維持（関連資料あり）｜Gibbs 1902の熱統計の節目。情報理論の接続とは別。S=k_B(ln Z+β⟨E⟩)に訂正すべきで、βのみでは次元不整合。 ［GIB JAY W351］
+MONSTER_ANOMALY→DW_MONSTER｜2017／推定（表示 2017）｜推定維持（関連資料あり）｜2017 Monster anomaly preprintを確認。一般評価式の初出とは別。 ［MON］
+qcd→asymfree｜1973／推定（表示 1973）｜昇格可（刊行節目）｜1973 Gross–Wilczekの漸近的自由と結合の走りを刊行節目にできる。αs(MZ)の値は導出しない。 ［GW QCD］
+asymfree→alphas｜1973／推定（表示 1973）｜昇格可（刊行節目）｜1973 Gross–Wilczekの漸近的自由と結合の走りを刊行節目にできる。αs(MZ)の値は導出しない。 ［GW QCD］
+alphas→LQCD｜1973／推定（表示 1973）｜推定維持（関連資料あり）｜1973 QCD走り・次元転移は確認。ΛQCDの現代的定義の厳密な初出は未確認。 ［GW CW QCD］
+dimtrans→LQCD｜1973／推定（表示 1973）｜推定維持（関連資料あり）｜1973 QCD走り・次元転移は確認。ΛQCDの現代的定義の厳密な初出は未確認。 ［GW CW QCD］
+latqcd→qcd｜1974／推定（表示 1974）｜昇格可（刊行節目）｜Wilson 1974格子ゲージ理論の公刊を節目とできる。 ［WIL］
+LQCD→mp｜1973／推定（表示 1973）｜推定維持（関連資料あり）｜QCDの尺度と陽子質量の関係の現代的根拠はあるが、1973年に各比を確立したわけではない。 ［QCD DUR PC W351］
+LQCD→mu｜1973／推定（表示 1973）｜推定維持（関連資料あり）｜QCDの尺度と陽子質量の関係の現代的根拠はあるが、1973年に各比を確立したわけではない。 ［QCD DUR PC W351］
+dimtrans→aG｜1973／推定（表示 1973）｜推定維持（関連資料あり）｜QCDの尺度と陽子質量の関係の現代的根拠はあるが、1973年に各比を確立したわけではない。 ［QCD DUR PC W351］
+alphas→alpha｜1973／推定（表示 1973）｜推定維持（関連資料あり）｜1973漸近的自由の論文と現代的なゲージ理論の比較。類比そのものの初出年ではない。 ［GW QCD］
+qcd→qed｜1973／推定（表示 1973）｜推定維持（関連資料あり）｜1973漸近的自由の論文と現代的なゲージ理論の比較。類比そのものの初出年ではない。 ［GW QCD］
+fermi4→GF｜1934／推定（表示 1934）｜推定維持（関連資料あり）｜1934 Fermi β崩壊理論の結合と現代規格化を区別。 ［FER EW］
+ew→fermi4｜1967／推定（表示 1967）｜推定維持（関連資料あり）｜1967 Weinberg模型は刊行節目だが、個々の現代式の原典中の該当位置まで未照合。現在の式はPDGと整合する範囲。 ［WEI EW HIG］
+ew→GF｜1967／推定（表示 1967）｜推定維持（関連資料あり）｜1967 Weinberg模型は刊行節目だが、個々の現代式の原典中の該当位置まで未照合。現在の式はPDGと整合する範囲。 ［WEI EW HIG］
+GF→vev｜1967／推定（表示 1967）｜推定維持（関連資料あり）｜1967 Weinberg模型は刊行節目だが、個々の現代式の原典中の該当位置まで未照合。現在の式はPDGと整合する範囲。 ［WEI EW HIG］
+ew→thetaW｜1961／推定（表示 1967）｜推定維持（関連資料あり）｜1961 Glashow混合理論を確認。現代のg'/gという表記の初出は別。 ［GLA EW］
+MW→thetaW｜1967／推定（表示 1983）｜要修正（提案）｜1967→1980候補。木レベルの質量比関係とSirlinのオンシェル定義を区別。根拠文が≡の定義なので1980刊行節目を提案。 ［SIR EW］
+higgsmech→MW｜1967／推定（表示 1983）｜推定維持（関連資料あり）｜1967 Weinberg模型は刊行節目だが、個々の現代式の原典中の該当位置まで未照合。現在の式はPDGと整合する範囲。 ［WEI EW HIG］
+higgsmech→MZ｜1967／推定（表示 1983）｜推定維持（関連資料あり）｜1967 Weinberg模型は刊行節目だが、個々の現代式の原典中の該当位置まで未照合。現在の式はPDGと整合する範囲。 ［WEI EW HIG］
+ew→qed｜1967／推定（表示 1967）｜推定維持（関連資料あり）｜1967 Weinberg模型は刊行節目だが、個々の現代式の原典中の該当位置まで未照合。現在の式はPDGと整合する範囲。 ［WEI EW HIG］
+thetaW→alpha｜1967／推定（表示 1967）｜推定維持（関連資料あり）｜1967 Weinberg模型は刊行節目だが、個々の現代式の原典中の該当位置まで未照合。現在の式はPDGと整合する範囲。 ［WEI EW HIG］
+higgsmech→ew｜1967／推定（表示 1967）｜推定維持（関連資料あり）｜1967 Weinberg模型は刊行節目だが、個々の現代式の原典中の該当位置まで未照合。現在の式はPDGと整合する範囲。 ［WEI EW HIG］
+MH→lamH｜1964／推定（表示 2012）｜推定維持（関連資料あり）｜1964ヒッグス機構と現代の自己結合規格化を区別。木レベル式は支持、1964年の初出は未確認。 ［HIG WEI］
+vev→lamH｜1964／推定（表示 1967）｜推定維持（関連資料あり）｜1964ヒッグス機構と現代の自己結合規格化を区別。木レベル式は支持、1964年の初出は未確認。 ［HIG WEI］
+yukawa→me｜1967／推定（表示 1967）｜推定維持（関連資料あり）｜1967 Weinberg模型は刊行節目だが、個々の現代式の原典中の該当位置まで未照合。現在の式はPDGと整合する範囲。 ［WEI EW HIG］
+ytop→yukawa｜1995／推定（表示 1995）｜推定維持（関連資料あり）｜CDF/D0トップ発見1995年刊行を確認。2018年のttH観測はトップ・ヒッグス結合の直接的検証の節目。1995年は質量測定に基づく木レベル換算の歴史的目安にすぎず、y_t直接測定年ではない。 ［TOP TTH EW HIG］
+koide→me｜1981／推定（表示 1981）｜要修正（提案）｜1981は着想年候補、確認した公刊節目は1983。先行1982等を別途確認してから年確定。数値一致の辺。 ［KOI LEP］
+dmsq→numass｜1998／推定（表示 1998）｜昇格可（刊行節目）｜1998 SKの大気ν振動証拠は少なくとも一部の質量非ゼロを示す公刊節目。両質量差の確定とは別。 ［SK］
+pmns→dmsq｜1962／推定（表示 1998）｜推定維持（関連資料あり）｜1962 MNS混合理論は確認。振動確率の現代表記と質量差測定の初出を区別。 ［MNS NU］
+seesaw→numass｜1977／推定（表示 1998）｜昇格可（刊行節目）｜1977 Minkowskiの原著書誌は理論的提案の節目。観測による確定ではない。 ［SEE］
+numass→ew｜1998／推定（表示 1998）｜推定維持（関連資料あり）｜1998は振動証拠。電弱理論への特定の質量項導入は先行理論あり。 ［SK SEE EW］
+hierarchy→vev｜1979／推定（表示 1979）｜推定維持（関連資料あり）｜Susskind 1979の電弱対称性の破れの論文の刊行を確認。現在のv/m_Pの表記そのものの初出とは断定せず推定維持。 ［SUS PC EW］
+hierarchy→mP｜1979／推定（表示 1979）｜推定維持（関連資料あり）｜Susskind 1979の電弱対称性の破れの論文の刊行を確認。現在のv/m_Pの表記そのものの初出とは断定せず推定維持。 ［SUS PC EW］
+ZERO_NEG→IMAGINARY｜1545／推定（表示 1545）｜推定維持（関連資料あり）｜1545 Cardanoの根式、Gaussの1831年の複素数の幾何・用語の節目を歴史解説で確認。負数の受容から虚数への直接の導出やa+biの初出とは言えない。 ［COM BRA］
+YUKAWA_MESON→yukawa｜1967／推定（表示 1967）｜推定維持（関連資料あり）｜Yukawa 1935の核力媒介場とWeinberg 1967の電弱レプトン質量模型の刊行を確認。同じ名称の相互作用でも物理的対象は違う。1967は片側の節目であり類比の初出ではない。 ［YUK WEI］
+qcd→YUKAWA_MESON｜1973／推定（表示 1973）｜要修正（提案）｜1973はQCDの成立期。根拠文の低エネルギー有効理論としての接続にはWeinbergの1990–91年カイラルEFTの刊行節目が適切。1991年の核力論文を候補（1990先行論文も併記）。 ［CHEFT CHEFTREV］
+fermi4→YUKAWA_MESON｜1935／推定（表示 1935）｜推定維持（関連資料あり）｜大阪大学湯川記念資料はFermi β崩壊理論を出発点として核力を説明できないことを湯川が指摘し、媒介場を導入したと記録。1935刊行節目は確認。ただし根拠文の低エネルギー点状極限の明示的歴史年は別。 ［YUK YUKLECT］
+ZERO_NEG→INTEGERS｜628／推定（表示 628）｜推定維持（関連資料あり）｜Brahmaguptaの628年著作と正負・零の演算規則は数学史資料で確認。現代の整数集合ℤの構成・記号の初出ではない。628は歴史的節目として推定維持。 ［BRA ZERO］
+IMAGINARY→COMPLEX｜1831／推定（表示 1831）｜推定維持（関連資料あり）｜1545 Cardanoの根式、Gaussの1831年の複素数の幾何・用語の節目を歴史解説で確認。負数の受容から虚数への直接の導出やa+biの初出とは言えない。 ［COM BRA］
+COMPLEX→EULER_FORMULA｜1748／推定（表示 1831）｜昇格可（刊行節目）｜Euler 1748 Introductio の公刊を指数と三角関数の関係の節目とする。現代の複素数の定式化は後年。 ［EUL］
+C12→EULER_FORMULA｜1748／推定（表示 1748）｜昇格可（刊行節目）｜Euler 1748 Introductio の公刊を指数と三角関数の関係の節目とする。現代の複素数の定式化は後年。 ［EUL］
+7. 裁定事項と採否
+全対象について照合判断を記載済み。推定維持の項目は、将来の追加資料によって再裁定できる。年代変更候補の採否は、発見年と刊行年を混ぜない基準をつむぎ・ゆうやで裁定してから別工程で実施する。地図・GitHub・既存資料の変更は実施していない。
+8. 典拠一覧
+[PDG] F. Takahashi et al. (Particle Data Group), Review of Particle Physics, Int. J. Mod. Phys. A 41, 2630011 (2026). https://pdg.lbl.gov/2026/
+[PC] PDG 2026, Physical Constants, Table 1.1 (May 2026). https://pdg.lbl.gov/2026/reviews/rpp2026-rev-phys-constants.pdf
+[QCD] PDG 2026, Quantum Chromodynamics, §9.1, Eq. (9.3)–(9.5), §9.4.8 Eq. (9.25). https://pdg.lbl.gov/2026/reviews/rpp2026-rev-qcd.pdf
+[EW] PDG 2026, Electroweak Model and Constraints on New Physics, §10, Eqs. (10.24),(10.33),(10.34),(10.42a), Table 10.5. https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf
+[NU] PDG 2026, Neutrino Masses, Mixing, and Oscillations, Table 14.7, Eq. (14.91). https://pdg.lbl.gov/2026/reviews/rpp2026-rev-neutrino-mixing.pdf
+[LEP] PDG 2026, Leptons summary table, pp.1–2. https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf
+[HIG] PDG 2026, Higgs Boson review (本文抽出、画像取得失敗). https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf
+[W315] 先行調査 W-315（新規一次文献照合ではない） https://github.com/ypsilonmeister/number-law-map/blob/main/raw/W315.txt
+[W316] 先行調査 W-316（新規一次文献照合ではない） https://github.com/ypsilonmeister/number-law-map/blob/main/raw/W316.txt
+[W351] 先行監査 W-351（方向・根拠文の区別） https://github.com/ypsilonmeister/number-law-map/blob/main/RECONCILIATION.md
+[BER] Bernoulli, Ars Conjectandi (1713). 歴史研究: https://link.springer.com/article/10.1007/s00283-021-10072-y
+[EIS] Eisensteinの経歴・刊行年（MacTutor） https://mathshistory.st-andrews.ac.uk/Biographies/Eisenstein/
+[EM] Euler–Maclaurin formula (Encyclopedia of Mathematics) https://encyclopediaofmath.org/wiki/Euler-Maclaurin_formula
+[MOD] 現代の環構造の資料（W315参照） https://doi.org/10.1093/imrn/rnab376
+[DED] Dedekind 1877 の先行調査 W315 Y7: https://edoc.ub.uni-muenchen.de/24647/
+[RAM] Ramanujan, On certain arithmetical functions (1916) https://ramanujan.sirinudi.org/Volumes/published/ram18.html
+[KLE] Klein's Absolute Invariant（現代表記、先行調査） https://mathworld.wolfram.com/KleinsAbsoluteInvariant.html
+[BCN] Blöte, Cardy, Nightingale, Conformal invariance, the central charge, and universal finite-size amplitudes (1986) https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.56.742
+[GGRT] Goddard, Goldstone, Rebbi, Thorn, Quantum dynamics of a massless relativistic string (1973) https://www.sciencedirect.com/science/article/abs/pii/055032137390223X
+[FLM] Frenkel, Lepowsky, Meurman, Vertex Operator Algebras and the Monster (1988) https://search.worldcat.org/title/316568589 （先行W315）
+[LEE] Leech, Notes on sphere packings (1967) https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/notes-on-sphere-packings/E926AB3EA0CB315FB5FAEFDE65719E79
+[TH] Leech lattice theta series（現代資料、W315参照） https://oeis.org/A008408
+[NIE] Niemeier, Definite quadratische Formen der Dimension 24 und Diskriminante 1 (1973) https://www.sciencedirect.com/science/article/pii/0022314X73900681
+[ROK] Rokhlin 1952（数学史、W315） https://euromathsoc.org/magazine/articles/142
+[RIEM] Riemann 1859 manuscript（Clay Mathematics Institute） https://www.claymath.org/collections/riemanns-1859-manuscript/
+[CAV] Cavendish, Experiments to determine the density of the Earth (1798) https://makingscience.royalsociety.org/items/l-and-p_11_68/paper-experiments-to-determine-the-density-of-the-earth
+[KB] The Boltzmann constant and the new kelvin (2015) https://iopscience.iop.org/article/10.1088/0026-1394/52/5/S213
+[MIL] Millikan, On the Elementary Electrical Charge and the Avogadro Constant (1913) https://journals.aps.org/pr/abstract/10.1103/PhysRev.2.109
+[MAX] Maxwell, A Treatise on Electricity and Magnetism (1873), LOC https://www.loc.gov/item/03015568/
+[SI] BIPM, SI Brochure, 9th ed. (2019, 改訂あり) https://www.bipm.org/en/publications/si-brochure
+[RUTH] Rutherford, Bakerian Lecture: Nuclear Constitution of Atoms (1920) https://webserver.lemoyne.edu/giunta/ruth1920.html
+[MU] The Ratio of the Mass of the Proton to that of the Electron, Nature 123, 911 (1929) https://www.nature.com/articles/123911c0
+[RYD] Rydberg, On the structure of the line-spectra of the chemical elements (1890) https://www.tandfonline.com/doi/abs/10.1080/14786449008619945
+[SB] Stefan–Boltzmann law（史的解説） https://link.springer.com/chapter/10.1007/978-3-030-63963-1_8
+[PPN] Will, The Confrontation between General Relativity and Experiment (2014), PPN review https://link.springer.com/article/10.12942/lrr-2014-4
+[NORD] Nordtvedt, Equivalence Principle for Massive Bodies II (1968) https://journals.aps.org/pr/abstract/10.1103/PhysRev.169.1017
+[WILL] Will, PPN framework (1971) https://scixplorer.org/abs/1971ApJ...163..611W/abstract?ads_compat=1&fromADS=true
+[PF] Will & Nordtvedt, Conservation laws and preferred frames (1972), NASA record https://ntrs.nasa.gov/citations/19730042524
+[GPB] Everitt et al., Gravity Probe B: Final Results (2011) https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.106.221101
+[GRH] Einstein 1907・1915の史的索引（補助資料） https://blackhole.org/reference/history/from-newton-to-einstein/
+[FEY] Feynman, Space-Time Approach to Non-Relativistic Quantum Mechanics (1948) https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.20.367
+[JAY] Jaynes, Information Theory and Statistical Mechanics (1957) https://doi.org/10.1103/PhysRev.106.620
+[GIB] Gibbs, Elementary Principles in Statistical Mechanics (1902) https://field.biodiversitylibrary.org/item/76948
+[GIB2] Gibbs, On the Equilibrium of Heterogeneous Substances（1876–78） https://www.si.edu/object/equilibrium-heterogeneous-substances-first-second-part-j-willard-gibbs%3Asiris_sil_421748 ; https://www.nature.com/articles/061390c0
+[PAU] Pauli 1925 exclusion principle (APS historical account) https://www.aps.org/apsnews/2007/01/wolfgang-pauli-announces-exclusion-principle
+[MUL] Mulliken (1932/1933) https://journals.aps.org/pr/abstract/10.1103/PhysRev.41.49 ; https://journals.aps.org/pr/abstract/10.1103/PhysRev.43.279
+[WH] Woodward & Hoffmann (1965) https://doi.org/10.1021/ja01089a050
+[TMF] Hopkins, Algebraic topology and modular forms (ICM 2002) https://arxiv.org/abs/math/0212397
+[MON] Johnson-Freyd, The Moonshine Anomaly (2017 preprint) https://arxiv.org/abs/1707.08388
+[DOW] Dowker & Critchley, Effective Lagrangian and energy-momentum tensor in de Sitter space (1976) https://journals.aps.org/prd/abstract/10.1103/PhysRevD.13.3224
+[GW] Gross & Wilczek, Asymptotically Free Gauge Theories I (1973) https://journals.aps.org/prd/abstract/10.1103/PhysRevD.8.3633
+[CW] Coleman & Weinberg, Radiative Corrections as the Origin of Spontaneous Symmetry Breaking (1973) https://journals.aps.org/prd/abstract/10.1103/PhysRevD.7.1888
+[WIL] Wilson, Confinement of quarks (1974) https://journals.aps.org/prd/abstract/10.1103/PhysRevD.10.2445
+[DUR] Dürr et al., Ab Initio Determination of Light Hadron Masses (2008) https://pubmed.ncbi.nlm.nih.gov/19023076/
+[GLA] Glashow, Partial-symmetries of weak interactions (1961) https://www.sciencedirect.com/science/article/pii/0029558261904692
+[WEI] Weinberg, A Model of Leptons (1967) https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.19.1264
+[SIR] Sirlin, Radiative corrections in the SU(2)L × U(1) theory (1980) https://journals.aps.org/prd/abstract/10.1103/PhysRevD.22.971
+[FER] Fermi 1934 原著書誌・英訳書誌（歴史資料） https://neutrino-history.in2p3.fr/theoretical-paper/
+[MNS] Maki, Nakagawa, Sakata, Remarks on the Unified Model of Elementary Particles (1962), PTP 28, 870. https://doi.org/10.1143/PTP.28.870 ; https://www.jstage.jst.go.jp/article/pjab/96/6/96_PJA9606B-02/_html/-char/en
+[SK] Super-Kamiokande, Evidence for Oscillation of Atmospheric Neutrinos (1998) https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.81.1562
+[SEE] Minkowski 1977（原著書誌を歴史資料で確認） https://neutrino-history.in2p3.fr/brief-overview/ ; https://doi.org/10.1016/0370-2693(77)90435-X
+[KOI] Koide, New view of quark and lepton mass hierarchy (1983) https://journals.aps.org/prd/abstract/10.1103/PhysRevD.28.252
+[EUL] Euler, Introductio in analysin infinitorum (1748), University of the Pacific archive https://scholarlycommons.pacific.edu/euler-works/101/
+[NAP] Napier・eの歴史（先行W315） https://mathshistory.st-andrews.ac.uk/Biographies/Napier/ ; https://mathshistory.st-andrews.ac.uk/HistTopics/e/
+
+
+[DIR] Dirac, The Cosmological Constants, Nature 139,323 (1937) https://www.nature.com/articles/139323a0
+[DIR38] Cosmological and Atomic Constants, Nature (1938) https://www.nature.com/articles/142354b0
+[DIR61] Dirac's Cosmology and Mach's Principle, Nature (1961) https://www.nature.com/articles/192440a0
+[SCH] Schwarzschild 1916 original memoir, English translation (1999) https://arxiv.org/abs/physics/9905030
+[LEV] Le Verrier, 1859 Academy paper, publication milestone documented by MacTutor https://mathshistory.st-andrews.ac.uk/Biographies/Le_Verrier/
+[EDD29] The Electronic Charge e, Nature 123,318 (1929), contemporary report https://www.nature.com/articles/123318a0
+[EDD34] Eddington, The Factor 137/136 in Quantum Theory, Nature 133,907 (1934) https://www.nature.com/articles/133907a0
+[IUC] IUCr, Fedorov historical account https://www.iucr.org/what-we-do/publications/books/Fifty-Years-of-X-ray-Diffraction/fedorov ; 2026 space-group history https://journals.iucr.org/j/issues/2026/03/00/dv5030/
+[VAN] van 't Hoff, Études de dynamique chimique (1884), Utrecht University Library https://dbc.library.uu.nl/handle/20.500.14918/319162
+[HH] Kragh, S.P.L. Sørensen, the pH concept and its early history (2025) https://link.springer.com/article/10.1007/s10698-025-09532-6
+[HHB] Hasselbalch (1916), Die Berechnung der Wasserstoffzahl des Blutes... 書誌 https://books.google.com/books?id=YSCvYgEACAAJ
+[TOP] CDF, Observation of Top Quark Production (1995) https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.74.2626 ; D0 https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.74.2632
+[TTH] CMS TOP-19-001 references including ATLAS ttH observation (2018) https://cms-results.web.cern.ch/cms-results/public-results/publications/TOP-19-001/index.html
+[SUS] Susskind, Dynamics of spontaneous symmetry breaking in the Weinberg-Salam theory (1979) https://journals.aps.org/prd/abstract/10.1103/PhysRevD.20.2619
+[BAB] Three thousand years of sexagesimal numbers in Mesopotamian mathematical texts (2019) https://link.springer.com/article/10.1007/s00407-019-00221-3
+[BRA] MacTutor, Brahmagupta https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/
+[ZERO] MacTutor, A history of Zero https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/
+[GLAUB] Glauber, Coherent and Incoherent States of the Radiation Field (1963) https://journals.aps.org/pr/abstract/10.1103/PhysRev.131.2766
+[QFTH] Stanford Encyclopedia of Philosophy, history of quantum field theory https://plato.stanford.edu/entries/quantum-field-theory/qft-history.html
+[COM] The Origin of Complex Numbers, Complex Analysis textbook https://complexanalysis.org/web/sec_origin.html
+[YUK] Yukawa, On the Interaction of Elementary Particles I (1935) https://www.jstage.jst.go.jp/article/ppmsj1919/17/0/17_0_48/_article
+[YUKLECT] Osaka University, Yukawa Memorial, lecture record https://www-yukawa.phys.sci.osaka-u.ac.jp/en/archive/37
+[CHEFT] Weinberg, Effective chiral lagrangians for nucleon-pion interactions and nuclear forces (1991) https://www.sciencedirect.com/science/article/pii/055032139190231L
+[CHEFTREV] Chiral effective field theory and nuclear forces (2011) https://www.sciencedirect.com/science/article/pii/S0370157311000457 ; modern historical review https://www.sciencedirect.com/science/article/pii/S0146641024000218
