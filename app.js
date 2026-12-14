@@ -7,12 +7,23 @@ import { LABEL, isMajor, labelEmphasis, labelOpacity } from './label_opacity.js'
 import { GROUP_COLORS, EDGE_STYLES, hexColor } from './map_style.js';
 import { STORIES, findEdgesBetween, validateStories } from './stories.js';
 import * as Guide from './guide.js';
+import {
+  START_YEAR,
+  PROLOGUE_TICKS,
+  formatYear,
+  timeLabelText,
+  epochTimeline,
+  playStartYear,
+  nextPlayYear,
+  epochsBetween,
+} from './epoch.js';
 
 const STEP_LABELS = ['（まだ何もない）', 'W-253 数学の棚卸し', 'W-254 物理の棚卸し',
   'W-255 橋とプロジェクト内部の数', 'W-256 化学の棚卸し'];
 
 const data = await (await fetch('data.json')).json();
 const byId = new Map(data.nodes.map(n => [n.id, n]));
+const epochs = epochTimeline(data.nodes);
 const degree = new Map(data.nodes.map(n => [n.id, 0]));
 for (const e of data.edges) { degree.set(e.s, degree.get(e.s) + 1); degree.set(e.t, degree.get(e.t) + 1); }
 
@@ -30,6 +41,13 @@ const stage = document.getElementById('stage');
 const guideBtn = document.getElementById('guideBtn');
 const aboutBtn = document.getElementById('aboutBtn');
 const aboutDialog = document.getElementById('aboutDialog');
+const epochOffChk = document.getElementById('epochOffChk');
+const epochDialog = document.getElementById('epochDialog');
+const epochBody = epochDialog.querySelector('.epoch-body');
+const epochYearEl = document.getElementById('epochYear');
+const epochTitleEl = document.getElementById('epochTitle');
+const epochTextEl = document.getElementById('epochText');
+const epochNobelEl = document.getElementById('epochNobel');
 const overviewBtn = document.getElementById('overviewBtn');
 const guideErrorEl = document.getElementById('guideError');
 const edgeTagEl = document.getElementById('edgeTag');
@@ -254,6 +272,22 @@ const playTextEl = playBtn.querySelector('.play-text');
 let playing = false;
 let selectedId = null;
 let simStarted = false;
+let prologueYear = null;
+const epochQueue = [];
+
+function currentYear() {
+  return prologueYear ?? Number(slider.value);
+}
+function setPlayYear(y) {
+  const min = Number(slider.min);
+  if (y < min) {
+    prologueYear = y;
+    slider.value = min;
+  } else {
+    prologueYear = null;
+    slider.value = y;
+  }
+}
 
 function updatePlayBtnUI() {
   playIconEl.textContent = playing ? '⏸' : '▶';
@@ -262,6 +296,7 @@ function updatePlayBtnUI() {
 }
 
 function setupSlider() {
+  prologueYear = null;
   if (modeSel.value === 'science') {
     slider.min = 1600; slider.max = 2026; slider.step = 1; slider.value = 2026;
   } else {
@@ -271,14 +306,14 @@ function setupSlider() {
 }
 function nodeVisible(n) {
   if (modeSel.value === 'science') {
-    return n.year === null || n.year <= Number(slider.value);
+    return n.year === null || n.year <= currentYear();
   }
   return n.step <= Number(slider.value);
 }
 function edgeVisible(e) {
   if (typeSel.value && e.type !== typeSel.value) return false;
   if (!nodeVisible(byId.get(e.s)) || !nodeVisible(byId.get(e.t))) return false;
-  if (modeSel.value === 'science') return e.year === null || e.year <= Number(slider.value);
+  if (modeSel.value === 'science') return e.year === null || e.year <= currentYear();
   return e.step <= Number(slider.value);
 }
 function neighborSet(id) {
@@ -316,8 +351,10 @@ function applyTime({ suppressSpawn = false } = {}) {
     if (selectedId) dim = (e.s === selectedId || e.t === selectedId) ? 1.5 : 0.06;
     rec.dim = dim;
   }
-  timeLabel.textContent = modeSel.value === 'science'
-    ? `${slider.value} 年まで` : STEP_LABELS[Number(slider.value)];
+  const labelText = modeSel.value === 'science'
+    ? timeLabelText(currentYear()) : STEP_LABELS[Number(slider.value)];
+  timeLabel.textContent = labelText;
+  slider.setAttribute('aria-valuetext', labelText);
   countLabel.textContent = `ノード ${shown} / ${data.nodes.length}`;
   simStarted = true;
 }
@@ -344,31 +381,84 @@ introStartBtn.addEventListener('click', () => {
   startGuide('S1', introStartBtn);
 });
 
-slider.addEventListener('input', () => { dismissIntro(); applyTime(); });
+slider.addEventListener('input', () => { dismissIntro(); prologueYear = null; applyTime(); });
 modeSel.addEventListener('change', () => { dismissIntro(); setupSlider(); });
 typeSel.addEventListener('change', () => { dismissIntro(); applyTime(); });
 searchBox.addEventListener('input', () => { dismissIntro(); applyTime(); });
+
+function showNextEpoch() {
+  const n = epochQueue[0];
+  if (!n) return;
+  epochYearEl.textContent = formatYear(n.year);
+  epochTitleEl.textContent = n.name;
+  epochTextEl.textContent = n.epoch;
+  if (n.nobel) {
+    epochNobelEl.textContent = `🏅 ${n.nobel}`;
+    epochNobelEl.hidden = false;
+  } else {
+    epochNobelEl.textContent = '';
+    epochNobelEl.hidden = true;
+  }
+  if (!epochDialog.open) epochDialog.showModal();
+  if (epochBody) epochBody.scrollTop = 0;
+}
+
+epochDialog.addEventListener('close', () => {
+  epochDialog.returnValue = '';
+  epochQueue.shift();
+  if (epochQueue.length > 0) showNextEpoch();
+});
 
 playBtn.addEventListener('click', () => {
   dismissIntro();
   playing = !playing;
   updatePlayBtnUI();
-  if (playing && Number(slider.value) >= Number(slider.max)) {
+  if (!playing) return;
+  if (modeSel.value === 'science') {
+    const min = Number(slider.min);
+    const max = Number(slider.max);
+    const start = playStartYear(currentYear(), { min, max });
+    setPlayYear(start);
+    if (start === START_YEAR) {
+      tickCount = 0;
+      applyTime();
+    }
+  } else if (Number(slider.value) >= Number(slider.max)) {
     slider.value = slider.min;
   }
 });
 let tickCount = 0;
 setInterval(() => {
-  if (!playing || guideState.active) return;
+  if (!playing || guideState.active || epochQueue.length > 0 || aboutDialog.open) return;
   tickCount++;
-  if (modeSel.value === 'project' && tickCount % 6 !== 0) return;
-  const step = modeSel.value === 'science' ? 5 : 1;
-  slider.value = Math.min(Number(slider.max), Number(slider.value) + step);
-  if (Number(slider.value) >= Number(slider.max)) {
+  if (modeSel.value === 'project') {
+    if (tickCount % 6 !== 0) return;
+    slider.value = Math.min(Number(slider.max), Number(slider.value) + 1);
+    if (Number(slider.value) >= Number(slider.max)) {
+      playing = false;
+      updatePlayBtnUI();
+    }
+    applyTime();
+    return;
+  }
+  const min = Number(slider.min);
+  const max = Number(slider.max);
+  const prev = currentYear();
+  if (prev < min && tickCount % PROLOGUE_TICKS !== 0) return;
+  const next = nextPlayYear(prev, epochs, { min, max });
+  setPlayYear(next);
+  if (next >= max) {
     playing = false;
     updatePlayBtnUI();
   }
   applyTime();
+  if (!epochOffChk.checked) {
+    const hits = epochsBetween(epochs, prev, next);
+    if (hits.length > 0) {
+      epochQueue.push(...hits);
+      showNextEpoch();
+    }
+  }
 }, 60);
 
 // モバイル「表示設定」開閉
@@ -377,19 +467,25 @@ settingsBtn.addEventListener('click', () => {
   settingsBtn.setAttribute('aria-expanded', String(open));
 });
 
-// ---- 説明ダイアログ (<dialog>) ----
+// ---- ダイアログ共通（説明・エポック） ----
 aboutBtn.addEventListener('click', () => {
   if (!aboutDialog.open) aboutDialog.showModal();
 });
-if (!('closedBy' in HTMLDialogElement.prototype)) {
-  const isOutsideDialog = (e, dlg) => {
+function installLightDismissFallback(dlg) {
+  if ('closedBy' in HTMLDialogElement.prototype) return;
+  const isOutside = (e) => {
     const r = dlg.getBoundingClientRect();
     return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
   };
   let pressedOutside = false;
-  aboutDialog.addEventListener('pointerdown', e => { pressedOutside = isOutsideDialog(e, aboutDialog); });
-  aboutDialog.addEventListener('pointerup', e => { if (pressedOutside && isOutsideDialog(e, aboutDialog)) aboutDialog.close(); });
+  dlg.addEventListener('pointerdown', e => { pressedOutside = isOutside(e); });
+  dlg.addEventListener('pointerup', e => {
+    if (pressedOutside && isOutside(e)) dlg.close();
+    pressedOutside = false;
+  });
 }
+installLightDismissFallback(aboutDialog);
+installLightDismissFallback(epochDialog);
 
 // ---- ガイド再生状態 & カメラ補間 ----
 let guideState = Guide.createGuideState({ reduced: reducedMotion });
@@ -756,7 +852,7 @@ guideExit.addEventListener('click', exitGuide);
 // キーボード操作（ガイド中のみ）
 window.addEventListener('keydown', ev => {
   if (!guideState.active) return;
-  if (aboutDialog.open) return;
+  if (aboutDialog.open || epochDialog.open) return;
   const tgt = ev.target;
   if (tgt instanceof Element && tgt.closest('input, textarea, select, [contenteditable="true"]')) return;
 
@@ -959,7 +1055,7 @@ renderer.domElement.addEventListener('click', ev => {
       const other = byId.get(e.s === n.id ? e.t : e.s);
       return `<li>${escHtml(e.type)} — ${escHtml(other.name)}（${escHtml(e.basis)}）</li>`;
     }).join('');
-  const yearLabel = n.year === null ? '—' : (n.year < 0 ? `紀元前${-n.year}年` : `${n.year}`);
+  const yearLabel = formatYear(n.year);
   detail.innerHTML = `<button id="detailClose" class="close-btn" aria-label="閉じる">×</button>
     <h2>${escHtml(n.name)}</h2>
     <p>${escHtml(n.desc)}</p>
