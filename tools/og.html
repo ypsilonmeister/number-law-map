@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>OGP Generator — 数と法則の関連地図</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; background: #070a14; }
+  canvas { display: block; width: 1200px; height: 630px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1200" height="630"></canvas>
+<script type="module">
+import { GROUP_COLORS, EDGE_STYLES, hexColor } from '../map_style.js';
+import { STORIES, validateStories } from '../stories.js';
+
+const W = 1200, H = 630;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+// Mulberry32 固定シード擬似乱数
+function makeRng(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a |= 0;
+    a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+const rng = makeRng(20261214);
+const data = await (await fetch('../data.json')).json();
+
+const s1 = STORIES.find(s => s.id === 'S1');
+const errors = validateStories([s1], data);
+if (errors.length > 0) {
+  throw new Error('S1 validation failed: ' + errors.join('; '));
+}
+
+await document.fonts.ready;
+
+const byId = new Map(data.nodes.map(n => [n.id, n]));
+const degree = new Map(data.nodes.map(n => [n.id, 0]));
+for (const e of data.edges) {
+  degree.set(e.s, degree.get(e.s) + 1);
+  degree.set(e.t, degree.get(e.t) + 1);
+}
+
+// S1 の5ノードを右側領域の読みやすい弧に固定配置
+const s1Coords = {
+  B2:     { x: 645, y: 128, lx: 18,  ly: -18, align: 'left' },
+  ZETAM1: { x: 750, y: 210, lx: 18,  ly: -10, align: 'left' },
+  CFTVAC: { x: 842, y: 325, lx: 18,  ly: -4,  align: 'left' },
+  ETA:    { x: 805, y: 446, lx: 18,  ly: 12,  align: 'left' },
+  ETA24:  { x: 685, y: 525, lx: 18,  ly: 16,  align: 'left' },
+};
+const s1Set = new Set(s1.nodeIds);
+const s1EdgeSet = new Set();
+for (let i = 0; i < s1.nodeIds.length - 1; i++) {
+  const a = s1.nodeIds[i], b = s1.nodeIds[i + 1];
+  s1EdgeSet.add(`${a}|${b}`);
+  s1EdgeSet.add(`${b}|${a}`);
+}
+
+// 分野ごとのアンカー（右側の星座領域 x: 560..1130, y: 70..560）
+const groupAnchors = {
+  '数学':         { x: 805, y: 315 },
+  '物理':         { x: 965, y: 225 },
+  '化学':         { x: 985, y: 465 },
+  'プロジェクト': { x: 625, y: 405 },
+  'ハブ':         { x: 745, y: 345 },
+};
+
+const pos = new Map();
+const vel = new Map();
+for (const n of data.nodes) {
+  if (s1Coords[n.id]) {
+    pos.set(n.id, { x: s1Coords[n.id].x, y: s1Coords[n.id].y });
+  } else {
+    const anc = groupAnchors[n.group] ?? { x: 860, y: 315 };
+    const ang = rng() * Math.PI * 2;
+    const rad = 25 + rng() * 145;
+    pos.set(n.id, {
+      x: anc.x + Math.cos(ang) * rad * 1.15,
+      y: anc.y + Math.sin(ang) * rad * 0.9,
+    });
+  }
+  vel.set(n.id, { x: 0, y: 0 });
+}
+
+// 2D 力学配置（S1 の5ノードは固定、残りの全ノードと全エッジで落ち着かせる）
+const nodes = data.nodes;
+for (let iter = 0; iter < 240; iter++) {
+  const f = new Map(nodes.map(n => [n.id, { x: 0, y: 0 }]));
+  for (let i = 0; i < nodes.length; i++) {
+    const a = nodes[i], pa = pos.get(a.id), fa = f.get(a.id);
+    for (let j = i + 1; j < nodes.length; j++) {
+      const b = nodes[j], pb = pos.get(b.id), fb = f.get(b.id);
+      const dx = pa.x - pb.x, dy = pa.y - pb.y;
+      const d2 = dx * dx + dy * dy;
+      if (d2 > 220 * 220 || d2 < 1e-4) continue;
+      const d = Math.sqrt(d2);
+      const rep = 1800 / Math.max(d2, 180);
+      const fx = (dx / d) * rep, fy = (dy / d) * rep;
+      fa.x += fx; fa.y += fy;
+      fb.x -= fx; fb.y -= fy;
+    }
+  }
+  for (const e of data.edges) {
+    const pa = pos.get(e.s), pb = pos.get(e.t);
+    const dx = pb.x - pa.x, dy = pb.y - pa.y;
+    const d = Math.max(Math.hypot(dx, dy), 1);
+    const k = 0.018 * (d - 52);
+    const fx = (dx / d) * k, fy = (dy / d) * k;
+    f.get(e.s).x += fx; f.get(e.s).y += fy;
+    f.get(e.t).x -= fx; f.get(e.t).y -= fy;
+  }
+  for (const n of nodes) {
+    if (s1Set.has(n.id)) continue;
+    const p = pos.get(n.id), v = vel.get(n.id), fn = f.get(n.id);
+    const anc = groupAnchors[n.group] ?? { x: 860, y: 315 };
+    fn.x += (anc.x - p.x) * 0.022;
+    fn.y += (anc.y - p.y) * 0.022;
+    // 端に貼り付かないよう柔らかい境界反発を入れる
+    if (p.x < 575) fn.x += (575 - p.x) * 0.12;
+    if (p.x > 1135) fn.x -= (p.x - 1135) * 0.12;
+    if (p.y < 72) fn.y += (72 - p.y) * 0.12;
+    if (p.y > 558) fn.y -= (p.y - 558) * 0.12;
+    v.x = (v.x + fn.x) * 0.72;
+    v.y = (v.y + fn.y) * 0.72;
+    p.x = Math.min(Math.max(p.x + v.x, 540), 1165);
+    p.y = Math.min(Math.max(p.y + v.y, 44), 586);
+  }
+}
+
+// ---- 背景と星雲 ----
+const bg = ctx.createLinearGradient(0, 0, W, H);
+bg.addColorStop(0, '#060913');
+bg.addColorStop(0.55, '#091024');
+bg.addColorStop(1, '#070c1a');
+ctx.fillStyle = bg;
+ctx.fillRect(0, 0, W, H);
+
+const neb1 = ctx.createRadialGradient(840, 310, 20, 840, 310, 420);
+neb1.addColorStop(0, 'rgba(77, 163, 255, 0.16)');
+neb1.addColorStop(0.55, 'rgba(110, 231, 216, 0.06)');
+neb1.addColorStop(1, 'rgba(7, 10, 20, 0)');
+ctx.fillStyle = neb1;
+ctx.fillRect(0, 0, W, H);
+
+const neb2 = ctx.createRadialGradient(1040, 450, 10, 1040, 450, 260);
+neb2.addColorStop(0, 'rgba(255, 184, 77, 0.12)');
+neb2.addColorStop(1, 'rgba(7, 10, 20, 0)');
+ctx.fillStyle = neb2;
+ctx.fillRect(0, 0, W, H);
+
+// 星空
+for (let i = 0; i < 420; i++) {
+  const x = rng() * W;
+  const y = rng() * H;
+  const r = 0.5 + rng() * 1.3;
+  const alpha = 0.15 + rng() * 0.65;
+  ctx.fillStyle = `rgba(215, 228, 255, ${alpha.toFixed(3)})`;
+  ctx.beginPath();
+  ctx.arc(x, y, r, 0, Math.PI * 2);
+  ctx.fill();
+}
+
+// ---- 全エッジ（通常分） ----
+for (const e of data.edges) {
+  if (s1EdgeSet.has(`${e.s}|${e.t}`)) continue;
+  const pa = pos.get(e.s), pb = pos.get(e.t);
+  const st = EDGE_STYLES[e.type] ?? EDGE_STYLES['導出'];
+  ctx.save();
+  ctx.strokeStyle = hexColor(st.color);
+  ctx.globalAlpha = st.opacity * 0.28;
+  ctx.lineWidth = st.lineStyle === 'solid' ? 1.15 : 1.0;
+  if (st.lineStyle === 'dashed') ctx.setLineDash([6, 4]);
+  else if (st.lineStyle === 'dotted') ctx.setLineDash([2, 4]);
+  ctx.beginPath();
+  ctx.moveTo(pa.x, pa.y);
+  ctx.lineTo(pb.x, pb.y);
+  ctx.stroke();
+  ctx.restore();
+}
+
+// ---- 通常ノード ----
+for (const n of nodes) {
+  if (s1Set.has(n.id)) continue;
+  const p = pos.get(n.id);
+  const deg = degree.get(n.id) ?? 0;
+  const r = 2.4 + Math.sqrt(deg) * 1.15;
+  const col = hexColor(GROUP_COLORS[n.group] ?? 0xffffff);
+
+  if (deg >= 6) {
+    const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r * 4.2);
+    g.addColorStop(0, col + '55');
+    g.addColorStop(1, col + '00');
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r * 4.2, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.save();
+  ctx.globalAlpha = 0.62;
+  ctx.fillStyle = col;
+  ctx.beginPath();
+  ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+}
+
+// ---- S1 の4辺（太く強調） ----
+for (let i = 0; i < s1.nodeIds.length - 1; i++) {
+  const a = s1.nodeIds[i], b = s1.nodeIds[i + 1];
+  const pa = pos.get(a), pb = pos.get(b);
+  const st = EDGE_STYLES[s1.edgeTypes[i]] ?? EDGE_STYLES['導出'];
+  const col = hexColor(st.color);
+
+  // 柔らかい光彩
+  ctx.save();
+  ctx.strokeStyle = '#6ee7d8';
+  ctx.globalAlpha = 0.35;
+  ctx.lineWidth = 10;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(pa.x, pa.y);
+  ctx.lineTo(pb.x, pb.y);
+  ctx.stroke();
+
+  // 本線
+  ctx.strokeStyle = col;
+  ctx.globalAlpha = 0.98;
+  ctx.lineWidth = 4;
+  ctx.beginPath();
+  ctx.moveTo(pa.x, pa.y);
+  ctx.lineTo(pb.x, pb.y);
+  ctx.stroke();
+  ctx.restore();
+}
+
+// ---- S1 の5ノードとラベル ----
+const FONT = '"Noto Sans CJK JP", "Noto Sans JP", sans-serif';
+for (const id of s1.nodeIds) {
+  const n = byId.get(id);
+  const p = pos.get(id);
+  const cfg = s1Coords[id];
+  const col = hexColor(GROUP_COLORS[n.group] ?? 0xffffff);
+  const r = 9.5;
+
+  const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r * 4.2);
+  g.addColorStop(0, col + 'cc');
+  g.addColorStop(0.4, col + '44');
+  g.addColorStop(1, col + '00');
+  ctx.fillStyle = g;
+  ctx.beginPath();
+  ctx.arc(p.x, p.y, r * 4.2, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.fillStyle = col;
+  ctx.beginPath();
+  ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.strokeStyle = '#ffffff';
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  // ラベル（S1 の5件のみ）
+  ctx.save();
+  ctx.font = `700 18px ${FONT}`;
+  ctx.textBaseline = 'middle';
+  ctx.textAlign = cfg.align;
+  const tx = p.x + cfg.lx;
+  const ty = p.y + cfg.ly;
+  const metrics = ctx.measureText(n.name);
+  const padX = 8, boxH = 28;
+  const boxW = metrics.width + padX * 2;
+  const boxX = tx - padX;
+  const boxY = ty - boxH / 2;
+
+  ctx.fillStyle = 'rgba(7, 10, 20, 0.84)';
+  ctx.strokeStyle = 'rgba(130, 165, 235, 0.5)';
+  ctx.lineWidth = 1.2;
+  ctx.beginPath();
+  ctx.roundRect(boxX, boxY, boxW, boxH, 8);
+  ctx.fill();
+  ctx.stroke();
+
+  ctx.fillStyle = '#f4f6fc';
+  ctx.fillText(n.name, tx, ty + 1);
+  ctx.restore();
+}
+
+// ---- 左側テキストの背景フェード（可読性確保） ----
+const leftFade = ctx.createLinearGradient(0, 0, 590, 0);
+leftFade.addColorStop(0, 'rgba(6, 9, 19, 0.96)');
+leftFade.addColorStop(0.72, 'rgba(6, 9, 19, 0.82)');
+leftFade.addColorStop(1, 'rgba(6, 9, 19, 0)');
+ctx.fillStyle = leftFade;
+ctx.fillRect(0, 0, 590, H);
+
+// ---- 左側タイトル・コピー・凡例 ----
+ctx.save();
+const leftX = 64;
+
+// 上部ラベル
+ctx.font = `700 17px ${FONT}`;
+ctx.fillStyle = '#6ee7d8';
+ctx.fillText('3D INTERACTIVE MAP', leftX, 138);
+
+// メインタイトル（幅300px縮小でも読めるサイズ・コントラスト）
+const titleGrad = ctx.createLinearGradient(leftX, 175, leftX + 460, 290);
+titleGrad.addColorStop(0, '#a8ceff');
+titleGrad.addColorStop(0.55, '#f4f6fc');
+titleGrad.addColorStop(1, '#ffd096');
+ctx.fillStyle = titleGrad;
+ctx.font = `900 58px ${FONT}`;
+ctx.fillText('数と法則の', leftX, 224);
+ctx.fillText('関連地図', leftX, 298);
+
+// コピー（Issue #10 / design.md §8 指定文言）
+ctx.fillStyle = '#e8edf9';
+ctx.font = `700 25px ${FONT}`;
+ctx.fillText('同じ数字に、', leftX, 374);
+ctx.fillText('同じ理由があるとは限らない。', leftX, 412);
+
+// 線種ミニ凡例（導出 vs 数字の一致のみ）
+const legY = 486;
+ctx.strokeStyle = hexColor(EDGE_STYLES['導出'].color);
+ctx.lineWidth = 4;
+ctx.setLineDash([]);
+ctx.beginPath();
+ctx.moveTo(leftX, legY);
+ctx.lineTo(leftX + 40, legY);
+ctx.stroke();
+
+ctx.fillStyle = '#d5dcf0';
+ctx.font = `600 17px ${FONT}`;
+ctx.textBaseline = 'middle';
+ctx.fillText('導出（実線）', leftX + 52, legY);
+
+const dotX = leftX + 195;
+ctx.strokeStyle = hexColor(EDGE_STYLES['数字の一致のみ'].color);
+ctx.lineWidth = 4;
+ctx.setLineDash([4, 6]);
+ctx.beginPath();
+ctx.moveTo(dotX, legY);
+ctx.lineTo(dotX + 40, legY);
+ctx.stroke();
+ctx.setLineDash([]);
+ctx.fillStyle = '#aeb8d4';
+ctx.fillText('数字の一致のみ（点線）', dotX + 52, legY);
+
+// フッター URL
+ctx.fillStyle = '#8b96b8';
+ctx.font = `500 16px ${FONT}`;
+ctx.fillText('ypsilonmeister.github.io/number-law-map', leftX, 558);
+ctx.restore();
+
+document.body.dataset.ready = 'true';
+</script>
+</body>
+</html>
