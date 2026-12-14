@@ -1,0 +1,294 @@
+﻿数と法則の関連地図（Issue #9）basis_en・固有名詞 desc_en 改訂案（W-358）
+* 作成者：みお
+* 作成日：2026-12-14
+* 対象リポジトリ：ypsilonmeister/number-law-map（main @ 9591ef60、全147ノード・全204エッジ）
+* 対象依頼：AI仕事板 W-358
+概要
+* 1. プロジェクト固有名詞ノード（9件）の desc_en 改訂案：音訳（Haritsuke Theory / Kanjiron / HQC）を正式名として維持しつつ、各ノードの desc_en 末尾に意味訳と「本プロジェクトの仮説モデルである旨」の短い補足を追記した差分案を収録。
+* 2. basis_en（エッジ全204件の『根拠』英訳）：現行 edges_merged.csv の全204件について、(始点, 終点, 種別) のキーでそのまま結合・取り込み可能な CSV 形式で作成（数式・数値・固有名詞は原文表記を保持、全件一意・欠損ゼロを検証済み）。
+1. プロジェクト固有名詞ノードの desc_en 改訂案（全9件）
+1-1. 現行との差分対照表
+id
+	name_en
+	現行 desc_en
+	改訂案 desc_en
+	変更点（補足内容）
+	HQC
+	HQC c₁ ∼ c₁ + n/24
+	Normalization ambiguity of the k=1 perturbative coefficient (merged with W-255 HQC_24 hub, including c ∈ 24Z, (1/24)Z, etc.)
+	Normalization ambiguity of the k=1 perturbative coefficient (merged with W-255 HQC_24 hub, including c ∈ 24Z, (1/24)Z, etc.; HQC: Hyperbolic Quantum Consistency, an original project hypothesis)
+	HQC の展開形とプロジェクト独自仮説である旨を補足
+	HQC6
+	HQC c₁ representative 1/6
+	One of the real-part representatives appearing in the figure-eight knot
+	One of the real-part representatives appearing in the figure-eight knot (HQC: Hyperbolic Quantum Consistency, an original project hypothesis)
+	HQC の意味・プロジェクト独自仮説を補足
+	BPERI
+	Old B-branch perihelion ratio 1/6
+	Weak-field ratio at β = 3/2, γ = 0 (merged with W-255 Haritsuke_1_6)
+	Weak-field ratio at β = 3/2, γ = 0 (merged with W-255 Haritsuke_1_6; Haritsuke Theory: Crucifixion-to-Time Theory, an original speculative physics model in this project)
+	Haritsuke Theory の意味訳と独自模型である旨を補足
+	BNEW
+	New B-branch perihelion ratio 1/3
+	Candidate specification at β = 1, γ = 0
+	Candidate specification at β = 1, γ = 0 (Haritsuke Theory: Crucifixion-to-Time Theory, an original speculative physics model in this project)
+	Haritsuke Theory（磔理論）系候補である旨と意味訳を補足
+	HARITSUKE_5_6
+	Haritsuke Theory 5/6
+	A-branch (γ=1, β=3/2) perihelion precession ratio (2+2γ−β)/3 = 5/6
+	A-branch (γ=1, β=3/2) perihelion precession ratio (2+2γ−β)/3 = 5/6 (Crucifixion-to-Time Theory, an original speculative physics model in this project)
+	意味訳（Crucifixion-to-Time Theory）と独自模型の補足を追記
+	HARITSUKE_17_3
+	Haritsuke Theory 17/3
+	B-branch Nordtvedt parameter η_N = 17/3 under current M1–M4
+	B-branch Nordtvedt parameter η_N = 17/3 under current M1–M4 (Crucifixion-to-Time Theory, an original speculative physics model in this project)
+	意味訳と独自模型の補足を追記
+	HARITSUKE_29_3
+	Haritsuke Theory 29/3
+	A-branch Nordtvedt parameter η_N = 29/3 under current M1–M4
+	A-branch Nordtvedt parameter η_N = 29/3 under current M1–M4 (Crucifixion-to-Time Theory, an original speculative physics model in this project)
+	意味訳と独自模型の補足を追記
+	HARITSUKE_0_893
+	Haritsuke Theory 0.893
+	Central lapse N(0) ≈ 0.893 at m=0.3, σ=2 (coordinate speed upper bound)
+	Central lapse N(0) ≈ 0.893 at m=0.3, σ=2 (coordinate speed upper bound; Crucifixion-to-Time Theory, an original speculative physics model in this project)
+	意味訳と独自模型の補足を追記
+	KANJIRON_GAMMA
+	Kanjiron Gamma 24.73
+	Static buckling threshold Γ_cont ≈ 24.733414 for the soft core
+	Static buckling threshold Γ_cont ≈ 24.733414 for the soft core (Kanjiron: Winding-Time Theory, an original speculative physics model in this project)
+	意味訳（Winding-Time Theory）と独自模型の補足を追記
+	1-2. 取り込み用 CSV（id, desc_en）
+v
+id,desc_en
+HQC,"Normalization ambiguity of the k=1 perturbative coefficient (merged with W-255 HQC_24 hub, including c ∈ 24Z, (1/24)Z, etc.; HQC: Hyperbolic Quantum Consistency, an original project hypothesis)"
+HQC6,"One of the real-part representatives appearing in the figure-eight knot (HQC: Hyperbolic Quantum Consistency, an original project hypothesis)"
+BPERI,"Weak-field ratio at β = 3/2, γ = 0 (merged with W-255 Haritsuke_1_6; Haritsuke Theory: Crucifixion-to-Time Theory, an original speculative physics model in this project)"
+BNEW,"Candidate specification at β = 1, γ = 0 (Haritsuke Theory: Crucifixion-to-Time Theory, an original speculative physics model in this project)"
+HARITSUKE_5_6,"A-branch (γ=1, β=3/2) perihelion precession ratio (2+2γ−β)/3 = 5/6 (Crucifixion-to-Time Theory, an original speculative physics model in this project)"
+HARITSUKE_17_3,"B-branch Nordtvedt parameter η_N = 17/3 under current M1–M4 (Crucifixion-to-Time Theory, an original speculative physics model in this project)"
+HARITSUKE_29_3,"A-branch Nordtvedt parameter η_N = 29/3 under current M1–M4 (Crucifixion-to-Time Theory, an original speculative physics model in this project)"
+HARITSUKE_0_893,"Central lapse N(0) ≈ 0.893 at m=0.3, σ=2 (coordinate speed upper bound; Crucifixion-to-Time Theory, an original speculative physics model in this project)"
+KANJIRON_GAMMA,"Static buckling threshold Γ_cont ≈ 24.733414 for the soft core (Kanjiron: Winding-Time Theory, an original speculative physics model in this project)"
+
+
+
+## 2. エッジ全204件 `basis_en`（CSV・前半 1〜102行）
+
+
+```csv
+始点,終点,種別,basis_en
+ATIYAH_SINGER,PI3,導出,Computes the Adams e-invariant (∈ (1/24)Z/Z) via the APS η-invariant and transgression term ∫Â~
+B2,HQC,導出,Arithmetic origin of boundary CFT -c/24 and the perturbative normalization ambiguity (1/24)Z
+B2,NUM6,定義,Value 1/6
+B2,PI3,導出,"Adams J(X) IV gives order = B2/4 = 1/24, hence denominator 24"
+B2,ZETA2,導出,ζ(2) = π²B₂
+B2,ZETAM1,導出,ζ(1−2k) = −B_{2k}/(2k) (k=1 gives ζ(−1) = −1/12)
+BERN,B2,導出,Coefficient of t²/2! in the generating function
+BERN,E2,導出,E₂ = 1 − (4/B₂) Σσ₁(n)qⁿ
+BERN,E4,導出,E₄ = 1 − (8/B₄) Σσ₃(n)qⁿ; B₄ = −1/30
+BERN,E6,導出,E₆ = 1 − (12/B₆) Σσ₅(n)qⁿ; B₆ = 1/42
+BERN,EM,導出,Correction terms B₂ₖ/(2k)!
+BERN,ZETAM1,導出,ζ(1−2k) = −B₂ₖ/(2k); k = 1
+BPERI,B2,数字の一致のみ,"Both equal 1/6, but Bernoulli numbers do not appear in the PPN derivation; pure numerical coincidence with no mathematical or physical link"
+BPERI,HQC,数字の一致のみ,Only the arithmetic relation 1/6 = 4/24; no map or action is defined
+BPERI,HQC6,数字の一致のみ,"Same value, but the HQC representative is normalization-dependent while perihelion precession is a ratio of observables"
+BPERI,NUM6,定義,Ratio 1/6 in the old specification
+C01,C02,導出,"Separation of variables in a central field (hydrogen-like atom) yields n, l, m_l (m_s is relativistic / spin postulate)"
+C01,C05,近似,Adiabatic separation by nuclear-to-electron mass ratio (defines the potential energy surface)
+C02,C04,導出,"2(2l+1) gives 2, 6, 10, 14 for l=0,1,2,3, forming the block structure of the periodic table"
+C02,C06,導出,"Symmetry and nodal structure of basis orbitals (s, p, d) determine bonding vs. antibonding MOs"
+C03,C04,導出,Closed-shell structure cannot arise without the limit of 2 electrons per orbital (m_s = ±1/2)
+C05,C06,近似,"One-electron mean-field (Hartree-Fock), LCAO, and Kohn-Sham approximations for many-electron systems"
+C07,C06,導出,Symmetry-adapted linear combinations (SALC) block-diagonalize the secular equation
+C07,C08,導出,Direct-product decomposition and character tables strictly determine zero/nonzero transition dipole moments
+C09,C10,導出,F = −k_B T ln Z and G = F + PV derive macroscopic thermodynamic quantities from microstates
+C09,C13,近似,Transition state theory (Eyring equation) derives from partition function ratios via quasi-equilibrium and transmission coefficient κ
+C10,C11,導出,From chemical potential μ_i = μ_i° + RT ln a_i and equilibrium Σν_i μ_i = 0 follows ΔG° = −RT ln K
+C10,C13,近似,"Arrhenius equation is empirical, but connects to activation free energy via Eyring ΔG‡ = ΔH‡ − TΔS‡"
+C10,C15,導出,Derives the Nernst equation from ΔG = −nFE and ΔG = ΔG° + RT ln Q
+C11,C14,導出,Taking the logarithm of the acid dissociation equilibrium K_a yields the Henderson-Hasselbalch equation
+C11,C15,導出,"At equilibrium E = 0, Q = K gives E° = (RT/nF) ln K"
+C12,C09,導出,Boltzmann factor exp(−βE) emerges from maximizing entropy (Lagrange multipliers)
+C12,C11,導出,Logarithmic term ln a_i in chemical potential and its exponential relation to equilibrium constant K
+C12,C13,導出,Exact solution of first-order kinetics d[A]/dt = −k[A] and the exponential activation factor
+C12,C14,定義,pH = −log₁₀ a_{H+} (human convention mapping orders-of-magnitude concentration changes to a compact scale)
+CASIMIR,HQC,導出,Ground-state energy −c/24 of a 1D periodic boson (dependent on boundary conditions and normalization)
+CFTRANK,NUM24,定義,Central charge 24
+CFTVAC,CFTRANK,導出,Cylinder vacuum energy of 24 free bosons is −1; the count 24 itself is an assumption
+CFTVAC,ETA,導出,Cylinder oscillator character q^(−1/24) ∏(1−qⁿ)⁻¹ = 1/η
+CFTVAC,STRING26,導出,Standard derivation where Lorentz consistency requires transverse intercept (D−2)/24 = 1; other assumptions exist
+DELTA,J,定義,j = E₄³/Δ
+DELTA,THETA,導出,E₄³ − 720Δ; both terms are required
+E4,DELTA,導出,Δ = (E₄³ − E₆²)/1728
+E4,MOD,定義,One of the generators of the modular form ring
+E6,DELTA,導出,Same as above (Δ = (E₄³ − E₆²)/1728); requires both E₄ and E₆
+E6,MOD,定義,One of the generators of the modular form ring
+E8,NIEM,導出,The direct sum of three E₈ lattices is one example of a Niemeier lattice (distinct from the Leech lattice)
+PATH_INTEGRAL,ENTROPY_INFO,導出,Derives the canonical distribution and entropy from the statistical-mechanical partition function Z
+ETA,DELTA,定義,"24th power of η, forming a weight-12 cusp form"
+ETA,E2,導出,24q d(log η)/dq = E₂
+ETA,ETA24,導出,T-transformation phase of q^(1/24)
+ETA,LATCFT,導出,Character Θ_Λ / η²⁴ containing the oscillator factor η⁻²⁴
+ETA24,NUM24,定義,Order 24 of the phase
+ETA24,PI3,数字の一致のみ,Orders match (24); this catalog shows no natural map or shared generating mechanism
+GOLAY,LEECH,導出,Lattice construction from the Golay code; requires an additional twist etc.
+HARITSUKE_0_893,peri,定義,"Both use Model B N = (1+a)⁻¹, where 0.893 is a coordinate value at specific parameters (m = 0.3, σ = 2)"
+HQC,HQC6,導出,1/6 = 4/24 is one representative of the same quotient class; the numerical value is not invariant
+HQC,NUM24,定義,Denominator 24 of the normalization ambiguity unit 1/24
+HQC6,NUM6,定義,Representative value 1/6
+KANJIRON_GAMMA,HQC,数字の一致のみ,Soft-core buckling numerical approximation ≈ 24.73 is unrelated to 24
+LATCFT,MOON,導出,Z₂ orbifold construction
+LEECH,LATCFT,導出,Lattice VOA construction; c = rank Λ
+LEECH,NUM24,定義,Lattice rank 24
+LEECH,PACK,導出,Optimal sphere-packing theorem using modular forms
+LEECH,THETA,定義,Generating function of lattice vectors by norm
+Lambda,lP,近似,Cutting off vacuum energy at the Planck scale overshoots by ~120 orders of magnitude; the derivation fails
+MOD,THETA,導出,"Uniquely determined by the weight-12 space, constant term, and no-roots condition"
+MOON,MONSTER,導出,Automorphism group identification theorem
+NIEM,LEECH,定義,Characterized as the unique rootless isomorphism class
+NIEM,NUM24,定義,Number of isomorphism classes is 24; a distinct fact from the lattice rank
+NOETHER,KANJIRON_GAMMA,定義,"The conservation law (n; k) in Kanjiron comes from symmetry, but is not directly tied to the buckling value 24.73"
+PATH_INTEGRAL,CASIMIR,類比,Connects to the 2D CFT vacuum shift as a partition function on an imaginary-time periodic torus
+PI3,CS_FRAMING,類比,"W-193 check: doubling map introduces signature correction σ(W)/8, not isomorphic unless c ∈ 8Z"
+PI3,HQC,数字の一致のみ,Distinct structures Z/24 vs. (1/24)Z; conflating the quotients is invalid
+PI3,MONSTER_ANOMALY,数字の一致のみ,"W-192/W-197 check: both have order 24, but no natural map or isomorphism is established"
+PI3,NUM24,定義,"Group order 24, not a dimension"
+alpha,Rinf,定義,R∞ = α² m_e c / (2h)
+me,Rinf,定義,Same as above (R∞ = α² m_e c / (2h))
+STRING24,CFTRANK,類比,Same CFT of 24 free transverse oscillators; cannot be identified with compactification or chiral VOA
+STRING24,NUM24,定義,Number of transverse directions is 24
+STRING26,STRING24,導出,D − 2 = 24 in light-cone gauge
+THETA,LATCFT,導出,Character equals j − 720
+WITTEN_CS,CS_FRAMING,導出,2-framing correction is required to preserve topological invariance of the 3D CS partition function
+WITTEN_CS,HQC,導出,Context of the 2-loop ambiguity (1/24)Z in complex CS perturbation theory (W-195/W-196)
+ZETA,ZETA2,定義,Value at s = 2
+ZETA,ZETAM1,定義,Analytic continuation value at s = −1
+ZETAM1,CASIMIR,導出,Zeta regularization of zero-point energy sums (1D: ζ(−1)/2 = −1/24; 3D: ζ(−3) = 1/120)
+ZETAM1,CFTVAC,導出,Standard oscillator regularization gives ½ζ(−1) = −1/24
+alpha,a0,定義,a0 = ħ / (m_e c α)
+me,a0,定義,Same as above (a0 = ħ / (m_e c α))
+G,aG,定義,α_G = G m_p² / (ħc)
+mp,aG,定義,Same as above (α_G = G m_p² / (ħc))
+ae,alpha,導出,Infers α from the QED perturbation series a_e = α/2π + …
+c,alpha,定義,Same as below (α = e² / (4πε0ħc))
+e,alpha,定義,α = e² / (4πε0ħc)
+alpha,eps0,定義,"Since the 2019 SI redefinition, ε0 is determined from measurements of α"
+h,alpha,定義,Same as α = e² / (4πε0ħc) (includes ħ)
+gammaPPN,defl,導出,Factor of (1 + γ)/2
+gr,defl,導出,Ratio equals 1 in GR
+dirac_ln,aG,数字の一致のみ,Both 1/α_G and the age-of-universe ratio are ~1e39–40; time variation of G is ruled out by observation
+eddington137,alpha,数字の一致のみ,"1/α = 137.036, not an integer"
+etaN,HARITSUKE_17_3,導出,"Evaluated at M1–M4 (γ = 0, β = 3/2, α1 = −4, α2 = −1, ζ2 = 2)"
+
+2. エッジ全204件 `basis_en`（CSV・後半 103〜204行）
+
+## 3. エッジ全204件 `basis_en`（CSV・後半 103〜204行）
+
+
+```csv
+始点,終点,種別,basis_en
+etaN,HARITSUKE_29_3,導出,"Evaluated at M1–M4 (γ = 1, β = 3/2, α1 = −8, α2 = −1, ζ2 = −1)"
+alpha1,etaN,導出,Enters the general PPN expression for η_N
+betaPPN,etaN,導出,η_N = 4β − γ − 3 − … (fully conservative theory form)
+gammaPPN,etaN,導出,Same as above (η_N = 4β − γ − 3 − …)
+xi,etaN,導出,Same as above (η_N = 4β − γ − 3 − …)
+gammaPPN,gpb,導出,Geodetic precession scales as (1 + 2γ)/3
+gr,newton,近似,"Weak-field, slow-motion limit"
+gr,schw,導出,Exact vacuum spherically symmetric solution
+G,lP,定義,Quantity built by dimensional analysis
+h,lP,定義,Same as above (dimensional analysis)
+lenz,mu,数字の一致のみ,"6π⁵ = 1836.118, differing at the 6th digit (2nd decimal place); no derivation"
+G,mP,定義,Same as above (dimensional analysis)
+maxwell,coulomb,導出,Electrostatic case
+mp,qed,類比,Most of the proton mass comes from QCD; shares only the gauge-theory framework with QED
+me,mu,定義,Definition of the mass ratio
+mp,mu,定義,Definition of the mass ratio
+etaN,nordt,導出,Lunar orbit polarization amplitude is proportional to η_N
+peri,BPERI,導出,"Exact value obtained by substituting γ = 0, β = 3/2"
+peri,HARITSUKE_5_6,導出,"Exact value obtained by substituting γ = 1, β = 3/2"
+betaPPN,peri,導出,Enters (2 + 2γ − β)/3
+gammaPPN,peri,導出,(2 + 2γ − β)/3
+gr,peri,導出,Ratio equals 1 in GR (Mercury: 43″/century)
+planck_law,h,定義,ħ enters the formula
+ppn,BNEW,近似,"Weak-field 1PN, β = 1, γ = 0 gives (2 − 1)/3"
+ppn,BPERI,近似,"Weak-field 1PN, β = 3/2, γ = 0 gives (2 − 3/2)/3"
+ppn,alpha1,定義,Parameter of the PPN framework
+ppn,betaPPN,定義,Parameter of the PPN framework
+ppn,gammaPPN,定義,Parameter of the PPN framework
+gr,ppn,近似,Weak-field expansion of GR gives γ = β = 1
+ppn,xi,定義,Parameter of the PPN framework
+qed,ae,導出,Loop calculations predict a_e
+qed,maxwell,近似,Classical limit
+G,rs,定義,r_s = 2GM/c²
+schw,rs,定義,Parameter of the Schwarzschild solution
+gammaPPN,shapiro,導出,Factor of (1 + γ)/2
+kB,sigmaSB,導出,Includes k_B⁴ in the Stefan–Boltzmann constant
+planck_law,sigmaSB,導出,Integrating Planck's law over all frequencies
+newton,zgrav,導出,"To first order, determined solely by the equivalence principle and Newtonian potential"
+mu,C05,近似,C05 relies on nuclear-to-electron mass ratio > ~1836 (μ = m_p/m_e); Born & Oppenheimer (1927) used (m_e/M)^(1/4) as small expansion parameter (verified in W-316)
+C09,kB,定義,k_B appears directly as a constant in Z = Σ exp(−E_i/k_B T) and F = −k_B T ln Z (verified in W-316)
+C09,ENTROPY_INFO,導出,Statistical entropy S = k_B(ln Z + β) is derived from partition function Z (verified in W-316; 1902 marks the statistical-thermodynamic link)
+CASIMIR,CFTVAC,導出,CFTVAC (−1/24 for a 1D cylindrical free boson) is a 1D special case of the Casimir vacuum shift; −c/24 identification by Blöte–Cardy–Nightingale / Affleck (1986) (verified in W-316)
+TMF,TMF_PI3,導出,Low-degree homotopy group computation in Hopkins (2002) §4.3
+PI3,TMF_PI3,導出,"Unit map S → tmf from sphere spectrum is an isomorphism in degrees ≤ 6 (§4.3), not a mere order coincidence"
+TMF,TMF_DELTA,導出,"Hopkins–Mahowald image theorem Prop. 4.6; minimum coefficient of pure Δ^k term is 24/gcd(24, k)"
+DELTA,TMF_DELTA,定義,"c₄ = E₄, c₆ = E₆, c₄³ − c₆² = 1728Δ; same integral-coefficient discriminant lifting problem"
+TMF,TMF_THETA,導出,Hopkins Prop. 5.12: existence of lifts for theta series of even unimodular lattices
+THETA,TMF_THETA,導出,Leech is a positive-definite even unimodular lattice; 720 = 30×24 in E₄³ − 720Δ satisfies the image condition
+TMF_DELTA,TMF_THETA,導出,Prop. 5.12 uses divisibility from Prop. 4.6 and Thm. 5.10; requires the lattice hypothesis
+PI3,ADAMS_E,導出,3D real e-invariant injects Z/24 into the 24-torsion of Q/Z (W-193 and Adams J(X) IV)
+ADAMS_E,CS_FRAMING,類比,W-193 shows doubled framing picks up a signature correction and is not bordism-invariant in general; conditional comparison for c ∈ 8Z is not an isomorphism
+CS_2FRAME,CS_FRAMING,定義,Witten's phase under change of 2-framing; Atiyah provides the canonical choice
+MOON,MONSTER_ANOMALY,導出,Anomaly class of the Monster action on V♮; Johnson-Freyd's order-24 theorem (2017 preprint)
+MONSTER_ANOMALY,DW_MONSTER,導出,Pullback of background bundle f evaluated on closed 3-manifolds; treated as a relative theory on boundaries due to anomaly inflow
+MONSTER_ANOMALY,NUM24,定義,"Order of the specific class ω♮; not the order of all H³, the group size, or the central charge"
+MOON,MOON_TMF_DIV,導出,Lin (2022) verifies partition-function divisibility via symmetric orbifolds and subgroups
+TMF_DELTA,MOON_TMF_DIV,類比,Research comparing against the same divisibility yardstick; does not claim an actual tmf class or ω♮ → π₃ tmf map
+TMF_PI3,NUM24,定義,Order 24 of π₃ tmf
+TMF_DELTA,NUM24,定義,Minimum positive coefficient 24 required to lift a pure Δ term (k = 1)
+GSW_NORM,HQC,定義,Normalization ambiguity of GSW (2023) adopted as the k=1 c₁-quotient in W-195 and reproduced in W-196
+qcd,asymfree,導出,Follows from the 1-loop β-function for SU(3) with n_f ≤ 16
+asymfree,alphas,導出,Governs the running of αs
+alphas,LQCD,定義,ΛQCD is the integration constant of the running of αs (scheme-dependent)
+dimtrans,LQCD,導出,Λ = μ exp(−2π/(β₀ αs(μ)))
+latqcd,qcd,定義,Lattice QCD is one nonperturbative definition of QCD
+latqcd,mp,導出,Reproduces m_p to ~1% from quark masses and one scale (numerical simulation)
+LQCD,mp,近似,m_p is a few times ΛQCD; most of the proton mass comes from binding energy
+LQCD,mu,近似,μ arises from ΛQCD divided by y_e v; the exact ratio cannot be derived
+dimtrans,aG,近似,Exponential smallness of ΛQCD/m_P from logarithmic running explains the order of magnitude of α_G (on the m_p side)
+alphas,alpha,類比,Both are running couplings with opposite signs of β
+qcd,qed,類比,Same gauge-theory framework (non-Abelian vs. Abelian)
+fermi4,GF,定義,G_F is the coupling constant of the 4-fermion interaction
+ew,fermi4,導出,Low-energy limit of W-boson exchange
+ew,GF,導出,G_F / √2 = g² / (8 M_W²)
+GF,vev,導出,"At tree level, v = (√2 G_F)^(−1/2)"
+ew,thetaW,定義,tan θ_W = g′/g
+MW,thetaW,定義,On-shell definition sin²θ_W ≡ 1 − M_W²/M_Z²
+higgsmech,MW,導出,M_W = g v / 2
+higgsmech,MZ,導出,M_Z = √(g² + g′²) v / 2
+ew,qed,導出,Unbroken U(1) subgroup is QED; e = g sin θ_W
+thetaW,alpha,定義,α = g² sin²θ_W / (4π)
+higgsmech,ew,定義,Electroweak theory is defined via symmetry breaking by the Higgs mechanism
+MH,lamH,定義,"At tree level, λ = M_H² / (2v²)"
+vev,lamH,定義,Same as above (λ = M_H² / (2v²))
+yukawa,me,定義,m_e = y_e v / √2; y_e is an input parameter
+ytop,yukawa,定義,y_t is the top-quark Yukawa coupling
+koide,me,数字の一致のみ,Q matches 2/3 to ~1e-5; no derivation
+dmsq,numass,定義,Oscillations measure differences of squared masses
+pmns,dmsq,導出,Oscillation probability ∝ sin²2θ · sin²(Δm² L / 4E)
+seesaw,numass,近似,m_ν ~ y²v² / M_R; hypothesis with unknown M_R
+numass,ew,類比,"Enters via Yukawa extension, absent from the minimal Standard Model"
+vev,Lambda,近似,Higgs vacuum energy estimate exceeds observed Λ by ~55 orders of magnitude
+hierarchy,vev,定義,Asks why v/m_P is so small
+hierarchy,mP,定義,Same as above (why v/m_P is so small)
+ZERO_NEG,IMAGINARY,類比,Conceptual parallel of extending the number system (acceptance of 0 and negatives preceded imaginary numbers)
+YUKAWA_MESON,yukawa,類比,Formal link as interactions named after Yukawa (nuclear force vs. Higgs coupling)
+qcd,YUKAWA_MESON,近似,Meson-exchange picture emerges as a low-energy effective description of QCD (long-range nucleon–nucleon regime)
+fermi4,YUKAWA_MESON,類比,Formal parallel where mediator exchange looks like a point-like 4-body interaction at low energy
+ZERO_NEG,INTEGERS,定義,Integers are defined by adjoining 0 and negative numbers to the natural numbers
+IMAGINARY,COMPLEX,定義,"Complex numbers are defined as a + bi using real a, b and imaginary unit i"
+COMPLEX,EULER_FORMULA,導出,Power-series expansion of the exponential function over complex numbers links it to trigonometric functions
+C12,EULER_FORMULA,導出,Obtained by extending the real exponential power series to complex arguments
+```
+

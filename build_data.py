@@ -189,7 +189,7 @@ def main():
             s, t = r["始点"], r["終点"]
             eyear = (r.get("関係発見年") or "").strip()
             edges.append({
-                "s": s, "t": t, "type": r["種別"], "basis": r["根拠"],
+                "s": s, "t": t, "type": r["種別"], "basis": r["根拠"], "basis_en": (r.get("basis_en") or "").strip() or None,
                 "source": r["出所W番号"],
                 "year": int(eyear) if eyear.lstrip("-").isdigit() else None,
                 "yearConf": (r.get("年確度（エッジ）") or "").strip(),
