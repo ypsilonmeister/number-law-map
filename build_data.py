@@ -13,6 +13,18 @@ import csv, json, re, sys
 DEFAULT_GROUP = "物理"
 
 FIELD_TO_GROUP: dict[str, str] = {
+    "古典幾何": "数学",
+    "数論／古典幾何": "数学",
+    "古典幾何／解析": "数学",
+    "解析幾何": "数学",
+    "解析幾何／複素解析": "数学",
+    "幾何学": "数学",
+    "微分幾何": "数学",
+    "トポロジー": "数学",
+    "代数幾何／トポロジー": "数学",
+    "群論／幾何": "数学",
+    "古典力学／幾何": "物理",
+    "重力／場の量子論": "物理",
     "QED": "物理",
     "プロジェクト物理": "プロジェクト",
     "モジュラー形式": "数学",
@@ -76,6 +88,18 @@ FIELD_TO_GROUP: dict[str, str] = {
 }
 
 FIELD_EN: dict[str, str] = {
+    "古典幾何": "Classical geometry",
+    "解析幾何": "Analytic geometry",
+    "幾何学": "Geometry",
+    "微分幾何": "Differential geometry",
+    "トポロジー": "Topology",
+    "代数幾何／トポロジー": "Algebraic geometry / Topology",
+    "群論／幾何": "Group theory / Geometry",
+    "重力／場の量子論": "Gravity / Quantum field theory",
+    "古典力学／幾何": "Classical mechanics / Geometry",
+    "解析幾何／複素解析": "Analytic geometry / Complex analysis",
+    "古典幾何／解析": "Classical geometry / Analysis",
+    "数論／古典幾何": "Number theory / Classical geometry",
     "QED": "QED",
     "プロジェクト物理": "Project Physics",
     "モジュラー形式": "Modular Forms",

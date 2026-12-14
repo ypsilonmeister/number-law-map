@@ -59,7 +59,8 @@ test('nextPlayYear は序章をエポック年で進め、5年刻みでも次の
   const tl = epochTimeline(data.nodes);
   const range = { min: 1600, max: 2026 };
   assert.equal(nextPlayYear(START_YEAR, tl, range), -2000);
-  assert.equal(nextPlayYear(-2000, tl, range), -300);
+  assert.equal(nextPlayYear(-2000, tl, range), -500);
+  assert.equal(nextPlayYear(-500, tl, range), -300);
   assert.equal(nextPlayYear(-300, tl, range), -250);
   assert.equal(nextPlayYear(-250, tl, range), 628);
   assert.equal(nextPlayYear(628, tl, range), 1545);

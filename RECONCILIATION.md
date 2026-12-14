@@ -380,3 +380,11 @@ W-314 §2 の照合（対象は W-254 収録の数値、基準は CODATA 2022＝
 - 追加ノード1件: ENTROPY エントロピー（熱力学、1865 確実）。エポック文は付けなかった（1865 は maxwell のエポックと同年で、実データ通し再生の「1段で2件以上発火しない」不変条件に触れるため）。
 - 追加エッジ3件: CARNOT→ENTROPY［導出］（クラウジウスの定理、1865 確実）／ENTROPY→kB［定義］（ボルツマンの S = k ln W、1877 推定。C09→kB と同じ「理論が定数を導入した」型）／ENTROPY→ENTROPY_INFO［類比］（形の同型とフォン・ノイマンの命名助言、1948 確実）。
 - 残る孤立ノードは PLACE_VALUE（土台として意図的）／GODEL／HABER_BOSCH／REFRIGERATOR（いずれも「応用」にあたる接続しかなく、監査判定で意図的に孤立）。
+
+## 27. 幾何学ラウンド（W-362 なぎ／W-363 かなめ／W-364 みお）の突き合わせ（2026-12-15）
+
+- 提案は新規ノード34・エッジ51。IDの衝突は3者の間にも既存152ノードとも無し。採用はノード34件・エッジ50件、総186ノード・260エッジ（数学80・物理80に並んだ）。
+- 裁定で変えた点: (1) HAWKING→ENTROPY_INFO［類比］（かなめ）は、§26 で ENTROPY が入ったため ENTROPY→HAWKING［類比］1973推定（ベッケンシュタインの第二法則との類比）へ差し替え。(2) PLATONIC_SOLIDS→E8［類比］（みお）は ICOSA→E8［導出］（かなめ、イコシアン環からの構成）と同内容のため不採用。(3) PI→KEPLER_CONJ［定義］（みお）は「密度の式に π が現れるだけ」として不採用。(4) FRACTAL→HAUSDORFF_DIM［導出］（みお）は向きを反転し HAUSDORFF_DIM→FRACTAL［定義］1975（マンデルブロの定義）とした。(5) 既存の HYPERBOLIC→HQC6［類比］は FIGURE_EIGHT→HQC6［導出］（みお）の追加に伴い置き換え（削除）。(6) GOLDEN_RATIO の年確度は確実→推定（PRIMES の -300 推定と整合）、PLATONIC_SOLIDS は -360 推定とした。
+- エポックは9件採用（SQRT2_IRR -500／ANALYTIC_GEOM 1637／SIN_PRODUCT 1735／BUFFON 1777／KEPLER_CONJ 1611／EGREGIUM 1827／RIEMANN_GEOM 1854／HAWKING 1974／FIGURE_EIGHT 1978）。見送った候補と理由: PYTHAGORAS -1800・EUCLID_GEOM -300・GOLDEN_RATIO -300（PRIMES の -300 と同年衝突、または序章が間延びする）、KEPLER_CONIC_ORBIT 1687（newton のエポックと同年）、PROJECTIVE 1822（近接する EGREGIUM 1827 を優先）。
+- 新規分野12種（古典幾何・解析幾何・幾何学・微分幾何・トポロジー等）を FIELD_TO_GROUP（数学。古典力学／幾何と重力／場の量子論のみ物理）と FIELD_EN へ登録。fallback 警告ゼロ、field_en 欠損ゼロ。
+- かなめ・みおの保留分（RIEMANN_GEOM→gr 直接線、ERLANGEN→NOETHER、K3→GOLAY のマシュー・ムーンシャイン、PROJECTIVE→GOLAY 等）は提案どおり保留のまま記録する。
