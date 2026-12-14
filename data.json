@@ -2717,6 +2717,24 @@
    "epoch": null,
    "nobel": null,
    "desc_en": "A geometry with infinitely many parallels through a point, built by Lobachevsky and Bolyai by dropping Euclid’s fifth postulate"
+  },
+  {
+   "id": "ENTROPY",
+   "name": "エントロピー",
+   "field": "熱力学",
+   "group": "物理",
+   "desc": "クラウジウスがカルノーサイクルの解析から導入した状態量。可逆過程では dS = δQ/T",
+   "year": 1865,
+   "yearConf": "確実",
+   "source": "2026-12-15補遺",
+   "step": 1,
+   "wiki": "エントロピー",
+   "wiki_en": "Entropy",
+   "field_en": "Thermodynamics",
+   "name_en": "Entropy",
+   "epoch": null,
+   "nobel": null,
+   "desc_en": "A state function introduced by Clausius from his analysis of the Carnot cycle; dS = δQ/T for reversible processes"
   }
  ],
  "edges": [
@@ -5007,6 +5025,39 @@
    "year": 1978,
    "yearConf": "推定",
    "step": 1
+  },
+  {
+   "s": "CARNOT",
+   "t": "ENTROPY",
+   "type": "導出",
+   "basis": "クラウジウスはカルノーサイクルの解析（クラウジウスの定理）から、可逆過程で dS = δQ/T となる状態量エントロピーを導いた",
+   "basis_en": "Clausius derived entropy, a state function with dS = δQ_rev/T, from his analysis of the Carnot cycle (the Clausius theorem)",
+   "source": "2026-12-15補遺",
+   "year": 1865,
+   "yearConf": "確実",
+   "step": 89
+  },
+  {
+   "s": "ENTROPY",
+   "t": "kB",
+   "type": "定義",
+   "basis": "ボルツマンの S = k ln W が、エントロピーと微視的状態の数 W を結ぶ定数 k を導入した",
+   "basis_en": "Boltzmann's S = k ln W introduced the constant k linking entropy to the number of microstates W",
+   "source": "2026-12-15補遺",
+   "year": 1877,
+   "yearConf": "推定",
+   "step": 2
+  },
+  {
+   "s": "ENTROPY",
+   "t": "ENTROPY_INFO",
+   "type": "類比",
+   "basis": "シャノンの情報エントロピー −Σp log p は熱力学エントロピーと同型の形を持ち、フォン・ノイマンの助言で「エントロピー」と名付けられた",
+   "basis_en": "Shannon's information entropy −Σp log p has the same form as thermodynamic entropy and was named 'entropy' on von Neumann's advice",
+   "source": "2026-12-15補遺",
+   "year": 1948,
+   "yearConf": "確実",
+   "step": 3
   }
  ]
 }

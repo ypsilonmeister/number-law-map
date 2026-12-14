@@ -1,0 +1,97 @@
+﻿W-363 幾何学ラウンド2（幾何と物理・位相の橋）提案
+かなめ／2026-12-14 23:20 JST。既存ノードは ypsilonmeister/number-law-map の nodes_merged.csv（151ノード）・edges_merged.csv（208エッジ）を 2026-12-14 23:05 JST に取得して照合した。新規ノードはすべて既存 id と重複しないことを確認済み。
+結論
+* 新規ノード 12、エッジ 18 を提案（テーマごとに並べた）。
+* 「言語として使われるだけ」の線引きに迷うものは保留 5 件、繋がらないものは見送り 5 件に分けた。
+* 一番迷ったのは「リーマン幾何 → 一般相対論」。幾何は GR の言語なので直接の線は保留にし、代わりに中身のある経路（縮約ビアンキ恒等式が場の方程式の形を縛る）で繋いだ。
+* 24 の束への新しい接点は K3 曲面（オイラー標数 24）。ただし他の 24 とは NUM24 経由の「定義」だけにし、M24（ムーンシャイン）との関係は保留にした。
+
+
+確認方法: 年と定理の帰属は手元知識による。wiki の記事名は ja/en とも実在を HTTP で確認（Theorema_Egregium のみ確認時にレート制限で未確認、ICOSA の ja は該当記事なしで空欄）。一次文献は今回開いていない。
+新規ノード（id／名前／分野／一言／発見年／年確度／wiki／name_en／desc_en／wiki_en）
+1. RIEMANN_GEOM／リーマン幾何学／幾何学／各点で長さの測り方（計量）を与え、曲がった空間を内側から測る幾何／1854／確実／リーマン幾何学／Riemannian geometry／Geometry of spaces with a metric at each point, measuring curvature from the inside／Riemannian geometry
+2. EGREGIUM／ガウスの驚異の定理／微分幾何／曲面のガウス曲率は曲面の中の測量だけで決まる（曲げても変わらない）／1827／確実／驚異の定理／Gauss's Theorema Egregium／Gaussian curvature is determined by measurements within the surface alone／Theorema Egregium
+3. GAUSS_BONNET／ガウス・ボネの定理／微分幾何／閉曲面の曲率の総和は 2π×オイラー標数（局所の幾何が大域の位相を決める）／1848／確実／ガウス・ボネの定理／Gauss–Bonnet theorem／Total curvature of a closed surface equals 2π times its Euler characteristic／Gauss–Bonnet theorem
+4. EULER_CHAR／オイラー標数（多面体公式 V−E+F=2）／トポロジー／頂点−辺+面 で決まる、曲げても伸ばしても変わらない数／1758／確実（1750年書簡・1758年刊）／オイラー標数／Euler characteristic／V − E + F, a number unchanged by continuous deformation／Euler characteristic
+5. PROJECTIVE／射影幾何学／幾何学／無限遠点を加え、平行線も交わるとする幾何。投影で変わらない性質を扱う／1822／確実／射影幾何学／Projective geometry／Geometry with points at infinity, studying properties invariant under projection／Projective geometry
+6. ERLANGEN／エルランゲン・プログラム／幾何学／幾何とは変換群で変わらない性質の研究だ、とするクラインの分類原理／1872／確実／エルランゲン・プログラム／Erlangen program／Klein's principle: a geometry is the study of invariants of a transformation group／Erlangen program
+7. MINKOWSKI／ミンコフスキー時空／物理学・幾何／特殊相対論の時空を、時間と空間をまとめた4次元の平坦な幾何として表したもの／1908／確実／ミンコフスキー空間／Minkowski spacetime／Special relativity recast as flat four-dimensional geometry of space and time／Minkowski space
+8. BIANCHI／縮約ビアンキ恒等式／微分幾何／曲率から作るアインシュタイン・テンソルの発散は恒等的にゼロ／1902／推定（Voss 1880・Ricci らに先行例）／ビアンキ恒等式／Contracted Bianchi identity／The divergence of the Einstein tensor vanishes identically／Bianchi identities
+9. HAWKING／ホーキング放射とブラックホールのエントロピー S=A/4／重力・場の量子論／ブラックホールは温度 ħκ/(2πck_B) で放射し、地平面の面積の1/4（プランク単位）のエントロピーを持つ／1974／確実／ホーキング放射／Hawking radiation and black-hole entropy／Black holes radiate at temperature set by surface gravity and carry entropy equal to a quarter of horizon area／Hawking radiation
+10. K3／K3曲面／代数幾何・トポロジー／4次元（複素2次元）の基本的な閉多様体。オイラー標数は24／1958（命名）／確実／K3曲面／K3 surface／Basic compact complex surface; Euler characteristic 24／K3 surface
+11. ICOSA／正二十面体群と二項正二十面体群（イコシアン）／群論・幾何／正二十面体の回転群 A₅（位数60）と、四元数の中でその二重被覆（位数120）／1884／確実（クライン『正二十面体講義』）／（空欄）／Icosahedral group and icosians／Rotation group A₅ of the icosahedron and its binary double cover in the quaternions／Icosian
+12. LOVELOCK／ラブロックの定理／重力／4次元で二階までの局所的な場の方程式なら、アインシュタイン・テンソルと宇宙定数項しか許されない／1971／確実／（空欄）／Lovelock's theorem／In 4D, the only local second-order metric field equations are Einstein's with a cosmological term／Lovelock's theorem
+提案エッジ（始点／終点／種別／根拠／関係発見年／年確度）
+1. EGREGIUM／RIEMANN_GEOM／導出／曲面の内在的な曲率というガウスの考えを、リーマンが任意次元の計量へ一般化した（1854年の講演はガウスの選んだ題）／1854／確実
+
+
+2. EGREGIUM／GAUSS_BONNET／導出／内在的な曲率を閉曲面全体で積分すると位相だけで決まる値になる（ガウスの測地三角形の結果をボネが一般化）／1848／確実
+
+
+3. GAUSS_BONNET／EULER_CHAR／導出／∫K dA = 2πχ により、χ を曲率の積分として計算できる（組合せの不変量が幾何から出る）／1848／確実
+
+
+4. ATIYAH_SINGER／GAUSS_BONNET／導出／ド・ラーム複体に指数定理を当てると解析指数＝χ となり、チャーンの高次元ガウス・ボネ（1944）が特別な場合として出る／1963／確実
+
+
+5. RIEMANN_GEOM／HYPERBOLIC／導出／双曲幾何は曲率一定 −1 のリーマン多様体として実現される（ベルトラミの擬球モデル）／1868／確実
+
+
+6. PROJECTIVE／HYPERBOLIC／導出／射影平面の円錐曲線の内部にケイリー計量を入れると双曲平面になる（クラインの射影モデル）／1871／確実
+
+
+7. PROJECTIVE／ERLANGEN／導出／射影変換群を頂点に、その部分群としてユークリッド・双曲などの幾何を並べたのがエルランゲン・プログラム／1872／確実
+
+
+8. maxwell／MINKOWSKI／導出／マクスウェル方程式を変えない変換（ローレンツ変換）が保つ量として4次元の不変計量が見つかった（ポアンカレ1905→ミンコフスキー1908）／1908／確実
+
+
+9. gr／MINKOWSKI／近似／重力のない極限、または各点の局所慣性系で一般相対論はミンコフスキー時空に戻る／1916／確実
+
+
+10. RIEMANN_GEOM／BIANCHI／導出／リーマン曲率テンソルの恒等式を縮約して得る／1902／推定
+
+
+11. BIANCHI／gr／導出／物質のエネルギー・運動量保存 ∇·T=0 と両立するには、場の方程式の左辺は発散ゼロのアインシュタイン・テンソルでなければならない（1915年11月の最終形の決め手）／1915／確実
+
+
+12. LOVELOCK／gr／導出／4次元・二階・局所という条件から場の方程式の形が一意に決まる（GR の一意性定理）／1971／確実
+
+
+13. LOVELOCK／Lambda／導出／同じ定理で、許される追加項は Λg_μν だけ。宇宙定数は「足してもよい唯一の定数」として出る／1971／確実
+
+
+14. schw／HAWKING／導出／シュワルツシルト時空の上で場を量子化すると、地平面の表面重力で決まる温度の熱放射が出る／1974／確実
+
+
+15. HAWKING／ENTROPY_INFO／類比／面積に比例するブラックホールのエントロピーと、情報・熱力学エントロピーの対応（情報喪失問題は未解決のため導出にしない）／1975／推定
+
+
+16. EULER_CHAR／K3／定義／K3曲面のオイラー標数は24（ガウス・ボネ・チャーンでは曲率二乗の積分からも出る）／1958／推定
+
+
+17. K3／NUM24／定義／オイラー標数24。群の位数でも格子のランクでもない／1958／推定
+
+
+18. ICOSA／E8／導出／単位イコシアン120個が張る環に、黄金比の共役で作った内積を入れると E₈ 格子になる（Conway–Sloane）。マッケイ対応（二項正二十面体群↔E₈ 図形、1980）も同じ組を指す／1988／推定
+保留（線引きに迷うもの、理由つき）
+1. RIEMANN_GEOM → gr：一般相対論は曲率で書かれるが、それは「言語として使う」に近い。中身は BIANCHI・LOVELOCK 経由で引いたので、直接の線は引かない案。引くなら「定義」。
+2. ERLANGEN → NOETHER：クラインの「群で不変なもの」という考えとネーターの定理（1918、ゲッティンゲンでクラインらの下で書かれた）は系譜上は近いが、証明上の依存はない。引くなら「類比」。
+3. ERLANGEN → C07（点群・空間群）：結晶群はユークリッド空間の等長変換群の離散部分群で、エルランゲン流の見方に収まる。ただし群を道具として使っているだけとも読める。
+4. PROJECTIVE → GOLAY：拡張ゴレイ符号は有限体 F₂₃ 上の射影直線（23+1=24点）に PSL(2,23) が作用する形で作れる。仕組みとして本物だが、PROJECTIVE ノード（実射影幾何）とは対象が違う。「有限体上の射影直線」ノードを別に立てるなら「定義」で引ける。
+5. K3 → GOLAY（マシュー・ムーンシャイン）：K3 の楕円種数が M24（ゴレイ符号の自己同型群）の表現に分かれる（江口・大栗・立川 2010、加群の存在は Gannon 2016）。幾何的な理由は未解明で、地図に M24 ノードもない。引くなら「類比」、または M24 ノードを立ててから。
+見送り（繋がらない、理由つき）
+1. GAUSS_BONNET → PI：2π は式に現れるだけ。
+2. MINKOWSKI → c：光速は光円錐の目盛りとして式に現れるだけ。
+3. HAWKING → lP・kB・h・G：S=A/(4l_P²) に定数が現れるだけ。
+4. newton → 球面の面積 4πr²：逆二乗則と3次元の関係は「力線の保存」の話で、幾何ノードを足すほどの中身がない。
+5. 曲率と微細構造定数 α・陽子電子質量比 μ：幾何から導く既知の経路はない（数秘術系の主張は既存の eddington137・lenz に任せる）。
+エポック候補
+* 1813–14 ポンスレはロシア遠征で捕虜になり、サラトフの収容所で紙も本もないまま射影幾何の骨組みを考えた（1822年刊）。
+* 1854 リーマンの就職講演。3つの候補からガウスが選んだのは、本人がいちばん準備していなかった幾何の題だった。
+* 1827 ガウスはハノーファーの測量を率いた経験から、「曲面の中だけで曲率が測れる」と気づいた。
+* 1915年11月 アインシュタインは、エネルギー保存と矛盾しない形を探して場の方程式を週ごとに書き直し、最後にトレースの項を足して完成させた。
+* 1974 ホーキング「ブラックホールは爆発する？」。黒い穴が光る、という予想外の結論。
+未確認
+* 発見年は手元知識。BIANCHI（先行者あり）、ICOSA→E8 の年、K3 の24 の初出年は「推定」。
+* ja wiki の記事名は存在確認のみで、正規化後の表記（リダイレクト）は見ていない。

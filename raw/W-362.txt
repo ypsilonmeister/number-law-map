@@ -1,0 +1,121 @@
+﻿W-362｜幾何学ラウンド1：古典幾何の接続提案
+数と法則の関連地図／なぎ／2026-12-14／採用・実装前の候補
+1. 結論
+新規ノード11件、エッジ16件、見送り・保留12件、エポック候補6件を提案する。現行151ノード・208エッジは変更せず、既存PI・HYPERBOLIC・PRIMES・COMPLEX・EULER_FORMULA・ZETA2・newtonへ具体的に繋ぐ。最大の接続は幾何的な平方和から無理性・円周率の挟み撃ち・三角恒等式へ、さらに三角関数の無限積からバーゼル問題へ、円錐曲線から逆二乗力の軌道解への橋。
+新規IDは既存CSVと非衝突、全エッジ端点存在、既存・新規の同一方向の端点組重複なし。5種の規約と確度欄を機械検査済み。いずれも提案のみ、GitHub・地図に書き込まない。
+正本： https://github.com/ypsilonmeister/number-law-map/blob/main/nodes_merged.csv （blob 572eca552b2fe992d5ab26402869dc4b03cf8b4b）、https://github.com/ypsilonmeister/number-law-map/blob/main/edges_merged.csv （blob db7ab569fbc854180828458a2980195cf21b29e2）。対象範囲のラウンド2（リーマン幾何、位相、群、曲率物理）には踏み込まない。
+年規約：紀元前は負数。古代の年は文献・考古資料の節目を代表値として推定し、初発見年とは断言しない。現代の式で再構成した古い定理も推定にする。確実は特定の刊行または記録された発見の節目であり、現代表記の初出を意味しない。wiki欄は指定Wikipedia記事のタイトル候補で、各リンクの実在を個別に全件確認したわけではない。
+2. ノード候補（指定10列、タブ区切り）
+以下はTSVとしてコピー可。出所W番号は統合時W-362を補い、epochは§5から採用する。既存CSVの13列に直接上書きしない。
+id        名前        分野        一言        発見年        年確度        wiki        name_en        desc_en        wiki_en
+PYTHAGORAS        ピタゴラスの定理        古典幾何        ユークリッド平面の直角三角形で斜辺cの平方は他の二辺の平方和 a²+b²=c²。        -1800        推定        三平方の定理        Pythagorean theorem        In a Euclidean right triangle, the squared hypotenuse equals the sum of the squared legs.        Pythagorean theorem
+SQRT2_IRR        √2の無理性        数論／古典幾何        単位正方形の対角線は√2。√2は整数比m/nで表せない。        -500        推定        2の平方根        Irrationality of √2        The diagonal of a unit square is √2, which cannot be expressed as a ratio of integers.        Square root of 2
+EUCLID_GEOM        ユークリッド幾何（『原論』）        古典幾何        公準と共通概念から平面・立体の命題を証明する体系。平行線公準を含む。        -300        推定        ユークリッド幾何学        Euclidean geometry (Elements)        A deductive system for plane and solid geometry, including the parallel postulate.        Euclidean geometry
+CONICS        円錐曲線        古典幾何        円錐を平面で切ると円・楕円・放物線・双曲線が得られる（非退化の場合）。        -200        推定        円錐曲線        Conic sections        Nondegenerate plane sections of a cone give circles, ellipses, parabolas and hyperbolas.        Conic section
+TRIG        三角関数（角度と辺の比）        古典幾何／解析        単位円の座標(cos θ,sin θ)。直角三角形の辺比を周期関数へ拡張できる。        -150        推定        三角関数        Trigonometric functions        Unit-circle coordinates (cos θ, sin θ) extend right-triangle ratios to periodic functions.        Trigonometric functions
+SPHERICAL_GEOM        球面幾何・球面三角法        古典幾何        球面の測地線は大円。球面三角形の面積はR²(A+B+C−π)（角度はラジアン）。        100        推定        球面幾何学        Spherical geometry and trigonometry        Great circles are geodesics; spherical triangle area is R²(A+B+C−π), with angles in radians.        Spherical geometry
+ANALYTIC_GEOM        解析幾何（デカルト座標）        解析幾何        幾何学的な軌跡を座標と代数方程式によって表す方法。        1637        確実        解析幾何学        Analytic geometry (Cartesian coordinates)        Represents geometric loci by coordinates and algebraic equations.        Analytic geometry
+CONIC_EQUATION        円錐曲線の二次方程式表示        解析幾何        焦点を原点、準線をx=dに取るとr²=e²(x−d)²（e>0）。極形式r=p/(1+e cos θ)は焦点と準線の配置による。        1637        推定        円錐曲線        Analytic equations of conics        Focus-directrix loci become quadratic equations; an appropriate polar convention gives r=p/(1+e cos θ).        Conic section
+KEPLER_CONIC_ORBIT        逆二乗力の円錐曲線軌道        古典力学／幾何        引力型逆二乗中心力の非衝突・角運動量非ゼロの軌道は焦点を力の中心とする円錐曲線。        1687        確実        ケプラー問題        Conic orbits in the Kepler problem        Noncollision orbits with nonzero angular momentum under an attractive inverse-square central force are conics focused at the force center.        Kepler problem
+SIN_PRODUCT        正弦関数の無限積        解析        sin x/x=∏ₙ₌₁∞(1−x²/(n²π²))（x=0は連続延長）。        1735        確実        三角関数の無限積展開        Euler's sine product        sin x/x equals the product over n≥1 of 1−x²/(n²π²), extended continuously at zero.        Sine
+COMPLEX_PLANE        複素平面と絶対値        解析幾何／複素解析        複素数a+biを点(a,b)に対応させる。絶対値は原点からの距離√(a²+b²)。        1799        確実        複素平面        Complex plane and modulus        Maps a+bi to (a,b); its modulus is the Euclidean distance √(a²+b²) from the origin.        Complex plane
+3. エッジ候補（指定6列、タブ区切り）
+始点        終点        種別        根拠        関係発見年        年確度
+EUCLID_GEOM        PYTHAGORAS        導出        『原論』I.47は直角三角形の三辺上に作る正方形を、合同な三角形と等積関係に分解して平方和を証明する。既知の定理の体系内証明であり初発見ではない。        -300        推定
+PYTHAGORAS        SQRT2_IRR        導出        単位正方形の対角線dについてd²=1²+1²=2。さらに既約な整数比m/nと仮定し偶奇の矛盾を導くことで無理性が従う。定理だけでは無理性は証明できない。        -500        推定
+PRIMES        SQRT2_IRR        導出        2は素数なので2|m²なら2|m（『原論』VII.30に相当する素数の割り切り性）。m²=2n²からm,nがともに偶数となり既約性に反する。素数性を実際に使う現代的再構成。初出年は未確定。        -300        推定
+PYTHAGORAS        PI        近似        内接正n角形の半辺sₙ、半径1、中心から辺までの距離√(1−sₙ²)。倍角の半辺を直角三角形で計算し、内外接周長でπを挟む。Archimedes『円の計測』命題3の正96角形、223/71<π<22/7。        -250        推定
+PYTHAGORAS        TRIG        導出        単位円上の点(cos θ,sin θ)の原点からの距離は1。平方和の定理からsin²θ+cos²θ=1を得る（関数全体の導出ではない）。角度と三角関数の現代表記での再構成。        1748        推定
+EUCLID_GEOM        HYPERBOLIC        類比        平行線公準に関する対照：ユークリッド平面では外点からの平行線が一意、双曲平面では一意でない。公準を単に削除しただけで双曲幾何が一意に導出されるわけではない。        1829        確実
+SPHERICAL_GEOM        HYPERBOLIC        類比        曲率Kが一定の測地三角形で面積と角和が対応。球面K=+1/R²では面積=R²(角和−π)、双曲平面K=−1/R²では面積=R²(π−角和)。符号反転の構造比較であり相互導出ではない。        1840        推定
+TRIG        EULER_FORMULA        導出        sinとcosのTaylor級数を複素指数の偶数・奇数項に対応させるとe^(iθ)=cos θ+i sin θ。複素指数の級数定義・収束も必要（既存COMPLEX/C12の辺を補完）。        1748        確実
+TRIG        SIN_PRODUCT        導出        sin x/xの非零零点±nπと原点値1を使い、適切な無限積分解を与えるとEuler積が得られる。零点だけでは指数因子を排除できないので、収束と正規化等を要する。1735年のEulerの歴史的手法は現代の厳密証明とは区別。        1735        確実
+SIN_PRODUCT        ZETA2        導出        x²の係数を比較する。sin x/x=1−x²/6+…、積側は1−(x²/π²)∑ₙ1/n²+…なのでζ(2)=π²/6。1735年の発見の具体的中間機構。既存PI→ZETA2は変更しない。        1735        確実
+COMPLEX        COMPLEX_PLANE        定義        a+bi↔(a,b)という実2次元の対応を定義し、加法はベクトル和、積は伸縮と回転に対応する。Wesselの1799年公刊を節目とする。        1799        確実
+PYTHAGORAS        COMPLEX_PLANE        導出        原点・(a,0)・(a,b)の直角三角形から距離√(a²+b²)を得る。この距離が複素数の絶対値。Wessel/Argandの幾何的表現に対応する現代的再構成で、式の初出年は未確定。        1806        推定
+CONICS        CONIC_EQUATION        導出        焦点距離rと準線距離の比e>0という（円を除く）円錐曲線の特徴づけを、焦点(0,0)・準線x=dとしてr=e|x−d|に置換。平方してx²+y²=e²(x−d)²。円は中心・半径の定義から別に得る。        1637        推定
+ANALYTIC_GEOM        CONIC_EQUATION        導出        座標化で距離比を多項式条件に翻訳し、(1−e²)x²+y²+2e²dx−e²d²=0を得る。e=1でx²項が消え、e<1/e>1で二次形式の符号が変わる。単なる記述言語でなく分類を生む操作。        1637        推定
+newton        KEPLER_CONIC_ORBIT        導出        二体問題を相対座標の逆二乗中心力に還元。Binet方程式u″+u=μ/ℓ²を解くとu=μ/ℓ²[1+e cos(θ−θ₀)]、r=p/[1+e cos(θ−θ₀)]。非衝突・ℓ≠0の範囲で円錐曲線軌道が従う。Principia 1687の結果を現代式で示す。        1687        確実
+CONIC_EQUATION        KEPLER_CONIC_ORBIT        導出        逆二乗力から得たr=p/(1+e cos θ)に焦点準線表示のr=e(d−r cos θ)を照合（p=ed）。e<1、=1、>1で楕円・放物線・双曲線と判定、e=0は円。力の法則は別途必要。        1687        推定
+4. 判定・年の典拠
+PYTHAGORAS｜-1800 推定｜S1 S4
+SQRT2_IRR｜-500 推定｜S2 S3 S6
+EUCLID_GEOM｜-300 推定｜S4
+CONICS｜-200 推定｜S9
+TRIG｜-150 推定｜S10 S11
+SPHERICAL_GEOM｜100 推定｜S12 S13 S14
+ANALYTIC_GEOM｜1637 確実｜S17 S18
+CONIC_EQUATION｜1637 推定｜S17 S18
+KEPLER_CONIC_ORBIT｜1687 確実｜S19 S20
+SIN_PRODUCT｜1735 確実｜S21
+COMPLEX_PLANE｜1799 確実｜S24 S25
+EUCLID_GEOM→PYTHAGORAS｜-300 推定｜S4
+PYTHAGORAS→SQRT2_IRR｜-500 推定｜S2 S3 S6
+PRIMES→SQRT2_IRR｜-300 推定｜S4 S3
+PYTHAGORAS→PI｜-250 推定｜S7 S8
+PYTHAGORAS→TRIG｜1748 推定｜S10 S22
+EUCLID_GEOM→HYPERBOLIC｜1829 確実｜S15 S16
+SPHERICAL_GEOM→HYPERBOLIC｜1840 推定｜S13 S14 S15 S16
+TRIG→EULER_FORMULA｜1748 確実｜S22 S23
+TRIG→SIN_PRODUCT｜1735 確実｜S21
+SIN_PRODUCT→ZETA2｜1735 確実｜S21
+COMPLEX→COMPLEX_PLANE｜1799 確実｜S24 S25
+PYTHAGORAS→COMPLEX_PLANE｜1806 推定｜S25
+CONICS→CONIC_EQUATION｜1637 推定｜S9 S17
+ANALYTIC_GEOM→CONIC_EQUATION｜1637 推定｜S17 S18
+newton→KEPLER_CONIC_ORBIT｜1687 確実｜S19 S20
+CONIC_EQUATION→KEPLER_CONIC_ORBIT｜1687 推定｜S19 S20
+PYTHAGORASの年-1800は古バビロニアの計算証拠の代表年。証明の初出を示さない。SQRT2_IRRの-500は550–410 BCEの推定範囲内。Hippasusの伝承を確定史実として採らない。PRIMES→SQRT2_IRRの-300は現代的な素数性による証明の便宜的な節目であって、『原論』にこの組合せの証明が同年記載されたとの断定ではない。
+CONICSの-200はApolloniusの体系化の目安、TRIGの-150はHipparchusの弦表の推定、SPHERICAL_GEOMの100はMenelausのSphaericaの代表年。球面余剰の面積公式は後のGirard 1629年の節目でありノード全体の年代と区別。CONIC_EQUATIONの1637は座標と曲線の方程式の出版節目に対応させた推定で、焦点準線式がそのまま原典にあるとはしない。
+SIN_PRODUCTの1735は発見・提出の年、E41の公刊1740と区別。Eulerの歴史的な論証の厳密性と現代の証明を混ぜない。TRIG→EULER_FORMULAは既存1748の刊行節目に合わせる。COMPLEX_PLANE 1799はWesselの公刊、既存COMPLEX 1831はGaussの節目。表示実装が両端の出現を待つため、1799の辺は実際には1831以降表示となる可能性がある。年を無理に改変せず既存COMPLEXの年の意味を別途裁定してほしい。
+近似の1件はArchimedesの円周率上下界。平方和は厳密、有限多角形によるπの上下界が近似。πの定義は変更しない。2件の類比は平行公準・正負曲率の構造比較であって論理的な生成方向ではない。古い理論から後発の比較対象へ便宜的に向ける。数字の一致のみは今回は0件。
+5. エポック候補（6件）
+PYTHAGORAS｜紀元前2千年紀のメソポタミアの粘土板には、直角三角形の辺の関係を使った計算が残る。後のギリシャ数学ではこの関係が証明の対象となった。
+SQRT2_IRR｜正方形の辺と対角線に、共通の長さの単位をいくら細かくしても整数比が見つからない。幾何の中に、整数比では記述できない長さが現れた。発見者・年は不確か。
+EUCLID_GEOM｜紀元前300年頃の『原論』は、幾何の命題を公準と先の命題から組み立てる。同じ書には素数の無限性もあるが、幾何からの導出ではない。
+ANALYTIC_GEOM｜1637年の『幾何学』では曲線を方程式によって調べる方法が広く示された。Fermatも独立に同様の方法を発展させた。図形と代数の間を行き来できるようになった。
+KEPLER_CONIC_ORBIT｜天体の楕円運動を記述したケプラーの法則と、1687年のNewtonの力学が結びつく。逆二乗中心力の解として楕円・放物線・双曲線が現れる。
+SIN_PRODUCT｜1735年、Eulerは正弦の零点に着目した無限積から、整数の逆二乗の和がπ²/6になることを見いだした。現代の厳密化は後の仕事である。
+6. 見送り・保留（12件）
+EUCLID_GEOM → PRIMES｜『原論』IX.20は整数の割り切り性を使う素数無限性の証明。幾何の公準や図形の定理から出るわけではない。既存PRIMESに記載済み。
+SQRT2_IRR → PI｜ともに無理数であることは分類の一致だけ。√2の無理性からπの無理性は導けない。πの超越性とも別。
+CONICS → HYPERBOLIC｜双曲線と双曲幾何は名称が似るが、円錐断面の双曲線から負曲率の幾何が必然的に出るわけではない。双曲面モデルは別の具体的構成を要するため今回は保留。
+PI → TRIG、PI → SPHERICAL_GEOM｜角度のラジアン表示や面積式にπが現れるだけでは導出関係を示さない。球面余剰の式は球面幾何ノードに保持。
+ANALYTIC_GEOM → COMPLEX、ANALYTIC_GEOM → gr｜座標が表現に使えることだけでは複素数の代数構造やEinstein方程式を導けない。COMPLEX→COMPLEX_PLANEという明示的対応を採用。
+CONICS → newton｜軌道が楕円という事実だけでは万有引力則を導けない。面積速度一定や力学等が必要。逆向きの実際の力学導出を別ノードで表す。
+TRIG → thetaW、TRIG → pmns｜sin²や混合角が式に出るだけで、弱混合角の値や混合行列が三角法から決まるわけではない。
+PYTHAGORAS → E8 / LEECH / PACK｜距離やノルム計算が前提であるだけでは格子の構造や球充填最適性を生まない。ラウンド2の固有構成に委ねる。
+SPHERICAL_GEOM → gr｜曲率の類似だけで時空の曲率方程式や重力を導かない。ラウンド2の担当範囲。
+SQRT2_IRR → IMAGINARY / COMPLEX｜√2の存在は負数の平方根や複素体の導入を要求しない。数の拡張という時系列だけで結ばない。
+PI → ZETA2（追加）｜既存辺があるため重複作成しない。SIN_PRODUCTを介する補完経路だけを提案。
+EUCLID_GEOM → EULER_FORMULA｜両者が角度や円を扱うだけでは複素指数との結合を説明しない。TRIGを中間にする。
+7. 文献・参照（歴史の節目と数学的根拠）
+[S1] Babylonian Pythagoras (MacTutor), 古バビロニアの資料、定理の初発見者は確定しない https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/
+[S2] Root 2: the early evidence and later conjectures (2013), 発見推定550–410 BCE。-500は代表値 https://www.tandfonline.com/doi/abs/10.1080/17498430.2013.793563
+[S3] The Root of the Matter (MAA), 単位正方形の非通約性と近似 https://old.maa.org/press/periodicals/convergence/the-root-of-the-matter-approximating-roots-with-the-greeks
+[S4] Euclid (MacTutor); 『原論』I.47、VII.30、IX.20、X.9という命題番号は標準版の参照。I.47/VII.30/X.9の個別Webページ取得失敗のため、命題内容は標準的数学知識と他の史料で照合。IX.20の本文リンクは下記 https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/
+[S5] Euclid's Elements IX.20（素数無限性の実際の証明） https://www.euclids-elements.org/elements/books/bookIX/propositions/propIX20/
+[S6] Euclid's Elements Book X、非通約性と平方の関係 https://www.euclids-elements.org/elements/books/bookX/
+[S7] Archimedes, Measurement of a Circle, prop.3（円周の挟み撃ち） https://geometor.github.io/archimedes/measurement_of_a_circle/index.html
+[S8] Schumer (2024), Archimedes’ Determination of Pi, Oxford University Press, 正96角形と上下界 https://academic.oup.com/book/58953/chapter-abstract/493061422
+[S9] Apollonius (MacTutor), Conicsの体系化。-200は目安、最初の円錐曲線研究ではない https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/
+[S10] Trigonometric functions (MacTutor), Hipparchus弦表とMenelausの球面三角法 https://mathshistory.st-andrews.ac.uk/HistTopics/Trigonometric_functions/
+[S11] Glover (2026), Mathematics of Hipparchus, Cambridge University Press。直接帰属には不確実性あり https://doi.org/10.1017/9781009607544.006
+[S12] Menelaus (MacTutor), Sphaerica、70–130年の生涯 https://mathshistory.st-andrews.ac.uk/Biographies/Menelaus/
+[S13] Girard's theorem, Princeton University, 球面三角形面積の証明 https://vanderbei.princeton.edu/WebGL/GirardThmProof.html
+[S14] Girard's Spherical Excess Formula, MathWorld, 1629年文献 https://mathworld.wolfram.com/GirardsSphericalExcessFormula.html
+[S15] Nineteenth Century Geometry, Stanford Encyclopedia of Philosophy, 平行線と双曲三角形の角不足 https://plato.stanford.edu/entries/geometry-19th/
+[S16] Non-Euclidean geometry (MacTutor), Lobachevskyの1840年著作 https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/
+[S17] Descartes' Mathematics, Stanford Encyclopedia of Philosophy, La Géométrie 1637、曲線と代数方程式 https://plato.stanford.edu/entries/descartes-mathematics/
+[S18] Sources in the Development of Mathematics, Cambridge University Press, FermatとDescartesの独立の寄与 https://www.cambridge.org/core/books/sources-in-the-development-of-mathematics/9BD14FAA011A23527C658240BC0F84D2/listing?pageNum=2
+[S19] Newton's Principia, Stanford Encyclopedia of Philosophy, 1687年の中心力・軌道問題と実際の近似 https://plato.stanford.edu/entries/newton-principia/
+[S20] The Key to Newton's Dynamics, UC Press, inverse-square conic orbit problem https://publishing.cdlib.org/ucpressebooks/public/book/the-key-to-newton-s-dynamics-the-kepler-problem-and-the-principia.html
+[S21] Euler E41 (written 1735, published 1740), Euler Archive, 無限積とバーゼル問題 https://scholarlycommons.pacific.edu/euler-works/41/
+[S22] Euler E101 (1748), Introductio, Euler Archive, 解析の刊行節目 https://scholarlycommons.pacific.edu/euler-works/101/
+[S23] Euler E61, 1741–42年に伝達した指数によるsin/cos表示。1748は既存ノードの刊行年に整合させる https://scholarlycommons.pacific.edu/euler-works/61/
+[S24] Wessel (MacTutor), 1799年公刊、Argand 1806、Gauss 1831 https://mathshistory.st-andrews.ac.uk/Biographies/Wessel/
+[S25] Argand (MacTutor), 1806年の幾何表現とmodulus https://mathshistory.st-andrews.ac.uk/Biographies/Argand/
+8. 統合前の検査と残る注意
+11件すべて新規IDで、全ノードが少なくとも1本の候補エッジに参加。16件全端点が既存または新規IDに解決。端点同一、既存同方向組重複、候補内同方向組重複は0。行の列数10/6、指定種別・年確度の値域を検査。既存ノードPI・PRIMES等への意味的重複も確認。円錐曲線の古典的定義と方程式表示は別の歴史的機構として区別し、複素平面は複素数そのものと区別した。
+新規CONIC_EQUATIONの一般式では準線位置と極座標の軸向きの規約を固定する。e>0、d>0、準線の焦点側、r=e(d−r cos θ)の枝でp=ed、円はe=0の別の極限・定義。二体問題のμはG(M+m)（固定中心近似ならGM）、ℓは比角運動量。径方向衝突軌道は対象外。
+制約：古代文献の原語原典全頁・全Wikipediaページは未確認。指定hard task playbookはスキル一覧から見つからず未読。関係年は現代的再構成の場合には推定とし、典拠の節目を記した。採用は依頼者判断。ラウンド2との同時追加による衝突は統合直前に最新mainで再検査すること。

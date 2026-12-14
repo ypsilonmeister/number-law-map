@@ -1,0 +1,254 @@
+﻿W-364 数と法則の関連地図・幾何学ラウンド3（形の数と測り方）提案_みお
+* 作成者：みお
+* 作成日時：2026-12-14 23:00 JST
+* 対象リポジトリ：ypsilonmeister/number-law-map（main、既存 151ノード・208エッジと照合済み・重複なし）
+* 対象依頼：AI仕事板 W-364（幾何学ラウンド3：π まわりの残り・黄金比・多面体と充填・フラクタルと次元・結び目と双曲幾何）
+0. 設計方針と厳守ルール
+* エッジ種別は 導出 / 定義 / 近似 / 類比 / 数字の一致のみ の5種のみを使用。
+* 「式の中に現れるだけ」「前提概念であるだけ」の線は引かず、根拠→帰結の向きで接続。
+* 特に黄金比や多面体まわりで起きやすい「見た目の当てはめ・過剰な結びつけ」は、本物の導出／構造的対応（McKay 対応等）と『数字の一致のみ』を明確に分離。
+* Wikipedia 記事名（日・英）はすべて Wikipedia API により実在・非曖昧さ回避を確認済み。
+1. 新規ノード提案（11件・既存151ノードと重複なし）
+id
+	名前
+	分野
+	一言
+	発見年
+	年確度
+	wiki
+	name_en
+	desc_en
+	wiki_en
+	BUFFON
+	ビュフォンの針
+	幾何トポロジー
+	平行線に針を落とす交差確率 2l/(πd) から π が現れる幾何確率の古典問題
+	1777
+	確実
+	ビュフォンの針
+	Buffon's needle
+	Classical geometric probability problem where needle-crossing probability 2l/(πd) yields π
+	Buffon's needle problem
+	MONTE_CARLO
+	モンテカルロ法
+	計算物理
+	乱数サンプリングで積分・確率・物理系の配位和を評価する数値手法
+	1949
+	確実
+	モンテカルロ法
+	Monte Carlo method
+	Numerical method using random sampling to evaluate integrals, probabilities, and statistical sums
+	Monte Carlo method
+	RAMANUJAN_PI
+	ラマヌジャンの π 公式
+	解析数論
+	モジュラー形式と特異モジュライから 1/π の超高速収束級数を導く公式
+	1914
+	確実
+	なし
+	Ramanujan's π formulas
+	Rapidly converging series for 1/π derived from modular forms and singular moduli
+	なし
+	GOLDEN_RATIO
+	黄金比 φ=(1+√5)/2
+	数論
+	x²−x−1=0 の正の解であり、線分の外中比として定義される代数的数
+	-300
+	確実
+	黄金比
+	Golden ratio φ = (1+√5)/2
+	Algebraic number defined by extreme and mean ratio, positive root of x² − x − 1 = 0
+	Golden ratio
+	FIBONACCI
+	フィボナッチ数 F_n
+	数論
+	F_{n+1}=F_n+F_{n-1} で定まる数列（隣接項比の極限が黄金比 φ に収束）
+	1202
+	確実
+	フィボナッチ数
+	Fibonacci numbers F_n
+	Integer sequence defined by F_{n+1} = F_n + F_{n−1}, whose consecutive ratios converge to φ
+	Fibonacci number
+	PLATONIC_SOLIDS
+	正多面体（5種）
+	離散幾何
+	3次元ユークリッド空間に存在する5種類の凸正多面体
+	-360
+	確実
+	正多面体
+	Platonic solids
+	The five convex regular polyhedra in 3D Euclidean space
+	Platonic solid
+	KEPLER_CONJ
+	ケプラー予想（3次元最密充填）
+	離散幾何
+	3次元球充填の最大密度が面心立方・六方最密の π/(3√2) であるという定理
+	1611
+	確実
+	ケプラー予想
+	Kepler conjecture (3D sphere packing)
+	Theorem that the densest 3D sphere packing has density π/(3√2)
+	Kepler conjecture
+	FRACTAL
+	フラクタルと自己相似
+	離散幾何
+	部分と全体が自己相似となり整数次元に収まらない幾何学的構造
+	1975
+	確実
+	フラクタル
+	Fractals and self-similarity
+	Geometric structures with self-similarity across scales and non-integer dimension
+	Fractal
+	HAUSDORFF_DIM
+	ハウスドルフ次元
+	解析
+	被覆の極限から非整数を含む空間の次元を厳密に定める測度論的次元
+	1918
+	確実
+	ハウスドルフ次元
+	Hausdorff dimension
+	Measure-theoretic dimension rigorously extending dimension to non-integer values
+	Hausdorff dimension
+	KNOT_THEORY
+	結び目理論
+	幾何トポロジー
+	3次元空間内の閉曲線の位相的同値類と不変量を扱う理論
+	1771
+	確実
+	結び目理論
+	Knot theory
+	Study of topological equivalence classes and invariants of closed curves in 3-space
+	Knot theory
+	FIGURE_EIGHT
+	8の字結び目 4₁ と双曲体積
+	幾何トポロジー
+	補空間が完備双曲3多様体（体積 ≈ 2.02988）となる最小交点数の双曲結び目
+	1978
+	確実
+	8の字結び目
+	Figure-eight knot 4₁ and hyperbolic volume
+	Simplest hyperbolic knot whose complement is a complete hyperbolic 3-manifold (volume ≈ 2.02988)
+	Figure-eight knot (mathematics)
+	2. 新規エッジ提案（15件・向き：根拠 → 帰結）
+始点
+	終点
+	種別
+	根拠
+	関係発見年
+	年確度
+	PI
+	BUFFON
+	導出
+	針の角度・位置の一様分布を積分すると交差確率 2l/(πd) に π が導かれる（Buffon 1777）
+	1777
+	確実
+	BUFFON
+	MONTE_CARLO
+	類比
+	確率的試行の反復から π や積分値を推定する実験的先行例（Laplace 1812 以降）
+	1812
+	確実
+	PATH_INTEGRAL
+	MONTE_CARLO
+	近似
+	統計力学・経路積分の高次元配位和をマルコフ連鎖サンプリングで数値近似する（Metropolis–Ulam 1949）
+	1949
+	確実
+	latqcd
+	MONTE_CARLO
+	定義
+	格子 QCD の数値シミュレーションはモンテカルロサンプリングで経路積分を評価する
+	1974
+	確実
+	MOD
+	RAMANUJAN_PI
+	導出
+	モジュラー形式・楕円積分の特異モジュライ理論から 1/π の超高速収束級数が導かれる
+	1914
+	確実
+	RAMANUJAN_PI
+	PI
+	導出
+	1項あたり約8桁の精度で π の逆数を計算する解析的級数公式を与える
+	1914
+	確実
+	GOLDEN_RATIO
+	FIBONACCI
+	導出
+	漸化式 F_{n+1}=F_n+F_{n-1} の特性方程式の正根 φ により比の極限 F_{n+1}/F_n → φ が証明される（Simson 1753）
+	1753
+	確実
+	PLATONIC_SOLIDS
+	GOLDEN_RATIO
+	導出
+	正十二面体・正二十面体の頂点座標と対角線比に黄金比 φ が幾何学的に現れる
+	-300
+	確実
+	PLATONIC_SOLIDS
+	E8
+	類比
+	McKay 対応により正多面体群（特に正二十面体群 A₅ の二重被覆 2I）が E₈ 型ディンキン図形と対応する
+	1980
+	確実
+	PI
+	KEPLER_CONJ
+	定義
+	3次元最密球充填の最大密度の上限が π/(3√2) ≈ 0.74048 として定式化される
+	1611
+	確実
+	KEPLER_CONJ
+	PACK
+	類比
+	3次元球充填（Hales 1998/2017）と 24次元 Leech 格子最適充填（Viazovska 2016）の同型問題（単なる次元違いではなく24次元ではモジュラー形式が直接効く）
+	2016
+	確実
+	E8
+	PACK
+	類比
+	8次元 E₈ 格子の最適充填（Viazovska 2016）と同じモジュラー形式手法が24次元 Leech 格子へ拡張された
+	2016
+	確実
+	FRACTAL
+	HAUSDORFF_DIM
+	導出
+	自己相似図形の非整数次元を厳密に測る数学的尺度としてハウスドルフ次元が採用される（Mandelbrot 1975）
+	1975
+	確実
+	KNOT_THEORY
+	WITTEN_CS
+	導出
+	結び目の位相不変量（ジョーンズ多項式等）を3次元 Chern–Simons 理論のウィルソンループ期待値として導出
+	1989
+	確実
+	KNOT_THEORY
+	FIGURE_EIGHT
+	定義
+	交点数4の最小非自明交代・双曲結び目（4₁）の分類定義
+	1877
+	確実
+	HYPERBOLIC
+	FIGURE_EIGHT
+	導出
+	Thurston (1978) により 8の字結び目補空間 S³\4₁ が完備双曲3多様体（体積 ≈ 2.02988）であることが証明された
+	1978
+	確実
+	FIGURE_EIGHT
+	HQC6
+	導出
+	8の字結び目補空間の複素 Chern–Simons 理論において、摂動展開の代表元 1/6 が現れる
+	2026
+	プロジェクト
+	FIGURE_EIGHT
+	GSW_NORM
+	導出
+	8の字結び目等の複素 CS 形式級数における規格化商の研究対象となっている
+	2023
+	確実
+	
+
+※注：黄金比まわりについて、「オウムガイ・美術・株式チャート等の黄金比当てはめ」は数学的導出ではないため本ラウンドの正式ノード・エッジからは除外し、入れる場合でも 数字の一致のみ（または近似）に留めるべき旨を明記します。
+3. エポック（ストーリー再生用エピソード文）候補（4件）
+1. BUFFON（1777）：1777年、ビュフォンは「平行線の引かれた床に針を落とす」という遊びのような問題から円周率 π が現れることを示した。図形と確率が出会う幾何確率の幕開けであり、後の乱数シミュレーション（モンテカルロ法）へとつながる先駆けでもあった。
+2. GOLDEN_RATIO（-300）：紀元前300年頃、ユークリッドは『原論』で線分を「全体と大きい方の比＝大きい方と小さい方の比」に分ける外中比を定義した。後に黄金比 φ と呼ばれるこの数は、正五角形や正二十面体の骨格に現れる一方、フィボナッチ数列の極限としても姿を現す。
+3. KEPLER_CONJ（1611）：1611年、ケプラーは「八百屋のオレンジ積みが一番密度が高いはずだ」という予想を記した。その証明には計算機を駆使した387年（Hales 1998/2017）を要したが、不思議なことに8次元（E₈）と24次元（Leech格子）ではモジュラー形式によってずっと美しく解かれた。
+4. FIGURE_EIGHT（1978）：1978年、サーストンは8の字結び目のまわりの空間に「双曲幾何」という曲がった空間の物差しが入ることを示した。単なるひもの輪に見えた結び目が厳密な双曲体積という数の不変量を持ち、量子トポロジーの複素チャーン・サイモンズ理論へと直結する。

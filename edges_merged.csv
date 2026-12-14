@@ -207,3 +207,6 @@ PRIMES,ZETA,導出,オイラー積: ζ(s) = ∏_p (1 − p^−s)^−1。ゼー�
 ZETA,PNT,導出,素数定理の証明は、ζ(s) が Re(s)=1 の直線上に零点を持たないことを使う（アダマール／ド・ラ・ヴァレ＝プーサン）,2026-12-14補遺,1896,確実,The proof of the prime number theorem uses that ζ(s) has no zeros on the line Re(s) = 1 (Hadamard / de la Vallée Poussin)
 PI,ZETA2,導出,オイラーは sin x の無限積表示を使って ζ(2) = π²/6 を導いた（バーゼル問題の解法）,2026-12-14補遺,1735,確実,Euler derived ζ(2) = π²/6 using the infinite product expansion of sin x (the Basel problem)
 HYPERBOLIC,HQC6,類比,8の字結び目の補空間は双曲3次元多様体であり、HQC の代表値 1/6 はその双曲幾何の上で計算される,2026-12-14補遺,1978,推定,"The figure-eight knot complement is a hyperbolic 3-manifold, and the HQC representative 1/6 is computed on that hyperbolic geometry"
+CARNOT,ENTROPY,導出,クラウジウスはカルノーサイクルの解析（クラウジウスの定理）から、可逆過程で dS = δQ/T となる状態量エントロピーを導いた,2026-12-15補遺,1865,確実,"Clausius derived entropy, a state function with dS = δQ_rev/T, from his analysis of the Carnot cycle (the Clausius theorem)"
+ENTROPY,kB,定義,ボルツマンの S = k ln W が、エントロピーと微視的状態の数 W を結ぶ定数 k を導入した,2026-12-15補遺,1877,推定,Boltzmann's S = k ln W introduced the constant k linking entropy to the number of microstates W
+ENTROPY,ENTROPY_INFO,類比,シャノンの情報エントロピー −Σp log p は熱力学エントロピーと同型の形を持ち、フォン・ノイマンの助言で「エントロピー」と名付けられた,2026-12-15補遺,1948,確実,Shannon's information entropy −Σp log p has the same form as thermodynamic entropy and was named 'entropy' on von Neumann's advice
