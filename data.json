@@ -2303,6 +2303,54 @@
    "epoch": "1876年、リンデはアンモニア圧縮式冷凍機の特許を取り、醸造などの工業冷却を発展させた。1913年には初期の家庭用電気冷却機が登場し、1920年代末以降、米国などで家庭用製品が普及していった。実機の冷凍サイクルは熱力学の原理を応用する。",
    "nobel": null,
    "desc_en": "A device that pumps heat using thermodynamic cycles and transformed food preservation"
+  },
+  {
+   "id": "INTEGERS",
+   "name": "整数 ℤ",
+   "field": "数論",
+   "group": "数学",
+   "desc": "0と正負の数を自然数に合わせた数の集合",
+   "year": 628,
+   "yearConf": "推定",
+   "source": "2026-12-14補遺",
+   "step": 1,
+   "wiki": "整数",
+   "name_en": "Integers",
+   "epoch": null,
+   "nobel": null,
+   "desc_en": "The set combining natural numbers with zero and the negatives"
+  },
+  {
+   "id": "COMPLEX",
+   "name": "複素数",
+   "field": "代数学",
+   "group": "数学",
+   "desc": "実数と虚数単位 i から a+bi の形で定まる数",
+   "year": 1831,
+   "yearConf": "確実",
+   "source": "2026-12-14補遺",
+   "step": 1,
+   "wiki": "複素数",
+   "name_en": "Complex numbers",
+   "epoch": null,
+   "nobel": null,
+   "desc_en": "Numbers of the form a + bi built from reals and the imaginary unit i"
+  },
+  {
+   "id": "EULER_FORMULA",
+   "name": "オイラーの公式",
+   "field": "解析",
+   "group": "数学",
+   "desc": "e^{iθ} = cosθ + i sinθ（指数関数と三角関数を複素数で結ぶ）",
+   "year": 1748,
+   "yearConf": "確実",
+   "source": "2026-12-14補遺",
+   "step": 1,
+   "wiki": "オイラーの公式",
+   "name_en": "Euler's formula",
+   "epoch": null,
+   "nobel": null,
+   "desc_en": "e^{iθ} = cos θ + i sin θ, linking exponentials and trigonometry through complex numbers"
   }
  ],
  "edges": [
@@ -4305,6 +4353,46 @@
    "year": 1935,
    "yearConf": "推定",
    "step": 87
+  },
+  {
+   "s": "ZERO_NEG",
+   "t": "INTEGERS",
+   "type": "定義",
+   "basis": "0と負の数を自然数に加えた集合として整数が定まる",
+   "source": "2026-12-14補遺",
+   "year": 628,
+   "yearConf": "推定",
+   "step": 87
+  },
+  {
+   "s": "IMAGINARY",
+   "t": "COMPLEX",
+   "type": "定義",
+   "basis": "複素数は実数 a,b と虚数単位 i を使って a+bi と定義される",
+   "source": "2026-12-14補遺",
+   "year": 1831,
+   "yearConf": "推定",
+   "step": 87
+  },
+  {
+   "s": "COMPLEX",
+   "t": "EULER_FORMULA",
+   "type": "導出",
+   "basis": "複素数の範囲で指数関数を級数展開すると三角関数と結びつく",
+   "source": "2026-12-14補遺",
+   "year": 1748,
+   "yearConf": "推定",
+   "step": 1
+  },
+  {
+   "s": "C12",
+   "t": "EULER_FORMULA",
+   "type": "導出",
+   "basis": "実指数関数の級数を複素引数へ拡張して得られる",
+   "source": "2026-12-14補遺",
+   "year": 1748,
+   "yearConf": "推定",
+   "step": 4
   }
  ]
 }
