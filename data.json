@@ -12,6 +12,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "Bernoulli B₂ = 1/6",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Rational number from the second-order coefficient of the generating function (equivalent to W-255 Bernoulli_B2)"
   },
   {
@@ -26,6 +28,8 @@
    "step": 1,
    "wiki": "ベルヌーイ数",
    "name_en": "Bernoulli numbers Bₙ",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Coefficients of the exponential generating function t/(e^t − 1)"
   },
   {
@@ -40,6 +44,8 @@
    "step": 1,
    "wiki": "リーマンゼータ関数",
    "name_en": "Riemann ζ(s)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Analytic continuation of the Dirichlet series"
   },
   {
@@ -54,6 +60,8 @@
    "step": 1,
    "wiki": "バーゼル問題",
    "name_en": "ζ(2) = π²/6",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Special value at a positive even integer (Basel problem)"
   },
   {
@@ -68,6 +76,8 @@
    "step": 1,
    "wiki": "1+2+3+4+…",
    "name_en": "ζ(−1) = −1/12",
+   "epoch": "1859年、リーマンはゼータ関数を複素領域へ延長し、素数分布と複素解析を結びつけた。たとえば解析接続ではζ(−1)=−1/12となる。通常の無限和とは異なるこの値は、後の物理の正則化にも顔を出す。",
+   "nobel": null,
    "desc_en": "Analytic continuation value, not an ordinary infinite sum (merged with W-255 Riemann zeta at negative integers, including ζ(−3) = 1/120)"
   },
   {
@@ -82,6 +92,8 @@
    "step": 1,
    "wiki": "オイラーの和公式",
    "name_en": "Euler–Maclaurin formula",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Expresses the difference between a sum and an integral using Bernoulli numbers"
   },
   {
@@ -96,6 +108,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "E₂",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Normalized Eisenstein series of weight 2"
   },
   {
@@ -110,6 +124,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "E₄",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Eisenstein series of weight 4"
   },
   {
@@ -124,6 +140,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "E₆",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Eisenstein series of weight 6"
   },
   {
@@ -138,6 +156,8 @@
    "step": 1,
    "wiki": "モジュラー形式",
    "name_en": "SL₂(Z) modular forms ring",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Ring of holomorphic integer-weight modular forms C[E₄, E₆]"
   },
   {
@@ -152,6 +172,8 @@
    "step": 1,
    "wiki": "デデキントのイータ関数",
    "name_en": "Dedekind η(τ)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "q^(1/24)∏(1−qⁿ), where q = e^(2πiτ)"
   },
   {
@@ -166,6 +188,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "Order-24 T-phase of η",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Multiplied by exp(2πi/24) under τ → τ + 1"
   },
   {
@@ -180,6 +204,8 @@
    "step": 1,
    "wiki": "ラマヌジャンのタウ函数",
    "name_en": "Δ = η²⁴",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Cusp form of weight 12"
   },
   {
@@ -194,6 +220,8 @@
    "step": 1,
    "wiki": "J-不変量",
    "name_en": "j(τ)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "E₄³/Δ = q⁻¹ + 744 + …"
   },
   {
@@ -208,6 +236,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "Free boson vacuum energy −1/24",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Cylinder normalization of a single chiral oscillator"
   },
   {
@@ -222,6 +252,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "24 free bosons / c = 24",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "24 oscillators and central charge c = 24"
   },
   {
@@ -236,6 +268,8 @@
    "step": 1,
    "wiki": "弦理論",
    "name_en": "Critical bosonic string D = 26",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Standard quantization in flat spacetime"
   },
   {
@@ -250,6 +284,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "24 transverse modes of bosonic string",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "D − 2 in light-cone gauge"
   },
   {
@@ -264,6 +300,8 @@
    "step": 1,
    "wiki": "ゴレイ符号",
    "name_en": "Extended binary Golay code [24,12,8]",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Self-dual doubly even code of length 24"
   },
   {
@@ -278,6 +316,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "E₈ lattice",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Even unimodular lattice of rank 8"
   },
   {
@@ -292,6 +332,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "Niemeier lattices",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "24 isomorphism classes of positive-definite even unimodular lattices of rank 24"
   },
   {
@@ -306,6 +348,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "Leech lattice Λ₂₄",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Unique Niemeier lattice with no roots of norm 2"
   },
   {
@@ -320,6 +364,8 @@
    "step": 1,
    "wiki": "テータ関数",
    "name_en": "Leech theta series",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Σq^(||v||²/2) = E₄³ − 720Δ"
   },
   {
@@ -334,6 +380,8 @@
    "step": 1,
    "wiki": "球充填",
    "name_en": "Optimality of 24-dimensional sphere packing",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "The Leech lattice packing is optimal"
   },
   {
@@ -348,6 +396,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "Leech lattice VOA",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Central charge 24; character Θ_Λ / η²⁴"
   },
   {
@@ -362,6 +412,8 @@
    "step": 1,
    "wiki": "モンストラス・ムーンシャイン",
    "name_en": "Moonshine VOA V♮",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Z₂-orbifold construction of the Leech lattice VOA"
   },
   {
@@ -376,6 +428,8 @@
    "step": 1,
    "wiki": "モンスター群",
    "name_en": "Monster group",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Automorphism group of V♮"
   },
   {
@@ -390,6 +444,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "π₃ˢ ≅ Ω₃^fr ≅ Z/24",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "3D stable framed cobordism group (merged with W-255 stable homotopy group π₃ˢ)"
   },
   {
@@ -404,6 +460,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "HQC c₁ ∼ c₁ + n/24",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Normalization ambiguity of the k=1 perturbative coefficient (merged with W-255 HQC_24 hub, including c ∈ 24Z, (1/24)Z, etc.)"
   },
   {
@@ -418,6 +476,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "HQC c₁ representative 1/6",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "One of the real-part representatives appearing in the figure-eight knot"
   },
   {
@@ -432,6 +492,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "Old B-branch perihelion ratio 1/6",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Weak-field ratio at β = 3/2, γ = 0 (merged with W-255 Haritsuke_1_6)"
   },
   {
@@ -446,6 +508,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "New B-branch perihelion ratio 1/3",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Candidate specification at β = 1, γ = 0"
   },
   {
@@ -460,6 +524,8 @@
    "step": 1,
    "wiki": "24",
    "name_en": "Integer 24",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Numerical hub to avoid conflating distinct types of 24 (display only)"
   },
   {
@@ -474,6 +540,8 @@
    "step": 1,
    "wiki": "1/6",
    "name_en": "Rational 1/6",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Hub recording value-only coincidences (display only)"
   },
   {
@@ -488,6 +556,8 @@
    "step": 2,
    "wiki": "光速",
    "name_en": "Speed of light c",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Exact defining constant in 2019 SI (defines m)"
   },
   {
@@ -502,6 +572,8 @@
    "step": 2,
    "wiki": "プランク定数",
    "name_en": "Planck constant h (ħ = h/2π)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Exact defining constant in 2019 SI (defines kg)"
   },
   {
@@ -516,6 +588,8 @@
    "step": 2,
    "wiki": "万有引力定数",
    "name_en": "Gravitational constant G",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Measured value; coarsest relative uncertainty (~2e-5)"
   },
   {
@@ -530,6 +604,8 @@
    "step": 2,
    "wiki": "ボルツマン定数",
    "name_en": "Boltzmann constant k_B",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Exact defining constant in 2019 SI (defines K)"
   },
   {
@@ -544,6 +620,8 @@
    "step": 2,
    "wiki": "電気素量",
    "name_en": "Elementary charge e",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Exact defining constant in 2019 SI (defines A)"
   },
   {
@@ -558,6 +636,8 @@
    "step": 2,
    "wiki": "電気定数",
    "name_en": "Vacuum permittivity ε₀",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Measured value since 2019 SI (determined via α)"
   },
   {
@@ -572,6 +652,8 @@
    "step": 2,
    "wiki": "微細構造定数",
    "name_en": "Fine-structure constant α",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "e²/(4πε₀ħc) ≈ 1/137.036; measured value"
   },
   {
@@ -586,6 +668,8 @@
    "step": 2,
    "wiki": "電子質量",
    "name_en": "Electron mass m_e",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Measured value"
   },
   {
@@ -600,6 +684,8 @@
    "step": 2,
    "wiki": "陽子",
    "name_en": "Proton mass m_p",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Measured value; mostly QCD binding energy"
   },
   {
@@ -614,6 +700,8 @@
    "step": 2,
    "wiki": null,
    "name_en": "Proton-to-electron mass ratio μ = m_p/m_e",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "≈ 1836.15; no theoretical derivation"
   },
   {
@@ -628,6 +716,8 @@
    "step": 2,
    "wiki": null,
    "name_en": "Gravitational coupling α_G = G m_p²/(ħc)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "≈ 5.9e-39"
   },
   {
@@ -642,6 +732,8 @@
    "step": 2,
    "wiki": "ボーア半径",
    "name_en": "Bohr radius a₀",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "ħ/(m_e c α)"
   },
   {
@@ -656,6 +748,8 @@
    "step": 2,
    "wiki": "リュードベリ定数",
    "name_en": "Rydberg constant R_∞",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "α² m_e c / (2h)"
   },
   {
@@ -670,6 +764,8 @@
    "step": 2,
    "wiki": "異常磁気モーメント",
    "name_en": "Electron anomalous magnetic moment a_e",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Used for the most precise determination of α"
   },
   {
@@ -684,6 +780,8 @@
    "step": 2,
    "wiki": "プランク長",
    "name_en": "Planck length l_P",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "√(ħG/c³)"
   },
   {
@@ -698,6 +796,8 @@
    "step": 2,
    "wiki": "プランク質量",
    "name_en": "Planck mass m_P",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "√(ħc/G)"
   },
   {
@@ -712,6 +812,8 @@
    "step": 2,
    "wiki": "宇宙定数",
    "name_en": "Cosmological constant Λ",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Observed value; ~120 orders of magnitude smaller than vacuum energy estimates"
   },
   {
@@ -726,6 +828,8 @@
    "step": 2,
    "wiki": "シュテファン＝ボルツマンの法則",
    "name_en": "Stefan–Boltzmann constant σ",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "π² k_B⁴ / (60 ħ³ c²)"
   },
   {
@@ -740,6 +844,8 @@
    "step": 2,
    "wiki": "プランクの法則",
    "name_en": "Planck's radiation law",
+   "epoch": "1900年、プランクは黒体放射の新しい測定を説明する式を得た。その統計的な導出では、振動子のエネルギーをhνという単位で数えた。量子論の出発点となる発想だった。",
+   "nobel": "ノーベル賞: 1918年 物理学賞 マックス・プランク（エネルギー量子の発見による物理学の進展への貢献）",
    "desc_en": "Blackbody radiation spectrum"
   },
   {
@@ -754,6 +860,8 @@
    "step": 2,
    "wiki": "万有引力",
    "name_en": "Newton's law of gravitation",
+   "epoch": "落下する物体と公転する月を、同じ重力法則で説明する。1687年の『プリンキピア』は、運動法則と万有引力によって地上と天上を一つの力学で記述した。",
+   "nobel": null,
    "desc_en": "F = GMm/r²"
   },
   {
@@ -768,6 +876,8 @@
    "step": 2,
    "wiki": "一般相対性理論",
    "name_en": "General relativity (Einstein field equations)",
+   "epoch": "1915年、アインシュタインは重力を時空の幾何として記述する場の方程式を完成させた。水星の近日点移動を説明し、1919年の日食観測は光の偏向の予測を支持した。",
+   "nobel": "ノーベル賞: 1921年 物理学賞 アルベルト・アインシュタイン（理論物理学への貢献、特に光電効果の法則の発見。一般相対論そのものへの授賞ではない）",
    "desc_en": "Metric theory of gravity"
   },
   {
@@ -782,6 +892,8 @@
    "step": 2,
    "wiki": "シュワルツシルト解",
    "name_en": "Schwarzschild solution",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Spherically symmetric vacuum solution"
   },
   {
@@ -796,6 +908,8 @@
    "step": 2,
    "wiki": "シュワルツシルト半径",
    "name_en": "Schwarzschild radius r_s = 2GM/c²",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Characteristic parameter of the Schwarzschild solution"
   },
   {
@@ -810,6 +924,8 @@
    "step": 1,
    "wiki": null,
    "name_en": "PPN formalism",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Framework for comparing metric theories in the weak-field limit (merged with W-253 static weak-field PPN β,γ)"
   },
   {
@@ -824,6 +940,8 @@
    "step": 2,
    "wiki": null,
    "name_en": "PPN γ",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Spatial curvature per unit mass; GR = 1"
   },
   {
@@ -838,6 +956,8 @@
    "step": 2,
    "wiki": null,
    "name_en": "PPN β",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Nonlinearity of gravity; GR = 1"
   },
   {
@@ -852,6 +972,8 @@
    "step": 2,
    "wiki": null,
    "name_en": "PPN α₁",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Preferred-frame effect; GR = 0"
   },
   {
@@ -866,6 +988,8 @@
    "step": 2,
    "wiki": null,
    "name_en": "PPN ξ",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Preferred-location effect; GR = 0"
   },
   {
@@ -880,6 +1004,8 @@
    "step": 2,
    "wiki": "重力レンズ",
    "name_en": "Deflection of light",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "(1+γ)/2 × 4GM/(c²b)"
   },
   {
@@ -894,6 +1020,8 @@
    "step": 2,
    "wiki": "シャピロ遅延",
    "name_en": "Shapiro time delay",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "(1+γ)/2 × GR value"
   },
   {
@@ -908,6 +1036,8 @@
    "step": 2,
    "wiki": "近点移動",
    "name_en": "Perihelion precession",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "(2+2γ−β)/3 × 6πGM/(c²p) (merged with W-255 PPN perihelion formula)"
   },
   {
@@ -922,6 +1052,8 @@
    "step": 2,
    "wiki": "赤方偏移",
    "name_en": "Gravitational redshift",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "ΔU/c² at leading order; independent of β and γ"
   },
   {
@@ -936,6 +1068,8 @@
    "step": 2,
    "wiki": null,
    "name_en": "Nordtvedt parameter η_N",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "4β − γ − 3 − (10/3)ξ − α₁ + … (merged with W-255 PPN Nordtvedt formula)"
   },
   {
@@ -950,6 +1084,8 @@
    "step": 2,
    "wiki": null,
    "name_en": "Nordtvedt effect (Lunar Laser Ranging)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Violation of the strong equivalence principle"
   },
   {
@@ -964,6 +1100,8 @@
    "step": 2,
    "wiki": "慣性系の引きずり",
    "name_en": "Geodetic precession & frame-dragging (GP-B)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Geodetic effect is (1+2γ)/3 × GR value"
   },
   {
@@ -978,6 +1116,8 @@
    "step": 2,
    "wiki": "マクスウェルの方程式",
    "name_en": "Maxwell's equations",
+   "epoch": "1865年、マクスウェルは電気と磁気を一つの電磁場の理論にまとめた。理論から得られる波の速さは光速に近く、光そのものが電磁波だという見方を導いた。",
+   "nobel": null,
    "desc_en": "Fundamental equations of electromagnetism"
   },
   {
@@ -992,6 +1132,8 @@
    "step": 2,
    "wiki": "クーロンの法則",
    "name_en": "Coulomb's law",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Law of electrostatic force"
   },
   {
@@ -1006,6 +1148,8 @@
    "step": 2,
    "wiki": "量子電磁力学",
    "name_en": "Quantum electrodynamics (QED)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Quantum field theory of electromagnetic interactions"
   },
   {
@@ -1020,6 +1164,8 @@
    "step": 2,
    "wiki": "アーサー・エディントン",
    "name_en": "Eddington \"1/α = 137\" integer conjecture",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Refuted"
   },
   {
@@ -1034,6 +1180,8 @@
    "step": 2,
    "wiki": null,
    "name_en": "μ ≈ 6π⁵ (Lenz 1951)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "1836.118 vs. 1836.153"
   },
   {
@@ -1048,6 +1196,8 @@
    "step": 2,
    "wiki": "大数仮説",
    "name_en": "Dirac large numbers hypothesis",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Universe age / atomic time ~ force ratio ~ 1e39–40"
   },
   {
@@ -1062,6 +1212,8 @@
    "step": 3,
    "wiki": null,
    "name_en": "Haritsuke Theory 5/6",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "A-branch (γ=1, β=3/2) perihelion precession ratio (2+2γ−β)/3 = 5/6"
   },
   {
@@ -1076,6 +1228,8 @@
    "step": 3,
    "wiki": null,
    "name_en": "Haritsuke Theory 17/3",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "B-branch Nordtvedt parameter η_N = 17/3 under current M1–M4"
   },
   {
@@ -1090,6 +1244,8 @@
    "step": 3,
    "wiki": null,
    "name_en": "Haritsuke Theory 29/3",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "A-branch Nordtvedt parameter η_N = 29/3 under current M1–M4"
   },
   {
@@ -1104,6 +1260,8 @@
    "step": 3,
    "wiki": null,
    "name_en": "Haritsuke Theory 0.893",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Central lapse N(0) ≈ 0.893 at m=0.3, σ=2 (coordinate speed upper bound)"
   },
   {
@@ -1118,6 +1276,8 @@
    "step": 3,
    "wiki": null,
    "name_en": "Kanjiron Gamma 24.73",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Static buckling threshold Γ_cont ≈ 24.733414 for the soft core"
   },
   {
@@ -1132,6 +1292,8 @@
    "step": 3,
    "wiki": "カシミール効果",
    "name_en": "Casimir effect",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Boundary-condition shift of vacuum energy (1D periodic −1/24; 3D parallel plates −π²ħc/(240d⁴))"
   },
   {
@@ -1146,6 +1308,8 @@
    "step": 3,
    "wiki": null,
    "name_en": "CS 2-framing phase",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Framing phase exp(2πics/24) of the 3D Chern–Simons partition function"
   },
   {
@@ -1160,6 +1324,8 @@
    "step": 3,
    "wiki": null,
    "name_en": "Monster H³ anomaly",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Order-24 cohomology anomaly ω♮ ∈ H³(M, U(1)) of the Monster action on V♮ (distinct from MONSTER itself)"
   },
   {
@@ -1174,6 +1340,8 @@
    "step": 3,
    "wiki": "ネーターの定理",
    "name_en": "Noether's theorem",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Bridge theorem deriving conservation laws from continuous symmetries"
   },
   {
@@ -1188,6 +1356,8 @@
    "step": 3,
    "wiki": "アティヤ＝シンガーの指数定理",
    "name_en": "Atiyah–Singer index theorem",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Analytic index = topological index for elliptic operators (bridge to chiral anomaly)"
   },
   {
@@ -1202,6 +1372,8 @@
    "step": 3,
    "wiki": "経路積分",
    "name_en": "Path integral / Partition function",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Connects quantum mechanics and statistical mechanics via Wick rotation it/ħ ↔ β"
   },
   {
@@ -1216,6 +1388,8 @@
    "step": 3,
    "wiki": "エントロピー",
    "name_en": "Information & thermodynamic entropy",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Shannon entropy and Boltzmann–Gibbs entropy S = k_B ln W"
   },
   {
@@ -1230,6 +1404,8 @@
    "step": 3,
    "wiki": "チャーン・サイモンズ理論",
    "name_en": "Witten CS knot invariants",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Wilson-loop expectation values in 3D CS theory = quantum knot invariants"
   },
   {
@@ -1244,6 +1420,8 @@
    "step": 4,
    "wiki": "シュレーディンガー方程式",
    "name_en": "Schrödinger equation",
+   "epoch": "1926年、シュレーディンガーは波動関数によって量子状態を記述する方程式を発表した。水素原子のエネルギー準位が固有値として現れ、量子力学と量子化学の基礎になった。",
+   "nobel": "ノーベル賞: 1933年 物理学賞 エルヴィン・シュレーディンガー（ポール・ディラックと共同、原子論の新しい有用な形式の発見）",
    "desc_en": "Fundamental equation determining wavefunctions and energy eigenvalues of atoms and molecules"
   },
   {
@@ -1258,6 +1436,8 @@
    "step": 4,
    "wiki": "量子数",
    "name_en": "Quantum numbers (n, l, m_l, m_s)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Principal n, azimuthal l, magnetic m_l, and spin m_s (2(2l+1) degeneracy)"
   },
   {
@@ -1272,6 +1452,8 @@
    "step": 4,
    "wiki": "パウリの排他原理",
    "name_en": "Pauli exclusion principle / Spin-statistics",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Antisymmetry of fermionic wavefunctions (no two identical fermions in the same state)"
   },
   {
@@ -1286,6 +1468,8 @@
    "step": 4,
    "wiki": "周期表",
    "name_en": "Periodic table & block structure",
+   "epoch": "1869年、メンデレーエフは元素の性質が周期的に現れることを表にした。空欄から未知の元素を予測し、後の量子力学が電子配置によって周期性の理由を説明した。",
+   "nobel": null,
    "desc_en": "Periodic law of elements from s(2), p(6), d(10), f(14) shells (including Aufbau principle)"
   },
   {
@@ -1300,6 +1484,8 @@
    "step": 4,
    "wiki": "ボルン–オッペンハイマー近似",
    "name_en": "Born–Oppenheimer approximation",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Separation of nuclear and electronic motion via mass ratio (~1836× or greater)"
   },
   {
@@ -1314,6 +1500,8 @@
    "step": 4,
    "wiki": "分子軌道法",
    "name_en": "Molecular orbital theory (LCAO / DFT)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Chemical bonding and energy calculations via linear combination of atomic orbitals or density functional theory"
   },
   {
@@ -1328,6 +1516,8 @@
    "step": 4,
    "wiki": "空間群",
    "name_en": "Point groups & space groups",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Group structure, representation theory, and character tables of symmetry operations (including 230 crystallographic space groups)"
   },
   {
@@ -1342,6 +1532,8 @@
    "step": 4,
    "wiki": "選択律",
    "name_en": "Spectroscopic selection rules & crystal symmetry",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "MO symmetry, IR/Raman selection rules, Woodward–Hoffmann rules, and crystal symmetry"
   },
   {
@@ -1356,6 +1548,8 @@
    "step": 4,
    "wiki": "分配関数",
    "name_en": "Statistical mechanics partition function Z",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Boltzmann-weighted sum over microstates Z = Σ exp(−E_i / k_B T)"
   },
   {
@@ -1370,6 +1564,8 @@
    "step": 4,
    "wiki": "ギブズの自由エネルギー",
    "name_en": "Gibbs free energy",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Criterion for spontaneity and phase equilibrium via ΔG = ΔH − TΔS"
   },
   {
@@ -1384,6 +1580,8 @@
    "step": 4,
    "wiki": "平衡定数",
    "name_en": "Chemical equilibrium constant K",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Equilibrium ratio of products to reactants via ΔG° = −RT ln K"
   },
   {
@@ -1398,6 +1596,8 @@
    "step": 4,
    "wiki": "指数関数",
    "name_en": "Exponential & logarithmic functions",
+   "epoch": "1614年、ジョン・ネイピアは対数表を公刊した。掛け算や割り算を足し算や引き算に置き換える工夫は、ケプラーらの天文計算を助け、現代の指数・対数の利用にもつながる。",
+   "nobel": null,
    "desc_en": "exp(x) and its inverse ln(x)/log₁₀(x); solutions to linear differential equations"
   },
   {
@@ -1412,6 +1612,8 @@
    "step": 4,
    "wiki": "アレニウスの式",
    "name_en": "Reaction rate laws (Arrhenius / Eyring)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "k = A exp(−E_a/RT) and first-order decay [A]_t = [A]₀ exp(−kt)"
   },
   {
@@ -1426,6 +1628,8 @@
    "step": 4,
    "wiki": "水素イオン指数",
    "name_en": "pH & acid–base equilibrium",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Negative base-10 log of hydrogen ion activity pH = −log₁₀ a_{H+} and Henderson–Hasselbalch equation"
   },
   {
@@ -1440,6 +1644,8 @@
    "step": 4,
    "wiki": "ネルンストの式",
    "name_en": "Electrochemistry (Nernst equation)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Connects electrode potential E = E° − (RT/nF) ln Q to redox reactions and free energy"
   },
   {
@@ -1454,6 +1660,8 @@
    "step": 63,
    "wiki": null,
    "name_en": "Topological modular forms (tmf)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Connective E∞ ring spectrum with an edge homomorphism to classical integral modular forms"
   },
   {
@@ -1468,6 +1676,8 @@
    "step": 63,
    "wiki": null,
    "name_en": "π₃ tmf ≅ Z/24",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Unit map from the sphere spectrum is an isomorphism in degree 3"
   },
   {
@@ -1482,6 +1692,8 @@
    "step": 63,
    "wiki": null,
    "name_en": "24-divisibility of Δ lift in tmf",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Image of π₂₄ tmf → MF₁₂ contains 24Δ but not Δ alone (integral connective tmf)"
   },
   {
@@ -1496,6 +1708,8 @@
    "step": 63,
    "wiki": null,
    "name_en": "Topological theta of even unimodular lattices",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Existence theorem lifting the theta series of an even unimodular lattice L to an element of tmf"
   },
   {
@@ -1510,6 +1724,8 @@
    "step": 63,
    "wiki": null,
    "name_en": "Adams e-invariant (3D)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Injection Ω₃^fr → Q/Z with image (1/24)Z/Z (3D real e-invariant convention)"
   },
   {
@@ -1524,6 +1740,8 @@
    "step": 63,
    "wiki": null,
    "name_en": "Canonical 2-framing of 3-manifolds",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Homotopy class of trivializations of TM⊕TM; Atiyah canonical choice (distinct from stable framed cobordism)"
   },
   {
@@ -1538,6 +1756,8 @@
    "step": 63,
    "wiki": null,
    "name_en": "Anomaly inflow of Monster background bundle",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Evaluates exp(2πi〈f*ω♮, [Y]〉) for a closed 3-manifold Y and classifying map f: Y → BM (additive notation)"
   },
   {
@@ -1552,6 +1772,8 @@
    "step": 63,
    "wiki": null,
    "name_en": "tmf-type divisibility in Monster orbifolds",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Verification of partition-function divisibility in symmetric/subgroup orbifolds (not identifying ω♮ with π₃ tmf)"
   },
   {
@@ -1566,6 +1788,8 @@
    "step": 63,
    "wiki": null,
    "name_en": "Normalization quotient of GSW complex CS series",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Additive (1/24)Z ambiguity in the 2-loop coefficient at k=1 for the specified formal series; general level/observables are separate"
   },
   {
@@ -1580,6 +1804,8 @@
    "step": 62,
    "wiki": "量子色力学",
    "name_en": "Quantum chromodynamics (QCD)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "SU(3) non-Abelian gauge theory of the strong interaction"
   },
   {
@@ -1594,6 +1820,8 @@
    "step": 62,
    "wiki": "漸近的自由性",
    "name_en": "Asymptotic freedom",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Coupling weakens at high energies when β₀ = 11 − 2n_f/3 > 0"
   },
   {
@@ -1608,6 +1836,8 @@
    "step": 62,
    "wiki": "結合定数 (物理学)",
    "name_en": "Strong coupling α_s(M_Z)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "≈ 0.1180 (PDG 2024; to be verified); running coupling"
   },
   {
@@ -1622,6 +1852,8 @@
    "step": 62,
    "wiki": null,
    "name_en": "Dimensional transmutation",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "A mass scale emerges dynamically from a dimensionless coupling"
   },
   {
@@ -1636,6 +1868,8 @@
    "step": 62,
    "wiki": null,
    "name_en": "QCD scale Λ_QCD",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "≈ 0.2 GeV (MS-bar, n_f = 5; to be verified); scheme-dependent"
   },
   {
@@ -1650,6 +1884,8 @@
    "step": 62,
    "wiki": "格子ゲージ理論",
    "name_en": "Lattice QCD",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Numerical QCD calculations on a discretized spacetime lattice"
   },
   {
@@ -1664,6 +1900,8 @@
    "step": 62,
    "wiki": "電弱相互作用",
    "name_en": "Electroweak theory SU(2)×U(1)",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Glashow–Weinberg–Salam unified electroweak theory"
   },
   {
@@ -1678,6 +1916,8 @@
    "step": 62,
    "wiki": "フェルミ相互作用",
    "name_en": "Fermi four-fermion interaction",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Low-energy effective theory of beta decay"
   },
   {
@@ -1692,6 +1932,8 @@
    "step": 62,
    "wiki": null,
    "name_en": "Fermi coupling constant G_F",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "≈ 1.166379e-5 GeV⁻² (from muon lifetime; to be verified)"
   },
   {
@@ -1706,6 +1948,8 @@
    "step": 62,
    "wiki": "ワインバーグ＝サラム理論",
    "name_en": "Weak mixing angle sin²θ_W",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "≈ 0.231 (MS-bar) / ≈ 0.223 (on-shell); to be verified"
   },
   {
@@ -1720,6 +1964,8 @@
    "step": 62,
    "wiki": "ウィークボソン",
    "name_en": "W boson mass",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "≈ 80.37 GeV (to be verified)"
   },
   {
@@ -1734,6 +1980,8 @@
    "step": 62,
    "wiki": "ウィークボソン",
    "name_en": "Z boson mass",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "≈ 91.188 GeV (to be verified)"
   },
   {
@@ -1748,6 +1996,8 @@
    "step": 62,
    "wiki": "ヒッグス機構",
    "name_en": "Higgs mechanism",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Gauge bosons acquire mass via spontaneous symmetry breaking"
   },
   {
@@ -1762,6 +2012,8 @@
    "step": 62,
    "wiki": "真空期待値",
    "name_en": "Higgs vacuum expectation value v",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "(√2 G_F)^(−1/2) ≈ 246.22 GeV"
   },
   {
@@ -1776,6 +2028,8 @@
    "step": 62,
    "wiki": "ヒッグス粒子",
    "name_en": "Higgs boson mass",
+   "epoch": "1964年に提案された質量生成機構の証拠を求め、2012年、LHCのATLASとCMSが約125 GeVの新粒子を発見した。後の測定でヒッグス粒子としての性質が確認され、標準模型の未発見粒子が埋まった。",
+   "nobel": "ノーベル賞: 2013年 物理学賞 ピーター・ヒッグス、フランソワ・アングレール（素粒子の質量の起源の理解に寄与するメカニズムの理論的発見）",
    "desc_en": "≈ 125.2 GeV (to be verified)"
   },
   {
@@ -1790,6 +2044,8 @@
    "step": 62,
    "wiki": null,
    "name_en": "Higgs self-coupling λ",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "M_H²/(2v²) ≈ 0.129 at tree level; not yet directly measured"
   },
   {
@@ -1804,6 +2060,8 @@
    "step": 62,
    "wiki": "湯川相互作用",
    "name_en": "Yukawa coupling y_f",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "m_f = y_f v / √2; input parameter for each fermion"
   },
   {
@@ -1818,6 +2076,8 @@
    "step": 62,
    "wiki": null,
    "name_en": "Top Yukawa coupling y_t",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "≈ 0.99; why it is close to 1 remains unknown"
   },
   {
@@ -1832,6 +2092,8 @@
    "step": 62,
    "wiki": "ニュートリノ振動",
    "name_en": "Neutrino mass",
+   "epoch": "1998年、スーパーカミオカンデは大気ニュートリノが飛ぶ間に種類を変える証拠を得た。振動には質量差が必要で、少なくとも一部のニュートリノが質量を持つことを示した。",
+   "nobel": "ノーベル賞: 2015年 物理学賞 梶田隆章（アーサー・マクドナルドと共同、ニュートリノが質量を持つことを示すニュートリノ振動の発見）",
    "desc_en": "Zero in the minimal SM; proven nonzero by oscillation; only upper bounds on absolute scale (KATRIN < 0.45 eV; to be verified)"
   },
   {
@@ -1846,6 +2108,8 @@
    "step": 62,
    "wiki": null,
    "name_en": "Mass-squared differences Δm²₂₁, Δm²₃₂",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "≈ 7.5e-5 and ≈ 2.5e-3 eV² (to be verified)"
   },
   {
@@ -1860,6 +2124,8 @@
    "step": 62,
    "wiki": "ポンテコルボ・牧・中川・坂田行列",
    "name_en": "PMNS mixing matrix",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Neutrino generation mixing matrix (Pontecorvo–Maki–Nakagawa–Sakata)"
   },
   {
@@ -1874,6 +2140,8 @@
    "step": 62,
    "wiki": "シーソー機構",
    "name_en": "Seesaw mechanism",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Explains light neutrino masses via heavy right-handed neutrinos; unconfirmed"
   },
   {
@@ -1888,6 +2156,8 @@
    "step": 62,
    "wiki": "小出の質量公式",
    "name_en": "Koide formula Q = 2/3",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "(m_e + m_μ + m_τ) / (√m_e + √m_μ + √m_τ)² ≈ 2/3"
   },
   {
@@ -1902,7 +2172,137 @@
    "step": 62,
    "wiki": "階層性問題",
    "name_en": "Hierarchy problem",
+   "epoch": null,
+   "nobel": null,
    "desc_en": "Why v ≪ m_P is maintained against quantum corrections"
+  },
+  {
+   "id": "PLACE_VALUE",
+   "name": "位取り記数法",
+   "field": "数論",
+   "group": "数学",
+   "desc": "桁の位置で重みを表す記数法（現代の10進計算の土台）",
+   "year": -2000,
+   "yearConf": "推定",
+   "source": "W-339",
+   "step": 87,
+   "wiki": null,
+   "name_en": "Place-value notation",
+   "epoch": "紀元前2000年頃のメソポタミアには、60進法で桁の位置に重みを持たせる記数法があった。後にインドなどで十進位取りやゼロが発展し、現代の計算表記の土台となった。",
+   "nobel": null,
+   "desc_en": "Positional notation where a digit's weight depends on its place (foundation of modern decimal calculation)"
+  },
+  {
+   "id": "ZERO_NEG",
+   "name": "0と負の数",
+   "field": "数論",
+   "group": "数学",
+   "desc": "「無」と「借り・反対向き」を数として計算規則に組み込んだ拡張",
+   "year": 628,
+   "yearConf": "確実",
+   "source": "W-339",
+   "step": 87,
+   "wiki": null,
+   "name_en": "Zero and negative numbers",
+   "epoch": "628年、ブラーマグプタはゼロと正負の数の演算規則を体系的に記した。中国では既に負数の計算が行われており、ゼロを数として扱う規則も後世にさらに整備された。",
+   "nobel": null,
+   "desc_en": "Incorporating \"nothing\" and \"the opposite direction\" into arithmetic as numbers with rules"
+  },
+  {
+   "id": "IMAGINARY",
+   "name": "虚数",
+   "field": "代数学",
+   "group": "数学",
+   "desc": "2乗すると −1 になる数 i の導入と複素平面の基盤",
+   "year": 1545,
+   "yearConf": "確実",
+   "source": "W-339",
+   "step": 87,
+   "wiki": null,
+   "name_en": "Imaginary numbers",
+   "epoch": "1545年、カルダーノは『アルス・マグナ』で負の数の平方根を含む形式的な計算を示した。1572年にはボンベッリが複素数の計算法を整え、後に波や量子力学を表す道具へ発展した。",
+   "nobel": null,
+   "desc_en": "Introduction of i, whose square is −1, and the basis of the complex plane"
+  },
+  {
+   "id": "GODEL",
+   "name": "ゲーデル不完全性定理",
+   "field": "数学基礎論",
+   "group": "数学",
+   "desc": "十分な算術を扱う無矛盾な公理系には、証明も反証もできない命題が存在する",
+   "year": 1931,
+   "yearConf": "確実",
+   "source": "W-339",
+   "step": 87,
+   "wiki": null,
+   "name_en": "Gödel incompleteness theorems",
+   "epoch": "1931年、ゲーデルは十分な算術を扱う形式体系に完全性の限界があることを示した。現代の形では、効果的に公理化され無矛盾なそのような体系には、証明も反証もできない命題が存在する。",
+   "nobel": null,
+   "desc_en": "Any consistent formal system rich enough for arithmetic contains statements it can neither prove nor disprove"
+  },
+  {
+   "id": "YUKAWA_MESON",
+   "name": "湯川の中間子論",
+   "field": "場の量子論",
+   "group": "物理",
+   "desc": "原子核を結びつける核力の到達距離を、媒介粒子の質量から見積もった予言",
+   "year": 1935,
+   "yearConf": "確実",
+   "source": "W-339",
+   "step": 87,
+   "wiki": null,
+   "name_en": "Yukawa meson theory",
+   "epoch": "1935年、湯川秀樹は短距離の核力を伝える質量のある粒子を予言した。力の到達距離から質量の規模を見積もり、1947年のパイ中間子の発見が予言を支持した。",
+   "nobel": "ノーベル賞: 1949年 物理学賞 湯川秀樹（核力の理論的研究に基づく中間子の存在の予想）",
+   "desc_en": "Prediction of a massive mediator particle from the range of the nuclear force"
+  },
+  {
+   "id": "HABER_BOSCH",
+   "name": "ハーバー・ボッシュ法",
+   "field": "物理化学",
+   "group": "化学",
+   "desc": "高温・高圧・触媒を用いて空気中の窒素と水素からアンモニアを工業的に合成する方法",
+   "year": 1909,
+   "yearConf": "確実",
+   "source": "W-340",
+   "step": 88,
+   "wiki": null,
+   "name_en": "Haber-Bosch process",
+   "epoch": "1909年、ハーバーとル・ロシニョールは窒素と水素からアンモニアを連続合成する装置を実演した。1913年、ボッシュらが工業化し、窒素肥料の供給を一変させた。2008年の研究は、この合成窒素が世界人口の約48%を支えていると推計した。",
+   "nobel": "ノーベル賞: 1918年 化学賞 フリッツ・ハーバー（元素からのアンモニア合成）／1931年 化学賞 カール・ボッシュ（フリードリヒ・ベルギウスと共同、化学的高圧法の発見と開発）",
+   "desc_en": "Industrial synthesis of ammonia from nitrogen and hydrogen at high temperature and pressure with a catalyst"
+  },
+  {
+   "id": "CARNOT",
+   "name": "カルノーサイクル",
+   "field": "物理_熱力学",
+   "group": "物理",
+   "desc": "熱機関の最大効率を定めた可逆サイクル（熱力学第二法則の源流）",
+   "year": 1824,
+   "yearConf": "確実",
+   "source": "W-341",
+   "step": 89,
+   "wiki": null,
+   "name_en": "Carnot cycle",
+   "epoch": "1824年、カルノーは熱機関の効率の限界を考察した。後の熱力学では高温と低温の絶対温度の比から最大効率が定まり、逆向きの可逆サイクルは冷凍機の理想限界を与える。",
+   "nobel": null,
+   "desc_en": "Reversible cycle that sets the maximum efficiency of heat engines (origin of the second law)"
+  },
+  {
+   "id": "REFRIGERATOR",
+   "name": "冷蔵庫",
+   "field": "物理_熱力学",
+   "group": "物理",
+   "desc": "熱力学の原理で熱を汲み上げ、食品保存を変えた装置",
+   "year": 1876,
+   "yearConf": "確実",
+   "source": "W-341",
+   "step": 89,
+   "wiki": null,
+   "name_en": "Refrigerator",
+   "epoch": "1876年、リンデはアンモニア圧縮式冷凍機の特許を取り、醸造などの工業冷却を発展させた。1913年には初期の家庭用電気冷却機が登場し、1920年代末以降、米国などで家庭用製品が普及していった。実機の冷凍サイクルは熱力学の原理を応用する。",
+   "nobel": null,
+   "desc_en": "A device that pumps heat using thermodynamic cycles and transformed food preservation"
   }
  ],
  "edges": [
@@ -3865,6 +4265,46 @@
    "year": 1979,
    "yearConf": "推定",
    "step": 62
+  },
+  {
+   "s": "ZERO_NEG",
+   "t": "IMAGINARY",
+   "type": "類比",
+   "basis": "数の範囲を広げる拡張という概念的な対応（0と負の受容が先行例）",
+   "source": "W-344",
+   "year": 1545,
+   "yearConf": "推定",
+   "step": 87
+  },
+  {
+   "s": "YUKAWA_MESON",
+   "t": "yukawa",
+   "type": "類比",
+   "basis": "湯川の名を冠する相互作用という形式的な関連（対象は核力とヒッグス結合で異なる）",
+   "source": "W-344",
+   "year": 1967,
+   "yearConf": "推定",
+   "step": 87
+  },
+  {
+   "s": "qcd",
+   "t": "YUKAWA_MESON",
+   "type": "近似",
+   "basis": "QCDの低エネルギー有効記述として中間子交換描像が現れる（核子間・長距離の範囲）",
+   "source": "W-344",
+   "year": 1973,
+   "yearConf": "推定",
+   "step": 87
+  },
+  {
+   "s": "fermi4",
+   "t": "YUKAWA_MESON",
+   "type": "類比",
+   "basis": "媒介粒子交換は低エネルギーでは点状の4体相互作用のように見えるという形式的な対応",
+   "source": "W-344",
+   "year": 1935,
+   "yearConf": "推定",
+   "step": 87
   }
  ]
 }

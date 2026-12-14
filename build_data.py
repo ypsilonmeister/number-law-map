@@ -43,6 +43,10 @@ FIELD_TO_GROUP: dict[str, str] = {
     "数学物理_幾何QFT": "数学",
     "数秘術": "数学",
     "数論": "数学",
+    "代数学": "数学",
+    "数学基礎論": "数学",
+    "物理化学": "化学",
+    "物理_熱力学": "物理",
     "有限群": "数学",
     "格子理論": "数学",
     "格子／モジュラー形式": "数学",
@@ -109,12 +113,14 @@ def main():
                 "field": r["分野"],
                 "group": group,
                 "desc": r["一言"],
-                "year": int(year) if year.isdigit() else None,
+                "year": int(year) if year.lstrip("-").isdigit() else None,
                 "yearConf": r["年確度"],
                 "source": r["出所W番号"],
                 "step": step_of(r["出所W番号"]),
                 "wiki": (r.get("wiki") or "").strip() or None,
                 "name_en": (r.get("name_en") or "").strip() or None,
+                "epoch": (r.get("epoch") or "").strip() or None,
+                "nobel": (r.get("nobel") or "").strip() or None,
                 "desc_en": (r.get("desc_en") or "").strip() or None,
             })
     if fallback_nodes:
@@ -130,7 +136,7 @@ def main():
             edges.append({
                 "s": s, "t": t, "type": r["種別"], "basis": r["根拠"],
                 "source": r["出所W番号"],
-                "year": int(eyear) if eyear.isdigit() else None,
+                "year": int(eyear) if eyear.lstrip("-").isdigit() else None,
                 "yearConf": (r.get("年確度（エッジ）") or "").strip(),
                 "step": max(by_id[s]["step"], by_id[t]["step"]),
             })

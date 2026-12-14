@@ -73,3 +73,5 @@ label { font-size: 13px; color: #c6cbdd; }
     transform: translateY(calc(100% + 16px)); transition: transform .25s ease; }
   #detail.open { transform: none; }
 }
+#detail .epoch { background: rgba(255, 209, 102, .08); border-left: 3px solid rgba(255, 209, 102, .6); padding: 6px 8px; border-radius: 0 6px 6px 0; line-height: 1.55; }
+#detail .nobel { color: #ffd166; line-height: 1.5; }

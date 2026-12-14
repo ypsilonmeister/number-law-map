@@ -411,11 +411,14 @@ renderer.domElement.addEventListener('click', ev => {
       const other = byId.get(e.s === n.id ? e.t : e.s);
       return `<li>${e.type} — ${other.name}（${e.basis}）</li>`;
     }).join('');
+  const yearLabel = n.year === null ? '—' : (n.year < 0 ? `紀元前${-n.year}年` : `${n.year}`);
   detail.innerHTML = `<button id="detailClose" class="close-btn" aria-label="閉じる">×</button>
     <h2>${n.name}</h2>
     <p>${n.desc}</p>
+    ${n.epoch ? `<p class="epoch">📖 ${n.epoch}</p>` : ''}
+    ${n.nobel ? `<p class="nobel">🏅 ${n.nobel}</p>` : ''}
     <p>分野: ${n.field}（${n.group}）<br>
-    発見年: ${n.year ?? '—'}（${n.yearConf}）<br>出所: ${n.source} / ID: ${n.id}</p>
+    発見年: ${yearLabel}（${n.yearConf}）<br>出所: ${n.source} / ID: ${n.id}</p>
     <p>関係 ${rel ? '' : 'なし'}</p><ul>${rel}</ul>
     <div id="wikiSection" class="wiki"></div>`;
   detail.classList.add('open');
