@@ -2681,6 +2681,42 @@
    "epoch": null,
    "nobel": null,
    "desc_en": "π(x) ~ x/ln x: the distribution of the primes is approximated by the natural logarithm"
+  },
+  {
+   "id": "PI",
+   "name": "円周率 π",
+   "field": "解析",
+   "group": "数学",
+   "desc": "円周と直径の比。アルキメデスが多角形で挟み撃ちにして近似した",
+   "year": -250,
+   "yearConf": "推定",
+   "source": "2026-12-14補遺",
+   "step": 1,
+   "wiki": "円周率",
+   "wiki_en": "Pi",
+   "field_en": "Analysis",
+   "name_en": "Pi (π)",
+   "epoch": "紀元前250年頃、アルキメデスは正96角形で円を挟み、3.1408 < π < 3.1429 を示した。円周率はその後、級数・積・連分数など解析学の到達点を測る物差しになっていく。",
+   "nobel": null,
+   "desc_en": "The ratio of a circle’s circumference to its diameter; Archimedes bounded it with polygons"
+  },
+  {
+   "id": "HYPERBOLIC",
+   "name": "双曲幾何学",
+   "field": "幾何トポロジー",
+   "group": "数学",
+   "desc": "平行線が無数に引ける幾何学。ロバチェフスキーとボヤイがユークリッドの第5公準を外して作った",
+   "year": 1829,
+   "yearConf": "確実",
+   "source": "2026-12-14補遺",
+   "step": 1,
+   "wiki": "双曲幾何学",
+   "wiki_en": "Hyperbolic geometry",
+   "field_en": "Geometric Topology",
+   "name_en": "Hyperbolic geometry",
+   "epoch": null,
+   "nobel": null,
+   "desc_en": "A geometry with infinitely many parallels through a point, built by Lobachevsky and Bolyai by dropping Euclid’s fifth postulate"
   }
  ],
  "edges": [
@@ -4948,6 +4984,28 @@
    "source": "2026-12-14補遺",
    "year": 1896,
    "yearConf": "確実",
+   "step": 1
+  },
+  {
+   "s": "PI",
+   "t": "ZETA2",
+   "type": "導出",
+   "basis": "オイラーは sin x の無限積表示を使って ζ(2) = π²/6 を導いた（バーゼル問題の解法）",
+   "basis_en": "Euler derived ζ(2) = π²/6 using the infinite product expansion of sin x (the Basel problem)",
+   "source": "2026-12-14補遺",
+   "year": 1735,
+   "yearConf": "確実",
+   "step": 1
+  },
+  {
+   "s": "HYPERBOLIC",
+   "t": "HQC6",
+   "type": "類比",
+   "basis": "8の字結び目の補空間は双曲3次元多様体であり、HQC の代表値 1/6 はその双曲幾何の上で計算される",
+   "basis_en": "The figure-eight knot complement is a hyperbolic 3-manifold, and the HQC representative 1/6 is computed on that hyperbolic geometry",
+   "source": "2026-12-14補遺",
+   "year": 1978,
+   "yearConf": "推定",
    "step": 1
   }
  ]

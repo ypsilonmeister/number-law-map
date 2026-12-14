@@ -205,3 +205,5 @@ COMPLEX,EULER_FORMULA,導出,複素数の範囲で指数関数を級数展開す
 C12,EULER_FORMULA,導出,実指数関数の級数を複素引数へ拡張して得られる,2026-12-14補遺,1748,確実,Obtained by extending the real exponential power series to complex arguments
 PRIMES,ZETA,導出,オイラー積: ζ(s) = ∏_p (1 − p^−s)^−1。ゼータ関数の値は素数全体にわたる積で表される,2026-12-14補遺,1737,確実,Euler product: ζ(s) = the product over all primes p of (1 − p^−s)^−1
 ZETA,PNT,導出,素数定理の証明は、ζ(s) が Re(s)=1 の直線上に零点を持たないことを使う（アダマール／ド・ラ・ヴァレ＝プーサン）,2026-12-14補遺,1896,確実,The proof of the prime number theorem uses that ζ(s) has no zeros on the line Re(s) = 1 (Hadamard / de la Vallée Poussin)
+PI,ZETA2,導出,オイラーは sin x の無限積表示を使って ζ(2) = π²/6 を導いた（バーゼル問題の解法）,2026-12-14補遺,1735,確実,Euler derived ζ(2) = π²/6 using the infinite product expansion of sin x (the Basel problem)
+HYPERBOLIC,HQC6,類比,8の字結び目の補空間は双曲3次元多様体であり、HQC の代表値 1/6 はその双曲幾何の上で計算される,2026-12-14補遺,1978,推定,"The figure-eight knot complement is a hyperbolic 3-manifold, and the HQC representative 1/6 is computed on that hyperbolic geometry"
