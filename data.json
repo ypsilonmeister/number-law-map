@@ -2825,8 +2825,8 @@
    "step": 1
   },
   {
-   "s": "ENTROPY_INFO",
-   "t": "PATH_INTEGRAL",
+   "s": "PATH_INTEGRAL",
+   "t": "ENTROPY_INFO",
    "type": "導出",
    "basis": "統計力学的分配関数Zからカノニカル分布・エントロピーを導出",
    "source": "W-255",
@@ -3325,8 +3325,8 @@
    "step": 2
   },
   {
-   "s": "defl",
-   "t": "gammaPPN",
+   "s": "gammaPPN",
+   "t": "defl",
    "type": "導出",
    "basis": "(1+γ)/2 倍",
    "source": "W-254",
@@ -3335,8 +3335,8 @@
    "step": 2
   },
   {
-   "s": "defl",
-   "t": "gr",
+   "s": "gr",
+   "t": "defl",
    "type": "導出",
    "basis": "GR では比 1",
    "source": "W-254",
@@ -3385,8 +3385,8 @@
    "step": 3
   },
   {
-   "s": "etaN",
-   "t": "alpha1",
+   "s": "alpha1",
+   "t": "etaN",
    "type": "導出",
    "basis": "同上（一般の形で入る）",
    "source": "W-254",
@@ -3395,8 +3395,8 @@
    "step": 2
   },
   {
-   "s": "etaN",
-   "t": "betaPPN",
+   "s": "betaPPN",
+   "t": "etaN",
    "type": "導出",
    "basis": "η_N=4β−γ−3−…（完全保存理論の形）",
    "source": "W-254",
@@ -3405,8 +3405,8 @@
    "step": 2
   },
   {
-   "s": "etaN",
-   "t": "gammaPPN",
+   "s": "gammaPPN",
+   "t": "etaN",
    "type": "導出",
    "basis": "同上",
    "source": "W-254",
@@ -3415,8 +3415,8 @@
    "step": 2
   },
   {
-   "s": "etaN",
-   "t": "xi",
+   "s": "xi",
+   "t": "etaN",
    "type": "導出",
    "basis": "同上",
    "source": "W-254",
@@ -3425,8 +3425,8 @@
    "step": 2
   },
   {
-   "s": "gpb",
-   "t": "gammaPPN",
+   "s": "gammaPPN",
+   "t": "gpb",
    "type": "導出",
    "basis": "測地歳差は (1+2γ)/3 倍",
    "source": "W-254",
@@ -3535,8 +3535,8 @@
    "step": 2
   },
   {
-   "s": "nordt",
-   "t": "etaN",
+   "s": "etaN",
+   "t": "nordt",
    "type": "導出",
    "basis": "月の軌道の分極量は η_N に比例",
    "source": "W-254",
@@ -3565,8 +3565,8 @@
    "step": 3
   },
   {
-   "s": "peri",
-   "t": "betaPPN",
+   "s": "betaPPN",
+   "t": "peri",
    "type": "導出",
    "basis": "同上",
    "source": "W-254",
@@ -3575,8 +3575,8 @@
    "step": 2
   },
   {
-   "s": "peri",
-   "t": "gammaPPN",
+   "s": "gammaPPN",
+   "t": "peri",
    "type": "導出",
    "basis": "(2+2γ−β)/3",
    "source": "W-254",
@@ -3585,8 +3585,8 @@
    "step": 2
   },
   {
-   "s": "peri",
-   "t": "gr",
+   "s": "gr",
+   "t": "peri",
    "type": "導出",
    "basis": "GR では比 1（水星43″/世紀）",
    "source": "W-254",
@@ -3655,8 +3655,8 @@
    "step": 2
   },
   {
-   "s": "ppn",
-   "t": "gr",
+   "s": "gr",
+   "t": "ppn",
    "type": "近似",
    "basis": "GR を弱場で展開すると γ=β=1",
    "source": "W-254",
@@ -3715,8 +3715,8 @@
    "step": 2
   },
   {
-   "s": "shapiro",
-   "t": "gammaPPN",
+   "s": "gammaPPN",
+   "t": "shapiro",
    "type": "導出",
    "basis": "(1+γ)/2 倍",
    "source": "W-254",
@@ -3725,8 +3725,8 @@
    "step": 2
   },
   {
-   "s": "sigmaSB",
-   "t": "kB",
+   "s": "kB",
+   "t": "sigmaSB",
    "type": "導出",
    "basis": "同上（k_B⁴ を含む）",
    "source": "W-254",
@@ -3735,8 +3735,8 @@
    "step": 2
   },
   {
-   "s": "sigmaSB",
-   "t": "planck_law",
+   "s": "planck_law",
+   "t": "sigmaSB",
    "type": "導出",
    "basis": "プランク則を全周波数で積分",
    "source": "W-254",
@@ -3745,8 +3745,8 @@
    "step": 2
   },
   {
-   "s": "zgrav",
-   "t": "newton",
+   "s": "newton",
+   "t": "zgrav",
    "type": "導出",
    "basis": "一次では等価原理とニュートンポテンシャルだけで決まる",
    "source": "W-254",

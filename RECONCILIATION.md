@@ -323,3 +323,9 @@ W-314 §2 の照合（対象は W-254 収録の数値、基準は CODATA 2022＝
 
 - ゆうや 裁定: eddington137／lenz／dirac_ln／koide の4件を独立グループ「数秘術」とする。
 - 実装: build_data.py の FIELD_TO_GROUP で 数秘術→数秘術 に変更、map_style.js に色 0xc96f4a を追加（凡例・フィルタは自動生成のため追随）、CI の許可グループに追加。
+
+## 18. 追記（2026-12-14）: Issue #1 残りエッジの向き監査（W-351）を取り込み
+
+- W-351（なぎ）が138件（導出98／近似17／類比12／数字の一致のみ11）を監査: 維持88／反転17／方向なし23（類比・数字の一致は向きに意味なし）／保留10（根拠不足・失敗した近似など、自動反転しない）。
+- 反転17件を反映した: PATH_INTEGRAL→ENTROPY_INFO／gammaPPN→defl／gr→defl／alpha1→etaN／betaPPN→etaN／gammaPPN→etaN／xi→etaN／gammaPPN→gpb／etaN→nordt／betaPPN→peri／gammaPPN→peri／gr→peri／gr→ppn（近似）／gammaPPN→shapiro／kB→sigmaSB／planck_law→sigmaSB／newton→zgrav。
+- これで全204件の向き点検が完了。保留10件の内訳と理由は raw/W-351.txt（§4）。
