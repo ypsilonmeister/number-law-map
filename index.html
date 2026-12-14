@@ -3,7 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>数と法則の関連地図 — 3D試作</title>
+<title>数と法則の関連地図</title>
+<meta name="description" content="離れた数が、法則でつながる。同じ数字でも、理由が違えば点線で。数学・化学・物理学の数・定数・法則をたどる3D関連地図。">
+<meta property="og:title" content="数と法則の関連地図">
+<meta property="og:description" content="離れた数が、法則でつながる。同じ数字でも、理由が違えば点線で。数学・化学・物理学の数・定数・法則をたどる3D関連地図。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ypsilonmeister.github.io/number-law-map/">
+<meta property="og:site_name" content="数と法則の関連地図">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://ypsilonmeister.github.io/number-law-map/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="数と法則の関連地図。左にタイトルとコピー「同じ数字に、同じ理由があるとは限らない。」、右に星空の地図とベルヌーイ数から位数24へ至る導出の鎖。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="数と法則の関連地図">
+<meta name="twitter:description" content="離れた数が、法則でつながる。同じ数字でも、理由が違えば点線で。数学・化学・物理学の数・定数・法則をたどる3D関連地図。">
+<meta name="twitter:image" content="https://ypsilonmeister.github.io/number-law-map/og.png">
+<meta name="twitter:image:alt" content="数と法則の関連地図。左にタイトルとコピー「同じ数字に、同じ理由があるとは限らない。」、右に星空の地図とベルヌーイ数から位数24へ至る導出の鎖。">
 <link rel="stylesheet" href="style.css">
 <script type="importmap">
 {"imports": {
@@ -15,42 +32,107 @@
 <body>
 <header>
   <h1>数と法則の関連地図</h1>
-  <p class="sub">数学・化学・物理学の数・定数・法則をノードに、関係をエッジに。数字が同じでも仕組みが別のものは点線で正直に引く。</p>
+  <div class="header-actions">
+    <button id="guideBtn" type="button" class="hdr-btn hdr-guide" disabled>ガイド</button>
+    <button id="aboutBtn" type="button" class="hdr-btn hdr-about" aria-label="この地図について">
+      <span class="label-wide">この地図について</span>
+      <span class="label-compact" aria-hidden="true">説明</span>
+    </button>
+  </div>
 </header>
 
 <div id="controls">
-  <div class="row">
-    <button id="playBtn">▶ 再生</button>
-    <input id="timeSlider" type="range" min="0" max="1000" value="1000">
+  <div class="row controls-main">
+    <button id="playBtn" type="button" aria-label="再生">
+      <span class="play-icon" aria-hidden="true">▶</span><span class="play-text"> 再生</span>
+    </button>
+    <input id="timeSlider" type="range" min="0" max="1000" value="1000" aria-label="表示する時期">
     <span id="timeLabel"></span>
+    <button id="settingsBtn" type="button" class="settings-toggle" aria-expanded="false" aria-controls="controlsExtra">表示設定</button>
   </div>
-  <div class="row">
-    <label>モード:
-      <select id="modeSel">
-        <option value="science">科学史（発見年順）</option>
-        <option value="project">プロジェクト史（棚卸し順）</option>
-      </select>
-    </label>
-    <label>種別フィルタ:
-      <select id="typeSel">
-        <option value="">すべて</option>
-        <option>導出</option><option>定義</option><option>近似</option>
-        <option>類比</option><option>数字の一致のみ</option>
-      </select>
-    </label>
-    <input id="searchBox" type="search" placeholder="ノード検索（名前・ID）">
-    <span id="countLabel"></span>
+  <div id="controlsExtra" class="controls-extra">
+    <div class="row">
+      <label>モード:
+        <select id="modeSel">
+          <option value="science">科学史（発見年順）</option>
+          <option value="project">プロジェクト史（棚卸し順）</option>
+        </select>
+      </label>
+      <label>種別フィルタ:
+        <select id="typeSel">
+          <option value="">すべて</option>
+          <option>導出</option><option>定義</option><option>近似</option>
+          <option>類比</option><option>数字の一致のみ</option>
+        </select>
+      </label>
+      <input id="searchBox" type="search" placeholder="ノード検索（名前・ID）" aria-label="ノード検索">
+      <span id="countLabel"></span>
+    </div>
+    <div class="row legend" id="legend"></div>
   </div>
-  <div class="row legend" id="legend"></div>
 </div>
 
-<div id="stage"></div>
+<main id="mapArea">
+  <div id="stage"></div>
 
-<aside id="detail">
-  <h2>ノードを選んでください</h2>
-  <p>球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小。</p>
-  <p class="note">エッジは関係発見年（W-316 で全件付与）に到達し、かつ両端のノードが出現した後に表示されます。年がノードより先行する逆転7件もこのルールで安全に扱います。「推定」の年は文献照合前の候補です。</p>
-</aside>
+  <button id="overviewBtn" type="button" class="map-btn">全体へ戻る</button>
+
+  <div id="guideError" role="alert" hidden>ガイドのデータが地図と一致しません</div>
+
+  <div id="edgeTag" hidden aria-hidden="true"></div>
+
+  <section id="intro" aria-label="導入">
+    <p class="intro-title" aria-hidden="true">数と法則の関連地図</p>
+    <p class="intro-copy">離れた数が、法則でつながる。</p>
+    <p class="intro-sub">同じ数字でも、理由が違えば点線で。</p>
+    <div class="intro-actions">
+      <button id="introStartBtn" type="button" class="btn-primary" disabled>発端の鎖を見る</button>
+      <button id="introExploreBtn" type="button" class="btn-secondary" disabled>自由に探索</button>
+    </div>
+  </section>
+
+  <section id="guidePanel" aria-label="ストーリーガイド" hidden>
+    <div class="guide-stories" role="group" aria-label="ストーリー選択">
+      <button type="button" class="story-tab" data-story="S1" aria-pressed="false">S1</button>
+      <button type="button" class="story-tab" data-story="S2" aria-pressed="false">S2</button>
+      <button type="button" class="story-tab" data-story="S3" aria-pressed="false">S3</button>
+      <span id="guideStepMeta" class="guide-step-meta"></span>
+    </div>
+    <div class="guide-body">
+      <h2 id="guideHeading" tabindex="-1"></h2>
+      <div class="guide-edge-row">
+        <span id="guidePair" class="guide-pair"></span>
+        <span id="guideTypeBadge" class="edge-badge"></span>
+      </div>
+      <p id="guideText" class="guide-text"></p>
+      <p id="guideBasis" class="guide-basis"></p>
+    </div>
+    <div class="guide-nav">
+      <button id="guidePrev" type="button">前へ</button>
+      <button id="guidePause" type="button">一時停止</button>
+      <button id="guideNext" type="button">次へ</button>
+      <button id="guideExit" type="button">終了</button>
+    </div>
+  </section>
+
+  <aside id="detail">
+    <h2>ノードを選んでください</h2>
+    <p>球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小。</p>
+  </aside>
+</main>
+
+<div id="guideLive" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+<dialog id="aboutDialog" closedby="any" aria-labelledby="aboutTitle">
+  <h2 id="aboutTitle">この地図について</h2>
+  <p>数学・化学・物理学の数・定数・法則をノードに、関係をエッジに結んだ 3D 関連地図です。数字が同じでも仕組みが別のものは点線で正直に引き、つながりの根拠を見分けられるようにしています。</p>
+  <p>エッジは関係の種別ごとに描き分けています：<strong>導出</strong>（白・実線）／<strong>定義</strong>（青緑・実線）／<strong>近似</strong>（黄・破線）／<strong>類比</strong>（紫・破線）／<strong>数字の一致のみ</strong>（灰・点線）。</p>
+  <p class="note">エッジは関係発見年に到達し、かつ両端のノードが出現した後に表示されます。関係発見年がノード発見年より先行する場合も、このルールで安全に扱います。「推定」の年は文献照合前の候補です。</p>
+  <p class="note">操作: 球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小、球をドラッグして離すとバネで戻ります。「ガイド」では有名な鎖を順になぞれます。</p>
+  <form method="dialog" class="dialog-actions">
+    <button type="submit" class="btn-primary" autofocus>閉じる</button>
+  </form>
+</dialog>
 
 <script type="module" src="app.js"></script>
 </body>
