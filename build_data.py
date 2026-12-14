@@ -114,6 +114,8 @@ def main():
                 "source": r["出所W番号"],
                 "step": step_of(r["出所W番号"]),
                 "wiki": (r.get("wiki") or "").strip() or None,
+                "name_en": (r.get("name_en") or "").strip() or None,
+                "desc_en": (r.get("desc_en") or "").strip() or None,
             })
     if fallback_nodes:
         print(f"既定値（{DEFAULT_GROUP}）に落ちたノード ({len(fallback_nodes)}件):", file=sys.stderr)

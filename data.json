@@ -10,7 +10,9 @@
    "yearConf": "確実",
    "source": "W-253;W-255",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Bernoulli B₂ = 1/6",
+   "desc_en": "Rational number from the second-order coefficient of the generating function (equivalent to W-255 Bernoulli_B2)"
   },
   {
    "id": "BERN",
@@ -22,7 +24,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": "ベルヌーイ数"
+   "wiki": "ベルヌーイ数",
+   "name_en": "Bernoulli numbers Bₙ",
+   "desc_en": "Coefficients of the exponential generating function t/(e^t − 1)"
   },
   {
    "id": "ZETA",
@@ -34,7 +38,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": "リーマンゼータ関数"
+   "wiki": "リーマンゼータ関数",
+   "name_en": "Riemann ζ(s)",
+   "desc_en": "Analytic continuation of the Dirichlet series"
   },
   {
    "id": "ZETA2",
@@ -46,7 +52,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": "バーゼル問題"
+   "wiki": "バーゼル問題",
+   "name_en": "ζ(2) = π²/6",
+   "desc_en": "Special value at a positive even integer (Basel problem)"
   },
   {
    "id": "ZETAM1",
@@ -58,7 +66,9 @@
    "yearConf": "確実",
    "source": "W-253;W-255",
    "step": 1,
-   "wiki": "1+2+3+4+…"
+   "wiki": "1+2+3+4+…",
+   "name_en": "ζ(−1) = −1/12",
+   "desc_en": "Analytic continuation value, not an ordinary infinite sum (merged with W-255 Riemann zeta at negative integers, including ζ(−3) = 1/120)"
   },
   {
    "id": "EM",
@@ -70,7 +80,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": "オイラーの和公式"
+   "wiki": "オイラーの和公式",
+   "name_en": "Euler–Maclaurin formula",
+   "desc_en": "Expresses the difference between a sum and an integral using Bernoulli numbers"
   },
   {
    "id": "E2",
@@ -82,7 +94,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "E₂",
+   "desc_en": "Normalized Eisenstein series of weight 2"
   },
   {
    "id": "E4",
@@ -94,7 +108,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "E₄",
+   "desc_en": "Eisenstein series of weight 4"
   },
   {
    "id": "E6",
@@ -106,7 +122,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "E₆",
+   "desc_en": "Eisenstein series of weight 6"
   },
   {
    "id": "MOD",
@@ -118,7 +136,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": "モジュラー形式"
+   "wiki": "モジュラー形式",
+   "name_en": "SL₂(Z) modular forms ring",
+   "desc_en": "Ring of holomorphic integer-weight modular forms C[E₄, E₆]"
   },
   {
    "id": "ETA",
@@ -130,7 +150,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": "デデキントのイータ関数"
+   "wiki": "デデキントのイータ関数",
+   "name_en": "Dedekind η(τ)",
+   "desc_en": "q^(1/24)∏(1−qⁿ), where q = e^(2πiτ)"
   },
   {
    "id": "ETA24",
@@ -142,7 +164,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Order-24 T-phase of η",
+   "desc_en": "Multiplied by exp(2πi/24) under τ → τ + 1"
   },
   {
    "id": "DELTA",
@@ -154,7 +178,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": "ラマヌジャンのタウ函数"
+   "wiki": "ラマヌジャンのタウ函数",
+   "name_en": "Δ = η²⁴",
+   "desc_en": "Cusp form of weight 12"
   },
   {
    "id": "J",
@@ -166,7 +192,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": "J-不変量"
+   "wiki": "J-不変量",
+   "name_en": "j(τ)",
+   "desc_en": "E₄³/Δ = q⁻¹ + 744 + …"
   },
   {
    "id": "CFTVAC",
@@ -178,7 +206,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Free boson vacuum energy −1/24",
+   "desc_en": "Cylinder normalization of a single chiral oscillator"
   },
   {
    "id": "CFTRANK",
@@ -190,7 +220,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "24 free bosons / c = 24",
+   "desc_en": "24 oscillators and central charge c = 24"
   },
   {
    "id": "STRING26",
@@ -202,7 +234,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": "弦理論"
+   "wiki": "弦理論",
+   "name_en": "Critical bosonic string D = 26",
+   "desc_en": "Standard quantization in flat spacetime"
   },
   {
    "id": "STRING24",
@@ -214,7 +248,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "24 transverse modes of bosonic string",
+   "desc_en": "D − 2 in light-cone gauge"
   },
   {
    "id": "GOLAY",
@@ -226,7 +262,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": "ゴレイ符号"
+   "wiki": "ゴレイ符号",
+   "name_en": "Extended binary Golay code [24,12,8]",
+   "desc_en": "Self-dual doubly even code of length 24"
   },
   {
    "id": "E8",
@@ -238,7 +276,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "E₈ lattice",
+   "desc_en": "Even unimodular lattice of rank 8"
   },
   {
    "id": "NIEM",
@@ -250,7 +290,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Niemeier lattices",
+   "desc_en": "24 isomorphism classes of positive-definite even unimodular lattices of rank 24"
   },
   {
    "id": "LEECH",
@@ -262,7 +304,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Leech lattice Λ₂₄",
+   "desc_en": "Unique Niemeier lattice with no roots of norm 2"
   },
   {
    "id": "THETA",
@@ -274,7 +318,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": "テータ関数"
+   "wiki": "テータ関数",
+   "name_en": "Leech theta series",
+   "desc_en": "Σq^(||v||²/2) = E₄³ − 720Δ"
   },
   {
    "id": "PACK",
@@ -286,7 +332,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": "球充填"
+   "wiki": "球充填",
+   "name_en": "Optimality of 24-dimensional sphere packing",
+   "desc_en": "The Leech lattice packing is optimal"
   },
   {
    "id": "LATCFT",
@@ -298,7 +346,9 @@
    "yearConf": "推定",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Leech lattice VOA",
+   "desc_en": "Central charge 24; character Θ_Λ / η²⁴"
   },
   {
    "id": "MOON",
@@ -310,7 +360,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": "モンストラス・ムーンシャイン"
+   "wiki": "モンストラス・ムーンシャイン",
+   "name_en": "Moonshine VOA V♮",
+   "desc_en": "Z₂-orbifold construction of the Leech lattice VOA"
   },
   {
    "id": "MONSTER",
@@ -322,7 +374,9 @@
    "yearConf": "確実",
    "source": "W-253",
    "step": 1,
-   "wiki": "モンスター群"
+   "wiki": "モンスター群",
+   "name_en": "Monster group",
+   "desc_en": "Automorphism group of V♮"
   },
   {
    "id": "PI3",
@@ -334,7 +388,9 @@
    "yearConf": "確実",
    "source": "W-253;W-255",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "π₃ˢ ≅ Ω₃^fr ≅ Z/24",
+   "desc_en": "3D stable framed cobordism group (merged with W-255 stable homotopy group π₃ˢ)"
   },
   {
    "id": "HQC",
@@ -346,7 +402,9 @@
    "yearConf": "プロジェクト",
    "source": "W-253;W-255",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "HQC c₁ ∼ c₁ + n/24",
+   "desc_en": "Normalization ambiguity of the k=1 perturbative coefficient (merged with W-255 HQC_24 hub, including c ∈ 24Z, (1/24)Z, etc.)"
   },
   {
    "id": "HQC6",
@@ -358,7 +416,9 @@
    "yearConf": "プロジェクト",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "HQC c₁ representative 1/6",
+   "desc_en": "One of the real-part representatives appearing in the figure-eight knot"
   },
   {
    "id": "BPERI",
@@ -370,7 +430,9 @@
    "yearConf": "プロジェクト",
    "source": "W-253;W-255",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Old B-branch perihelion ratio 1/6",
+   "desc_en": "Weak-field ratio at β = 3/2, γ = 0 (merged with W-255 Haritsuke_1_6)"
   },
   {
    "id": "BNEW",
@@ -382,7 +444,9 @@
    "yearConf": "プロジェクト",
    "source": "W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "New B-branch perihelion ratio 1/3",
+   "desc_en": "Candidate specification at β = 1, γ = 0"
   },
   {
    "id": "NUM24",
@@ -394,7 +458,9 @@
    "yearConf": "表示用ハブ",
    "source": "W-253",
    "step": 1,
-   "wiki": "24"
+   "wiki": "24",
+   "name_en": "Integer 24",
+   "desc_en": "Numerical hub to avoid conflating distinct types of 24 (display only)"
   },
   {
    "id": "NUM6",
@@ -406,7 +472,9 @@
    "yearConf": "表示用ハブ",
    "source": "W-253",
    "step": 1,
-   "wiki": "1/6"
+   "wiki": "1/6",
+   "name_en": "Rational 1/6",
+   "desc_en": "Hub recording value-only coincidences (display only)"
   },
   {
    "id": "c",
@@ -418,7 +486,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "光速"
+   "wiki": "光速",
+   "name_en": "Speed of light c",
+   "desc_en": "Exact defining constant in 2019 SI (defines m)"
   },
   {
    "id": "h",
@@ -430,7 +500,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "プランク定数"
+   "wiki": "プランク定数",
+   "name_en": "Planck constant h (ħ = h/2π)",
+   "desc_en": "Exact defining constant in 2019 SI (defines kg)"
   },
   {
    "id": "G",
@@ -442,7 +514,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "万有引力定数"
+   "wiki": "万有引力定数",
+   "name_en": "Gravitational constant G",
+   "desc_en": "Measured value; coarsest relative uncertainty (~2e-5)"
   },
   {
    "id": "kB",
@@ -454,7 +528,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "ボルツマン定数"
+   "wiki": "ボルツマン定数",
+   "name_en": "Boltzmann constant k_B",
+   "desc_en": "Exact defining constant in 2019 SI (defines K)"
   },
   {
    "id": "e",
@@ -466,7 +542,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "電気素量"
+   "wiki": "電気素量",
+   "name_en": "Elementary charge e",
+   "desc_en": "Exact defining constant in 2019 SI (defines A)"
   },
   {
    "id": "eps0",
@@ -478,7 +556,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "電気定数"
+   "wiki": "電気定数",
+   "name_en": "Vacuum permittivity ε₀",
+   "desc_en": "Measured value since 2019 SI (determined via α)"
   },
   {
    "id": "alpha",
@@ -490,7 +570,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "微細構造定数"
+   "wiki": "微細構造定数",
+   "name_en": "Fine-structure constant α",
+   "desc_en": "e²/(4πε₀ħc) ≈ 1/137.036; measured value"
   },
   {
    "id": "me",
@@ -502,7 +584,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "電子質量"
+   "wiki": "電子質量",
+   "name_en": "Electron mass m_e",
+   "desc_en": "Measured value"
   },
   {
    "id": "mp",
@@ -514,7 +598,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "陽子"
+   "wiki": "陽子",
+   "name_en": "Proton mass m_p",
+   "desc_en": "Measured value; mostly QCD binding energy"
   },
   {
    "id": "mu",
@@ -526,7 +612,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Proton-to-electron mass ratio μ = m_p/m_e",
+   "desc_en": "≈ 1836.15; no theoretical derivation"
   },
   {
    "id": "aG",
@@ -538,7 +626,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Gravitational coupling α_G = G m_p²/(ħc)",
+   "desc_en": "≈ 5.9e-39"
   },
   {
    "id": "a0",
@@ -550,7 +640,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "ボーア半径"
+   "wiki": "ボーア半径",
+   "name_en": "Bohr radius a₀",
+   "desc_en": "ħ/(m_e c α)"
   },
   {
    "id": "Rinf",
@@ -562,7 +654,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "リュードベリ定数"
+   "wiki": "リュードベリ定数",
+   "name_en": "Rydberg constant R_∞",
+   "desc_en": "α² m_e c / (2h)"
   },
   {
    "id": "ae",
@@ -574,7 +668,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "異常磁気モーメント"
+   "wiki": "異常磁気モーメント",
+   "name_en": "Electron anomalous magnetic moment a_e",
+   "desc_en": "Used for the most precise determination of α"
   },
   {
    "id": "lP",
@@ -586,7 +682,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "プランク長"
+   "wiki": "プランク長",
+   "name_en": "Planck length l_P",
+   "desc_en": "√(ħG/c³)"
   },
   {
    "id": "mP",
@@ -598,7 +696,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "プランク質量"
+   "wiki": "プランク質量",
+   "name_en": "Planck mass m_P",
+   "desc_en": "√(ħc/G)"
   },
   {
    "id": "Lambda",
@@ -610,7 +710,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "宇宙定数"
+   "wiki": "宇宙定数",
+   "name_en": "Cosmological constant Λ",
+   "desc_en": "Observed value; ~120 orders of magnitude smaller than vacuum energy estimates"
   },
   {
    "id": "sigmaSB",
@@ -622,7 +724,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "シュテファン＝ボルツマンの法則"
+   "wiki": "シュテファン＝ボルツマンの法則",
+   "name_en": "Stefan–Boltzmann constant σ",
+   "desc_en": "π² k_B⁴ / (60 ħ³ c²)"
   },
   {
    "id": "planck_law",
@@ -634,7 +738,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "プランクの法則"
+   "wiki": "プランクの法則",
+   "name_en": "Planck's radiation law",
+   "desc_en": "Blackbody radiation spectrum"
   },
   {
    "id": "newton",
@@ -646,7 +752,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "万有引力"
+   "wiki": "万有引力",
+   "name_en": "Newton's law of gravitation",
+   "desc_en": "F = GMm/r²"
   },
   {
    "id": "gr",
@@ -658,7 +766,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "一般相対性理論"
+   "wiki": "一般相対性理論",
+   "name_en": "General relativity (Einstein field equations)",
+   "desc_en": "Metric theory of gravity"
   },
   {
    "id": "schw",
@@ -670,7 +780,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "シュワルツシルト解"
+   "wiki": "シュワルツシルト解",
+   "name_en": "Schwarzschild solution",
+   "desc_en": "Spherically symmetric vacuum solution"
   },
   {
    "id": "rs",
@@ -682,7 +794,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "シュワルツシルト半径"
+   "wiki": "シュワルツシルト半径",
+   "name_en": "Schwarzschild radius r_s = 2GM/c²",
+   "desc_en": "Characteristic parameter of the Schwarzschild solution"
   },
   {
    "id": "ppn",
@@ -694,7 +808,9 @@
    "yearConf": "確実",
    "source": "W-254;W-253",
    "step": 1,
-   "wiki": null
+   "wiki": null,
+   "name_en": "PPN formalism",
+   "desc_en": "Framework for comparing metric theories in the weak-field limit (merged with W-253 static weak-field PPN β,γ)"
   },
   {
    "id": "gammaPPN",
@@ -706,7 +822,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": null
+   "wiki": null,
+   "name_en": "PPN γ",
+   "desc_en": "Spatial curvature per unit mass; GR = 1"
   },
   {
    "id": "betaPPN",
@@ -718,7 +836,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": null
+   "wiki": null,
+   "name_en": "PPN β",
+   "desc_en": "Nonlinearity of gravity; GR = 1"
   },
   {
    "id": "alpha1",
@@ -730,7 +850,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": null
+   "wiki": null,
+   "name_en": "PPN α₁",
+   "desc_en": "Preferred-frame effect; GR = 0"
   },
   {
    "id": "xi",
@@ -742,7 +864,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": null
+   "wiki": null,
+   "name_en": "PPN ξ",
+   "desc_en": "Preferred-location effect; GR = 0"
   },
   {
    "id": "defl",
@@ -754,7 +878,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "重力レンズ"
+   "wiki": "重力レンズ",
+   "name_en": "Deflection of light",
+   "desc_en": "(1+γ)/2 × 4GM/(c²b)"
   },
   {
    "id": "shapiro",
@@ -766,7 +892,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "シャピロ遅延"
+   "wiki": "シャピロ遅延",
+   "name_en": "Shapiro time delay",
+   "desc_en": "(1+γ)/2 × GR value"
   },
   {
    "id": "peri",
@@ -778,7 +906,9 @@
    "yearConf": "推定",
    "source": "W-254;W-255",
    "step": 2,
-   "wiki": "近点移動"
+   "wiki": "近点移動",
+   "name_en": "Perihelion precession",
+   "desc_en": "(2+2γ−β)/3 × 6πGM/(c²p) (merged with W-255 PPN perihelion formula)"
   },
   {
    "id": "zgrav",
@@ -790,7 +920,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "赤方偏移"
+   "wiki": "赤方偏移",
+   "name_en": "Gravitational redshift",
+   "desc_en": "ΔU/c² at leading order; independent of β and γ"
   },
   {
    "id": "etaN",
@@ -802,7 +934,9 @@
    "yearConf": "確実",
    "source": "W-254;W-255",
    "step": 2,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Nordtvedt parameter η_N",
+   "desc_en": "4β − γ − 3 − (10/3)ξ − α₁ + … (merged with W-255 PPN Nordtvedt formula)"
   },
   {
    "id": "nordt",
@@ -814,7 +948,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Nordtvedt effect (Lunar Laser Ranging)",
+   "desc_en": "Violation of the strong equivalence principle"
   },
   {
    "id": "gpb",
@@ -826,7 +962,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "慣性系の引きずり"
+   "wiki": "慣性系の引きずり",
+   "name_en": "Geodetic precession & frame-dragging (GP-B)",
+   "desc_en": "Geodetic effect is (1+2γ)/3 × GR value"
   },
   {
    "id": "maxwell",
@@ -838,7 +976,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "マクスウェルの方程式"
+   "wiki": "マクスウェルの方程式",
+   "name_en": "Maxwell's equations",
+   "desc_en": "Fundamental equations of electromagnetism"
   },
   {
    "id": "coulomb",
@@ -850,7 +990,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "クーロンの法則"
+   "wiki": "クーロンの法則",
+   "name_en": "Coulomb's law",
+   "desc_en": "Law of electrostatic force"
   },
   {
    "id": "qed",
@@ -862,7 +1004,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "量子電磁力学"
+   "wiki": "量子電磁力学",
+   "name_en": "Quantum electrodynamics (QED)",
+   "desc_en": "Quantum field theory of electromagnetic interactions"
   },
   {
    "id": "eddington137",
@@ -874,7 +1018,9 @@
    "yearConf": "推定",
    "source": "W-254",
    "step": 2,
-   "wiki": "アーサー・エディントン"
+   "wiki": "アーサー・エディントン",
+   "name_en": "Eddington \"1/α = 137\" integer conjecture",
+   "desc_en": "Refuted"
   },
   {
    "id": "lenz",
@@ -886,7 +1032,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": null
+   "wiki": null,
+   "name_en": "μ ≈ 6π⁵ (Lenz 1951)",
+   "desc_en": "1836.118 vs. 1836.153"
   },
   {
    "id": "dirac_ln",
@@ -898,7 +1046,9 @@
    "yearConf": "確実",
    "source": "W-254",
    "step": 2,
-   "wiki": "大数仮説"
+   "wiki": "大数仮説",
+   "name_en": "Dirac large numbers hypothesis",
+   "desc_en": "Universe age / atomic time ~ force ratio ~ 1e39–40"
   },
   {
    "id": "HARITSUKE_5_6",
@@ -910,7 +1060,9 @@
    "yearConf": "プロジェクト",
    "source": "W-255",
    "step": 3,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Haritsuke Theory 5/6",
+   "desc_en": "A-branch (γ=1, β=3/2) perihelion precession ratio (2+2γ−β)/3 = 5/6"
   },
   {
    "id": "HARITSUKE_17_3",
@@ -922,7 +1074,9 @@
    "yearConf": "プロジェクト",
    "source": "W-255",
    "step": 3,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Haritsuke Theory 17/3",
+   "desc_en": "B-branch Nordtvedt parameter η_N = 17/3 under current M1–M4"
   },
   {
    "id": "HARITSUKE_29_3",
@@ -934,7 +1088,9 @@
    "yearConf": "プロジェクト",
    "source": "W-255",
    "step": 3,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Haritsuke Theory 29/3",
+   "desc_en": "A-branch Nordtvedt parameter η_N = 29/3 under current M1–M4"
   },
   {
    "id": "HARITSUKE_0_893",
@@ -946,7 +1102,9 @@
    "yearConf": "プロジェクト",
    "source": "W-255",
    "step": 3,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Haritsuke Theory 0.893",
+   "desc_en": "Central lapse N(0) ≈ 0.893 at m=0.3, σ=2 (coordinate speed upper bound)"
   },
   {
    "id": "KANJIRON_GAMMA",
@@ -958,7 +1116,9 @@
    "yearConf": "プロジェクト",
    "source": "W-255",
    "step": 3,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Kanjiron Gamma 24.73",
+   "desc_en": "Static buckling threshold Γ_cont ≈ 24.733414 for the soft core"
   },
   {
    "id": "CASIMIR",
@@ -970,7 +1130,9 @@
    "yearConf": "確実",
    "source": "W-255",
    "step": 3,
-   "wiki": "カシミール効果"
+   "wiki": "カシミール効果",
+   "name_en": "Casimir effect",
+   "desc_en": "Boundary-condition shift of vacuum energy (1D periodic −1/24; 3D parallel plates −π²ħc/(240d⁴))"
   },
   {
    "id": "CS_FRAMING",
@@ -982,7 +1144,9 @@
    "yearConf": "確実",
    "source": "W-255",
    "step": 3,
-   "wiki": null
+   "wiki": null,
+   "name_en": "CS 2-framing phase",
+   "desc_en": "Framing phase exp(2πics/24) of the 3D Chern–Simons partition function"
   },
   {
    "id": "MONSTER_ANOMALY",
@@ -994,7 +1158,9 @@
    "yearConf": "確実",
    "source": "W-255",
    "step": 3,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Monster H³ anomaly",
+   "desc_en": "Order-24 cohomology anomaly ω♮ ∈ H³(M, U(1)) of the Monster action on V♮ (distinct from MONSTER itself)"
   },
   {
    "id": "NOETHER",
@@ -1006,7 +1172,9 @@
    "yearConf": "確実",
    "source": "W-255",
    "step": 3,
-   "wiki": "ネーターの定理"
+   "wiki": "ネーターの定理",
+   "name_en": "Noether's theorem",
+   "desc_en": "Bridge theorem deriving conservation laws from continuous symmetries"
   },
   {
    "id": "ATIYAH_SINGER",
@@ -1018,7 +1186,9 @@
    "yearConf": "確実",
    "source": "W-255",
    "step": 3,
-   "wiki": "アティヤ＝シンガーの指数定理"
+   "wiki": "アティヤ＝シンガーの指数定理",
+   "name_en": "Atiyah–Singer index theorem",
+   "desc_en": "Analytic index = topological index for elliptic operators (bridge to chiral anomaly)"
   },
   {
    "id": "PATH_INTEGRAL",
@@ -1030,7 +1200,9 @@
    "yearConf": "推定",
    "source": "W-255",
    "step": 3,
-   "wiki": "経路積分"
+   "wiki": "経路積分",
+   "name_en": "Path integral / Partition function",
+   "desc_en": "Connects quantum mechanics and statistical mechanics via Wick rotation it/ħ ↔ β"
   },
   {
    "id": "ENTROPY_INFO",
@@ -1042,7 +1214,9 @@
    "yearConf": "推定",
    "source": "W-255",
    "step": 3,
-   "wiki": "エントロピー"
+   "wiki": "エントロピー",
+   "name_en": "Information & thermodynamic entropy",
+   "desc_en": "Shannon entropy and Boltzmann–Gibbs entropy S = k_B ln W"
   },
   {
    "id": "WITTEN_CS",
@@ -1054,7 +1228,9 @@
    "yearConf": "確実",
    "source": "W-255",
    "step": 3,
-   "wiki": "チャーン・サイモンズ理論"
+   "wiki": "チャーン・サイモンズ理論",
+   "name_en": "Witten CS knot invariants",
+   "desc_en": "Wilson-loop expectation values in 3D CS theory = quantum knot invariants"
   },
   {
    "id": "C01",
@@ -1066,7 +1242,9 @@
    "yearConf": "確実",
    "source": "W-256",
    "step": 4,
-   "wiki": "シュレーディンガー方程式"
+   "wiki": "シュレーディンガー方程式",
+   "name_en": "Schrödinger equation",
+   "desc_en": "Fundamental equation determining wavefunctions and energy eigenvalues of atoms and molecules"
   },
   {
    "id": "C02",
@@ -1078,7 +1256,9 @@
    "yearConf": "推定",
    "source": "W-256",
    "step": 4,
-   "wiki": "量子数"
+   "wiki": "量子数",
+   "name_en": "Quantum numbers (n, l, m_l, m_s)",
+   "desc_en": "Principal n, azimuthal l, magnetic m_l, and spin m_s (2(2l+1) degeneracy)"
   },
   {
    "id": "C03",
@@ -1090,7 +1270,9 @@
    "yearConf": "確実",
    "source": "W-256",
    "step": 4,
-   "wiki": "パウリの排他原理"
+   "wiki": "パウリの排他原理",
+   "name_en": "Pauli exclusion principle / Spin-statistics",
+   "desc_en": "Antisymmetry of fermionic wavefunctions (no two identical fermions in the same state)"
   },
   {
    "id": "C04",
@@ -1102,7 +1284,9 @@
    "yearConf": "確実",
    "source": "W-256",
    "step": 4,
-   "wiki": "周期表"
+   "wiki": "周期表",
+   "name_en": "Periodic table & block structure",
+   "desc_en": "Periodic law of elements from s(2), p(6), d(10), f(14) shells (including Aufbau principle)"
   },
   {
    "id": "C05",
@@ -1114,7 +1298,9 @@
    "yearConf": "確実",
    "source": "W-256",
    "step": 4,
-   "wiki": "ボルン–オッペンハイマー近似"
+   "wiki": "ボルン–オッペンハイマー近似",
+   "name_en": "Born–Oppenheimer approximation",
+   "desc_en": "Separation of nuclear and electronic motion via mass ratio (~1836× or greater)"
   },
   {
    "id": "C06",
@@ -1126,7 +1312,9 @@
    "yearConf": "推定",
    "source": "W-256",
    "step": 4,
-   "wiki": "分子軌道法"
+   "wiki": "分子軌道法",
+   "name_en": "Molecular orbital theory (LCAO / DFT)",
+   "desc_en": "Chemical bonding and energy calculations via linear combination of atomic orbitals or density functional theory"
   },
   {
    "id": "C07",
@@ -1138,7 +1326,9 @@
    "yearConf": "推定",
    "source": "W-256",
    "step": 4,
-   "wiki": "空間群"
+   "wiki": "空間群",
+   "name_en": "Point groups & space groups",
+   "desc_en": "Group structure, representation theory, and character tables of symmetry operations (including 230 crystallographic space groups)"
   },
   {
    "id": "C08",
@@ -1150,7 +1340,9 @@
    "yearConf": "推定",
    "source": "W-256",
    "step": 4,
-   "wiki": "選択律"
+   "wiki": "選択律",
+   "name_en": "Spectroscopic selection rules & crystal symmetry",
+   "desc_en": "MO symmetry, IR/Raman selection rules, Woodward–Hoffmann rules, and crystal symmetry"
   },
   {
    "id": "C09",
@@ -1162,7 +1354,9 @@
    "yearConf": "推定",
    "source": "W-256",
    "step": 4,
-   "wiki": "分配関数"
+   "wiki": "分配関数",
+   "name_en": "Statistical mechanics partition function Z",
+   "desc_en": "Boltzmann-weighted sum over microstates Z = Σ exp(−E_i / k_B T)"
   },
   {
    "id": "C10",
@@ -1174,7 +1368,9 @@
    "yearConf": "推定",
    "source": "W-256",
    "step": 4,
-   "wiki": "ギブズの自由エネルギー"
+   "wiki": "ギブズの自由エネルギー",
+   "name_en": "Gibbs free energy",
+   "desc_en": "Criterion for spontaneity and phase equilibrium via ΔG = ΔH − TΔS"
   },
   {
    "id": "C11",
@@ -1186,7 +1382,9 @@
    "yearConf": "推定",
    "source": "W-256",
    "step": 4,
-   "wiki": "平衡定数"
+   "wiki": "平衡定数",
+   "name_en": "Chemical equilibrium constant K",
+   "desc_en": "Equilibrium ratio of products to reactants via ΔG° = −RT ln K"
   },
   {
    "id": "C12",
@@ -1198,7 +1396,9 @@
    "yearConf": "推定",
    "source": "W-256",
    "step": 4,
-   "wiki": "指数関数"
+   "wiki": "指数関数",
+   "name_en": "Exponential & logarithmic functions",
+   "desc_en": "exp(x) and its inverse ln(x)/log₁₀(x); solutions to linear differential equations"
   },
   {
    "id": "C13",
@@ -1210,7 +1410,9 @@
    "yearConf": "確実",
    "source": "W-256",
    "step": 4,
-   "wiki": "アレニウスの式"
+   "wiki": "アレニウスの式",
+   "name_en": "Reaction rate laws (Arrhenius / Eyring)",
+   "desc_en": "k = A exp(−E_a/RT) and first-order decay [A]_t = [A]₀ exp(−kt)"
   },
   {
    "id": "C14",
@@ -1222,7 +1424,9 @@
    "yearConf": "確実",
    "source": "W-256",
    "step": 4,
-   "wiki": "水素イオン指数"
+   "wiki": "水素イオン指数",
+   "name_en": "pH & acid–base equilibrium",
+   "desc_en": "Negative base-10 log of hydrogen ion activity pH = −log₁₀ a_{H+} and Henderson–Hasselbalch equation"
   },
   {
    "id": "C15",
@@ -1234,7 +1438,9 @@
    "yearConf": "確実",
    "source": "W-256",
    "step": 4,
-   "wiki": "ネルンストの式"
+   "wiki": "ネルンストの式",
+   "name_en": "Electrochemistry (Nernst equation)",
+   "desc_en": "Connects electrode potential E = E° − (RT/nF) ln Q to redox reactions and free energy"
   },
   {
    "id": "TMF",
@@ -1246,7 +1452,9 @@
    "yearConf": "推定",
    "source": "W-315",
    "step": 63,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Topological modular forms (tmf)",
+   "desc_en": "Connective E∞ ring spectrum with an edge homomorphism to classical integral modular forms"
   },
   {
    "id": "TMF_PI3",
@@ -1258,7 +1466,9 @@
    "yearConf": "確実",
    "source": "W-315",
    "step": 63,
-   "wiki": null
+   "wiki": null,
+   "name_en": "π₃ tmf ≅ Z/24",
+   "desc_en": "Unit map from the sphere spectrum is an isomorphism in degree 3"
   },
   {
    "id": "TMF_DELTA",
@@ -1270,7 +1480,9 @@
    "yearConf": "確実",
    "source": "W-315",
    "step": 63,
-   "wiki": null
+   "wiki": null,
+   "name_en": "24-divisibility of Δ lift in tmf",
+   "desc_en": "Image of π₂₄ tmf → MF₁₂ contains 24Δ but not Δ alone (integral connective tmf)"
   },
   {
    "id": "TMF_THETA",
@@ -1282,7 +1494,9 @@
    "yearConf": "確実",
    "source": "W-315",
    "step": 63,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Topological theta of even unimodular lattices",
+   "desc_en": "Existence theorem lifting the theta series of an even unimodular lattice L to an element of tmf"
   },
   {
    "id": "ADAMS_E",
@@ -1294,7 +1508,9 @@
    "yearConf": "確実",
    "source": "W-315",
    "step": 63,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Adams e-invariant (3D)",
+   "desc_en": "Injection Ω₃^fr → Q/Z with image (1/24)Z/Z (3D real e-invariant convention)"
   },
   {
    "id": "CS_2FRAME",
@@ -1306,7 +1522,9 @@
    "yearConf": "確実",
    "source": "W-315",
    "step": 63,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Canonical 2-framing of 3-manifolds",
+   "desc_en": "Homotopy class of trivializations of TM⊕TM; Atiyah canonical choice (distinct from stable framed cobordism)"
   },
   {
    "id": "DW_MONSTER",
@@ -1318,7 +1536,9 @@
    "yearConf": "推定",
    "source": "W-315",
    "step": 63,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Anomaly inflow of Monster background bundle",
+   "desc_en": "Evaluates exp(2πi〈f*ω♮, [Y]〉) for a closed 3-manifold Y and classifying map f: Y → BM (additive notation)"
   },
   {
    "id": "MOON_TMF_DIV",
@@ -1330,7 +1550,9 @@
    "yearConf": "確実",
    "source": "W-315",
    "step": 63,
-   "wiki": null
+   "wiki": null,
+   "name_en": "tmf-type divisibility in Monster orbifolds",
+   "desc_en": "Verification of partition-function divisibility in symmetric/subgroup orbifolds (not identifying ω♮ with π₃ tmf)"
   },
   {
    "id": "GSW_NORM",
@@ -1342,7 +1564,9 @@
    "yearConf": "確実",
    "source": "W-315",
    "step": 63,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Normalization quotient of GSW complex CS series",
+   "desc_en": "Additive (1/24)Z ambiguity in the 2-loop coefficient at k=1 for the specified formal series; general level/observables are separate"
   },
   {
    "id": "qcd",
@@ -1354,7 +1578,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "量子色力学"
+   "wiki": "量子色力学",
+   "name_en": "Quantum chromodynamics (QCD)",
+   "desc_en": "SU(3) non-Abelian gauge theory of the strong interaction"
   },
   {
    "id": "asymfree",
@@ -1366,7 +1592,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "漸近的自由性"
+   "wiki": "漸近的自由性",
+   "name_en": "Asymptotic freedom",
+   "desc_en": "Coupling weakens at high energies when β₀ = 11 − 2n_f/3 > 0"
   },
   {
    "id": "alphas",
@@ -1378,7 +1606,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": "結合定数 (物理学)"
+   "wiki": "結合定数 (物理学)",
+   "name_en": "Strong coupling α_s(M_Z)",
+   "desc_en": "≈ 0.1180 (PDG 2024; to be verified); running coupling"
   },
   {
    "id": "dimtrans",
@@ -1390,7 +1620,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Dimensional transmutation",
+   "desc_en": "A mass scale emerges dynamically from a dimensionless coupling"
   },
   {
    "id": "LQCD",
@@ -1402,7 +1634,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": null
+   "wiki": null,
+   "name_en": "QCD scale Λ_QCD",
+   "desc_en": "≈ 0.2 GeV (MS-bar, n_f = 5; to be verified); scheme-dependent"
   },
   {
    "id": "latqcd",
@@ -1414,7 +1648,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "格子ゲージ理論"
+   "wiki": "格子ゲージ理論",
+   "name_en": "Lattice QCD",
+   "desc_en": "Numerical QCD calculations on a discretized spacetime lattice"
   },
   {
    "id": "ew",
@@ -1426,7 +1662,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "電弱相互作用"
+   "wiki": "電弱相互作用",
+   "name_en": "Electroweak theory SU(2)×U(1)",
+   "desc_en": "Glashow–Weinberg–Salam unified electroweak theory"
   },
   {
    "id": "fermi4",
@@ -1438,7 +1676,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "フェルミ相互作用"
+   "wiki": "フェルミ相互作用",
+   "name_en": "Fermi four-fermion interaction",
+   "desc_en": "Low-energy effective theory of beta decay"
   },
   {
    "id": "GF",
@@ -1450,7 +1690,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Fermi coupling constant G_F",
+   "desc_en": "≈ 1.166379e-5 GeV⁻² (from muon lifetime; to be verified)"
   },
   {
    "id": "thetaW",
@@ -1462,7 +1704,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": "ワインバーグ＝サラム理論"
+   "wiki": "ワインバーグ＝サラム理論",
+   "name_en": "Weak mixing angle sin²θ_W",
+   "desc_en": "≈ 0.231 (MS-bar) / ≈ 0.223 (on-shell); to be verified"
   },
   {
    "id": "MW",
@@ -1474,7 +1718,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "ウィークボソン"
+   "wiki": "ウィークボソン",
+   "name_en": "W boson mass",
+   "desc_en": "≈ 80.37 GeV (to be verified)"
   },
   {
    "id": "MZ",
@@ -1486,7 +1732,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "ウィークボソン"
+   "wiki": "ウィークボソン",
+   "name_en": "Z boson mass",
+   "desc_en": "≈ 91.188 GeV (to be verified)"
   },
   {
    "id": "higgsmech",
@@ -1498,7 +1746,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "ヒッグス機構"
+   "wiki": "ヒッグス機構",
+   "name_en": "Higgs mechanism",
+   "desc_en": "Gauge bosons acquire mass via spontaneous symmetry breaking"
   },
   {
    "id": "vev",
@@ -1510,7 +1760,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": "真空期待値"
+   "wiki": "真空期待値",
+   "name_en": "Higgs vacuum expectation value v",
+   "desc_en": "(√2 G_F)^(−1/2) ≈ 246.22 GeV"
   },
   {
    "id": "MH",
@@ -1522,7 +1774,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "ヒッグス粒子"
+   "wiki": "ヒッグス粒子",
+   "name_en": "Higgs boson mass",
+   "desc_en": "≈ 125.2 GeV (to be verified)"
   },
   {
    "id": "lamH",
@@ -1534,7 +1788,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Higgs self-coupling λ",
+   "desc_en": "M_H²/(2v²) ≈ 0.129 at tree level; not yet directly measured"
   },
   {
    "id": "yukawa",
@@ -1546,7 +1802,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": "湯川相互作用"
+   "wiki": "湯川相互作用",
+   "name_en": "Yukawa coupling y_f",
+   "desc_en": "m_f = y_f v / √2; input parameter for each fermion"
   },
   {
    "id": "ytop",
@@ -1558,7 +1816,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Top Yukawa coupling y_t",
+   "desc_en": "≈ 0.99; why it is close to 1 remains unknown"
   },
   {
    "id": "numass",
@@ -1570,7 +1830,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "ニュートリノ振動"
+   "wiki": "ニュートリノ振動",
+   "name_en": "Neutrino mass",
+   "desc_en": "Zero in the minimal SM; proven nonzero by oscillation; only upper bounds on absolute scale (KATRIN < 0.45 eV; to be verified)"
   },
   {
    "id": "dmsq",
@@ -1582,7 +1844,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": null
+   "wiki": null,
+   "name_en": "Mass-squared differences Δm²₂₁, Δm²₃₂",
+   "desc_en": "≈ 7.5e-5 and ≈ 2.5e-3 eV² (to be verified)"
   },
   {
    "id": "pmns",
@@ -1594,7 +1858,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "ポンテコルボ・牧・中川・坂田行列"
+   "wiki": "ポンテコルボ・牧・中川・坂田行列",
+   "name_en": "PMNS mixing matrix",
+   "desc_en": "Neutrino generation mixing matrix (Pontecorvo–Maki–Nakagawa–Sakata)"
   },
   {
    "id": "seesaw",
@@ -1606,7 +1872,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": "シーソー機構"
+   "wiki": "シーソー機構",
+   "name_en": "Seesaw mechanism",
+   "desc_en": "Explains light neutrino masses via heavy right-handed neutrinos; unconfirmed"
   },
   {
    "id": "koide",
@@ -1618,7 +1886,9 @@
    "yearConf": "確実",
    "source": "W-314",
    "step": 62,
-   "wiki": "小出の質量公式"
+   "wiki": "小出の質量公式",
+   "name_en": "Koide formula Q = 2/3",
+   "desc_en": "(m_e + m_μ + m_τ) / (√m_e + √m_μ + √m_τ)² ≈ 2/3"
   },
   {
    "id": "hierarchy",
@@ -1630,7 +1900,9 @@
    "yearConf": "推定",
    "source": "W-314",
    "step": 62,
-   "wiki": "階層性問題"
+   "wiki": "階層性問題",
+   "name_en": "Hierarchy problem",
+   "desc_en": "Why v ≪ m_P is maintained against quantum corrections"
   }
  ],
  "edges": [
