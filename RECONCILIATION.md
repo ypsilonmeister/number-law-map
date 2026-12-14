@@ -329,3 +329,9 @@ W-314 §2 の照合（対象は W-254 収録の数値、基準は CODATA 2022＝
 - W-351（なぎ）が138件（導出98／近似17／類比12／数字の一致のみ11）を監査: 維持88／反転17／方向なし23（類比・数字の一致は向きに意味なし）／保留10（根拠不足・失敗した近似など、自動反転しない）。
 - 反転17件を反映した: PATH_INTEGRAL→ENTROPY_INFO／gammaPPN→defl／gr→defl／alpha1→etaN／betaPPN→etaN／gammaPPN→etaN／xi→etaN／gammaPPN→gpb／etaN→nordt／betaPPN→peri／gammaPPN→peri／gr→peri／gr→ppn（近似）／gammaPPN→shapiro／kB→sigmaSB／planck_law→sigmaSB／newton→zgrav。
 - これで全204件の向き点検が完了。保留10件の内訳と理由は raw/W-351.txt（§4）。
+
+## 19. 追記（2026-12-14）: Issue #3 分野ラベルの正規化を取り込み（W-331／レビュー W-337）
+
+- みお の対応表（W-331）を現行 main（147ノード）へ当て直し、なぎ のレビュー（W-337）の結論どおり旧成果物の直接置換はしなかった。
+- 変更30件: 接頭辞の除去と表記統一（例: 化学_量子化学／物理化学_量子化学 → 量子化学、数学物理_トポロジー／物理数学_トポロジー → 数学物理／トポロジー、プロジェクト内部_磔理論v2 → 磔理論v2（プロジェクト））。新規ノード分は同じ規則で 物理_熱力学 → 熱力学（CARNOT／REFRIGERATOR）。数学基礎論は接頭辞なしのため不変。
+- build_data.py の FIELD_TO_GROUP を新ラベル60種へ付け替え。group 分布は変更前と完全一致（物理75／数学46／化学11／プロジェクト9／数秘術4／ハブ2）、fallback 警告なし。分野ラベルは 68種 → 61種（ハブの数値参照を含む）。
