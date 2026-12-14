@@ -66,6 +66,7 @@
         </select>
       </label>
       <input id="searchBox" type="search" placeholder="ノード検索（名前・ID）" aria-label="ノード検索">
+      <label class="epoch-toggle"><input id="epochOffChk" type="checkbox"> エポックダイアログを表示しない</label>
       <span id="countLabel"></span>
     </div>
     <div class="row legend" id="legend"></div>
@@ -131,6 +132,18 @@
   <p class="note">操作: 球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小、球をドラッグして離すとバネで戻ります。「ガイド」では有名な鎖を順になぞれます。</p>
   <form method="dialog" class="dialog-actions">
     <button type="submit" class="btn-primary" autofocus>閉じる</button>
+  </form>
+</dialog>
+
+<dialog id="epochDialog" closedby="any" aria-labelledby="epochYear epochTitle">
+  <div class="epoch-body">
+    <p id="epochYear"></p>
+    <h2 id="epochTitle"></h2>
+    <p id="epochText" class="epoch"></p>
+    <p id="epochNobel" class="nobel" hidden></p>
+  </div>
+  <form method="dialog" class="dialog-actions">
+    <button type="submit" class="btn-primary" autofocus>つづける</button>
   </form>
 </dialog>
 
