@@ -1156,7 +1156,7 @@
    "id": "eddington137",
    "name": "「1/α=137」整数説（エディントン）",
    "field": "数秘術",
-   "group": "数学",
+   "group": "数秘術",
    "desc": "否定済み",
    "year": 1929,
    "yearConf": "推定",
@@ -1172,7 +1172,7 @@
    "id": "lenz",
    "name": "μ≈6π⁵（Lenz 1951）",
    "field": "数秘術",
-   "group": "数学",
+   "group": "数秘術",
    "desc": "1836.118 対 1836.153",
    "year": 1951,
    "yearConf": "確実",
@@ -1188,7 +1188,7 @@
    "id": "dirac_ln",
    "name": "ディラックの大数仮説",
    "field": "数秘術",
-   "group": "数学",
+   "group": "数秘術",
    "desc": "宇宙年齢/原子時間 ~ 力の比 ~1e39〜40",
    "year": 1937,
    "yearConf": "確実",
@@ -2148,7 +2148,7 @@
    "id": "koide",
    "name": "小出公式 Q=2/3",
    "field": "数秘術",
-   "group": "数学",
+   "group": "数秘術",
    "desc": "(m_e+m_μ+m_τ)/(√m_e+√m_μ+√m_τ)²≈2/3",
    "year": 1981,
    "yearConf": "確実",
@@ -3115,8 +3115,8 @@
    "step": 1
   },
   {
-   "s": "Rinf",
-   "t": "alpha",
+   "s": "alpha",
+   "t": "Rinf",
    "type": "定義",
    "basis": "R∞=α²m_e c/(2h)",
    "source": "W-254",
@@ -3125,8 +3125,8 @@
    "step": 2
   },
   {
-   "s": "Rinf",
-   "t": "me",
+   "s": "me",
+   "t": "Rinf",
    "type": "定義",
    "basis": "同上",
    "source": "W-254",
@@ -3235,8 +3235,8 @@
    "step": 1
   },
   {
-   "s": "a0",
-   "t": "alpha",
+   "s": "alpha",
+   "t": "a0",
    "type": "定義",
    "basis": "a0=ħ/(m_e c α)",
    "source": "W-254",
@@ -3245,8 +3245,8 @@
    "step": 2
   },
   {
-   "s": "a0",
-   "t": "me",
+   "s": "me",
+   "t": "a0",
    "type": "定義",
    "basis": "同上",
    "source": "W-254",
@@ -3255,8 +3255,8 @@
    "step": 2
   },
   {
-   "s": "aG",
-   "t": "G",
+   "s": "G",
+   "t": "aG",
    "type": "定義",
    "basis": "α_G=Gm_p²/(ħc)",
    "source": "W-254",
@@ -3265,8 +3265,8 @@
    "step": 2
   },
   {
-   "s": "aG",
-   "t": "mp",
+   "s": "mp",
+   "t": "aG",
    "type": "定義",
    "basis": "同上",
    "source": "W-254",
@@ -3285,8 +3285,8 @@
    "step": 2
   },
   {
-   "s": "alpha",
-   "t": "c",
+   "s": "c",
+   "t": "alpha",
    "type": "定義",
    "basis": "同上",
    "source": "W-254",
@@ -3295,8 +3295,8 @@
    "step": 2
   },
   {
-   "s": "alpha",
-   "t": "e",
+   "s": "e",
+   "t": "alpha",
    "type": "定義",
    "basis": "α=e²/(4πε0ħc)",
    "source": "W-254",
@@ -3315,8 +3315,8 @@
    "step": 2
   },
   {
-   "s": "alpha",
-   "t": "h",
+   "s": "h",
+   "t": "alpha",
    "type": "定義",
    "basis": "同上（ħ を含む）",
    "source": "W-254",
@@ -3455,8 +3455,8 @@
    "step": 2
   },
   {
-   "s": "lP",
-   "t": "G",
+   "s": "G",
+   "t": "lP",
    "type": "定義",
    "basis": "次元解析で組んだ量",
    "source": "W-254",
@@ -3465,8 +3465,8 @@
    "step": 2
   },
   {
-   "s": "lP",
-   "t": "h",
+   "s": "h",
+   "t": "lP",
    "type": "定義",
    "basis": "同上",
    "source": "W-254",
@@ -3485,8 +3485,8 @@
    "step": 2
   },
   {
-   "s": "mP",
-   "t": "G",
+   "s": "G",
+   "t": "mP",
    "type": "定義",
    "basis": "同上",
    "source": "W-254",
@@ -3515,8 +3515,8 @@
    "step": 2
   },
   {
-   "s": "mu",
-   "t": "me",
+   "s": "me",
+   "t": "mu",
    "type": "定義",
    "basis": "比の定義",
    "source": "W-254",
@@ -3525,8 +3525,8 @@
    "step": 2
   },
   {
-   "s": "mu",
-   "t": "mp",
+   "s": "mp",
+   "t": "mu",
    "type": "定義",
    "basis": "比の定義",
    "source": "W-254",
@@ -3695,8 +3695,8 @@
    "step": 2
   },
   {
-   "s": "rs",
-   "t": "G",
+   "s": "G",
+   "t": "rs",
    "type": "定義",
    "basis": "r_s=2GM/c²",
    "source": "W-254",
@@ -4015,8 +4015,8 @@
    "step": 62
   },
   {
-   "s": "qcd",
-   "t": "latqcd",
+   "s": "latqcd",
+   "t": "qcd",
    "type": "定義",
    "basis": "格子 QCD は QCD の非摂動的な定義の一つ",
    "source": "W-314",
@@ -4135,8 +4135,8 @@
    "step": 62
   },
   {
-   "s": "thetaW",
-   "t": "MW",
+   "s": "MW",
+   "t": "thetaW",
    "type": "定義",
    "basis": "オンシェル定義 sin²θ_W≡1−M_W²/M_Z²",
    "source": "W-314",
@@ -4185,8 +4185,8 @@
    "step": 62
   },
   {
-   "s": "ew",
-   "t": "higgsmech",
+   "s": "higgsmech",
+   "t": "ew",
    "type": "定義",
    "basis": "電弱理論はヒッグス機構で破れる形で定める",
    "source": "W-314",

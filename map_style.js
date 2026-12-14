@@ -5,6 +5,7 @@ export const GROUP_COLORS = {
   '化学': 0x7dd87d,
   'プロジェクト': 0xff7dd8,
   'ハブ': 0xd8d8d8,
+  '数秘術': 0xc96f4a,
 };
 
 export const EDGE_STYLES = {

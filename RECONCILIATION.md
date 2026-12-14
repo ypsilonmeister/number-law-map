@@ -311,3 +311,15 @@ W-314 §2 の照合（対象は W-254 収録の数値、基準は CODATA 2022＝
 - 受け皿として3ノードを追加（総ノード147）: INTEGERS 整数 ℤ（628、推定）／COMPLEX 複素数（1831）／EULER_FORMULA オイラーの公式（1748）。
 - エッジ4件を追加（総エッジ204）: ZERO_NEG→INTEGERS［定義］／IMAGINARY→COMPLEX［定義］（a+bi の定義）／COMPLEX→EULER_FORMULA［導出］／C12→EULER_FORMULA［導出］。これで旧「島」は本土と同一成分になった（到達142ノード）。
 - なお GODEL は監査判定どおり孤立ノードのまま（具体的な関係が無いため）。
+
+## 16. 追記（2026-12-14）: Issue #1 エッジの向きの規約を「根拠 → 帰結」に統一（定義エッジ）
+
+- ゆうや 裁定: 規約は「根拠 → 帰結」、定義エッジでは「定義に使われる側 → 定義される側」。
+- 定義エッジ66件を点検し、18件を反転した: alpha→Rinf／me→Rinf（旧 Rinf→alpha／me）／alpha→a0／me→a0／G→aG／mp→aG／c→alpha／e→alpha／h→alpha／G→lP／h→lP／G→mP／me→mu／mp→mu／G→rs／latqcd→qcd／MW→thetaW／higgsmech→ew。
+- 方向を維持した判断メモ: alpha→eps0 は根拠文（2019 SI 以降 ε0 は α の測定から決まる）が現行方向を正当化するため維持。planck_law→h と C09→kB は「理論が定数を導入した」という読みで維持。HARITSUKE_0_893→peri と NOETHER→KANJIRON_GAMMA は種別そのものに疑問が残るため方向は据え置き（要再判定として残す）。
+- 導出・近似エッジの同規約での点検は W-351（なぎ）へ依頼した。
+
+## 17. 追記（2026-12-14）: Issue #6 数秘術を独立グループ化
+
+- ゆうや 裁定: eddington137／lenz／dirac_ln／koide の4件を独立グループ「数秘術」とする。
+- 実装: build_data.py の FIELD_TO_GROUP で 数秘術→数秘術 に変更、map_style.js に色 0xc96f4a を追加（凡例・フィルタは自動生成のため追随）、CI の許可グループに追加。
