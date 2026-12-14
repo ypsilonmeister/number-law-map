@@ -2645,6 +2645,42 @@
    "epoch": null,
    "nobel": null,
    "desc_en": "e^{iθ} = cos θ + i sin θ, linking exponentials and trigonometry through complex numbers"
+  },
+  {
+   "id": "PRIMES",
+   "name": "素数",
+   "field": "解析数論",
+   "group": "数学",
+   "desc": "1より大きく、1と自身でしか割り切れない数。無限に存在する（ユークリッド）",
+   "year": -300,
+   "yearConf": "推定",
+   "source": "2026-12-14補遺",
+   "step": 1,
+   "wiki": "素数",
+   "wiki_en": "Prime number",
+   "field_en": "Analytic Number Theory",
+   "name_en": "Prime numbers",
+   "epoch": "紀元前300年頃、ユークリッドは『原論』で素数が無限に存在することを証明した。有限個しかないと仮定して矛盾を導く背理法で、今もほぼそのまま通用する証明である。",
+   "nobel": null,
+   "desc_en": "Integers greater than 1 divisible only by 1 and themselves; Euclid proved there are infinitely many of them"
+  },
+  {
+   "id": "PNT",
+   "name": "素数定理",
+   "field": "解析数論",
+   "group": "数学",
+   "desc": "π(x) 〜 x/ln x: 素数の分布は自然対数で近似できる",
+   "year": 1896,
+   "yearConf": "確実",
+   "source": "2026-12-14補遺",
+   "step": 1,
+   "wiki": "素数定理",
+   "wiki_en": "Prime number theorem",
+   "field_en": "Analytic Number Theory",
+   "name_en": "Prime number theorem",
+   "epoch": null,
+   "nobel": null,
+   "desc_en": "π(x) ~ x/ln x: the distribution of the primes is approximated by the natural logarithm"
   }
  ],
  "edges": [
@@ -4891,6 +4927,28 @@
    "year": 1748,
    "yearConf": "確実",
    "step": 4
+  },
+  {
+   "s": "PRIMES",
+   "t": "ZETA",
+   "type": "導出",
+   "basis": "オイラー積: ζ(s) = ∏_p (1 − p^−s)^−1。ゼータ関数の値は素数全体にわたる積で表される",
+   "basis_en": "Euler product: ζ(s) = the product over all primes p of (1 − p^−s)^−1",
+   "source": "2026-12-14補遺",
+   "year": 1737,
+   "yearConf": "確実",
+   "step": 1
+  },
+  {
+   "s": "ZETA",
+   "t": "PNT",
+   "type": "導出",
+   "basis": "素数定理の証明は、ζ(s) が Re(s)=1 の直線上に零点を持たないことを使う（アダマール／ド・ラ・ヴァレ＝プーサン）",
+   "basis_en": "The proof of the prime number theorem uses that ζ(s) has no zeros on the line Re(s) = 1 (Hadamard / de la Vallée Poussin)",
+   "source": "2026-12-14補遺",
+   "year": 1896,
+   "yearConf": "確実",
+   "step": 1
   }
  ]
 }

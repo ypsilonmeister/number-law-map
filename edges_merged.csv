@@ -203,3 +203,5 @@ ZERO_NEG,INTEGERS,定義,0と負の数を自然数に加えた集合として整
 IMAGINARY,COMPLEX,定義,"複素数は実数 a,b と虚数単位 i を使って a+bi と定義される",2026-12-14補遺,1831,推定,"Complex numbers are defined as a + bi using real a, b and imaginary unit i"
 COMPLEX,EULER_FORMULA,導出,複素数の範囲で指数関数を級数展開すると三角関数と結びつく,2026-12-14補遺,1748,確実,Power-series expansion of the exponential function over complex numbers links it to trigonometric functions
 C12,EULER_FORMULA,導出,実指数関数の級数を複素引数へ拡張して得られる,2026-12-14補遺,1748,確実,Obtained by extending the real exponential power series to complex arguments
+PRIMES,ZETA,導出,オイラー積: ζ(s) = ∏_p (1 − p^−s)^−1。ゼータ関数の値は素数全体にわたる積で表される,2026-12-14補遺,1737,確実,Euler product: ζ(s) = the product over all primes p of (1 − p^−s)^−1
+ZETA,PNT,導出,素数定理の証明は、ζ(s) が Re(s)=1 の直線上に零点を持たないことを使う（アダマール／ド・ラ・ヴァレ＝プーサン）,2026-12-14補遺,1896,確実,The proof of the prime number theorem uses that ζ(s) has no zeros on the line Re(s) = 1 (Hadamard / de la Vallée Poussin)
