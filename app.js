@@ -424,15 +424,15 @@ function measureFocusInset() {
   if (mapRect.width <= 0 || mapRect.height <= 0) return inset;
 
   const ovRect = overviewBtn.getBoundingClientRect();
-  if (mapRect.height > 360 && ovRect.height > 0) {
+  if (ovRect.height > 0) {
     inset.top = Math.max(inset.top, ovRect.bottom - mapRect.top + 6);
   }
 
   if (!guidePanel.hidden && !guideState.overview) {
     const pr = guidePanel.getBoundingClientRect();
     if (pr.width > 0 && pr.height > 0) {
-      // 幅600px以上は右パネル、599px以下は下シート
-      if (window.innerWidth >= 600) {
+      // 右サイドパネルか下シートかを実際の配置から判定する（横向き狭幅も含む）
+      if (pr.left - mapRect.left > mapRect.width * 0.25) {
         inset.right = Math.max(inset.right, mapRect.right - pr.left + 8);
       } else {
         inset.bottom = Math.max(inset.bottom, mapRect.bottom - pr.top + 8);
@@ -631,7 +631,10 @@ function startGuide(storyId, triggerEl) {
       camPos: camera.position.clone(),
       target: controls.target.clone(),
       autoRotate: controls.autoRotate,
+      settingsOpen: controlsEl.classList.contains('settings-open'),
     };
+    controlsEl.classList.remove('settings-open');
+    settingsBtn.setAttribute('aria-expanded', 'false');
     guideReturnFocusEl = triggerEl ?? guideBtn;
     controls.autoRotate = false;
   }
@@ -709,6 +712,8 @@ function exitGuide() {
   if (savedBeforeGuide) {
     const snap = savedBeforeGuide;
     savedBeforeGuide = null;
+    controlsEl.classList.toggle('settings-open', Boolean(snap.settingsOpen));
+    settingsBtn.setAttribute('aria-expanded', String(Boolean(snap.settingsOpen)));
     moveCameraTo({
       position: snap.camPos,
       target: snap.target,
@@ -954,11 +959,14 @@ renderer.domElement.addEventListener('click', ev => {
       const other = byId.get(e.s === n.id ? e.t : e.s);
       return `<li>${escHtml(e.type)} — ${escHtml(other.name)}（${escHtml(e.basis)}）</li>`;
     }).join('');
+  const yearLabel = n.year === null ? '—' : (n.year < 0 ? `紀元前${-n.year}年` : `${n.year}`);
   detail.innerHTML = `<button id="detailClose" class="close-btn" aria-label="閉じる">×</button>
     <h2>${escHtml(n.name)}</h2>
     <p>${escHtml(n.desc)}</p>
+    ${n.epoch ? `<p class="epoch">📖 ${escHtml(n.epoch)}</p>` : ''}
+    ${n.nobel ? `<p class="nobel">🏅 ${escHtml(n.nobel)}</p>` : ''}
     <p>分野: ${escHtml(n.field)}（${escHtml(n.group)}）<br>
-    発見年: ${n.year ?? '—'}（${escHtml(n.yearConf)}）<br>出所: ${escHtml(n.source)} / ID: ${escHtml(n.id)}</p>
+    発見年: ${escHtml(yearLabel)}（${escHtml(n.yearConf)}）<br>出所: ${escHtml(n.source)} / ID: ${escHtml(n.id)}</p>
     <p>関係 ${rel ? '' : 'なし'}</p><ul>${rel}</ul>
     <div id="wikiSection" class="wiki"></div>`;
   detail.classList.add('open');

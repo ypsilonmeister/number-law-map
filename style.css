@@ -653,22 +653,43 @@ dialog::backdrop {
   }
   #detail.open { transform: none; }
 }
+#detail .epoch { background: rgba(255, 209, 102, .08); border-left: 3px solid rgba(255, 209, 102, .6); padding: 6px 8px; border-radius: 0 6px 6px 0; line-height: 1.55; }
+#detail .nobel { color: #ffd166; line-height: 1.5; }
 
-/* 幅599px以下: ガイドは下からのシート（地図領域の45%まで） */
-@media (max-width: 599px) {
+/* 圧縮表示時のガイドパネル共通調整 */
+@media (max-width: 720px), (max-height: 480px) {
+  #guidePanel .guide-stories { padding: 4px 8px; gap: 4px; }
+  #guidePanel .guide-body { padding: 6px 10px; gap: 3px; }
+  #guidePanel .guide-body h2 { font-size: 13.5px; line-height: 1.25; }
+  #guidePanel .guide-pair { font-size: 12px; }
+  #guidePanel .edge-badge { font-size: 11px; padding: 1px 7px; }
+  #guidePanel .guide-text { font-size: 12.5px; line-height: 1.45; }
+  #guidePanel .guide-nav { padding: 4px 8px; gap: 4px; }
+  #guidePanel .guide-nav button { font-size: 12px; padding: 0 2px; }
+}
+
+/* 横向き狭幅（568x320 など）は右サイドパネルに収める */
+@media (max-width: 720px) and (orientation: landscape), (max-height: 480px) and (orientation: landscape) {
+  #guidePanel {
+    width: clamp(236px, 46%, 300px);
+    top: 8px;
+    right: 8px;
+    bottom: 8px;
+    left: auto;
+    max-height: calc(100% - 16px);
+  }
+}
+
+/* 幅599px以下の縦向き: ガイドは下からのシート（地図領域の45%まで、ボタン行が切れない下限つき） */
+@media (max-width: 599px) and (orientation: portrait) {
   #guidePanel {
     left: 8px;
     right: 8px;
     bottom: 8px;
     top: auto;
     width: auto;
-    max-height: 45%;
+    max-height: min(60%, max(180px, 45%));
   }
-  #guidePanel .guide-stories { padding: 6px 8px; }
-  #guidePanel .guide-body { padding: 8px 12px; gap: 5px; }
-  #guidePanel .guide-body h2 { font-size: 15px; }
-  #guidePanel .guide-text { font-size: 13px; line-height: 1.55; }
-  #guidePanel .guide-nav { padding: 6px 8px; }
   #guidePanel.overview {
     top: auto;
     bottom: 8px;
