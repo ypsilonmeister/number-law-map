@@ -11,6 +11,7 @@ import {
   playStartYear,
   nextPlayYear,
   epochsBetween,
+  epochCardView,
 } from '../epoch.js';
 
 const data = JSON.parse(fs.readFileSync(new URL('../data.json', import.meta.url), 'utf8'));
@@ -66,9 +67,10 @@ test('nextPlayYear は序章をエポック年で進め、5年刻みでも次の
   assert.equal(nextPlayYear(628, tl, range), 1545);
   assert.equal(nextPlayYear(1545, tl, range), 1600);
   assert.equal(nextPlayYear(1600, tl, range), 1600 + PLAY_STEP);
-  // 1930→1935 の間に 1931 と 1935 の2件があるため、1931 で止まってから 1935 へ進む
+  // 1930→1935 の間に 1931・1933・1935 の3件があるため、順に止まってから進む
   assert.equal(nextPlayYear(1930, tl, range), 1931);
-  assert.equal(nextPlayYear(1931, tl, range), 1935);
+  assert.equal(nextPlayYear(1931, tl, range), 1933);
+  assert.equal(nextPlayYear(1933, tl, range), 1935);
   // 上限で止まる
   assert.equal(nextPlayYear(2025, tl, range), 2026);
   assert.equal(nextPlayYear(2026, tl, range), 2026);
@@ -88,7 +90,7 @@ test('epochsBetween は (prev, next] の半開区間で抽出し、同年の複�
   assert.deepEqual(epochsBetween(tl, START_YEAR, 1900).map(n => n.id), ['E1']);
 });
 
-test('実データ通し再生: 全エポックが年代順に1回ずつ発火し、1段で2件以上発火しない', () => {
+test('実データ通し再生: 全エポックが年代順に1回ずつ発火し、1段の hits は停止年と一致する（件数上限なし）', () => {
   const tl = epochTimeline(data.nodes);
   assert.ok(tl.length >= 18, `expected >= 18 epochs, got ${tl.length}`);
   const range = { min: 1600, max: 2026 };
@@ -102,7 +104,9 @@ test('実データ通し再生: 全エポックが年代順に1回ずつ発火�
     const next = nextPlayYear(cur, tl, range);
     assert.ok(next > cur, `must advance: ${cur} -> ${next}`);
     const hits = epochsBetween(tl, cur, next);
-    assert.ok(hits.length <= 1, `multiple epochs fired in one step (${cur} -> ${next}): ${hits.map(h => h.id)}`);
+    for (const h of hits) {
+      assert.equal(h.year, next, `hit ${h.id} (${h.year}) does not match stop year ${next}`);
+    }
     fired.push(...hits);
     cur = next;
     steps++;
@@ -116,7 +120,7 @@ test('実データ通し再生: 全エポックが年代順に1回ずつ発火�
   }
 });
 
-test('途中再開: 1900年から再生すると 1909年以降のエポックのみ年代順に発火する', () => {
+test('途中再開: 1900年から再生すると 1900年より後のエポックのみ年代順に発火する', () => {
   const tl = epochTimeline(data.nodes);
   const range = { min: 1600, max: 2026 };
 
@@ -131,7 +135,118 @@ test('途中再開: 1900年から再生すると 1909年以降のエポックの
   }
 
   const expected = tl.filter(n => n.year > 1900);
-  assert.equal(fired[0].year, 1909);
-  assert.equal(fired[0].id, 'HABER_BOSCH');
+  assert.equal(fired[0].year, 1903);
+  assert.equal(fired[0].id, 'ROCKET_EQUATION');
   assert.deepEqual(fired.map(n => n.id), expected.map(n => n.id));
+});
+
+test('同年複数件の通し再生（合成データ N=2, N=3）: 各年1回の停止でデータ順に全件発火する', () => {
+  const augmented = [
+    ...data.nodes,
+    { id: 'PARSONS_X', name: '合成パーソンズ', year: 1884, epoch: '合成1884-2件目' },
+    { id: 'X1', name: '合成1909-2', year: 1909, epoch: '合成1909-2件目' },
+    { id: 'X2', name: '合成1909-3', year: 1909, epoch: '合成1909-3件目' },
+  ];
+  const tl = epochTimeline(augmented);
+  const range = { min: 1600, max: 2026 };
+
+  let cur = playStartYear(range.max, range);
+  assert.equal(cur, START_YEAR);
+
+  const fired = [];
+  const hitsByYear = new Map();
+  let steps = 0;
+  while (cur < range.max) {
+    const next = nextPlayYear(cur, tl, range);
+    assert.ok(next > cur, `must advance: ${cur} -> ${next}`);
+    const hits = epochsBetween(tl, cur, next);
+    if (hits.length > 0) {
+      for (const h of hits) {
+        assert.equal(h.year, next);
+      }
+      assert.equal(hitsByYear.has(next), false, `year ${next} stopped more than once`);
+      hitsByYear.set(next, hits.map(h => h.id));
+    }
+    fired.push(...hits);
+    cur = next;
+    steps++;
+    assert.ok(steps < 500, 'playback did not terminate');
+  }
+
+  assert.deepEqual(hitsByYear.get(1884), ['VANT_HOFF', 'PARSONS_X']);
+  assert.deepEqual(hitsByYear.get(1909), ['HABER_BOSCH', 'X1', 'X2']);
+  assert.deepEqual(fired.map(n => n.id), tl.map(n => n.id));
+  assert.equal(new Set(fired.map(n => n.id)).size, tl.length);
+});
+
+test('キュー連続表示シミュレーション: epochCardView が N=1, N=2, N=3 のカウンタとボタン表示を返す', () => {
+  function simulateQueue(hits) {
+    const queue = [...hits];
+    const batchTotal = queue.length;
+    const shown = [];
+    while (queue.length > 0) {
+      const head = queue[0];
+      const { counter, actionLabel } = epochCardView(queue.length, batchTotal);
+      shown.push({ id: head.id, counter, actionLabel });
+      queue.shift();
+    }
+    return shown;
+  }
+
+  assert.deepEqual(simulateQueue([{ id: 'S' }]), [
+    { id: 'S', counter: '', actionLabel: 'つづける' },
+  ]);
+  assert.deepEqual(simulateQueue([{ id: 'A' }, { id: 'B' }]), [
+    { id: 'A', counter: '1 / 2', actionLabel: '次へ' },
+    { id: 'B', counter: '2 / 2', actionLabel: 'つづける' },
+  ]);
+  assert.deepEqual(simulateQueue([{ id: 'A' }, { id: 'B' }, { id: 'C' }]), [
+    { id: 'A', counter: '1 / 3', actionLabel: '次へ' },
+    { id: 'B', counter: '2 / 3', actionLabel: '次へ' },
+    { id: 'C', counter: '3 / 3', actionLabel: 'つづける' },
+  ]);
+});
+
+test('同年複数件の途中再開（合成データ N=3）: 当該年からは発火せず、前年からは1段で全3件発火する', () => {
+  const augmented = [
+    ...data.nodes,
+    { id: 'X1', name: '合成1909-2', year: 1909, epoch: '合成1909-2件目' },
+    { id: 'X2', name: '合成1909-3', year: 1909, epoch: '合成1909-3件目' },
+  ];
+  const tl = epochTimeline(augmented);
+  const range = { min: 1600, max: 2026 };
+
+  // 1909年から再開: 1909年の3件はどれも発火しない
+  let cur = playStartYear(1909, range);
+  assert.equal(cur, 1909);
+  const firedFrom1909 = [];
+  while (cur < range.max) {
+    const next = nextPlayYear(cur, tl, range);
+    firedFrom1909.push(...epochsBetween(tl, cur, next));
+    cur = next;
+  }
+  const ids1909 = new Set(['HABER_BOSCH', 'X1', 'X2']);
+  assert.equal(firedFrom1909.some(n => ids1909.has(n.id)), false);
+  assert.deepEqual(firedFrom1909.map(n => n.id), tl.filter(n => n.year > 1909).map(n => n.id));
+
+  // 1908年から再開: 最初の1段で1909年に止まり、3件すべて発火する
+  const start1908 = playStartYear(1908, range);
+  assert.equal(start1908, 1908);
+  const firstNext = nextPlayYear(start1908, tl, range);
+  assert.equal(firstNext, 1909);
+  assert.deepEqual(
+    epochsBetween(tl, start1908, firstNext).map(n => n.id),
+    ['HABER_BOSCH', 'X1', 'X2'],
+  );
+});
+
+test('epochCardView の境界値・防御クランプ', () => {
+  assert.deepEqual(epochCardView(1, 1), { counter: '', actionLabel: 'つづける' });
+  assert.deepEqual(epochCardView(2, 2), { counter: '1 / 2', actionLabel: '次へ' });
+  assert.deepEqual(epochCardView(1, 2), { counter: '2 / 2', actionLabel: 'つづける' });
+  assert.deepEqual(epochCardView(3, 3), { counter: '1 / 3', actionLabel: '次へ' });
+  assert.deepEqual(epochCardView(0, 0), { counter: '', actionLabel: 'つづける' });
+  // クランプ: position は 1..total の範囲に収まる
+  assert.deepEqual(epochCardView(0, 3), { counter: '3 / 3', actionLabel: 'つづける' });
+  assert.deepEqual(epochCardView(5, 3), { counter: '1 / 3', actionLabel: '次へ' });
 });

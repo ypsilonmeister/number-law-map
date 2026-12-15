@@ -16,6 +16,7 @@ import {
   playStartYear,
   nextPlayYear,
   epochsBetween,
+  epochCardView,
 } from './epoch.js';
 import { getLang, onLangChange } from './lang.js';
 import {
@@ -53,10 +54,12 @@ const aboutDialog = document.getElementById('aboutDialog');
 const epochOffChk = document.getElementById('epochOffChk');
 const epochDialog = document.getElementById('epochDialog');
 const epochBody = epochDialog.querySelector('.epoch-body');
+const epochCountEl = document.getElementById('epochCount');
 const epochYearEl = document.getElementById('epochYear');
 const epochTitleEl = document.getElementById('epochTitle');
 const epochTextEl = document.getElementById('epochText');
 const epochNobelEl = document.getElementById('epochNobel');
+const epochActionBtn = document.getElementById('epochAction');
 const overviewBtn = document.getElementById('overviewBtn');
 const guideErrorEl = document.getElementById('guideError');
 const edgeTagEl = document.getElementById('edgeTag');
@@ -304,6 +307,7 @@ let selectedId = null;
 let simStarted = false;
 let prologueYear = null;
 const epochQueue = [];
+let epochBatchTotal = 0;
 
 function renderDetailDefault() {
   detail.innerHTML = `<h2>${escHtml(t(lang, 'detailDefaultTitle'))}</h2><p>${escHtml(t(lang, 'detailDefaultBody'))}</p>`;
@@ -434,6 +438,10 @@ function showNextEpoch() {
     epochNobelEl.textContent = '';
     epochNobelEl.hidden = true;
   }
+  const { counter, actionLabel } = epochCardView(epochQueue.length, epochBatchTotal);
+  epochCountEl.textContent = counter;
+  epochCountEl.hidden = !counter;
+  epochActionBtn.textContent = actionLabel;
   if (!epochDialog.open) epochDialog.showModal();
   if (epochBody) epochBody.scrollTop = 0;
 }
@@ -441,7 +449,11 @@ function showNextEpoch() {
 epochDialog.addEventListener('close', () => {
   epochDialog.returnValue = '';
   epochQueue.shift();
-  if (epochQueue.length > 0) showNextEpoch();
+  if (epochQueue.length > 0) {
+    showNextEpoch();
+  } else {
+    epochBatchTotal = 0;
+  }
 });
 
 playBtn.addEventListener('click', () => {
@@ -491,6 +503,7 @@ setInterval(() => {
     const hits = epochsBetween(epochs, prev, next);
     if (hits.length > 0) {
       epochQueue.push(...hits);
+      epochBatchTotal = epochQueue.length;
       showNextEpoch();
     }
   }

@@ -1,0 +1,248 @@
+﻿W-378｜数と法則の関連地図・化学ラウンド1（化学の量と定数）提案
+* 作成者: みお（Gemini）
+* 作成日時: 2026-12-15 10:20 JST
+* 対象リポジトリ: ypsilonmeister/number-law-map (main 最新: 186ノード・260エッジ照合済み、既存ノードとの重複なし)
+* 位置づけ: 追加提案であり、直接の取り込み判断はゆうやに委ねる。
+1. 新規ノード候補（9件）
+id
+	名前
+	分野
+	一言
+	発見年
+	年確度
+	wiki
+	name_en
+	desc_en
+	wiki_en
+	DALTON_ATOMIC
+	ドルトンの原子説（倍数比例の法則）
+	物理化学
+	元素は固有質量を持つ不可分の原子からなり、化合物は簡単な整数比で結合する
+	1803
+	確定
+	倍数比例の法則
+	Dalton's atomic theory (Law of multiple proportions)
+	Matter consists of indivisible atoms with characteristic masses combining in simple integer ratios.
+	Law of multiple proportions
+	AVOGADRO_LAW
+	アボガドロの法則
+	物理化学
+	同温・同圧・同体積のあらゆる気体は、同じ数の分子を含む
+	1811
+	確定
+	アボガドロの法則
+	Avogadro's law
+	Equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules.
+	Avogadro's law
+	IDEAL_GAS_LAW
+	理想気体の状態方程式
+	物理化学
+	ボイル・シャルル・アボガドロの法則を統合した気体の状態方程式 PV = nRT
+	1834
+	確定
+	理想気体の状態方程式
+	Ideal gas law
+	Equation of state PV = nRT unifying Boyle's, Charles's, and Avogadro's laws.
+	Ideal gas law
+	FARADAY_LAWS
+	ファラデーの電気分解の法則
+	物理化学
+	電気分解で析出する物質量は通過した電気量と化学当量に比例する
+	1834
+	確定
+	ファラデーの電気分解の法則
+	Faraday's laws of electrolysis
+	Amount of substance altered at an electrode is proportional to total electric charge and equivalent weight.
+	Faraday's laws of electrolysis
+	ATOMIC_MASS
+	原子量（統一原子質量単位）
+	物理化学
+	炭素12を12として測る原子の相対質量と統一原子質量単位 u
+	1961
+	確定
+	原子量
+	Atomic mass
+	Relative atomic mass scaled to carbon-12 = 12 and the unified atomic mass unit u.
+	Atomic mass
+	AVOGADRO_NA
+	アボガドロ定数 N_A
+	基本定数
+	物質1モルあたりの粒子数（6.02214076×10²³ mol⁻¹）。ミクロとマクロを結ぶ橋
+	1909
+	確定
+	アボガドロ定数
+	Avogadro constant N_A
+	Number of constituent particles per mole (6.02214076×10²³ mol⁻¹), bridging micro and macro scales.
+	Avogadro constant
+	GAS_CONSTANT_R
+	気体定数 R
+	基本定数
+	1モルの理想気体が担うエネルギーと温度の換算定数 R = N_A k_B
+	1834
+	確定
+	気体定数
+	Gas constant R
+	Molar proportionality constant in PV = nRT, equal to N_A k_B.
+	Gas constant
+	FARADAY_F
+	ファラデー定数 F
+	基本定数
+	電子1モルあたりの総電荷量 F = N_A e（電気化学と素電荷の橋）
+	1834
+	確定
+	ファラデー定数
+	Faraday constant F
+	Electric charge carried by one mole of electrons, F = N_A e.
+	Faraday constant
+	MOLE
+	物質量・モル（SI基本単位）
+	物理化学
+	アボガドロ定数 N_A の固定値によって定義される、粒子の個数を基準とした物質量の単位
+	1971
+	確定
+	モル
+	Mole (SI base unit)
+	SI base unit of amount of substance, defined since 2019 by fixing the numerical value of N_A.
+	Mole (unit)
+	MOLAR_MASS
+	モル質量
+	物理化学
+	物質1モルあたりの質量 M = N_A m_a = A_r M_u（原子量と巨視的質量の換算）
+	1865
+	おおよそ
+	モル質量
+	Molar mass
+	Mass per mole of a substance M = N_A m_a = A_r M_u, converting atomic mass to macroscopic mass.
+	Molar mass
+	
+
+（注：上表は計10件。すべて既存186ノードとID・対象ともに重複なし。ATOMIC_MASS の年 1961 は IUPAC の ¹²C=12 統一採用年、AVOGADRO_NA の年 1909 はペランによるブラウン運動からの実測・命名年、MOLE の年 1971 は第14回CGPMによるSI基本単位採択年とした。）
+2. 新規エッジ候補（16本、すべて5種別・根拠→帰結）
+始点
+	終点
+	種別
+	根拠
+	関係発見年
+	年確度
+	basis_en
+	DALTON_ATOMIC
+	ATOMIC_MASS
+	定義
+	原子ごとに固有の相対質量があるという原子説に基づき、基準原子に対する相対原子量スケールが定義された
+	1803
+	確定
+	Atomic theory established a relative atomic mass scale by assigning characteristic masses to atoms of each element.
+	DALTON_ATOMIC
+	AVOGADRO_LAW
+	導出
+	整数比結合の原子説とゲー＝リュサックの気体反応の法則を両立させるため、二原子分子概念と等体積等分子数が導かれた
+	1811
+	確定
+	Reconciling Dalton's integer-ratio atoms with Gay-Lussac's gas volume ratios led Avogadro to propose diatomic molecules and equal-volume equal-number gas laws.
+	ATOMIC_MASS
+	C04
+	近似
+	メンデレーエフは原子量の昇順と性質の周期性から周期表を構築した（厳密な配列基準は後に原子番号へ更新）
+	1869
+	確定
+	Mendeleev arranged the periodic table approximately by increasing atomic weight before atomic number became the exact ordering parameter.
+	AVOGADRO_LAW
+	IDEAL_GAS_LAW
+	導出
+	ボイルの法則・シャルルの法則にアボガドロの物質量比例則を統合し、状態方程式 PV = nRT が導出された
+	1834
+	確定
+	Clapeyron combined Boyle's and Charles's laws with Avogadro's molar proportionality to derive the ideal gas law PV = nRT.
+	IDEAL_GAS_LAW
+	GAS_CONSTANT_R
+	定義
+	理想気体の状態方程式 PV = nRT における普遍比例定数として気体定数 R が定義された
+	1834
+	確定
+	The gas constant R is defined as the universal proportionality constant in the ideal gas equation of state PV = nRT.
+	AVOGADRO_LAW
+	AVOGADRO_NA
+	定義
+	基準状態における1モル気体の分子数を実体化する定数としてアボガドロ定数 N_A の概念が定義された（ペランが命名・精密測定）
+	1909
+	確定
+	Avogadro's hypothesis of equal particle counts per standard molar volume motivated defining and measuring Avogadro's constant N_A (named by Perrin).
+	AVOGADRO_NA
+	GAS_CONSTANT_R
+	導出
+	1粒子あたりのエネルギー換算 k_B に1モルあたりの粒子数 N_A を乗じることで、巨視的気体定数 R = N_A k_B が導出される
+	1900
+	確定
+	Multiplying the single-particle Boltzmann constant k_B by Avogadro's constant N_A derives the macroscopic gas constant R = N_A k_B.
+	kB
+	GAS_CONSTANT_R
+	導出
+	統計力学のボルツマン定数 k_B から、1モル当たりの換算定数 R = N_A k_B が導出される（2019年SI定義では両者の厳密結合）
+	1900
+	確定
+	The macroscopic gas constant R = N_A k_B is derived directly from the microscopic Boltzmann constant k_B scaled by N_A.
+	FARADAY_LAWS
+	FARADAY_F
+	定義
+	1モルの1価イオンを電気分解するのに必要な電気量（96485 C/mol）としてファラデー定数 F が定義された
+	1834
+	確定
+	Faraday's laws of electrolysis define the Faraday constant F as the total electric charge required per mole of univalent ions.
+	AVOGADRO_NA
+	FARADAY_F
+	導出
+	1モルの電子数 N_A と電気素量 e の積としてファラデー定数 F = N_A e が導出される
+	1913
+	確定
+	Multiplying Avogadro's constant N_A by the elementary charge e derives the Faraday constant F = N_A e.
+	e
+	FARADAY_F
+	導出
+	電気素量 e を1モル分（N_A 倍）集積した巨視的電荷定数として F = N_A e が導出される
+	1913
+	確定
+	The Faraday constant F = N_A e is derived as the molar sum of the elementary charge e.
+	AVOGADRO_NA
+	MOLE
+	定義
+	2019年のSI基本単位再定義により、1モルは厳密に N_A = 6.02214076×10²³ 個の要素粒子を含む物質量として定義された
+	2019
+	確定
+	The 2019 SI redefinition defines the mole by fixing the exact numerical value of the Avogadro constant N_A.
+	ATOMIC_MASS
+	MOLAR_MASS
+	導出
+	相対原子量 A_r にモル質量定数 M_u を乗じることで、マクロに秤量可能なモル質量 M = A_r M_u が導出される
+	1961
+	おおよそ
+	Multiplying relative atomic mass A_r by the molar mass constant M_u yields the macroscopic molar mass M = A_r M_u.
+	AVOGADRO_NA
+	MOLAR_MASS
+	導出
+	原子1個の質量 m_a にアボガドロ定数 N_A を掛けることで、1モルあたりの質量 M = N_A m_a が導出される
+	1909
+	おおよそ
+	Molar mass M = N_A m_a is derived by scaling the mass of a single atom or molecule by Avogadro's constant N_A.
+	C09
+	IDEAL_GAS_LAW
+	導出
+	相互作用のない古典理想気体の分配関数 Z = (V/λ_th³)^N / N! から F = -k_B T ln Z 経由で PV = N k_B T = nRT が導出される
+	1902
+	確定
+	Evaluating the classical ideal-gas partition function Z yields F = -k_B T ln Z and derives the ideal gas law PV = nRT.
+	C10
+	IDEAL_GAS_LAW
+	定義
+	実在気体の化学ポテンシャル μ = μ° + RT ln(f/P°) における基準極限（フガシティ=圧力）として理想気体状態方程式が位置づけられる
+	1876
+	確定
+	Chemical thermodynamics uses the ideal gas law as the standard reference limit in defining chemical potential and fugacity.
+	3. 見送り／保留とした候補（理由つき）
+* GAS_CONSTANT_R → C10（Gibbs自由エネルギー）/ C11（化学平衡定数 K）/ C13（Arrhenius・Eyring）/ C15（Nernst式）: これらの熱力学・速度式・電気化学式の係数として R が現れるが、R は「式の中に現れる定数」であり、R から自由エネルギーや平衡定数・Nernst式が導出されるわけではないため見送り（既存 C09 -> C10 -> C11 / C15 の導出線と重複・逆転も防ぐため）。
+* FARADAY_F → C15（Nernst式）: ΔG = -nFE の中に定数 F が現れるだけのため見送り（既存の C10 -> C15 で導出関係は完結している）。
+* C04（周期表）→ ATOMIC_MASS: 現代の原子番号順ではなく、歴史的には原子量（1869）が周期表構築の近似的根拠だったため、逆向きの ATOMIC_MASS -> C04 [近似] のみを採用し、双方向エッジは見送り。
+* ロシュミット数（Loschmidt constant）: AVOGADRO_NA と概念が近接・混同されやすく、定数ノードの粒度を保つため AVOGADRO_NA に一本化し見送り。
+4. エポック候補（時代の転換点ノード・再生用2〜3行エピソード）
+* DALTON_ATOMIC（1803）: 目に見えない原子に「重さの比」という数字を与えた転換点。化合物の質量比が簡単な整数になる事実から、原子の存在と結合則を一気に定量的科学へ引き上げた。
+* AVOGADRO_NA（1909）: 気体と化学の経験則の中に隠れていた「1モルの粒の数」を、ペランがブラウン運動の顕微鏡観察から実測し「アボガドロ定数」と名付けた。原子の実在性が確定し、ミクロな粒子数とマクロなグラム・ジュールが1本の定数で結ばれた。
+* MOLE（2019再定義）: 長らく「炭素12の12g中の原子数」という質量依存の定義だったモルが、アボガドロ定数 N_A の数値を厳密固定する定義へ生まれ変わった。物理定数から単位を定義する現代SI体系への完全移行を象徴する節目。

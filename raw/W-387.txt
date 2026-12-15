@@ -1,0 +1,40 @@
+﻿W-387｜人間の進歩ラウンド1：熱機関の系譜
+提案のみ・GitHub未編集。技術→理論／理論→設計・効率の制約に限定。
+基準CSV：245ノード・366エッジ。nodes blob 98bf648861f79b13a0cc4d30012e148d95391cf0 / edges blob 1d586dd82b88b42793b323117f203efa4e60e997。CARNOT、ENTROPY、THIRD_LAW は既存。発明・公開・実機の代表年を区別し、理想サイクルの初出を断定できない年は推定とした。wiki欄は記事名候補（全件実在未確認）。
+新規ノード TSV（10列）
+id        名前        分野        一言        発見年        年確度        wiki        name_en        desc_en        wiki_en
+WATT_ENGINE        ワットの蒸気機関（分離凝縮器）        技術史／熱機関        蒸気シリンダーを冷やさず別の凝縮器に蒸気を送ることで燃料消費を減らした        1769        確実        ワット蒸気機関        Watt steam engine        Separate condenser avoids repeated cooling of the working cylinder.        Watt steam engine
+OTTO_CYCLE        オットーサイクル        熱力学／熱機関        理想気体の断熱圧縮・膨張と定容加熱・放熱からなる空気標準サイクル        1876        推定        オットーサイクル        Otto cycle        Air-standard cycle with isentropic compression and expansion and constant-volume heat transfer.        Otto cycle
+OTTO_ENGINE        オットーの四ストローク機関        技術史／熱機関        1876年に実用的な圧縮型四ストローク火花点火機関を実現        1876        確実        4ストローク機関        Otto four-stroke engine        Practical four-stroke compression and spark-ignition engine demonstrated in 1876.        Four-stroke engine
+DIESEL_ENGINE        ディーゼル機関        技術史／熱機関        高圧縮の空気へ燃料を供給し自着火。1893年特許から1897年実用機へ        1893        確実        ディーゼルエンジン        Diesel engine        Compression-ignition engine; patented in 1893 and demonstrated successfully in 1897.        Diesel engine
+DIESEL_CYCLE        ディーゼルサイクル        熱力学／熱機関        理想気体の等エントロピー圧縮・膨張、定圧加熱、定容放熱        1897        推定        ディーゼルサイクル        Diesel cycle        Air-standard cycle with isentropic compression/expansion, constant-pressure heat addition and constant-volume rejection.        Diesel cycle
+RANKINE_CYCLE        ランキンサイクル        熱力学／熱機関        液体の昇圧、加熱・蒸発、蒸気膨張、凝縮の閉サイクル        1859        推定        ランキンサイクル        Rankine cycle        Vapor power cycle with liquid pumping, heat addition, expansion and condensation.        Rankine cycle
+PARSONS_TURBINE        パーソンズの蒸気タービン発電機        技術史／熱機関        蒸気を多段膨張させ回転軸出力へ変換した1884年の発電機        1884        確実        蒸気タービン        Parsons steam turbine generator        The 1884 steam turbine generator developed by Charles Parsons.        Steam turbine
+新規エッジ TSV（7列）
+始点        終点        種別        根拠        関係発見年        年確度        basis_en
+WATT_ENGINE        CARNOT        類比        技術→理論。分離凝縮器の高温シリンダー／低温凝縮器が熱機関の二熱源構造を具体化した。1824年Carnotは蒸気機関の改良限界を問うて理想可逆機関へ抽象化。これは技術史上の動機・理想化で、ワット機関から効率式を演繹したという意味ではない。        1824        確実        Watt's separate condenser embodied a two-reservoir engine. Carnot abstracted the practical efficiency question into an ideal reversible engine; this is a documented historical motivation, not a mathematical deduction.
+ENTROPY        OTTO_CYCLE        導出        一定比熱の理想気体でds=c_v dlnT+R dlnv=0からT₂/T₁=r^(γ−1)。定容熱交換Q_in=c_v(T₃−T₂), Q_out=c_v(T₄−T₁)よりη=1−r^(1−γ)。圧縮比による理想効率を決定する。        1876        推定        Isentropic ideal-gas compression gives T₂/T₁=r^(γ−1); constant-volume heat transfers yield η=1−r^(1−γ), determining ideal efficiency.
+OTTO_CYCLE        OTTO_ENGINE        近似        理想空気標準効率η=1−r^(1−γ)が圧縮比を増す設計の熱力学的指標になる。実機のノッキング・有限燃焼時間・熱損失は別制約。1876年機関の発明原因とは主張しない。        1876        推定        The ideal Otto efficiency provides a compression-ratio design benchmark; knock, heat loss and finite combustion impose further constraints. Not a claim of historical invention causation.
+CARNOT        DIESEL_ENGINE        類比        理論→設計。Dieselは熱力学の講義でCarnotの理想効率を知り、蒸気機関の低効率を越える合理的熱機関を構想した（1893年特許）。高圧縮の目標の動機であり、実機がCarnotサイクルを実行するとの主張ではない。        1893        確実        Carnot's ideal efficiency motivated Diesel's rational heat-engine design and high-compression concept, patented in 1893; the practical engine is not a Carnot cycle.
+ENTROPY        DIESEL_CYCLE        導出        一定比熱理想気体で等エントロピー圧縮膨張、定圧加熱・定容放熱からη=1−(1/r^(γ−1))·(ρ_c^γ−1)/(γ(ρ_c−1))。r圧縮比、ρ_c締切比。        1897        推定        Isentropic compression/expansion and constant-pressure/volume heat transfer give η=1−r^(1−γ)(ρ_c^γ−1)/(γ(ρ_c−1)).
+DIESEL_CYCLE        DIESEL_ENGINE        近似        理想効率式の圧縮比・締切比への依存が実機設計の比較指標。実機の燃焼は定圧とは限らず、着火・材料強度・排出制約もある。初期特許と現代理想サイクルの同一視は不可。        1897        推定        The air-standard efficiency dependence on compression and cutoff ratios constrains design comparisons; real combustion and the original patent need not match the ideal cycle.
+ENTROPY        RANKINE_CYCLE        導出        理想ポンプ・タービンの等エントロピー条件s₂=s₁, s₄=s₃が蒸気表の状態点を定め、η=[(h₃−h₄)−(h₂−h₁)]/(h₃−h₂)を評価できる。定常流・運動位置エネルギー無視。        1859        推定        Isentropic pump and turbine conditions determine state points; steady-flow enthalpy balances then give the Rankine efficiency.
+CARNOT        RANKINE_CYCLE        導出        最高・最低熱源温度T_H,T_Cの間で動く循環熱機関はη≤1−T_C/T_H。ランキンの非等温加熱などでは同じ最高最低温度で通常これを下回る。平均熱供給温度を上げる再熱・給水加熱の指標。        1859        推定        The Carnot bound limits Rankine efficiency between fixed extreme reservoir temperatures; nonisothermal heat addition reduces the attainable efficiency.
+RANKINE_CYCLE        PARSONS_TURBINE        近似        理想断熱膨張のh₃−h₄が単位質量の軸仕事を決め、実タービンは出口圧力で等エントロピー効率η_t=(h₃−h₄,actual)/(h₃−h₄,s)≤1として評価する。発明史の直接因果ではなく設計・仕事上限の線。        1884        推定        Ideal isentropic enthalpy drop bounds specific turbine work; actual turbine efficiency compares the actual and isentropic drops.
+エポック候補
+1769 WATT_ENGINE：シリンダーを毎回冷やすという無駄を、別の凝縮器に蒸気を送ることで減らした。効率への工夫が、後の熱機関理論の問いを準備した。
+1876 OTTO_ENGINE：燃焼の前に混合気を圧縮する四ストローク機関が実用化へ進んだ。理想サイクルは圧縮比と効率の関係を数式にした。
+1884 PARSONS_TURBINE：蒸気の膨張を往復運動でなく回転へ変え、発電機へつないだ。熱から取り出せる仕事の限界は、状態量とエントロピーから評価できる。
+1893 DIESEL_ENGINE：カルノーが描いた理想効率を工学の目標にしたディーゼルは、空気を強く圧縮する新しい熱機関を構想した。1897年の成功機は最初の理想案とは異なる実用解だった。
+見送り・保留
+THIRD_LAW→熱機関：第三法則は絶対零度付近のエントロピーや到達不能性を扱うが、実用熱機関の通常の効率上限は第二法則から得る。直接の設計・理論生成関係を示せないため保留（既存ENTROPY→THIRD_LAWは維持）。CARNOT→ENTROPYは既存。ワット→オットー等の単なる技術年表は線にしない。CARNOT→OTTO_ENGINEの直接歴史因果は証拠不足。CARNOT→DIESEL_CYCLEは理想サイクルが別物なので直接導出不可。THIRD_LAWからT_C=0の現実の熱機関効率100%を導かない。
+種別の注意：WATT_ENGINE→CARNOT と CARNOT→DIESEL_ENGINE は数式の演繹ではなく、史料で裏付けられた技術からの理想化／理論から設計目標への類比として分類した。もし類比を厳密な数学同型に限定する運用なら、この2辺は見送りへ移して種別拡張の裁定を求める。設計限界の近似辺は発明時点の因果を意味しない。
+出典と確認範囲
+Carnot原著英訳（Project Gutenberg） https://www.gutenberg.org/cache/epub/78610/pg78610-images.html
+Pacey, Some Early Heat Engine Concepts and the Conservation of Heat (1974) https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/abs/some-early-heat-engine-concepts-and-the-conservation-of-heat/79FFEA69C0A0C777326A903897BB75E6
+ASME Carnot史 https://www.asme.org/about-asme/engineering-history/landmarks/275-reflections-on-the-motive-power-of-fire-and-on-machines-fitted-to-develop-that-power
+技術博物館 Diesel史 https://www.speyer.technik-museum.de/en/community/museum-stories/130-years-of-the-diesel-engine/
+NASA Glenn Otto理想サイクル https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/engine-thermodynamic-analysis/
+Frontiers RankineとCarnot限界 https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2020.612731/full
+Science Museum Group Parsons 1884 https://collection.sciencemuseumgroup.org.uk/objects/co51109/parsons-steam-turbine-generator-1884
+主要歴史事実は上記公開資料を照合。Diesel式とRankine式は理想条件下の熱収支と等エントロピー関係から手で導出。1876/1897/1859の理想式初出年、wiki全件は未照合。列・ID・端点・有向重複・種別を機械検査済み。

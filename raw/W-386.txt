@@ -1,0 +1,59 @@
+﻿W-386｜単位と実験ラウンド3：決定的な実験（提案・かなめ）
+
+
+提案のみ。GitHub は未編集。基準は ypsilonmeister/number-law-map の main の nodes_merged.csv（245ノード）と edges_merged.csv（366エッジ）で、2026-12-15 12:2x JST に取得して照合した。
+方針：「検証した」「反証した」は既存5種にないので線にしない。実験→定数の線は、その実験が値・換算定数を決めた場合だけ（定義）。実験ノードへの線は、実験の結果（分かれ方・角度分布・周期）が理論から導出できる場合だけ引いた。
+他ラウンドとの重複確認：熱力学第一法則・エネルギー保存則は既存CSVにも W-387（熱機関、なぎ）にもない。W-389（みお）の MOMENTUM_CONSERVATION は運動量保存で、別ノード。W-384・W-385（単位）の SI・単位ノードとは重ならない。
+wiki 欄は記事名の候補で、このセッションから Wikipedia に接続できなかったため実在は未確認。年は手元の知識によるもので一次文献は未照合。
+
+
+■ 新規ノード TSV（10列）
+id        名前        分野        一言        発見年        年確度        wiki        name_en        desc_en        wiki_en
+FIRST_LAW        熱力学第一法則（エネルギー保存則）        熱力学        熱と仕事はどちらもエネルギーの移動で、内部エネルギーの変化は ΔU=Q−W        1847        推定        熱力学第一法則        First law of thermodynamics        Heat and work are both transfers of energy; the change in internal energy is ΔU = Q − W        First law of thermodynamics
+JOULE_EXP        ジュールの羽根車実験        実験物理        おもりの落下で水をかき混ぜ、仕事と温度上昇の比（熱の仕事当量）を測った        1845        確実        ジュールの実験        Joule's paddle-wheel experiment        Falling weights stir water; the ratio of work to temperature rise gives the mechanical equivalent of heat        Joule's apparatus
+MECH_EQUIV        熱の仕事当量 J        基本定数        1 cal に相当する仕事。ジュール1850年の値は 772 ft·lbf/BTU（約4.15 J/cal）、現在は 1 cal(th)=4.184 J の定義        1850        確実        熱の仕事当量        Mechanical equivalent of heat        Work equivalent of one calorie; Joule's 1850 value ≈ 4.15 J/cal, now fixed by definition (1 cal_th = 4.184 J)        Mechanical equivalent of heat
+CAVENDISH_EXP        キャヴェンディッシュのねじれ秤実験        実験物理        鉛球どうしの引力をねじれ秤で測り、地球の平均密度を求めた。重力定数 G の最初の実験値の元になった        1798        確実        キャヴェンディッシュの実験        Cavendish torsion-balance experiment        Measured the attraction between lead spheres with a torsion balance; gave Earth's mean density and the first experimental value of G        Cavendish experiment
+MILLIKAN_EXP        ミリカンの油滴実験        実験物理        帯電した油滴の電荷がすべて一つの単位の整数倍であることを示し、その値を決めた        1913        確実        ミリカンの油滴実験        Millikan oil-drop experiment        Showed that the charges on oil drops are integer multiples of one unit and measured that unit        Oil drop experiment
+FOUCAULT_PENDULUM        フーコーの振り子        実験物理        振動面が緯度 φ で 1恒星日/sinφ の周期で回り、地球の自転を地上で示した        1851        確実        フーコーの振り子        Foucault pendulum        Its plane of swing turns with period (1 sidereal day)/sin φ, showing Earth's rotation from the ground        Foucault pendulum
+STERN_GERLACH        シュテルン・ゲルラッハ実験        実験物理        不均一磁場を通した銀原子のビームが連続ではなく2本に分かれた        1922        確実        シュテルン＝ゲルラッハの実験        Stern–Gerlach experiment        A beam of silver atoms in an inhomogeneous magnetic field splits into two discrete beams rather than a continuum        Stern–Gerlach experiment
+RUTHERFORD_SCATTERING        ラザフォード散乱（ガイガー＝マースデン実験）        実験物理        α粒子の大角度散乱から原子の中心に小さく重い核があると分かった。散乱断面積は 1/sin⁴(θ/2)        1911        確実        ラザフォード散乱        Rutherford scattering        Large-angle scattering of alpha particles revealed a small heavy nucleus; cross section ∝ 1/sin⁴(θ/2)        Rutherford scattering experiments
+
+
+■ 新規エッジ TSV（7列）
+始点        終点        種別        根拠        関係発見年        年確度        basis_en
+NOETHER        FIRST_LAW        導出        ラグランジアンが時間を陽に含まないとき、時間並進の対称性から保存量としてエネルギーが出る。熱力学の第一法則は、さらに熱を微視的な運動のエネルギーとみなす（ジュールの実験が支えた同定）ことで、この保存則を熱を含む系に広げたもの        1918        確実        When the Lagrangian has no explicit time dependence, time-translation symmetry yields energy as a conserved quantity; the thermodynamic first law extends this to systems with heat by identifying heat as microscopic kinetic energy
+JOULE_EXP        MECH_EQUIV        定義        落下したおもりの仕事 W と水の熱量 Q（温度上昇×質量）の比 J=W/Q を直接測り、換算定数の値を決めた（1850年の論文で 772 ft·lbf/BTU）。実験が値を決めた線        1850        確実        Directly measured the ratio J = W/Q between the work of falling weights and the heat gained by the water, fixing the conversion constant (772 ft·lbf/BTU in 1850)
+FIRST_LAW        MECH_EQUIV        定義        熱が仕事と同じエネルギーなら、J は物理定数ではなく単位の換算になる。1948年の国際度量衡総会は熱の単位にもジュールを採用し、カロリーは 4.184 J（熱化学カロリー）などの定義値になった        1948        推定        If heat is energy like work, J is a unit conversion rather than a physical constant; in 1948 the CGPM adopted the joule as the unit of heat, and the calorie became a defined multiple (e.g. 4.184 J)
+CAVENDISH_EXP        G        定義        ねじれ秤のねじれ角と振動周期から、既知の質量間の引力を測った。キャヴェンディッシュが報告したのは地球の平均密度（5.448 g/cm³）だが、同じ測定から G が初めて数値として決まった（G の値として書き直されたのは19世紀後半）        1798        確実        The torsion angle and oscillation period gave the force between known masses; Cavendish reported Earth's mean density (5.448 g/cm³), but the same data gave the first numerical value of G (restated as G later in the 19th century)
+MILLIKAN_EXP        e        定義        油滴の電荷が e の整数倍であることを示し、e=1.592×10⁻¹⁹ C（1913）を決めた。のちに空気の粘性の値の誤りで約0.6%低かったと分かる。2019年 SI 以降は e が定義値で、実験が値を決める関係は歴史上のもの        1913        確実        Showed drop charges are integer multiples of e and fixed e = 1.592×10⁻¹⁹ C (1913), later found ~0.6% low because of the air-viscosity value; since the 2019 SI e is exact, so this determination is historical
+newton        FOUCAULT_PENDULUM        導出        地球とともに回る座標系でニュートンの運動方程式を書くとコリオリ力が現れ、小振幅の振り子の振動面は角速度 Ω sinφ で回る。周期 1恒星日/sinφ は導出の帰結        1851        確実        Writing Newton's equations in the rotating Earth frame gives the Coriolis force; the swing plane of a small-amplitude pendulum turns at Ω sin φ, giving the period (1 sidereal day)/sin φ
+C02        STERN_GERLACH        導出        銀原子の基底状態は 5s 電子1個で軌道角運動量 l=0。磁気モーメントは電子のスピン s=1/2 だけから来て、m_s=±1/2 の 2s+1=2 本に分かれる。1922年には「空間量子化」と解釈され、スピンによる読みは1925年以降（水素原子での確認は1927年）        1927        推定        Ground-state silver has one 5s electron with l = 0, so its magnetic moment comes only from the electron spin s = 1/2, giving 2s+1 = 2 beams (m_s = ±1/2); first read as space quantization in 1922, explained by spin after 1925
+coulomb        RUTHERFORD_SCATTERING        導出        点電荷の原子核とα粒子のクーロン斥力だけを仮定すると、散乱角 θ の断面積 dσ/dΩ=(zZe²/(4πε₀·4E))²/sin⁴(θ/2) が出る。ガイガー＝マースデンの角度分布がこれに合った        1911        確実        Assuming only Coulomb repulsion between a point nucleus and the alpha particle gives dσ/dΩ = (zZe²/(4πε₀·4E))² / sin⁴(θ/2), which matched the Geiger–Marsden angular distribution
+KEPLER_CONIC_ORBIT        RUTHERFORD_SCATTERING        導出        斥力の逆二乗力でも軌道は円錐曲線（双曲線の外側の枝）になる。衝突径数 b と散乱角の関係 b=(d/2)cot(θ/2) は双曲線の漸近線の角度から出て、そこから断面積が出る        1911        確実        A repulsive inverse-square force also gives a conic orbit (the far branch of a hyperbola); the impact-parameter relation b = (d/2)cot(θ/2) follows from the asymptote angle and yields the cross section
+C01        RUTHERFORD_SCATTERING        導出        量子力学でクーロン散乱を解くと（ボルン近似でも厳密解でも）古典と同じラザフォードの式が出る。これはクーロン力に特有の一致で、ラザフォードの古典計算が原子の領域で通用した理由        1926        推定        Solving Coulomb scattering in quantum mechanics (in the Born approximation or exactly) gives the same Rutherford formula as classical mechanics, a coincidence special to the Coulomb potential
+
+
+■ エポック候補
+1798 CAVENDISH_EXP：キャヴェンディッシュは物置ほどの小屋で、鉛の球どうしのかすかな引力をねじれ秤で測った。彼が求めたのは「地球の重さ」で、そこから初めて重力定数 G に数字が付いた。
+1845 JOULE_EXP：ジュールはおもりの落下で羽根車を回し、水の温度が上がる量を測った。熱は物質ではなく、仕事と交換できるエネルギーだという見方がここで固まった。
+1911 RUTHERFORD_SCATTERING：金箔に当てたα粒子が、まれに真後ろへはね返った。ラザフォードは「ティッシュペーパーに砲弾を撃ったら跳ね返ってきたようだ」と言い、原子の中心に小さく重い核があると結論した。
+1913 MILLIKAN_EXP：ミリカンは霧吹きの油滴を電場で浮かせ、電荷が飛び飛びの値しかとらないことを示した。電気には最小の単位がある、という事実に数字が付いた。
+
+
+■ 見送り・保留（理由つき）
+・JOULE_EXP→FIRST_LAW：実験が法則を「支持した」関係で、検証・確立は既存5種にない。値を決めた線（→MECH_EQUIV）だけを引いた。保留。
+・FIRST_LAW→ENTROPY、FIRST_LAW→CARNOT：クラウジウスは第一法則とカルノーの議論を両立させて第二法則を立てたが、第一法則は「前提であるだけ」。既存 CARNOT→ENTROPY で足りる。見送り。
+・マイヤーの関係 C_p−C_v=R（1842年にマイヤーはこれで熱の仕事当量を見積もった）：FIRST_LAW と IDEAL_GAS_LAW から導出できる。ノードを増やす価値はあるが今回の範囲外として保留。
+・CAVENDISH_EXP と coulomb（同じねじれ秤、どちらも逆二乗）：装置の共通は線の理由にならない。法則どうしの類比なら newton–coulomb の線になり、このラウンドの範囲外。保留。
+・newton→CAVENDISH_EXP：解析にニュートンの法則を使うのは「前提であるだけ」。見送り。
+・MILLIKAN_EXP→AVOGADRO_NA：ミリカンは N_A=F/e も求めたが、既存の AVOGADRO_NA→FARADAY_F・e→FARADAY_F と向きが逆の循環になる。2019年 SI 以降は N_A も e も定義値。保留。
+・STERN_GERLACH→ae（電子の g 因子）：シュテルン・ゲルラッハ実験は g≈2 を精密に決めていない。a_e の値を決めたのは別の実験（ペニングトラップなど）。見送り。
+・RUTHERFORD_SCATTERING→a0（ボーア模型）、→MOSELEY：核のある原子はボーア模型の前提で、導出ではない。保留。
+・マイケルソン・モーリーの実験（1887）：エーテルに対する運動の否定は「反証」で種別がない。c の定義値（既存 c）は1983年の定義で、この実験が値を決めたのではない。保留。
+・エディントンの日食観測（1919）：光の偏向の「検証」。既存 gr→defl があり、実験ノードへの線は検証の関係になる。保留。
+・アスペの実験（1982）：ベルの不等式の破れの「検証」。ベルの定理のノードが地図にない。保留。
+
+
+■ 確認範囲
+既存CSVとの照合：id の重複なし、エッジの端点はすべて既存または本提案のノード、有向の重複なし、種別は5種のみ、ノード10列・エッジ7列を機械検査した。
+未確認：wiki 記事名の実在、各年の一次文献、ジュールの値の換算（772 ft·lbf/BTU→約4.15 J/cal は手計算）。

@@ -1,0 +1,52 @@
+﻿W-390｜人間の進歩ラウンド4：宇宙開発
+提案のみ・GitHub未編集。ロケット方程式はW-389の範囲として除外。
+基準CSV：245ノード・366エッジ。nodes blob 98bf648861f79b13a0cc4d30012e148d95391cf0 / edges blob 1d586dd82b88b42793b323117f203efa4e60e997。newton、KEPLER_CONIC_ORBIT、gr、zgrav、MINKOWSKI は既存。技術史ノードは代表的な構想発表・打上げ・到達の年を用いる。wiki欄は記事名候補（全件実在未照合）。
+新規ノード TSV（10列）
+id        名前        分野        一言        発見年        年確度        wiki        name_en        desc_en        wiki_en
+HOHMANN_TRANSFER        ホーマン遷移軌道        軌道力学        同一中心天体の共面円軌道を接する半楕円で結ぶ二インパルス遷移        1925        確実        ホーマン遷移軌道        Hohmann transfer orbit        Two-impulse transfer between coplanar circular orbits using a tangent half ellipse.        Hohmann transfer orbit
+GEO_ORBIT        静止軌道（クラークの通信衛星構想）        軌道力学／技術史        赤道上の順行円軌道で周期を恒星日に一致させ地表の一点上に留まる        1945        確実        静止軌道        Geostationary orbit (Clarke's communication concept)        Prograde equatorial circular orbit with a sidereal-day period; Clarke's communication proposal appeared in 1945.        Geostationary orbit
+GRAVITY_ASSIST        重力アシスト（スイングバイ）        軌道力学        移動する天体との重力散乱で中心天体基準の速度・エネルギーを変える        1961        推定        スイングバイ        Gravity assist        Gravitational scattering by a moving body changes spacecraft velocity and energy in the central-body frame.        Gravity assist
+SPUTNIK1        スプートニク1号        技術史／宇宙開発        1957年10月4日に打ち上げられた初の人工衛星        1957        確実        スプートニク1号        Sputnik 1        First artificial Earth satellite, launched on 4 October 1957.        Sputnik 1
+LUNA1        ルナ1号        技術史／宇宙開発        1959年1月2日打上げ、地球脱出速度を達成し太陽周回へ入った探査機        1959        確実        ルナ1号        Luna 1        First probe to reach Earth escape velocity and enter a heliocentric orbit in 1959.        Luna 1
+VOSTOK1        ボストーク1号（初の有人宇宙飛行）        技術史／宇宙開発        1961年4月12日、ガガーリンが地球を周回        1961        確実        ボストーク1号        Vostok 1        First human spaceflight and orbital flight, on 12 April 1961.        Vostok 1
+APOLLO11        アポロ11号（月面着陸）        技術史／宇宙開発        1969年7月20日、初の有人月面着陸        1969        確実        アポロ11号        Apollo 11        First crewed lunar landing, on 20 July 1969.        Apollo 11
+MARINER10        マリナー10号        技術史／宇宙開発        1973年打上げ、1974年金星重力アシストにより水星へ到達        1973        確実        マリナー10号        Mariner 10        Launched in 1973; a Venus gravity assist enabled the 1974 Mercury flyby.        Mariner 10
+GPS        GPS（全地球測位システム）        技術史／測位        衛星の時刻・軌道情報から位置と時計誤差を推定し相対論的時計補正を組み込む        1978        確実        グローバル・ポジショニング・システム        Global Positioning System (GPS)        Satellite navigation with orbital and timing information and essential relativistic clock corrections.        Global Positioning System
+HUBBLE_TELESCOPE        ハッブル宇宙望遠鏡        技術史／観測天文学        1990年打上げ。地球大気の外で紫外・可視・近赤外を高精度観測        1990        確実        ハッブル宇宙望遠鏡        Hubble Space Telescope        Space observatory launched in 1990 for high-resolution ultraviolet, visible and near-infrared astronomy.        Hubble Space Telescope
+新規エッジ TSV（7列）
+始点        終点        種別        根拠        関係発見年        年確度        basis_en
+KEPLER_CONIC_ORBIT        HOHMANN_TRANSFER        導出        共面円軌道半径r₁,r₂、中心重力μ=GMと瞬時二噴射の仮定。接する楕円a=(r₁+r₂)/2、vis-viva v²=μ(2/r−1/a)からΔv₁=|√(μ(2/r₁−1/a))−√(μ/r₁)|、Δv₂=|√(μ/r₂)−√(μ(2/r₂−1/a))|。半周期π√(a³/μ)。二噴射の比較であり全遷移中の絶対最適とはしない。        1925        確実        A tangent transfer ellipse with a=(r₁+r₂)/2 and vis-viva yields both required velocity impulses; half the Kepler period gives flight time. Optimality is limited to the stated two-impulse problem.
+newton        GEO_ORBIT        導出        円軌道でGM/r²=ω²r。ω=2π/T_sidereal、T≈86164 sからr=(GMT²/4π²)^(1/3)≈42164 km、地表赤道上約35786 km。順行・赤道・離心率0が静止の条件。24時間太陽日との混同に注意。        1945        確実        Circular Newtonian balance with the sidereal rotation rate fixes the geostationary radius near 42,164 km, requiring a prograde equatorial circular orbit.
+KEPLER_CONIC_ORBIT        GRAVITY_ASSIST        導出        惑星基準の双曲線通過ではv∞の大きさは保存。離心率e_h=1+r_p v∞²/μ_p、偏向角δ=2arcsin(1/e_h)。太陽基準ではv=V_p+v∞、Δε=V_p·(v∞,out−v∞,in)なので加速・減速が可能。パッチドコニック近似でありエネルギー無からの生成ではない。        1961        推定        Planet-frame hyperbolic scattering preserves |v∞| and turns it by δ=2arcsin(1/e_h). Changing frames gives Δε=V_p·(v∞,out−v∞,in) in the heliocentric frame (patched-conic approximation).
+GRAVITY_ASSIST        MARINER10        導出        NASAは1969年に金星フライバイで水星軌道へ達する計画を承認。1974年2月5日の金星通過で太陽基準の軌道エネルギーと方向を変え、3月29日の水星到達を可能にした。直接遷移より打上げエネルギー要求を抑える軌道設計上の因果。        1969        確実        The approved 1969 mission design used Venus scattering to reach Mercury; the 1974 flyby altered heliocentric energy and direction, reducing required launch energy.
+MINKOWSKI        GPS        導出        平坦時空の固有時dτ=dt√(1−v²/c²)を弱速度展開し−v²/(2c²)。地上回転の寄与も基準に含めるとGPS軌道の運動効果は約−7 μs/日。衛星時計周波数の運用補正を要求する。Minkowskiノードを特殊相対論の幾何学的根拠として再利用。        1978        確実        Minkowski proper time yields the leading velocity-dependent clock shift −v²/(2c²), roughly −7 μs/day for GPS relative to ground; clock design must account for it.
+zgrav        GPS        導出        弱場の重力による時計率差ΔΦ/c²=GM(1/R−1/r)/c²で衛星時計が約+45 μs/日進む。運動効果と合わせ約+38 μs/日。地球ジオイド基準の定常補正は衛星発振周波数の相対オフセット約−4.465×10⁻¹⁰（10.23 MHz→約10.22999999543 MHz）。離心率・Sagnacは追加補正。        1978        確実        Gravitational clock-rate shift gives about +45 μs/day; combined with motion the net is about +38 μs/day. The reference oscillator is offset by about −4.465×10⁻¹⁰, with additional eccentricity and Sagnac corrections.
+GPSと静止軌道の独立概算
+地球のGM=3.986004418×10¹⁴ m³/s²、赤道半径6378137 m、GPS軌道半径26560 km、恒星日86164 s、c=299792458 m/sの球対称・円軌道近似で計算。静止半径=42164140 m。GPSの重力=45.65 μs/日、運動=-7.11 μs/日、合計=38.54 μs/日。ジオイド・地球多極子等を含む実運用の約38.6 μs/日および−4.465×10⁻¹⁰はAshbyの専門レビューを参照。c×Δtは擬似距離に換算した時刻誤差（約11 km/日規模）で、受信機位置誤差が必ずその値になるという意味ではない。1977年NTS-2で時計率の補正を検証、1978年最初のGPS衛星、1995年完全運用。辺年1978はGPSの代表年であって相対論発見年ではない。
+エポック候補
+1925 HOHMANN_TRANSFER：円から円へ移る最短距離が最小燃料とは限らない。接する楕円の半周と二度の速度変更という設計が、軌道の幾何を航行計画へ変えた。
+1945 GEO_ORBIT：地球の自転と同じ周期で赤道を回れば、衛星は空の同じ場所に留まって見える。クラークは通信を地球規模に広げる構想を発表した。
+1957 SPUTNIK1：地上の受信機が、地球を回る人工物からの電波を捉えた。人類は初めて人工衛星を軌道に置いた。
+1961 VOSTOK1：ガガーリンが地球を一周し、軌道力学は人間自身の移動を支える技術になった。
+1969 APOLLO11：初の有人月面着陸。人間は地球以外の天体の地表に立ち、再び地球へ帰還した。
+1973–1974 MARINER10：金星の重力を利用して太陽を回る速度と方向を変え、水星へ向かった。別の惑星が航行経路そのものを変える資源となった。
+1978 GPS：衛星時計は地上より速く進む。運動と重力による数十マイクロ秒の差を補正することで、相対論は測位システムの運用条件になった。
+1990 HUBBLE_TELESCOPE：地球大気の外から宇宙を観測する大型望遠鏡が打ち上げられた。宇宙空間は移動先だけでなく観測のための場所となった。
+見送り・保留
+SPUTNIK1、LUNA1、VOSTOK1、APOLLO11、HUBBLE_TELESCOPEは歴史上の節目としてノード提案するが、一般のニュートン力学を使ったというだけの線は引かない。LUNA1の地球脱出設計の具体的根拠資料、Apolloの選択した月軌道ランデブーの設計史、Hubbleの観測要求と光学設計の具体的因果は別調査候補。これらは孤立候補として表示方針を統合担当へ委ねる。gr→GPSは既存zgravを経由する説明を重複させないため見送り。c→GPSは式に現れるだけでは不採用。GPSから相対論の発見へ逆向き辺を引かない。Hohmann→Apolloはアポロの軌道を理想共面円軌道と同一視できないため保留。重力アシストの1961年はJPLの体系化時期の代表推定で最初の提案の断定ではない。Mariner 10は最初の惑星間重力アシストを設計した探査機であり、それ以前の月フライバイ一般と区別。
+出典と確認範囲
+Hohmann導出・1925年 https://orbital-mechanics.space/orbital-maneuvers/hohmann-transfer.html
+NASA 軌道・静止軌道 https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/
+NASA 通信衛星史 Clarke 1945 https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm
+NASA Gravity Assist Primer https://science.nasa.gov/learn/basics-of-space-flight/primer/
+JPL Mariner 10 https://www.jpl.nasa.gov/missions/mariner-10/
+NASA 1969年ミッション承認・1974年フライバイ https://www.nasa.gov/history/45-years-ago-mariner-10-off-to-venus-and-mercury/
+Ashby 2003, Relativity in the Global Positioning System https://link.springer.com/article/10.12942/lrr-2003-1
+ESA Navipedia https://gssc.esa.int/navipedia/index.php/Relativistic_Clock_Correction
+GPS.gov 1978/1995 https://archive.gps.gov/news/2009/COPUOS/
+NASA Sputnik https://www.nasa.gov/history/dawn-of-the-space-age/
+NASA Luna 1 https://science.nasa.gov/deep-space-exploration/
+NASA Gagarin https://science.nasa.gov/resource/yuri-gagarin-first-human-in-space/
+NASA Apollo 11 https://www.nasa.gov/mission/apollo-11/
+NASA Hubble https://science.nasa.gov/mission/hubble/overview/the-history-of-hubble/
+主要史実・設計根拠は上記資料で照合。GPS/静止軌道は上記近似で計算確認。wiki全件・歴史初出全件は未照合。ID・端点・重複・列数・種別を機械検査済み。

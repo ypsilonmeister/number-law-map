@@ -1,0 +1,65 @@
+﻿W-379｜化学ラウンド2：物質の構造と周期性
+提案のみ・リポジトリ未変更。W-379 / なぎ
+基準：nodes_merged.csv ae8be4fc8c2ae347658cc165cf1be41d90b4b166（186件）、edges_merged.csv b42ea8ed1fcd82ca7ecf8eff7d76c1769bdb408f（260件）。C04 は周期律・ブロック・Aufbauを含むため再作成しない。C06/C07 の既存辺も維持。wiki は既存CSVに合わせ記事名候補（全件実在照合未実施）。年は最初の発見と断定できない場合に明示した歴史的代表年（推定）を置いた。結合解離エネルギー1932はPauling尺度の歴史的目印で初出ではなく、理論的エネルギー差の関係年が先行し得る。IE 1913 はBohr理論、EA 1934 はMullikenの採用、金属結合1900はDrude模型の目印で概念初出ではない。
+新規ノード TSV（10列）
+id        名前        分野        一言        発見年        年確度        wiki        name_en        desc_en        wiki_en
+MOSELEY        モーズリーの法則        原子物理        特性X線の√νが原子番号Zにほぼ比例し、元素の順序を確立        1913        確実        モーズリーの法則        Moseley's law        The square root of characteristic X-ray frequency is approximately linear in atomic number.        Moseley's law
+E_CONFIG        電子配置        量子化学        軌道占有数と電子間相互作用から原子の基底状態を記述        1925        推定        電子配置        Electron configuration        Ground-state orbital occupation subject to electron interactions and exclusion.        Electron configuration
+ION_ENERGY        イオン化エネルギー        原子物理        基底状態の気相原子から電子を取り去るためのエネルギー        1913        推定        イオン化エネルギー        Ionization energy        Energy needed to remove an electron from a ground-state gas-phase atom.        Ionization energy
+ELEC_AFF        電子親和力        原子物理        気相中性原子への電子付加で放出されるエネルギー（正の放出規約）        1934        推定        電子親和力        Electron affinity        Energy released on adding an electron to a gas-phase neutral atom.        Electron affinity
+COVALENT        共有結合        化学結合        電子の共有・非局在化により結合が生じる        1916        確実        共有結合        Covalent bond        Bonding through shared or delocalized electrons.        Covalent bond
+IONIC        イオン結合        化学結合        陽・陰イオン間の静電引力を主体とする結合        1916        確実        イオン結合        Ionic bond        Bonding dominated by electrostatic attraction between oppositely charged ions.        Ionic bonding
+OCTET        オクテット則        化学結合        主族元素の多くで価電子殻の8電子配置を目安とする経験則        1916        確実        オクテット則        Octet rule        Empirical tendency of many main-group atoms to attain eight valence electrons.        Octet rule
+BOND_ORDER        結合次数（MO）        量子化学        独立軌道模型で (結合性電子数−反結合性電子数)/2        1932        推定        結合次数        Molecular-orbital bond order        Half the difference between bonding and antibonding electron populations in the simple MO model.        Bond order
+EN_PAULING        電気陰性度（ポーリング尺度）        化学結合        結合解離エネルギーの余剰安定化から相対的な電子吸引性を数値化        1932        確実        電気陰性度        Pauling electronegativity        Relative electron-attracting ability inferred from excess bond dissociation energy.        Electronegativity
+BOND_DISS_EN        結合解離エネルギー        物理化学        気相分子の指定された結合を解離させるエネルギー（電子エネルギーD_eと零点補正D_0を区別）        1932        推定        結合解離エネルギー        Bond dissociation energy        Energy for a specified gas-phase bond dissociation; distinguish electronic D_e from zero-point-corrected D_0.        Bond-dissociation energy
+EN_MULLIKEN        電気陰性度（マリケン尺度）        量子化学        適切な原子価状態のIとEAから χ=(I+EA)/2 と定義        1934        確実        電気陰性度        Mulliken electronegativity        Electronegativity defined as the mean of ionization energy and electron affinity for the relevant atomic state.        Electronegativity
+BORN_HABER        ボルン–ハーバーサイクル        物理化学        生成熱と昇華・解離・イオン化・電子付加をヘスの法則で結ぶ        1919        推定        ボルン–ハーバーサイクル        Born–Haber cycle        Thermochemical cycle relating formation enthalpy to atomization, ionization, electron attachment and lattice enthalpy.        Born–Haber cycle
+BAND_METAL        バンド理論        固体物理        周期ポテンシャル中の電子状態がバンドを作り、占有状態から伝導を説明        1928        確実        バンド理論        Electronic band theory        Electronic states in a periodic potential form bands; their occupancy helps explain conduction.        Electronic band structure
+METALLIC_BOND        金属結合        化学結合        多数の原子に非局在化した価電子とイオン芯による凝集        1900        推定        金属結合        Metallic bonding        Cohesion associated with valence electrons delocalized over many atomic cores.        Metallic bonding
+新規エッジ TSV（7列）
+始点        終点        種別        根拠        関係発見年        年確度        basis_en
+Rinf        MOSELEY        近似        水素様準位からν≈cR∞(Z−σ)²(1/n_f²−1/n_i²)。内殻遮蔽σを近似して√νとZの直線関係を説明。        1913        確実        Hydrogenic levels give ν≈cR∞(Z−σ)²(1/n_f²−1/n_i²); approximate core screening explains the linear relation.
+MOSELEY        C04        導出        特性X線系列の順序から元素の原子番号を実験的に確定し、原子量順の逆転を解消（Co/Ni等）。現代の並び順の根拠。        1913        確実        Characteristic X-ray sequences establish atomic-number ordering, resolving mass-order inversions such as Co/Ni.
+C03        E_CONFIG        導出        各スピン軌道の占有数は0または1。同じ空間軌道には逆スピン2個まで。占有の許容集合を制限する。        1925        確実        Each spin orbital has occupation 0 or 1; a spatial orbital accommodates at most two opposite-spin electrons.
+C01        E_CONFIG        近似        多電子Hamiltonianの固有状態を中心場・独立電子近似で軌道占有として表す。相関による混合がある。        1928        推定        Central-field or independent-electron approximations represent many-electron states by orbital occupations; correlation mixes configurations.
+E_CONFIG        C04        近似        価電子配置ns^a np^b等の反復が主族周期性を説明。ブロックの理想充填順にはCr/Cu等の例外、Heの分類も注意。        1925        推定        Recurring valence configurations explain main-group periodicity, subject to filling-order exceptions and the placement of helium.
+E_CONFIG        OCTET        近似        主族の閉じたns²np⁶配置が8電子則の背景。H/Heの2電子・電子不足・奇数電子・超原子価例は除外。        1925        推定        Closed ns²np⁶ valence shells motivate the octet heuristic; duet, electron-deficient, odd-electron and hypervalent exceptions remain.
+C01        ION_ENERGY        導出        同じ核電荷Zの基底エネルギー差I=E_Z(N−1)−E_Z(N)。自由電子のエネルギー原点0。水素ではhcR_H。        1926        推定        I=E_Z(N−1)−E_Z(N) for ground states at fixed nuclear charge, with the free-electron zero; hydrogen gives hcR_H.
+C01        ELEC_AFF        導出        EA=E_Z(N)−E_Z(N+1)。安定負イオンの全エネルギー差であり、単一軌道固有値と一般に同じでない。        1926        推定        EA=E_Z(N)−E_Z(N+1); a total-energy difference, not generally a single orbital eigenvalue.
+E_CONFIG        ION_ENERGY        近似        遮蔽・有効核電荷・占有殻から周期傾向を説明。Be/B、N/Oの逆転は副殻・対電子反発を要する。        1925        推定        Screening, effective nuclear charge and shell occupation explain trends; subshell and pairing effects account for exceptions.
+E_CONFIG        ELEC_AFF        近似        空いた価電子軌道への付加で安定化するが閉殻・半閉殻や反発で例外。ClのEAがFより大きい。        1934        推定        Attachment to available valence orbitals can stabilize atoms, with shell and repulsion exceptions such as Cl versus F.
+C01        BOND_DISS_EN        導出        指定解離チャネルについてD_e=E_fragments−E_molecule,min。零点振動補正でD_0、熱補正で結合解離エンタルピーとなる。        1926        推定        For a specified dissociation channel, D_e=E_fragments−E_molecule,min; zero-point and thermal corrections give D_0 and dissociation enthalpy.
+BOND_DISS_EN        EN_PAULING        定義        Paulingの相対尺度は異核ABの解離エネルギーから同核AA/BBの基準値を引いた余剰安定化の平方根を用いる（同一単位・規約）。        1932        確実        Pauling's relative scale uses the square root of the excess heteronuclear dissociation energy above a homonuclear reference, in consistent units and convention.
+ION_ENERGY        EN_MULLIKEN        定義        マリケン尺度のχ=(I+EA)/2でIが定義量の半分。EAも同じ原子価状態・単位を使う。        1934        確実        Ionization energy supplies one half of χ=(I+EA)/2 using consistent states and units.
+ELEC_AFF        EN_MULLIKEN        定義        放出を正とするEAをIと平均する。Pauling無次元尺度とは別。        1934        確実        Positive-release EA is averaged with I; the resulting energy scale differs from the dimensionless Pauling scale.
+C06        COVALENT        導出        H₂の二中心LCAOでψ±∝1s_A±1s_B、結合性σに2電子を占有し、全エネルギー曲線の極小が結合の根拠（単なる準位差ではない）。        1932        推定        For H₂, two-center LCAO gives bonding/antibonding combinations; occupation and the total-energy minimum explain bonding.
+C06        BOND_ORDER        定義        単純MO占有からBO=(N_b−N_a)/2。H₂は1、He₂の単純模型は0（弱いvdW結合とは別）。        1932        推定        Simple MO occupancy defines BO=(N_b−N_a)/2, giving 1 for H₂ and 0 for He₂ in this model.
+coulomb        IONIC        近似        点イオンの引力U=q₁q₂/(4πε₀r)。格子ではMadelung和＋短距離反発が必要。実際の結合は共有性を持ち得る。        1916        推定        Point-ion Coulomb attraction models ionic binding; lattices require a Madelung sum and short-range repulsion.
+ION_ENERGY        BORN_HABER        導出        NaClならΔH_f=ΔH_sub+½D_Cl2+I_Na−EA_Cl+ΔH_latt,form。Iは気相陽イオン生成の熱化学ステップ。        1919        推定        For NaCl, formation enthalpy is sublimation plus half Cl₂ dissociation plus I_Na minus EA_Cl plus lattice formation enthalpy.
+ELEC_AFF        BORN_HABER        導出        上の閉路で電子付加は−EA（放出正規約）。気相付加の代償と格子安定化を分ける。        1919        推定        Electron attachment contributes −EA in the positive-release convention, separate from lattice stabilization.
+C06        BAND_METAL        近似        有限N個の等価軌道のLCAO/tight-bindingを周期鎖に拡張するとE(k)=ε₀−2t cos(ka)。N→∞でバンド。        1928        推定        Periodic tight binding extends LCAO: E(k)=ε₀−2t cos(ka), becoming a band in the large-N limit.
+C07        BAND_METAL        導出        格子並進群の指標exp(ik·R)でBloch状態を分類、周期Hamiltonianをkごとにブロック化する。        1928        確実        Translation-group characters exp(ik·R) classify Bloch states and block-diagonalize a periodic Hamiltonian by k.
+BAND_METAL        METALLIC_BOND        近似        部分充填バンドと非局在電子のエネルギー低下から凝集をモデル化。伝導性だけで凝集エネルギーを決定できず、イオン芯反発等も必要。        1928        推定        Delocalized band states model metallic cohesion; partial filling alone does not determine cohesion without ionic and interaction terms.
+エポック候補
+1913 MOSELEY：元素の順番は原子量の大小だけでは決まらなかった。特性X線の規則的な系列が原子番号を測る物差しとなり、周期表に物理的な順序を与えた。
+1916 COVALENT / OCTET：ルイスは電子対の共有という絵で化学結合を表した。同年コッセルはイオンの閉殻配置を重視し、異なる結合像が電子配置へ結びついた。
+1928 BAND_METAL：周期的に並ぶ原子の中で電子は個々の原子に留まらず、結晶全体に広がる状態を取る。量子力学は金属の伝導をバンドの言葉へ変えた。
+1934 EN_MULLIKEN：化学者が経験的に使ってきた電子の引きつけやすさを、電子を外すエネルギーと付けるエネルギーの平均に結びつけた。
+見送り・保留
+C04の再作成・C02→C04/C03→C04：既存。周期律を量子数だけで厳密導出：充填順・相関・相対論が必要。C07→IONIC：結晶対称性だけでは結合性を決めない。EN_PAULING→IONIC/COVALENT：差による硬い分類閾値は普遍でない。EN_MULLIKEN↔EN_PAULING：経験換算は規格・対象依存のため保留。OCTET→COVALENT/IONIC：八電子則は普遍的な機構でない。e（電気素量）→IONIC：式に現れるだけ。C07→BOND_ORDER：対称性だけでは軌道のエネルギー順・占有を定められず、既存C07→C06とC06→BOND_ORDERの経路で表現する。
+参照（根拠・年代）
+RSC 周期表史 https://periodic-table.rsc.org/about
+NIST Moseley https://www.nist.gov/news-events/news/2024/02/henry-moseley-and-periodic-table-elements
+OpenStax 電子配置 https://openstax.org/books/chemistry/pages/6-4-electronic-structure-of-atoms-electron-configurations
+OpenStax 周期的性質 https://openstax.org/books/chemistry/pages/6-5-periodic-variations-in-element-properties
+IUPAC IE https://goldbook.iupac.org/terms/view/I03199
+IUPAC EA https://goldbook.iupac.org/terms/view/E01977
+IUPAC 電気陰性度 https://goldbook.iupac.org/terms/view/E01990/1000
+Lewis 1916の歴史レビュー https://pubmed.ncbi.nlm.nih.gov/17109437/
+Kossel 1916・Langmuir 1919 https://pmc.ncbi.nlm.nih.gov/articles/PMC7321411/
+Mulliken 1934 書誌 https://ndlsearch.ndl.go.jp/books/R100000136-I1362825894909778176
+OpenStax MO https://openstax.org/books/chemistry-2e/pages/8-4-molecular-orbital-theory
+OpenStax Born–Haber https://openstax.org/books/chemistry/pages/7-5-strengths-of-ionic-and-covalent-bonds
+固体理論史 https://academic.oup.com/book/54616/chapter-abstract/422630019
+検証：ID重複、全端点、既存辺との有向端点重複、列数、種別の機械検査合格。関係年の厳密な初出や全原典、wiki記事名は未照合。参照した学術レビュー・教科書・定義と代数を根拠にした提案。

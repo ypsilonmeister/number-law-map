@@ -1,0 +1,57 @@
+﻿W-388｜人間の進歩ラウンド2：原子力と電力（提案・かなめ）
+
+
+提案のみ。GitHub は未編集。基準は ypsilonmeister/number-law-map の main の nodes_merged.csv（245ノード）と edges_merged.csv（366エッジ）で、2026-12-15 12:2x JST に取得して照合した。
+先に確認したこと：核分裂のノードは既存にない（核物理のノードは無く、関連は mp・coulomb・YUKAWA_MESON・qcd のみ）。E=mc²（質量とエネルギーの等価性）も既存にないので、核分裂のエネルギーの根拠として新設を提案する（他ラウンドと重なっていないかは取り込み時に確認してほしい）。電磁誘導の法則も既存にない（FARADAY_LAWS は電気分解の法則で別物）。
+線の引き方：「技術・実験が理論を生んだ」線と「理論が設計・効率の上限を決めた」線だけ。単に理論を使っているだけの応用は線にしない。設計の目安として理論の式を使う線は、W-387（なぎ）にならって「近似」にした。
+wiki 欄は記事名の候補で、このセッションから Wikipedia に接続できなかったため実在は未確認。年は手元の知識によるもので一次文献は未照合。
+
+
+■ 新規ノード TSV（10列）
+id        名前        分野        一言        発見年        年確度        wiki        name_en        desc_en        wiki_en
+MASS_ENERGY        質量とエネルギーの等価性 E=mc²        相対論        静止した物体のエネルギーは E=mc²。質量の減少分が放出エネルギーになる        1905        確実        質量とエネルギーの等価性        Mass–energy equivalence        The rest energy of a body is E = mc²; a loss of mass appears as released energy        Mass–energy equivalence
+SEMF        半経験的質量公式（液滴模型）        原子核物理        原子核を帯電した液滴とみなし、結合エネルギーを体積・表面・クーロン・非対称・対の項で表す        1935        確実        半経験的質量公式        Semi-empirical mass formula        Treats the nucleus as a charged liquid drop; binding energy from volume, surface, Coulomb, asymmetry and pairing terms        Semi-empirical mass formula
+FISSION        核分裂の発見        原子核物理        中性子を当てたウランからバリウムが出た（ハーン・シュトラスマン1938）。マイトナーとフリッシュが核の分裂と約200 MeVの放出と解釈（1939）        1938        確実        核分裂反応        Discovery of nuclear fission        Barium found after neutron irradiation of uranium (Hahn & Strassmann, 1938); interpreted by Meitner & Frisch as splitting releasing ~200 MeV (1939)        Nuclear fission
+CRITICALITY        連鎖反応と臨界（中性子増倍率 k）        原子炉物理        一世代の中性子が次の世代に何個の中性子を生むかの比 k。k=1 が臨界、k>1 で連鎖反応が増える        1939        推定        臨界状態        Chain reaction and criticality (multiplication factor k)        Ratio k of neutrons in one generation to the previous; k = 1 is critical, k > 1 makes the chain reaction grow        Nuclear chain reaction
+CP1        シカゴ・パイル1号（最初の原子炉）        技術史／原子力        フェルミらが黒鉛とウランを積み上げ、1942年12月2日に初めて制御された臨界に達した（k≈1.0006）        1942        確実        シカゴ・パイル1号        Chicago Pile-1        Fermi's team stacked graphite and uranium and reached the first controlled criticality on 2 December 1942 (k ≈ 1.0006)        Chicago Pile-1
+FARADAY_INDUCTION        電磁誘導の法則（ファラデーの法則）        電磁気        回路を貫く磁束が変わると起電力が生じる。ℰ=−dΦ/dt。発電機の原理        1831        確実        電磁誘導        Faraday's law of induction        A changing magnetic flux through a circuit induces an EMF, ℰ = −dΦ/dt; the principle of the generator        Faraday's law of induction
+TRANSFORMER        変圧器        技術史／電力        同じ鉄心に巻いた二つのコイルで交流の電圧を巻数比で変える（ZBD 1885、スタンリー 1886）        1885        確実        変圧器        Transformer        Two coils on a common iron core change AC voltage by the turns ratio (ZBD 1885, Stanley 1886)        Transformer
+AC_TRANSMISSION        交流の高電圧送電        技術史／電力        変圧器で電圧を上げて遠くへ送り、使う所で下げる。1891年ラウフェン–フランクフルト間175 km で実証        1891        確実        送電        High-voltage AC power transmission        Step voltage up with transformers to send power far, then step it down; demonstrated over 175 km Lauffen–Frankfurt in 1891        Electric power transmission
+
+
+■ 新規エッジ TSV（7列）
+始点        終点        種別        根拠        関係発見年        年確度        basis_en
+MINKOWSKI        MASS_ENERGY        導出        特殊相対論で4元運動量の大きさは不変で E²=(pc)²+(mc²)²。p=0 とおくと E=mc²。アインシュタイン（1905）はマクスウェル理論と相対性原理から光を放つ物体の質量減少として導いた。ミンコフスキーの定式化（1908）は地図の上での特殊相対論の代表として始点にした        1905        確実        In special relativity the four-momentum norm is invariant, E² = (pc)² + (mc²)²; setting p = 0 gives E = mc². Einstein (1905) derived it from Maxwell's theory and the relativity principle; MINKOWSKI stands for special relativity on the map
+MASS_ENERGY        SEMF        定義        原子核の結合エネルギーは質量欠損で定義される：B=(Z m_p+N m_n−M)c²。液滴模型の式はこの B を Z と A の関数で表したもの        1935        確実        Nuclear binding energy is defined by the mass defect, B = (Z m_p + N m_n − M)c²; the liquid-drop formula expresses this B as a function of Z and A
+coulomb        SEMF        導出        一様に帯電した半径 R=r₀A^(1/3) の球の静電エネルギー (3/5)Z²e²/(4πε₀R) が、質量公式のクーロン項 a_C Z²/A^(1/3) の形と係数の見積もりを与える        1935        確実        The electrostatic energy (3/5)Z²e²/(4πε₀R) of a uniformly charged sphere of radius R = r₀A^(1/3) gives the form and an estimate of the Coulomb term a_C Z²/A^(1/3)
+SEMF        FISSION        導出        マイトナーとフリッシュは液滴模型で、重い核ではクーロン反発が表面張力にほぼ釣り合い、分裂で約200 MeVが出ると見積もった（1939）。ボーア＝ホイーラー（1939）は分裂しやすさを Z²/A で表した。実験の発見が理論を呼んだ線でもある        1939        確実        Meitner and Frisch used the liquid-drop model: in heavy nuclei Coulomb repulsion nearly balances surface tension, and splitting releases about 200 MeV (1939); Bohr and Wheeler expressed fissility by Z²/A. The discovery also prompted the theory
+FISSION        CRITICALITY        定義        1回の核分裂で2〜3個の中性子が出る（1939年に複数の組が測定）。増倍率 k は、この二次中性子のうち次の分裂を起こす数として定義され、k=ηεpf（四因子公式）に分けて設計される        1939        確実        Each fission emits 2–3 neutrons (measured by several groups in 1939); the multiplication factor k is defined as how many of these cause the next fission, designed via k = ηεpf (four-factor formula)
+MARKOV_CHAIN        CRITICALITY        導出        中性子の世代を分岐過程（ゴルトン＝ワトソン過程、マルコフ連鎖の一種）とみなすと、子の平均数 k≤1 なら連鎖はほぼ確実に絶え、k>1 なら正の確率で増え続ける。ホーキンスとウラムがロスアラモスで乗法過程として整理した（1944）        1944        推定        Treating neutron generations as a branching (Galton–Watson) process, a kind of Markov chain, the chain dies out almost surely if the mean offspring k ≤ 1 and grows with positive probability if k > 1; formulated by Hawkins and Ulam at Los Alamos (1944)
+RANDOM_WALK        CRITICALITY        近似        中性子の輸送をランダムウォークの連続極限（拡散方程式）で近似すると、∇²φ+B²φ=0 から臨界となる大きさ（球なら半径 R=π/B）が決まる。パイエルス（1939）、フリッシュ＝パイエルス覚書（1940）の臨界量の見積もり        1940        確実        Approximating neutron transport by the continuum limit of a random walk (the diffusion equation), ∇²φ + B²φ = 0 fixes the critical size (R = π/B for a sphere); Peierls (1939) and the Frisch–Peierls memorandum (1940)
+CRITICALITY        CP1        近似        黒鉛中のウランの格子の間隔と積み上げる大きさは、四因子公式と拡散近似の臨界条件 k_eff=1 で決めた。測定しながら積み、計算どおり57層目で臨界に達した。理論が設計を決めた線        1942        確実        The lattice spacing of uranium in graphite and the pile size were chosen from the four-factor formula and the diffusion criticality condition k_eff = 1; built while measuring, it went critical at layer 57 as calculated
+maxwell        FARADAY_INDUCTION        導出        マクスウェル方程式の ∇×E=−∂B/∂t をストークスの定理で回路に沿って積分すると ℰ=−dΦ/dt。歴史は逆で、ファラデーの発見（1831）をマクスウェルが方程式に取り込んだ。既存の maxwell→coulomb と同じ扱い        1865        確実        Integrating ∇×E = −∂B/∂t around a circuit with Stokes' theorem gives ℰ = −dΦ/dt; historically Faraday's discovery (1831) came first and Maxwell built it into his equations (same treatment as the existing maxwell→coulomb edge)
+FARADAY_INDUCTION        TRANSFORMER        導出        二つのコイルが同じ磁束 Φ を共有すると、各コイルの起電力は巻数×dΦ/dt なので、理想変圧器の電圧比は V₂/V₁=N₂/N₁。交流でなければ磁束が変わらず働かない。理論が設計を決めた線        1885        推定        If two coils share the same flux Φ, each EMF is N·dΦ/dt, so an ideal transformer has V₂/V₁ = N₂/N₁; it only works with changing flux, i.e. AC
+TRANSFORMER        AC_TRANSMISSION        導出        同じ電力 P を送るとき、線路の抵抗 R での損失は (P/V)²R で電圧の二乗に反比例する。変圧器で V を上げ下げできる交流が長距離送電で直流に勝った理由。理論が運用を決めた線        1891        推定        For a given power P, line loss is (P/V)²R, inversely proportional to the square of voltage; the transformer's ability to raise and lower V is why AC won long-distance transmission
+
+
+■ エポック候補
+1831 FARADAY_INDUCTION：ファラデーは磁石を動かすとコイルに電流が流れることを見つけた。「それが何の役に立つのか」と聞かれた発見が、のちの発電機と変圧器のすべての出発点になった。
+1891 AC_TRANSMISSION：電流戦争のさなか、ラウフェンからフランクフルトまで175 km、高電圧の三相交流で電気が送られた。電圧を上げれば損失が減る、という一行の式が電力網の形を決めた。
+1938 FISSION：ハーンとシュトラスマンはウランに中性子を当てた後にバリウムを見つけた。亡命中のマイトナーとフリッシュは雪の中を歩きながら、核が二つに割れ約200 MeVが出ると計算した。
+1942 CP1：シカゴ大学の観客席の下のスカッシュコートで、黒鉛とウランの山が臨界に達した。人類が初めて核の連鎖反応を制御した日だった。
+
+
+■ 見送り・保留（理由つき）
+・CRITICALITY→MONTE_CARLO（既存）：モンテカルロ法は中性子の拡散の計算のためにウラムとフォン・ノイマンが考えた（1946–49）。「技術が方法を生んだ」関係だが、導出・定義・近似・類比のどれでもない。保留（種別の拡張が要る）。
+・発電所の効率（軽水炉の約33%）：原子炉は蒸気を作り、W-387 の RANKINE_CYCLE（なぎ提案、未取り込み）と CARNOT が効率の上限を決める。原子力発電所のノードを作るなら RANKINE_CYCLE→（近似）が正直に引けるが、W-387 の取り込み後に。保留。
+・MASS_ENERGY→FISSION：放出エネルギーは質量欠損から出るが、地図の上では MASS_ENERGY→SEMF→FISSION と経由するほうが仕組みに沿う。直接線は重複になるので見送り。
+・YUKAWA_MESON→SEMF：核力が短距離であることが体積項・表面項の形の理由だが、液滴模型は核力の理論から導いたものではない。保留。
+・mp→SEMF：陽子の質量は式に現れるだけ。見送り。
+・フェルミの遅い中性子（1934）→FISSION：遅い中性子による照射が発見の手段になった歴史の関係で、種別がない。保留。
+・電気の発電機（ダイナモ）・誘導電動機：FARADAY_INDUCTION の単なる応用。見送り。
+・送電網と電流戦争（エジソン対テスラ・ウェスティングハウス）：社会史の出来事で、法則との線がない。エポック文の中で触れるにとどめた。
+
+
+■ 確認範囲
+既存CSVとの照合：id の重複なし、エッジの端点はすべて既存または本提案のノード、有向の重複なし、種別は5種のみ、ノード10列・エッジ7列を機械検査した。
+未確認：wiki 記事名の実在、各年の一次文献（とくに FISSION→CRITICALITY の1939年、ホーキンス＝ウラム1944年、変圧器の電圧比式の初出年）。

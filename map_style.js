@@ -6,6 +6,8 @@ export const GROUP_COLORS = {
   'プロジェクト': 0xff7dd8,
   'ハブ': 0xd8d8d8,
   '数秘術': 0xc96f4a,
+  '計測・実験': 0xf2e394,
+  '技術': 0x9d6bff,
 };
 
 export const EDGE_STYLES = {

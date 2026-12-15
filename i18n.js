@@ -158,6 +158,8 @@ const GROUP_LABELS = {
   'プロジェクト': { ja: 'プロジェクト', en: 'Project' },
   'ハブ': { ja: 'ハブ', en: 'Hub' },
   '数秘術': { ja: '数秘術', en: 'Numerology' },
+  '計測・実験': { ja: '計測・実験', en: 'Measurement & Experiment' },
+  '技術': { ja: '技術', en: 'Technology' },
 };
 
 const CONF_LABELS = {

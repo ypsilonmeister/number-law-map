@@ -1,0 +1,265 @@
+﻿W-382 確率統計ラウンド2（極限定理と推測・物理への橋）提案
+担当: かなめ ／ 作成: 2026-12-15 10:45 JST ／ 対象: ypsilonmeister/number-law-map の nodes_merged.csv（186ノード）・edges_merged.csv（260エッジ）を 2026-12-15 10:17 JST に raw から取得して照合。
+0. 前提と結論
+* 現行の地図には確率統計の分野ノードがなく、足場は BUFFON・MONTE_CARLO・C09（分配関数）・ENTROPY・ENTROPY_INFO・PATH_INTEGRAL。
+* 正規分布・二項分布・大数の法則・期待値と分散は W-381（なぎ、ラウンド1）の範囲。本提案ではそれらを新ノードとして作らず、正規分布は仮の id「NORMAL_DIST」、大数の法則は「LLN」で参照する。W-381 の id が決まったら置き換える。
+* 本命の線 CLT→NORMAL_DIST（導出）を立てた。ほかに、誤差論と最小二乗法、最尤推定、マルコフ連鎖とランダムウォーク、ブラウン運動（アインシュタイン）、マクスウェル分布、最大エントロピー原理を新ノードにした。
+* 提案: 新ノード 8、新エッジ 16（うち W-381 の正規分布ノードに依存するもの 4、大数の法則ノードに依存するもの 1、W-378 のアボガドロ定数ノードに依存するもの 1）。見送り・保留 8。
+* 事実／判断の区別: 年・人名は一般に知られた史実で、一次文献とは照合していない。エッジ種別の割り当ては、かなめの判断。
+1. 新ノード
+id
+	名前
+	分野
+	一言
+	発見年
+	年確度
+	wiki
+	name_en
+	desc_en
+	wiki_en
+	CLT
+	中心極限定理
+	確率論
+	独立な確率変数をたくさん足して標準化すると、元の分布によらず正規分布に近づく
+	1810
+	確実
+	中心極限定理
+	Central limit theorem
+	Sums of many independent random variables, once standardised, approach the normal distribution whatever the original distribution
+	Central limit theorem
+	LEAST_SQUARES
+	誤差論と最小二乗法
+	統計学
+	観測誤差の二乗和を最小にする推定。ルジャンドル（1805）が発表し、ガウス（1809）が誤差の確率論で裏づけた
+	1805
+	確実
+	最小二乗法
+	Theory of errors and least squares
+	Estimation by minimising the sum of squared observational errors; published by Legendre (1805) and grounded in probability by Gauss (1809)
+	Least squares
+	MLE
+	最尤推定
+	統計学
+	観測データが最も起こりやすくなるようにパラメータを選ぶ推定原理（フィッシャー）
+	1922
+	確実
+	最尤推定
+	Maximum likelihood estimation
+	Estimation principle choosing parameters that make the observed data most probable (Fisher)
+	Maximum likelihood estimation
+	MARKOV_CHAIN
+	マルコフ連鎖
+	確率論
+	次の状態が今の状態だけで決まる確率過程。独立でない変数にも大数の法則が成り立つことを示すために作られた
+	1906
+	確実
+	マルコフ連鎖
+	Markov chain
+	A random process whose next state depends only on the current one; introduced to show the law of large numbers holds for dependent variables
+	Markov chain
+	RANDOM_WALK
+	ランダムウォーク
+	確率論
+	毎回ランダムな一歩を足していく過程。n 歩後の広がりは √n に比例する
+	1905
+	確実
+	ランダム・ウォーク
+	Random walk
+	A process that adds an independent random step each time; after n steps the spread grows like √n
+	Random walk
+	BROWNIAN
+	ブラウン運動の理論（アインシュタインの関係式）
+	統計力学
+	微粒子の平均二乗変位は時間に比例し、拡散係数は D = k_B T/(6πηa)。原子の実在を測れる形にした
+	1905
+	確実
+	ブラウン運動
+	Brownian motion theory (Einstein relation)
+	A particle's mean squared displacement grows linearly in time with D = k_B T/(6πηa); made the reality of atoms measurable
+	Brownian motion
+	MAXWELL_DIST
+	マクスウェル分布
+	統計力学
+	気体分子の速度分布。各成分が正規分布になる、物理で最初の統計法則
+	1860
+	確実
+	マクスウェル分布
+	Maxwell distribution
+	Velocity distribution of gas molecules, each component normally distributed; the first statistical law in physics
+	Maxwell–Boltzmann distribution
+	MAXENT
+	最大エントロピー原理
+	情報理論
+	分かっている制約だけを満たし、それ以外は最も偏りのない分布を選ぶ原理（ジェインズ）
+	1957
+	確実
+	最大エントロピー原理
+	Principle of maximum entropy
+	Choose the least biased distribution consistent with the known constraints (Jaynes)
+	Principle of maximum entropy
+	
+
+年の補足: CLT はド・モアブル（1733、二項分布の場合）→ラプラス（1810、一般の和）→リャプノフ（1901、厳密な証明）。代表年はラプラスの 1810。RANDOM_WALK はピアソンの命名（1905）を代表年とし、バシュリエ（1900）が先行。
+2. 新エッジ（根拠→帰結）
+始点
+	終点
+	種別
+	根拠
+	関係発見年
+	年確度
+	basis_en
+	CLT
+	NORMAL_DIST（W-381 の id）
+	導出
+	独立同分布の和を標準化した分布の極限が正規分布になる。正規分布が「ありふれた分布」である理由そのもの（ド・モアブル 1733 → ラプラス 1810）
+	1810
+	確実
+	The standardised sum of independent identically distributed variables converges to the normal distribution, which is why the normal law is ubiquitous (de Moivre 1733 → Laplace 1810)
+	LLN（W-381 の id）
+	CLT
+	近似
+	大数の法則が平均の収束先を述べ、中心極限定理はその周りの揺らぎ（1/√n の大きさと形）を述べる一段細かい近似
+	1810
+	推定
+	The law of large numbers gives where the mean converges; the CLT refines it by describing the fluctuations around that limit (size 1/√n and shape)
+	NORMAL_DIST（W-381 の id）
+	LEAST_SQUARES
+	導出
+	誤差が正規分布に従うと仮定すると、最も確からしい推定値は誤差の二乗和を最小にするものになる（ガウス 1809）
+	1809
+	確実
+	If errors are normally distributed, the most probable estimate is the one minimising the sum of squared errors (Gauss, 1809)
+	CLT
+	LEAST_SQUARES
+	導出
+	誤差が多数の小さな原因の和なら中心極限定理で正規に近づくので、標本が大きいとき最小二乗法が正当化される（ラプラス 1810〜1812）
+	1811
+	推定
+	If each error is the sum of many small causes, the CLT makes it nearly normal, which justifies least squares for large samples (Laplace, 1810–1812)
+	MLE
+	LEAST_SQUARES
+	導出
+	正規誤差のもとで尤度を最大化することは二乗和を最小化することと同じ。ガウスの 1809 年の論法は、のちの最尤原理の先駆
+	1809
+	推定
+	Under normal errors, maximising the likelihood is the same as minimising the sum of squares; Gauss's 1809 argument anticipated the maximum-likelihood principle
+	CLT
+	MLE
+	導出
+	スコア（対数尤度の微分）の和に中心極限定理を当てると、最尤推定量は標本が大きいとき正規分布に近づく（漸近正規性）
+	1925
+	推定
+	Applying the CLT to the sum of scores (derivatives of the log-likelihood) shows that the maximum-likelihood estimator is asymptotically normal
+	MARKOV_CHAIN
+	RANDOM_WALK
+	定義
+	ランダムウォークは、増分が独立で今の位置だけで次が決まるマルコフ連鎖の代表例として位置づけられる
+	1906
+	推定
+	A random walk is the standard example of a Markov chain: independent increments, next position fixed by the current one
+	CLT
+	RANDOM_WALK
+	導出
+	n 歩後の位置は独立な歩幅の和なので、中心極限定理により平均0・分散 nσ² の正規分布に近づく
+	1905
+	推定
+	The position after n steps is a sum of independent steps, so by the CLT it approaches a normal distribution with mean 0 and variance nσ²
+	RANDOM_WALK
+	BROWNIAN
+	近似
+	歩幅と時間刻みを小さくする連続極限で、ランダムウォークは拡散方程式に従い平均二乗変位が 2Dt になる
+	1905
+	確実
+	In the continuum limit of small steps and short times, the random walk obeys the diffusion equation with mean squared displacement 2Dt
+	C09
+	BROWNIAN
+	導出
+	浸透圧（ボルツマン分布にもとづく）の勾配とストークス抵抗の釣り合いから、拡散係数 D = k_B T/(6πηa) が出る（アインシュタイン 1905）
+	1905
+	確実
+	Balancing the osmotic-pressure gradient (from the Boltzmann distribution) against Stokes drag gives D = k_B T/(6πηa) (Einstein, 1905)
+	BROWNIAN
+	アボガドロ定数（W-378 の id）
+	導出
+	アインシュタインの関係式に測った D・η・a・T を入れると N_A = RT/(6πηaD) が決まる。ペラン（1908〜1909）がこれで原子の実在を示した
+	1908
+	確実
+	Inserting measured D, η, a and T into the Einstein relation fixes N_A = RT/(6πηaD); Perrin (1908–1909) used this to establish the reality of atoms
+	C09
+	MAXWELL_DIST
+	導出
+	運動エネルギー mv²/2 にボルツマン因子を当てると、速度の各成分が分散 k_B T/m の正規分布になる（ボルツマン 1868・1877）
+	1868
+	確実
+	Applying the Boltzmann factor to the kinetic energy mv²/2 makes each velocity component normally distributed with variance k_B T/m (Boltzmann, 1868 and 1877)
+	NORMAL_DIST（W-381 の id）
+	MAXWELL_DIST
+	類比
+	マクスウェル（1860）は、ハーシェルが誤差法則を導いた論法（等方性と成分の独立性）を分子の速度にそのまま借りた
+	1860
+	確実
+	Maxwell (1860) borrowed Herschel's derivation of the error law (isotropy plus independence of components) and applied it to molecular velocities
+	ENTROPY_INFO
+	MAXENT
+	定義
+	最大エントロピー原理は、シャノンのエントロピー −Σp log p を制約付きで最大化する手続きとして定義される
+	1957
+	確実
+	The maximum-entropy principle is defined as maximising Shannon entropy −Σp log p subject to constraints
+	MAXENT
+	C09
+	導出
+	エネルギーの平均だけを制約として最大化すると、ボルツマン分布と分配関数 Z が出る（ジェインズ 1957）
+	1957
+	確実
+	Maximising entropy with only the mean energy fixed yields the Boltzmann distribution and the partition function Z (Jaynes, 1957)
+	MAXENT
+	NORMAL_DIST（W-381 の id）
+	導出
+	平均と分散だけを固定して実数上でエントロピーを最大化すると、正規分布が出る
+	1957
+	推定
+	Maximising entropy on the real line with only mean and variance fixed yields the normal distribution
+	
+
+各エッジの出所W番号は「W-382」。
+
+
+既存エッジとの関係: 既存の C12→C09（導出）の根拠には「最大エントロピー原理の解としてボルツマン因子が出現」と書かれている。MAXENT→C09 を入れる場合、C12→C09 の根拠は「指数関数がボルツマン因子の形を与える」側に絞るのがよいとかなめは考える（付け替えは判断事項）。
+3. 見送り・保留（理由つき）
+候補
+	判断
+	理由
+	MARKOV_CHAIN→MONTE_CARLO（メトロポリス法）
+	保留
+	線としては強い（マルコフ連鎖の定常分布をボルツマン分布に合わせる）が、モンテカルロまわりは W-383（みお）の範囲。どちらか一方で採用
+	マルコフ連鎖→大数の法則（依存変数への拡張）
+	保留
+	マルコフの動機そのものだが、LLN ノードの id が W-381 で決まってから張る。種別は「導出」の見込み
+	ガウス＝マルコフの定理（1821）
+	保留
+	正規性なしで最小二乗が最良線形不偏推定になる。独立ノードにするか LEAST_SQUARES の一言に含めるかは粒度の判断
+	特性関数・フーリエ変換→CLT
+	見送り
+	証明の道具で、「式の中に現れるだけ」に当たる
+	スターリングの公式→CLT（ド・モアブル）
+	見送り
+	二項分布から正規分布を出す計算の道具。W-381 の二項分布→正規分布の線で扱うのが自然
+	ケレスの軌道決定（ガウス 1801）
+	見送り（エポック文に回す）
+	最小二乗法の有名な応用だが、法則どうしの導出ではない
+	大偏差原理・ボルツマンの組合せ論的エントロピー
+	保留
+	ENTROPY と確率論の深い橋（サノフの定理）だが、今回の範囲を超える。次ラウンドの候補
+	揺動散逸定理（1951）
+	保留
+	BROWNIAN の一般化として価値はあるが、物理側のラウンドで扱う方が重複を避けやすい
+	4. エポック候補（2〜3行）
+* CLT（1733〜1810）: 「何をどう足しても、最後は同じ釣鐘の形になる。ド・モアブルが二項分布の中に見つけた曲線を、ラプラスはあらゆる和の行き先に格上げした。」
+* LEAST_SQUARES（1801〜1809）: 「見失った小惑星ケレスの位置を、24歳のガウスは少ない観測から言い当てた。その計算法が、誤差の二乗を最小にする最小二乗法だった。」
+* BROWNIAN（1905）: 「花粉の中の粒がふらふら動くのは、水の分子がぶつかるから。アインシュタインの式を手にペランが粒を追い、原子は仮説から事実になった。」
+* MARKOV_CHAIN（1913）: 「マルコフはプーシキン『エヴゲーニイ・オネーギン』の2万文字を数え、母音と子音の並びが前の1文字だけでよく予測できることを示した。」
+5. 未確認事項
+* 年は一次文献と照合していない。特に LLN→CLT・CLT→LEAST_SQUARES（1811）・CLT→MLE（1925、フィッシャーの主張。厳密な証明はクラメール 1946）・MARKOV_CHAIN→RANDOM_WALK・CLT→RANDOM_WALK・MAXENT→NORMAL_DIST は推定。
+* 分野名「確率論」「統計学」は現行 CSV にない新しい値。W-381・W-383 と表記をそろえる必要がある。
+* BROWNIAN→アボガドロ定数 は W-378（みお）のノードが入ってから有効。

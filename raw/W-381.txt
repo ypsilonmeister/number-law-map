@@ -1,0 +1,65 @@
+﻿W-381｜確率統計ラウンド1：確率の基礎と分布
+提案のみ・リポジトリ未変更。W-381 / なぎ
+基準：nodes_merged.csv ae8be4fc8c2ae347658cc165cf1be41d90b4b166（186件）、edges_merged.csv b42ea8ed1fcd82ca7ecf8eff7d76c1769bdb408f（260件）。既存ID e は電気素量で、自然対数の底とは別。指数関数は既存 C12 に含まれるため e の重複ノードは作らない。正規分布を主軸とし、二項近似、中心極限定理、ガウス積分の3経路を入れる。wikiは既存CSV形式に合わせた記事名候補、全件実在未照合。発見年の推定は代表年であり初出を断定しない。分散1918は命名、GAUSS_INTEGRAL 1812はLaplace期の代表年、ZETA_DIST 1970は確認した文献の年で概念初出ではない。関係年は歴史的結果の年または推定の目印で、現代的証明の初出ではない。
+新規ノード TSV（10列）
+id        名前        分野        一言        発見年        年確度        wiki        name_en        desc_en        wiki_en
+PROB_AXIOMS        確率の公理（コルモゴロフ）        確率論        確率空間(Ω,ℱ,P)、非負性・全確率1・可算加法性        1933        確実        確率の公理        Kolmogorov probability axioms        A probability space has a nonnegative countably additive measure of total mass one.        Probability axioms
+EXPECTATION        期待値        確率論        可積分確率変数の確率重み付き平均 E[X]        1657        確実        期待値        Expected value        Probability-weighted mean of an integrable random variable.        Expected value
+VARIANCE        分散        確率統計        Var(X)=E[(X−E[X])²]、ばらつきの二次尺度        1918        確実        分散 (確率論)        Variance        Second central moment E[(X−E[X])²], when finite.        Variance
+BERNOULLI_DIST        ベルヌーイ分布        確率論        1回の成否をP(X=1)=p、P(X=0)=1−pで表す        1713        推定        ベルヌーイ分布        Bernoulli distribution        A binary outcome with probabilities p and 1−p.        Bernoulli distribution
+BINOMIAL_DIST        二項分布        確率論        独立同分布のn回の成否試行の成功回数        1713        推定        二項分布        Binomial distribution        Number of successes in n independent Bernoulli trials.        Binomial distribution
+POISSON_DIST        ポアソン分布        確率論        非負整数kに確率e^(−λ)λ^k/k!を与える計数分布        1837        確実        ポアソン分布        Poisson distribution        Count distribution with mass e^(−λ)λ^k/k!.        Poisson distribution
+GAUSS_INTEGRAL        ガウス積分        解析        ∫ℝ exp(−x²/2)dx=√(2π)        1812        推定        ガウス積分        Gaussian integral        Integral of exp(−x²/2) over the real line equals √(2π).        Gaussian integral
+NORMAL_DIST        正規分布（ガウス分布）        確率統計        平均μ・分散σ²の釣鐘形の連続分布        1733        確実        正規分布        Normal distribution        Bell-shaped continuous distribution with mean μ and variance σ².        Normal distribution
+LLN        大数の法則        確率論        独立同分布・適切な積分可能性で標本平均が期待値に近づく        1713        確実        大数の法則        Law of large numbers        Sample means converge to the expectation under suitable iid integrability assumptions.        Law of large numbers
+CLT        中心極限定理（古典iid）        確率論        独立同分布・有限の正の分散の下で標準化和が標準正規へ分布収束        1810        確実        中心極限定理        Central limit theorem        Standardized iid sums converge in distribution to a standard normal law under finite positive variance.        Central limit theorem
+ZETA_DIST        ゼータ分布        確率論／数論        s>1でP(N=n)=n^(−s)/ζ(s)        1970        推定        ゼータ分布        Zeta distribution        A distribution on positive integers with mass n^(−s)/ζ(s), s>1.        Zeta distribution
+COPRIME_PROB        互いに素な整数対の密度        確率論／数論        独立一様な1〜Mの整数対が互いに素となる確率の極限6/π²        1881        確実        互いに素 (整数論)        Coprime pair density        Limiting probability 6/π² for two independent uniform integers from 1 to M to be coprime.        Coprime integers
+新規エッジ TSV（7列）
+始点        終点        種別        根拠        関係発見年        年確度        basis_en
+PROB_AXIOMS        EXPECTATION        定義        測度PからE[X]=∫Ω X dPを定義（可積分）。離散ならΣxP(X=x)、密度なら∫xf(x)dx。1933は測度論的形式化の年。        1933        確実        Define E[X]=∫Ω X dP for integrable X; sums and density integrals are special cases.
+EXPECTATION        VARIANCE        定義        Var(X)=E[X²]−E[X]²。中心化した確率変数の二次モーメントとして定義（有限二次モーメント）。        1918        推定        Variance is the second central moment E[X²]−E[X]² when finite.
+BERNOULLI_DIST        BINOMIAL_DIST        導出        独立X_i∼Bernoulli(p)についてS_n=ΣX_i、k個の成功位置がC(n,k)通りなのでP(S_n=k)=C(n,k)p^k(1−p)^(n−k)。        1713        推定        Independence gives the probability of each success pattern, and C(n,k) such patterns yield the binomial mass.
+BERNOULLI_DIST        EXPECTATION        導出        この具体例ではE[X]=0(1−p)+1p=p。一般の期待値の起源を意味しない。        1713        推定        For a Bernoulli variable, E[X]=p by the weighted sum; not a claim about the historical origin of expectation.
+BERNOULLI_DIST        VARIANCE        導出        X²=XなのでVar(X)=p−p²=p(1−p)。        1918        推定        Since X²=X, Var(X)=p(1−p).
+BINOMIAL_DIST        POISSON_DIST        近似        n→∞、p=λ/n、k固定でC(n,k)(λ/n)^k→λ^k/k!、(1−λ/n)^(n−k)→exp(−λ)。分布の極限がPoisson。        1837        確実        For n→∞ and p=λ/n, the binomial mass converges to exp(−λ)λ^k/k! at each fixed k.
+BINOMIAL_DIST        NORMAL_DIST        近似        固定0<p<1、n→∞で(S_n−np)/√(np(1−p))⇒N(0,1)。連続性補正は有限n近似の改善。de Moivre 1733はp=1/2、Laplaceが一般化。        1733        確実        Standardized binomial counts converge to N(0,1); de Moivre treated p=1/2 in 1733, later generalized by Laplace.
+C12        POISSON_DIST        導出        指数関数のTaylor級数Σ_{k≥0}λ^k/k!=exp(λ)から正規化定数exp(−λ)が一意に決まる。単にeが現れる関係ではない。        1837        推定        The exponential series sums to exp(λ), fixing the unique normalizing factor exp(−λ).
+C12        GAUSS_INTEGRAL        導出        I²を極座標に変換した後、r exp(−r²/2)=−d exp(−r²/2)/drなので半径積分は1。        1812        推定        After squaring and changing to polar coordinates, the radial integral is one by the derivative of exp(−r²/2).
+PI        GAUSS_INTEGRAL        導出        I²=∫₀²π dθ ∫₀∞ r exp(−r²/2)dr=2π。角度積分の全周2πが値を決め、I>0から√(2π)。        1812        推定        Squaring the integral and integrating over the full angle 2π gives I²=2π, so I=√(2π).
+GAUSS_INTEGRAL        NORMAL_DIST        導出        x=μ+σz、σ>0で密度の積分はσ√(2π)。したがって正規化係数1/(σ√(2π))が決まる。        1812        推定        The Gaussian integral and x=μ+σz fix the density normalization 1/(σ√(2π)).
+VARIANCE        LLN        導出        iid有限分散σ²ならVar(X̄_n)=σ²/n、ChebyshevでP(|X̄_n−μ|≥ε)≤σ²/(nε²)→0。弱法則の十分条件、一般形すべてではない。        1867        推定        For iid finite-variance variables, Chebyshev's inequality bounds deviations of the sample mean by σ²/(nε²), proving the weak law.
+BINOMIAL_DIST        LLN        導出        Bernoulli試行の相対度数S_n/nがpへ確率収束。1713のBernoulliの定理はこの特殊形。        1713        確実        The Bernoulli frequency S_n/n converges in probability to p, the historical special case of the weak law.
+CLT        NORMAL_DIST        導出        iid E[X]=μ、0<Var(X)=σ²<∞で特性関数の原点展開φ_Y(t)=1−t²/2+o(t²)、[φ_Y(t/√n)]^n→exp(−t²/2)。これはN(0,1)の特性関数。        1810        推定        The characteristic function of a standardized iid sum tends to exp(−t²/2), identifying the standard normal limiting law; modern proof formulation.
+LLN        MONTE_CARLO        導出        iid標本で可積分fの積分を標本平均で推定するとLLNが一致性を保証。有限分散なら標準誤差はσ/√n。        1949        推定        The law of large numbers guarantees consistency of iid Monte Carlo sample-mean estimates.
+BINOMIAL_DIST        BUFFON        導出        独立に同条件で針をn回投げると交差回数K∼Bin(n,2l/(πd))（0<l≤d）。一回の幾何確率は既存PI→BUFFON。        1812        推定        For n independent short-needle throws, the crossing count is binomial with p=2l/(πd).
+LLN        BUFFON        導出        K/n→2l/(πd)>0なら逆数連続性でπ̂=2ln/(dK)→π（K>0）。有限nの不偏性は主張しない。        1812        推定        The crossing frequency converges to p>0; the reciprocal estimator 2ln/(dK) is consistent when K>0.
+ZETA        ZETA_DIST        定義        実s>1でΣ n^(−s)=ζ(s)が有限正なので確率質量をζ(s)で割る。解析接続値は使わない。        1970        推定        For real s>1, the positive convergent zeta series provides the normalizer of n^(−s).
+ZETA2        COPRIME_PROB        導出        Mまでの独立一様整数対。Möbius反転でP=Σ_{d≤M}μ(d)⌊M/d⌋²/M²、絶対可和の支配で極限Σμ(d)/d²=1/ζ(2)=6/π²。        1881        確実        Möbius inversion and dominated convergence give the limiting coprime density 1/ζ(2)=6/π².
+PRIMES        COPRIME_PROB        導出        有限素数集合についてCRTで共通に割られない密度は∏(1−p^(−2))。残りの素数による確率はΣ_{p>P}1/p²で抑えられ、極限はEuler積の逆数。        1881        推定        CRT gives a finite product over primes; the summable tail bound justifies the infinite product.
+ZETA_DIST        EXPECTATION        導出        N∼Zeta(s)ならs>2でE[N]=ζ(s−1)/ζ(s)。1<s≤2では発散。        1970        推定        The mean of a zeta-distributed integer is ζ(s−1)/ζ(s) for s>2 and diverges otherwise.
+ZETA_DIST        VARIANCE        導出        s>3でVar(N)=ζ(s−2)/ζ(s)−[ζ(s−1)/ζ(s)]²。2<s≤3は平均有限・分散無限。        1970        推定        For s>3 the variance is ζ(s−2)/ζ(s)−[ζ(s−1)/ζ(s)]²; the second moment diverges for s≤3.
+エポック候補
+1657 EXPECTATION：賭けの勝ち負けは偶然でも、その配分には計算できる公正な値があった。ホイヘンスの著作は確率を数量として扱う道を開いた。
+1713 LLN：個々の試行は予測できなくても、何度も繰り返すと成功割合は一定の値へ近づく。ベルヌーイの定理は偶然の集団に現れる秩序を示した。
+1733 NORMAL_DIST：ド・モアブルは二項分布の組合せ計算から釣鐘形の近似を得た。後にラプラスが一般化し、ガウスが観測誤差の理論へ結びつけた。
+1837 POISSON_DIST：多数の機会の中でまれな事象が起こるとき、二項分布は別の簡潔な計数分布へ近づく。ポアソン分布は発生回数の言葉となった。
+1881 COPRIME_PROB：整数対を大きな格子から選ぶと、互いに素な割合が6/π²に近づく。円周率は円の長さだけでなく、素因数の重なりを数える確率にも現れた。
+1933 PROB_AXIOMS：コルモゴロフは事象と確率を集合・測度の公理で記述した。有限の賭けから連続分布・確率過程まで共通の数学で扱えるようになった。
+見送り・保留
+e→NORMAL_DIST/POISSON_DIST：e は電気素量IDなので不可。指数関数が式にあるだけの C12→NORMAL_DIST は見送り、具体的正規化を GAUSS_INTEGRAL 経由にした。PI→NORMAL_DIST の直接辺は同じ正規化を二重計上するため保留。ZETA→NORMAL_DIST は一般には導出されない。ZETA2→VARIANCE は分布指定なしでは無意味。BUFFON→NORMAL_DIST は反復試行でBINOMIAL_DIST→NORMAL_DISTの経路を既に持つため見送り。LLN→CLT は前者が後者を一般に導くわけでない。POISSON_DIST→NORMAL_DIST の λ→∞ 正規近似は数学的に可能だが関係年の裏取りをしていないため次ラウンド候補。PROB_AXIOMS→各分布は公理が存在の前提にすぎず個別分布を一意に決めない。ZETA_DIST と COPRIME_PROB の直接辺は別の標本空間（重み付き整数と有限一様整数対）のため引かない。
+補足：期待値・分散へ向かうエッジは定義そのものの発見ではなく、分布が具体的なモーメントを決めることを明記した。LLN は収束する平均、CLT は揺らぎの極限分布を扱う別定理。ガウス積分は正規分布より後の代表年を置くため、年順再生では関係年1812に正規化経路を表示すること。独立同分布・有限分散・極限条件を外して一般化しない。
+参照（定義・歴史・根拠）
+MacTutor 1657期待値 https://mathshistory.st-andrews.ac.uk/Chronology/11/
+MacTutor 1933確率公理 https://mathshistory.st-andrews.ac.uk/Miller/mathword/p/
+MacTutor 1918分散 https://mathshistory.st-andrews.ac.uk/Miller/mathword/v/
+Hald 統計史（de Moivre 1733, Laplace 1810/1812）https://www.york.ac.uk/depts/maths/histstat/haldcontents.htm
+Durham University limit theorems https://www.maths.dur.ac.uk/users/clare.wallace/Prob1/09-limits.html
+NIST Binomial https://www.itl.nist.gov/div898/handbook/eda/section3/eda366i.htm
+NIST Poisson https://www.itl.nist.gov/div898/handbook/eda/section3/eda366j.htm
+NIST Normal https://itl.nist.gov/div898/handbook/eda/section3/eda3661.htm
+Siegrist Gaussian integral https://stats.libretexts.org/Bookshelves/Probability_Theory/Probability_Mathematical_Statistics_and_Stochastic_Processes_%28Siegrist%29/05%3A_Special_Distributions/5.06%3A_The_Normal_Distribution
+Zeta distribution (1970) https://www.sciencedirect.com/science/article/pii/0022314X70900181
+Coprime density（有限一様の極限を区別）https://arxiv.org/abs/1806.00053
+Cesàro 1881の歴史：Gambini et al. 2012 https://www.sciencedirect.com/science/article/pii/S0723086912000230
+検証：ID重複、全端点、既存辺との有向端点重複、列数、種別の機械検査合格。歴史年は確認資料と推定を区別。原語原典全頁・wiki全件・最初の発見年は未照合。
