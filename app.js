@@ -416,39 +416,7 @@ introStartBtn.addEventListener('click', () => {
 });
 
 slider.addEventListener('input', () => { dismissIntro(); prologueYear = null; applyTime(); });
-modeSel.addEventListener('change', () => { dismissIntro(); updatePlayBtnUI();
-setupSlider();
-
-onLangChange(nextLang => {
-  lang = nextLang;
-  stories = localizeStories(STORIES, lang);
-  for (const n of data.nodes) {
-    const o = nodeObjs.get(n.id);
-    if (o) setLabelText(o.label, nodeText(lang, n).name);
-  }
-  renderLegend();
-  updatePlayBtnUI();
-  applyTime({ suppressSpawn: true });
-  if (selectedId && byId.has(selectedId)) {
-    const n = byId.get(selectedId);
-    renderDetail(n);
-    loadWiki(n);
-  } else {
-    renderDetailDefault();
-  }
-  if (guideState.active) {
-    guideState = { ...guideState, elapsed: 0 };
-    renderGuideUI();
-    resize();
-    if (guideState.overview) {
-      guideLive.textContent = '';
-    } else {
-      announceStep();
-    }
-  } else {
-    guideLive.textContent = '';
-  }
-}); });
+modeSel.addEventListener('change', () => { dismissIntro(); setupSlider(); });
 typeSel.addEventListener('change', () => { dismissIntro(); applyTime(); });
 searchBox.addEventListener('input', () => { dismissIntro(); applyTime(); });
 
