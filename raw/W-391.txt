@@ -1,0 +1,68 @@
+﻿W-391｜人間の進歩ラウンド5：計算機とインターネット（提案・かなめ）
+
+
+提案のみ。GitHub は未編集。基準は ypsilonmeister/number-law-map の main の nodes_merged.csv（245ノード）と edges_merged.csv（366エッジ）で、2026-12-15 12:2x JST に取得して照合した。
+他ラウンドとの重複：チューリング機械（TURING_MACHINE）とフォン・ノイマン型アーキテクチャ（VON_NEUMANN_ARCH）は W-389（みお、済）がすでにノードとして提案しているため、このラウンドでは新設しない。フォン・ノイマン型への線もこのラウンドでは引かず、W-389 の取り込み後に見直すのがよいと考える（下の保留を参照）。
+線の引き方：「技術が理論を生んだ」線と「理論が設計・運用を決めた」線だけ。単に理論を使っているだけの応用は線にしない。理論の限界を設計の目安にする線は、W-387（なぎ）にならって「近似」にした。
+wiki 欄は記事名の候補で、このセッションから Wikipedia に接続できなかったため実在は未確認。年は手元の知識によるもので一次文献は未照合。
+
+
+■ 新規ノード TSV（10列）
+id        名前        分野        一言        発見年        年確度        wiki        name_en        desc_en        wiki_en
+PN_JUNCTION        p-n接合とショックレーのダイオード方程式        固体物理        p型とn型の半導体の境目で電流が一方向に流れる。I=I_s(e^(qV/k_BT)−1)        1949        確実        pn接合        p–n junction and the Shockley diode equation        At the boundary of p- and n-type semiconductors current flows one way; I = I_s(e^(qV/k_BT) − 1)        P–n junction
+TRANSISTOR        トランジスタ        技術史／電子工学        ベル研究所の点接触型（バーディーン・ブラッテン 1947）と接合型（ショックレー 1948構想、1951実現）        1947        確実        トランジスタ        Transistor        Point-contact transistor at Bell Labs (Bardeen & Brattain, 1947) and junction transistor (Shockley, conceived 1948, built 1951)        Transistor
+INTEGRATED_CIRCUIT        集積回路        技術史／電子工学        一枚の半導体の上に多数の素子と配線をまとめて作る（キルビー 1958、ノイス 1959 のプレーナ型）        1958        確実        集積回路        Integrated circuit        Many components and their wiring made together on one piece of semiconductor (Kilby 1958; Noyce's planar IC 1959)        Integrated circuit
+MOORES_LAW        ムーアの法則（経験則）        技術史／経験則        集積回路一個あたりの素子数がほぼ一定の期間で倍になるという観察（1965年は毎年、1975年に2年ごとへ修正）。物理法則ではない        1965        確実        ムーアの法則        Moore's law (empirical)        Observation that the number of components per integrated circuit doubles at a roughly fixed interval (yearly in 1965, revised to two years in 1975); not a law of physics        Moore's law
+LANDAUER        ランダウアーの原理        情報理論／熱力学        1ビットの情報を消すには少なくとも k_B T ln2 の熱を出す必要がある。計算と熱力学の橋        1961        確実        ランダウアーの原理        Landauer's principle        Erasing one bit of information must dissipate at least k_B T ln 2 of heat; a bridge between computing and thermodynamics        Landauer's principle
+SHANNON_CAPACITY        通信路容量（シャノン＝ハートレーの定理）        情報理論        雑音のある通信路で誤りなく送れる速さの上限。白色ガウス雑音では C=B log₂(1+S/N)        1948        確実        通信路容量        Channel capacity (Shannon–Hartley theorem)        Maximum rate of error-free transmission over a noisy channel; C = B log₂(1 + S/N) for additive white Gaussian noise        Channel capacity
+SOURCE_CODING        情報源符号化定理とハフマン符号        情報理論        データを圧縮した平均符号長はエントロピー H 未満にできず、H に近づけられる。ハフマン符号（1952）は記号ごとの最適符号        1948        確実        情報源符号化定理        Source coding theorem and Huffman coding        The average length of a lossless code cannot be below the entropy H and can approach it; Huffman coding (1952) is optimal symbol by symbol        Shannon's source coding theorem
+CHANNEL_CODING        誤り訂正符号（通信路符号化）        情報理論／工学        冗長な符号で雑音による誤りを直す。ハミング符号（1950）から、シャノン限界に迫るターボ符号（1993）・LDPC符号へ        1950        確実        誤り訂正符号        Error-correcting codes (channel coding)        Redundant codes that correct errors caused by noise; from Hamming codes (1950) to turbo (1993) and LDPC codes approaching the Shannon limit        Error correction code
+QUEUEING        待ち行列理論        確率論／工学        ランダムに来る客と処理の待ちを確率で扱う。アーランの電話交換の解析（1909）から始まる        1909        確実        待ち行列理論        Queueing theory        Probabilistic theory of random arrivals and waiting for service, starting with Erlang's analysis of telephone exchanges (1909)        Queueing theory
+PACKET_SWITCHING        パケット交換と ARPANET        技術史／ネットワーク        データを小さな塊に分け、回線を共有して送る（バラン 1964、デービス 1965）。1969年の ARPANET で実用化        1964        確実        パケット交換        Packet switching and ARPANET        Data split into small blocks sent over shared links (Baran 1964, Davies 1965); first deployed in ARPANET in 1969        Packet switching
+TCP_IP        TCP/IP        技術史／ネットワーク        異なるネットワークを結ぶ通信の約束事（サーフとカーン 1974）。1983年1月1日に ARPANET の標準になった        1974        確実        インターネット・プロトコル・スイート        TCP/IP        Protocols for interconnecting different networks (Cerf & Kahn, 1974); became ARPANET's standard on 1 January 1983        Internet protocol suite
+WWW        World Wide Web        技術史／ネットワーク        ハイパーリンクでつながった文書の網（バーナーズ＝リー、CERN 1989提案、1991公開）        1989        確実        World Wide Web        World Wide Web        A web of documents connected by hyperlinks (Berners-Lee at CERN, proposed 1989, public 1991)        World Wide Web
+PAGERANK        ページランク        確率論／情報検索        リンクをたどるランダムな閲覧者のマルコフ連鎖の定常分布でページの重要度を決める（1998）        1998        確実        ページランク        PageRank        Ranks pages by the stationary distribution of a random surfer's Markov chain over links (1998)        PageRank
+
+
+■ 新規エッジ TSV（7列）
+始点        終点        種別        根拠        関係発見年        年確度        basis_en
+BAND_METAL        PN_JUNCTION        導出        半導体のバンド理論（ウィルソン 1931）で、バンドギャップ・ドナー／アクセプター準位・キャリアの熱的分布を置くと、接合のビルトイン電位と I=I_s(e^(qV/k_BT)−1) が出る（ショックレー 1949）        1949        確実        Semiconductor band theory (Wilson 1931), with the band gap, donor/acceptor levels and thermal carrier statistics, gives the junction's built-in potential and I = I_s(e^(qV/k_BT) − 1) (Shockley 1949)
+PN_JUNCTION        TRANSISTOR        導出        ショックレーは接合理論から接合型トランジスタ（少数キャリアの注入による増幅）を紙の上で設計し（1948–49）、1951年に実物ができた。理論が設計を決めた線。点接触型（1947）は先に偶然に近い形で動き、少数キャリア注入の理論を生んだ（技術が理論を生んだ面は保留に記す）        1949        確実        Shockley designed the junction transistor (amplification by minority-carrier injection) on paper from junction theory (1948–49); it was built in 1951. The earlier point-contact device (1947) prompted the injection theory
+INTEGRATED_CIRCUIT        MOORES_LAW        定義        ムーアの法則は「集積回路一個あたりの素子数」の時間変化についての経験則として定義される（1965）。導出ではなく観察で、のちには業界の目標として使われた        1965        確実        Moore's law is defined as an empirical rule for the growth of components per integrated circuit (1965); an observation, not a derivation, later used as an industry target
+ENTROPY        LANDAUER        導出        1ビットを消すと記憶の取りうる状態が2から1に減り、エントロピーが k_B ln2 減る。第二法則から、その分は少なくとも k_B T ln2 の熱として環境へ出る（ランダウアー 1961）        1961        確実        Erasing one bit halves the memory's possible states, lowering its entropy by k_B ln 2; by the second law at least k_B T ln 2 of heat must go to the environment (Landauer 1961)
+ENTROPY_INFO        SHANNON_CAPACITY        定義        通信路容量は相互情報量 I(X;Y)=H(Y)−H(Y|X) の入力分布についての最大値として定義される（シャノン 1948）。相互情報量は同時分布と周辺分布の積の KL情報量でもある        1948        確実        Channel capacity is defined as the maximum over input distributions of the mutual information I(X;Y) = H(Y) − H(Y|X) (Shannon 1948); the mutual information is also the KL divergence between the joint distribution and the product of marginals
+MAXENT        SHANNON_CAPACITY        導出        電力 P を固定すると微分エントロピーを最大にする分布は正規分布。加法的ガウス雑音の通信路では、入力をガウスにしたとき I(X;Y) が最大で、C=(1/2)log₂(1+P/N)（帯域 B で C=B log₂(1+S/N)）。シャノン自身が1948年にこの最大化を使った        1948        確実        At fixed power the Gaussian maximizes differential entropy, so for an additive Gaussian noise channel a Gaussian input maximizes I(X;Y), giving C = ½log₂(1 + P/N) (C = B log₂(1 + S/N) for bandwidth B); Shannon used this maximization in 1948
+ENTROPY_INFO        SOURCE_CODING        導出        一意に復号できる符号の長さはクラフトの不等式を満たすので、平均符号長 L≥H（ギブスの不等式）。長いブロックで H に近づけられる（シャノン 1948）。ハフマン（1952）は記号ごとの最適を与える        1948        確実        Uniquely decodable code lengths satisfy Kraft's inequality, so the mean length L ≥ H by Gibbs' inequality, and long blocks approach H (Shannon 1948); Huffman (1952) is optimal per symbol
+SHANNON_CAPACITY        CHANNEL_CODING        近似        雑音のある通信路の符号化定理は、容量 C 未満の速さなら誤りを任意に小さくできる符号があり、C を超えるとできないと示す。符号の設計はこの上限を目標にし、ターボ符号（1993）や LDPC 符号はシャノン限界の約0.0045 dB以内（2001年のシミュレーション）まで近づいた。理論が設計の上限を決めた線        1948        確実        The noisy-channel coding theorem shows reliable codes exist below capacity C and not above it; code design targets this bound, and turbo (1993) and LDPC codes came within about 0.0045 dB of the Shannon limit (2001 simulation)
+POISSON_DIST        QUEUEING        導出        電話の呼が独立にランダムに来るとすると、一定時間の呼数はポアソン分布になる。アーランはここから回線の混み具合と呼損の公式を導いた（1909、1917）        1909        確実        If calls arrive independently at random, the number in a fixed time is Poisson; Erlang derived formulas for line occupancy and call loss from this (1909, 1917)
+MARKOV_CHAIN        QUEUEING        導出        待ち人数を出生死滅過程（マルコフ連鎖）とみなすと、M/M/1 の定常分布は幾何分布 (1−ρ)ρⁿ で平均待ち人数 ρ/(1−ρ)。ケンドール（1953）は埋め込みマルコフ連鎖で一般の場合を扱った        1953        推定        Treating the queue length as a birth–death process (a Markov chain) gives the M/M/1 stationary distribution (1−ρ)ρⁿ and mean ρ/(1−ρ); Kendall (1953) handled general cases with embedded Markov chains
+QUEUEING        PACKET_SWITCHING        近似        クラインロックは通信網の各回線を独立な待ち行列とみなす近似（独立性の仮定）で、回線を共有する蓄積交換網の遅延を見積もり、統計的多重化の利点を示した（1961–64）。ARPANET の設計と性能評価に使われた。理論が設計・運用を決めた線        1964        推定        Kleinrock modeled each link as an independent queue (the independence assumption) to estimate delay in store-and-forward networks and showed the gain of statistical multiplexing (1961–64); used in ARPANET design and measurement
+WWW        PAGERANK        定義        ページランクは Web のハイパーリンクのグラフの上で定義される量。Web という技術の対象があって初めて立った指標で、技術が理論（指標）を生んだ線        1998        確実        PageRank is defined on the hyperlink graph of the Web; the metric arose because the Web existed as an object, a case of technology prompting theory
+MARKOV_CHAIN        PAGERANK        導出        リンクを等確率でたどり、確率 1−d で任意のページへ飛ぶランダムな閲覧者はエルゴード的なマルコフ連鎖になり、ペロン＝フロベニウスの定理から一意の定常分布をもつ。これがページランク（ブリン＝ペイジ 1998、d≈0.85）        1998        確実        A random surfer following links uniformly and jumping anywhere with probability 1−d is an ergodic Markov chain; by Perron–Frobenius it has a unique stationary distribution, which is PageRank (Brin & Page 1998, d ≈ 0.85)
+
+
+■ エポック候補
+1947 TRANSISTOR：ベル研究所でバーディーンとブラッテンが、ゲルマニウムの結晶に金箔の端を押し当てて信号を増幅させた。真空管に代わる小さな部品が、計算機の大きさと値段を一気に変えていく。
+1948 SHANNON_CAPACITY：シャノンは「通信の数学的理論」で、情報をビットで量り、雑音のある回線にも誤りなく送れる速さの上限があると示した。符号の研究は以後、この上限へどこまで近づけるかの競争になった。
+1969 PACKET_SWITCHING：UCLA からスタンフォード研究所へ、ARPANET の最初の通信が送られた。「LOGIN」と打とうとして2文字目で止まり、届いた最初の言葉は「LO」だった。
+1989 WWW：CERN のバーナーズ＝リーが文書をリンクでつなぐ仕組みを提案した。1991年に公開されると、インターネットは研究者のものから誰もが使う場所へ変わった。
+
+
+■ 見送り・保留（理由つき）
+・TURING_MACHINE、VON_NEUMANN_ARCH：W-389（みお）がノードとして提案済み。重複を避けて新設しない。TRANSISTOR→VON_NEUMANN_ARCH は「部品として使う」だけの応用で見送り。VON_NEUMANN_ARCH と他のノードの線は W-389 の取り込み後に見直すのがよいと考える。
+・TCP_IP：法則・理論から設計が導出された線が見当たらない。輻輳制御（ジェイコブソン 1988）は制御理論に基づくが、その理論のノードが地図にない。孤立候補としてノードだけ提案し、線は保留。
+・WWW の入ってくる線：ハイパーテキスト（ネルソン、ブッシュの Memex）は思想の系譜で、法則との線がない。WWW は PAGERANK への出る線のみ。
+・TRANSISTOR→INTEGRATED_CIRCUIT：トランジスタを一枚に集めたという技術の発展で、導出・定義ではない。見送り。そのため INTEGRATED_CIRCUIT と MOORES_LAW は2つだけの小さな島になる。
+・デナード則（1974、微細化の比例縮小則）：MOSFET の電界を保つ縮小から導ける設計則で、MOORES_LAW を支えた。MOSFET のノードがないため保留。
+・C12→MOORES_LAW：指数関数は式に現れるだけ。見送り。
+・TRANSISTOR→PN_JUNCTION（点接触型の発見が少数キャリア注入の理論を生んだ）：技術が理論を生んだ線だが、PN_JUNCTION→TRANSISTOR と逆向きの二重線になるうえ、種別がない。保留。
+・ENTROPY_INFO→LANDAUER：情報エントロピーとの関係もあるが、根拠は第二法則で、既存 ENTROPY→ENTROPY_INFO（類比）を経由して読める。二重になるので見送り。
+・KL_DIVERGENCE→SHANNON_CAPACITY：相互情報量は KL情報量でも書けるが、ENTROPY_INFO→SHANNON_CAPACITY と同じ内容の二重線になる。見送り（根拠の文中に記載）。
+・GOLAY（既存、1949）→CHANNEL_CODING：ゴレイ符号は誤り訂正符号の一例で、例と一般の関係は種別にない。保留。
+・PACKET_SWITCHING→ARPANET を別ノードにする案：実装しただけの関係になるので、ARPANET は PACKET_SWITCHING のノードにまとめた。
+・MONTE_CARLO・MCMC（既存）と計算機：初期の電子計算機（ENIAC）で走らせた歴史はあるが、単なる応用。見送り。
+
+
+■ 確認範囲
+既存CSVとの照合：id の重複なし、エッジの端点はすべて既存または本提案のノード、有向の重複なし、種別は5種のみ、ノード10列・エッジ7列を機械検査した。
+未確認：wiki 記事名の実在、各年の一次文献（とくにケンドール1953・クラインロックの年、LDPC の 0.0045 dB は Chung ほか2001年の記憶による）。

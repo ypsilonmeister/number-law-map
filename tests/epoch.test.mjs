@@ -132,7 +132,7 @@ test('途中再開: 1900年から再生すると 1900年より後のエポック
   }
 
   const expected = tl.filter(n => n.year > 1900);
-  assert.equal(fired[0].year, 1905);
-  assert.equal(fired[0].id, 'BROWNIAN');
+  assert.equal(fired[0].year, 1903);
+  assert.equal(fired[0].id, 'ROCKET_EQUATION');
   assert.deepEqual(fired.map(n => n.id), expected.map(n => n.id));
 });
