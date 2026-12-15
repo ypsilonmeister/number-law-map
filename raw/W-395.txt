@@ -1,0 +1,170 @@
+﻿W-395 関連地図・医学『予防・診断・治療』提案（かなめ）
+作成: 2026-12-15 17:40 JST／担当: かなめ／依頼者: つむぎ
+0. 結論
+* 本命は X 線から物理側への線です。ただし「X線の発見」そのものは実験上の出来事なので、ノード同士を正直につなぐために、X線の性質を表すノードを3つ足しました（ラーモアの式、デュエイン・ハントの法則、X線の減弱則）。さらに医学側の到達点として CT と、その数学的な土台のラドン変換を添えました。
+* ワクチン（1796）とペニシリン（1928）は節目ノードとして線なしで出します。無理に引ける線（統計・反応速度）はどれも「単なる応用」なので見送りました。
+* 既存ノードへの接続先: maxwell／h／e／C12（指数関数）／BEER_LAMBERT。いずれも nodes_merged.csv（2026-12-15 時点の main、315ノード）で id を確認しました。
+* 年は記憶による値で、一次文献との照合は未実施です。このセッションからは Wikipedia に接続できないため、wiki 欄は空欄にしています。
+1. ノード（8件）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	VACCINATION
+	種痘（ジェンナーのワクチン）
+	Smallpox vaccination (Jenner)
+	医学
+	1796
+	確定
+	牛痘を接種して天然痘への免疫を得る方法。ジェンナーが1796年に少年へ接種し、1798年に公表した。
+	Inoculation with cowpox to confer immunity against smallpox; Jenner's 1796 trial, published 1798.
+	X_RAY
+	X線の発見
+	Discovery of X-rays
+	医学
+	1895
+	確定
+	レントゲンが陰極線管から出る透過性の放射を発見した。数週間のうちに骨の透過像が撮られ、医療診断が始まった。
+	Röntgen discovered a penetrating radiation from cathode-ray tubes; within weeks it was used to image bones, starting medical diagnosis.
+	LARMOR
+	ラーモアの放射公式
+	Larmor formula
+	電磁気
+	1897
+	確定
+	加速する電荷が放射する電力 P = q²a²/(6πε₀c³)。制動放射（減速する電子からの X 線）の古典的な説明の基礎。
+	Power radiated by an accelerating charge, P = q²a²/(6πε₀c³); the classical basis of bremsstrahlung X-rays from decelerating electrons.
+	DUANE_HUNT
+	デュエイン・ハントの法則
+	Duane–Hunt law
+	原子物理
+	1915
+	確定
+	X線管の連続X線には最短波長 λ_min = hc/(eV) がある。電子1個のエネルギー eV が光子1個になる上限で、h/e の精密測定に使われた。
+	Continuous X-rays from a tube have a cutoff λ_min = hc/(eV): one electron's energy eV becomes at most one photon; used to measure h/e precisely.
+	XRAY_ATTENUATION
+	X線の減弱則
+	X-ray attenuation law
+	医学
+	1896
+	推定
+	物質を通る X 線の強度は I = I₀ exp(−μx) で減る。μ の違いが骨と軟部組織のコントラストになる。年はX線撮影の開始で代用（指数則の定量化の初出は未照合）。
+	X-ray intensity through matter falls as I = I₀ exp(−μx); differences in μ give bone/soft-tissue contrast. Year taken from the start of radiography (first quantitative statement unverified).
+	RADON_TRANSFORM
+	ラドン変換
+	Radon transform
+	解析
+	1917
+	確定
+	関数を直線に沿った積分の集まりで表す変換と、その逆変換の公式。
+	Represents a function by its integrals along lines, with an explicit inversion formula.
+	CT_SCAN
+	X線CT（コンピュータ断層撮影）
+	X-ray computed tomography (CT)
+	医学
+	1971
+	確定
+	多方向から測った X 線の減弱を逆ラドン変換で組み直し、体の断面の μ の分布を描く。コーマック（理論, 1963）とハウンズフィールド（初の臨床機, 1971）。
+	Reconstructs the cross-sectional map of μ from X-ray attenuation measured in many directions via inverse Radon transform; Cormack (theory, 1963) and Hounsfield (first clinical scanner, 1971).
+	PENICILLIN
+	ペニシリンの発見
+	Discovery of penicillin
+	医学
+	1928
+	確定
+	フレミングがアオカビの周りで細菌が育たないことに気づいた。1940年代にフローリーとチェインが治療薬として実用化した。
+	Fleming noticed bacteria failing to grow around a Penicillium mould; Florey and Chain developed it into a drug in the 1940s.
+	
+
+ノーベル賞欄の候補（任意）: X_RAY＝1901年物理学賞（レントゲン、第1回）／CT_SCAN＝1979年生理学・医学賞（コーマック、ハウンズフィールド）／PENICILLIN＝1945年生理学・医学賞（フレミング、フローリー、チェイン）。
+2. エッジ（8件）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係発見年
+	年確度
+	maxwell
+	LARMOR
+	導出
+	マクスウェル方程式の遅延ポテンシャル（リエナール・ヴィーヘルト場）から、加速電荷の遠方の放射電力が出る。
+	The radiated power of an accelerating charge follows from the retarded (Liénard–Wiechert) solutions of Maxwell's equations.
+	1897
+	確定
+	LARMOR
+	X_RAY
+	近似
+	陰極線の電子が標的で急に止められると放射する、という古典的な制動放射の描像。連続X線の発生を説明するが、短波長の端は量子論が要る。
+	Classical bremsstrahlung picture: cathode-ray electrons stopped abruptly in the target radiate. Explains continuous X-ray emission, but the short-wavelength end needs quantum theory.
+	1898
+	推定
+	h
+	DUANE_HUNT
+	導出
+	電子の運動エネルギー eV がすべて1個の光子 hν になる場合が上限なので ν_max = eV/h。
+	The upper limit is one electron's kinetic energy eV turning into a single photon hν, so ν_max = eV/h.
+	1915
+	確定
+	e
+	DUANE_HUNT
+	導出
+	加速電圧 V で電子が得るエネルギーは eV で、これが光子エネルギーの上限を決める。
+	An electron accelerated through voltage V gains energy eV, which caps the photon energy.
+	1915
+	確定
+	C12
+	XRAY_ATTENUATION
+	導出
+	薄い層ごとに一定割合が除かれる dI/dx = −μI を解くと指数減衰になる。
+	Solving dI/dx = −μI (a fixed fraction removed per thin layer) gives exponential attenuation.
+	1896
+	推定
+	BEER_LAMBERT
+	XRAY_ATTENUATION
+	類比
+	式の形は同じ指数減衰だが、μ を決めるのは光電効果・コンプトン散乱などで、分子の吸収と濃度の比例とは仕組みが違う。
+	Same exponential form, but μ arises from photoelectric absorption and Compton scattering, not molecular absorption proportional to concentration.
+	1896
+	推定
+	XRAY_ATTENUATION
+	CT_SCAN
+	導出
+	−ln(I/I₀) は経路に沿った μ の線積分になるので、各方向の測定がそのまま μ の投影データになる。
+	−ln(I/I₀) equals the line integral of μ along the path, so each measurement is a projection of μ.
+	1963
+	確定
+	RADON_TRANSFORM
+	CT_SCAN
+	導出
+	投影データ全体はμ のラドン変換であり、その逆変換（フィルタ補正逆投影）で断面像が復元される。
+	The full set of projections is the Radon transform of μ; inverting it (filtered back-projection) reconstructs the slice.
+	1963
+	推定
+	
+
+注: RADON_TRANSFORM→CT_SCAN の年は、コーマックが独立に再構成を示した1963年を取りました。コーマックはラドンの1917年論文を当初知らなかったとされるため、「歴史上の直接の継承」ではなく「数学的な導出」の線です（推定）。
+3. 見送り・保留
+見送り
+* VACCINATION ↔ 統計・確率系（BAYES_THEOREM／MLE ほか）: 有効率の推定は統計の単なる応用で、法則同士の関係ではない。
+* PENICILLIN ↔ C13（一次減衰・薬物動態）: 薬の血中濃度の一次減衰は C13 の応用で、ペニシリンの発見そのものと関係しない。
+* X_RAY → MOSELEY: モーズリーは特性X線を測ったが、X線の存在は「前提であるだけ」。既存の Rinf→MOSELEY（近似）と MOSELEY→C04（導出）で十分。
+* maxwell → X_RAY（「X線は電磁波」）: 分類であって導出ではない。電磁波であることの確証は1912年のラウエの回折実験で、これは回折系のノードの線として扱うのが正直。
+保留（次のラウンドの候補）
+* BRAGG_LAW（ブラッグの条件 2d sinθ = nλ, 1913）と LAUE_DIFFRACTION（1912）: X線と結晶・回折系をつなぐ本命の候補。なぎの W-394（DNA と回折）と重なるので、id をそろえてから入れるのがよい。
+* PENICILLIN_STRUCTURE（ホジキンによる X 線結晶解析での構造決定, 1945）: 回折系のノードが入れば、回折→構造決定の導出の線が引ける。発見ノードとは別ノードにする案。
+* 集団免疫閾値 1 − 1/R₀（感染症の SIR モデル、ケルマック・マッケンドリック 1927）: 指数増殖（C12）からの導出線が引け、VACCINATION を数理側へつなぐ正直な経路になりうる。生物1・2の範囲と重ならなければ次ラウンドで提案できる。
+* 制動放射の量子論（ベーテ・ハイトラー 1934）: LARMOR→X_RAY の「近似」を量子側から補う候補。
+4. エポック候補
+* 1796 VACCINATION: 「ジェンナーは牛の乳しぼりの女性が天然痘にかからないという言い伝えを確かめるため、少年に牛痘を接種した。病気を『予防する』医学がここから始まる。」
+* 1895 X_RAY: 「レントゲンは黒い紙で覆った管の向こうで蛍光板が光るのに気づいた。数週間後には妻の手の骨が写り、体を切らずに中を見る時代が始まった。」
+* 1928 PENICILLIN: 「休暇から戻ったフレミングは、カビの周りだけ細菌が消えたシャーレを見つけた。偶然の観察が、抗生物質の時代を開く。」
+* 1971 CT_SCAN（任意）: 「1917年に純粋数学として書かれたラドン変換が、半世紀後に体の断面を描く装置の心臓になった。」
+5. 未確認事項
+* 年は一次文献と照合していない（特に XRAY_ATTENUATION の 1896 は代用値、LARMOR→X_RAY の 1898 は推定）。
+* wiki／wiki_en 欄は未記入（このセッションから Wikipedia に接続できない）。
+* 分野ラベル「医学」「電磁気」「原子物理」「解析」は既存の表記に合わせた案。グループ振り分けはつむぎに任せる。

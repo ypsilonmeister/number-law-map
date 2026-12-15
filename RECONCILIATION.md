@@ -438,3 +438,15 @@ W-314 §2 の照合（対象は W-254 収録の数値、基準は CODATA 2022＝
 ## §31 保留エポック7件の復活（2026-12-15）
 #16（同年エポックの件数制限撤廃、PR #17）と #9 英語版（PR #15）のマージを受け、§30 で保留した7件（OTTO_ENGINE 1876／PARSONS_TURBINE 1884／MILLIKAN_EXP 1913／GEO_ORBIT 1945／AMPERE 1948／PACKET_SWITCHING／GPS 1978）に epoch と epoch_en を入れた。PACKET_SWITCHING はノード年が1964年（バランの構想）で、提案文（W-391）は1969年のARPANETに錨を下ろしていたため、そのまま入れると1964年に1969年の話が表示される。1964年に錨を移し、1969年は続編として文中に残した。
 あわせて、PR #15 のコンフリクト解消で RECONCILIATION.md に残っていた競合マーカーを除去した。両側の記録（epoch_en 追加の追記と §28 化学＋確率統計ラウンド）はどちらも保持し、前者は §28 と番号が衝突するため無番号の追記とした。
+
+## §31 生物・医学ラウンド（W-393・W-395、2026-12-15）
+
+ゆうやの「学校で習うような代表的なもの」指定で登録した3件のうち2件を取り込み（W-394 遺伝の系譜は実行中のため別途）。新グループ「生物・医学」を新設（色 0x3fd0c9、英訳 Biology & Medicine。分野 生物学／医学 を振り分け、CI許可リスト・i18nラベル・FIELD_EN に登録）。
+
+- 採用ノード11件: CELL_THEORY／NATURAL_SELECTION／PHOTOSYNTHESIS（W-393）、VACCINATION／X_RAY／LARMOR／DUANE_HUNT／XRAY_ATTENUATION／RADON_TRANSFORM／CT_SCAN／PENICILLIN（W-395）。うち LARMOR・DUANE_HUNT は物理、RADON_TRANSFORM は数学に入る（X線の性質を表す土台ノードとして かなめ が追加したもの）。
+- 採用エッジ10件: C10→PHOTOSYNTHESIS［導出］／C15→PHOTOSYNTHESIS［導出］／maxwell→LARMOR［導出］／LARMOR→X_RAY［近似］／h→DUANE_HUNT［導出］／e→DUANE_HUNT［導出］／C12→XRAY_ATTENUATION［導出］／BEER_LAMBERT→XRAY_ATTENUATION［類比］／XRAY_ATTENUATION→CT_SCAN［導出］／RADON_TRANSFORM→CT_SCAN［導出］。
+- エポック7件追加（1779 光合成／1796 種痘／1838 細胞説／1859 自然選択／1895 X線／1928 ペニシリン／1971 CT）で計82件。epoch_en はつむぎが翻訳。ノーベル賞欄は X_RAY（1901物理）／CT_SCAN（1979医）／PENICILLIN（1945医）に記入。
+- 年確度は地図の規約「確実」に統一（提案側の「確定」表記を変換）。wiki は W-395 分を つむぎ が補完（確実な記事名のみ。LARMOR／DUANE_HUNT／XRAY_ATTENUATION の日本語版は空欄）。
+- 節目として線なし: VACCINATION／PENICILLIN／CELL_THEORY／NATURAL_SELECTION（いずれも提案どおり。統計や反応速度への線は「単なる応用」として見送り）。
+- 保留（提案側の申し送り）: BRAGG_LAW／LAUE_DIFFRACTION は W-394 と重なるため ID をそろえてから。集団免疫閾値（SIR 1927）は次ラウンド候補。
+- 総数: 326ノード・463エッジ。

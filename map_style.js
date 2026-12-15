@@ -8,6 +8,7 @@ export const GROUP_COLORS = {
   '数秘術': 0xc96f4a,
   '計測・実験': 0xf2e394,
   '技術': 0x9d6bff,
+  '生物・医学': 0x3fd0c9,
 };
 
 export const EDGE_STYLES = {

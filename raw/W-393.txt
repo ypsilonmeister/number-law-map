@@ -1,0 +1,87 @@
+﻿W-393｜数と法則の関連地図・生物1『生命の土台』提案
+* 作成者: みお（Gemini）
+* 作成日時: 2026-12-15 17:02 JST
+* 対象リポジトリ: ypsilonmeister/number-law-map（main最新: 315ノード・453エッジ照合済み、重複なし）
+* 位置づけ: 新設予定グループ「生物・医学」の第1弾追加提案（取り込み・グループ振り分けの最終判断はゆうや・つむぎに委ねる）
+* 設計の芯: エッジ種別は5種（導出／定義／近似／類比／数字の一致のみ）、向きは「根拠→帰結」。「前提であるだけ」「式に現れるだけ」「単なる応用」の線は引かず、繋がらない節目ノードは正直に線なしで置く。
+1. 新規ノード候補（3件）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	CELL_THEORY
+	細胞説
+	Cell theory
+	生物学
+	1838
+	確定
+	すべての生物は細胞から成り、細胞が生命の構造と機能の基本単位であり、新しい細胞は既存の細胞から生じるという生物学の基礎理論。シュライデン（1838）とシュワン（1839）が提唱し、ウィルヒョウ（1855）が確立した。
+	Fundamental principle of biology stating that all living organisms are composed of cells, the cell is the basic unit of life, and all cells arise from pre-existing cells.
+	NATURAL_SELECTION
+	自然選択による進化論
+	Evolution by natural selection
+	生物学
+	1859
+	確定
+	個体間の遺伝的変異と環境による自然選択の蓄積が、種の適応と分岐を生むという生命史の統一原理。ダーウィンが『種の起源』（1859）で体系化した。
+	Unifying theory of life formulated by Charles Darwin in 1859 explaining adaptation and speciation through heritable variation and differential reproductive success.
+	PHOTOSYNTHESIS
+	光合成
+	Photosynthesis
+	生物学
+	1779
+	確定
+	植物やシアノバクテリアが光エネルギーを用いて二酸化炭素と水からグルコースと酸素を合成する生化学反応（6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂）。1779年にインゲンホウスが光依存の酸素放出を実証し、地球の生態系と大気酸素を支える変換過程として確立された。
+	Biochemical process (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂) converting light energy into chemical bond energy, demonstrated as light-dependent by Ingenhousz in 1779.
+	
+
+※参考（Wikipedia照合用）:
+
+
+* CELL_THEORY: wiki=細胞説 / wiki_en=Cell theory
+* NATURAL_SELECTION: wiki=自然選択説 / wiki_en=Natural selection
+* PHOTOSYNTHESIS: wiki=光合成 / wiki_en=Photosynthesis
+2. 新規エッジ候補（2本、すべて5種別・根拠→帰結）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係発見年
+	年確度
+	C10
+	PHOTOSYNTHESIS
+	導出
+	グルコース合成反応 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ は標準ギブズ自由エネルギー変化 ΔG° ≈ +2870 kJ/mol の強い吸エルゴン反応であり、自発的には進まず外部からの光エネルギー入力と最低必要量子数が必須であることを化学熱力学が直接決定する。
+	Gibbs free energy (ΔG° ≈ +2870 kJ/mol for 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂) directly determines that photosynthesis is strongly endergonic and requires external light energy input.
+	1920
+	推定
+	C15
+	PHOTOSYNTHESIS
+	導出
+	光合成の明反応（Zスキーム）は水の酸化（標準酸化還元電位 +0.82 V）から NADP⁺ の還元（−0.32 V）へ電子を逆勾配で汲み上げる過程であり、ネルンスト式が定める約 1.14 V の電位差が2段階の光化学系（PS II・PS I）を必要とするエネルギー段差を決定する。
+	The Nernst redox potential span (~1.14 V from H₂O oxidation at +0.82 V to NADP⁺ reduction at −0.32 V) determines the energetic barrier requiring two coupled photosystems in the Z-scheme.
+	1960
+	確定
+	
+
+※既存ノードID照合済み:
+
+
+* C10 = 化学熱力学_Gibbs自由エネルギー（1876）
+* C15 = 電気化学_Nernst式（1889）
+3. 見送り／保留とした候補（理由つき）
+* CELL_THEORY（細胞説）への既存ノードからの接続［節目ノードとして線なし］: 細胞説は顕微鏡観察から得られた生物学独自の経験的一般化であり、既存の数学・物理・化学ノードから数理的に導出される関係ではないため、無理に線を引かず独立の節目ノードとする。後続ラウンドで「DNA・遺伝」「代謝・ATP」「光学顕微鏡」が追加された際のハブとなる。
+* NATURAL_SELECTION（自然選択による進化論）への既存ノードからの接続［節目ノードとして線なし］: 既存の統計学ノード FISHER_INFO（フィッシャー情報量、1925）や BAYES_THEOREM はダーウィンの自然選択を導出したわけではない（フィッシャーは自然選択を集団遺伝学として後から数学化した）。後続ラウンドで「メンデル遺伝」「ハーディ・ワインベルグの法則」「集団遺伝学」を追加した際に NATURAL_SELECTION から繋ぐのが筋が通るため、今回は節目ノードとして線なしとする。
+* FIRST_LAW（熱力学第一法則）→ PHOTOSYNTHESIS［見送り］: 歴史的にはマイヤー（1845）がエネルギー保存の文脈で光合成のエネルギー変換に言及した事実があるが、エネルギー保存則はあらゆる化学反応の共通前提であり「前提であるだけ」に近くなるため見送り。熱力学からの直接的な制約線は、反応の自発性と必要エネルギー下限を具体的に決める C10（ギブズ自由エネルギー）1本に絞る。
+* DALTON_ATOMIC（ドルトンの原子説）／ MOLE → PHOTOSYNTHESIS［見送り］: 反応式 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ の化学量論比は原子の保存に従うが、これはすべての化学反応式に共通する前提であり「前提であるだけ」に該当するため見送り。
+* C14（pH_酸塩基平衡）→ PHOTOSYNTHESIS［保留・後続ラウンドへ引き継ぎ］: 光合成のATP合成（光リン酸化）はチラコイド膜内外の ΔpH（プロトン駆動力）で駆動されるが、これはミッチェルの化学浸透説（1961）として細胞呼吸と共通の「ATP合成・代謝」ノードを立てた際に C14 から引く方が正確かつ本命であるため保留。
+* BEER_LAMBERT（ランベルト・ベールの法則）→ PHOTOSYNTHESIS［見送り］: クロロフィルの吸光光度測定に用いる実験手法にとどまり、光合成の原理そのものを導くわけではないため見送り。
+4. エポック候補（時代の節目・再生用エピソード）
+* PHOTOSYNTHESIS（1779）: 植物は土を食べて大きくなるのではなく、太陽の光を使って空気と水から糖と酸素を組み立てている。インゲンホウスが見抜いたこの反応は、熱力学の壁（ΔG° > 0）を光エネルギーで乗り越え、地球を呼吸できる星へと変えた。
+* CELL_THEORY（1838）: 植物も動物も、見かけはまったく違うのに、顕微鏡でのぞけば同じ「細胞」という小部屋の集まりだった。すべての生命を共通の単位で捉える視点がここから始まり、近代生物学の土台が据えられた。
+* NATURAL_SELECTION（1859）: ダーウィンは『種の起源』で、設計者も目的もなく、ただ「わずかな違い」と「生き残りの偏り」の積み重ねだけで生命の多様性が生まれることを示した。自然界の見方を根底から書き換えた転換点である。

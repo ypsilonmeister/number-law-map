@@ -13,6 +13,8 @@ import csv, json, re, sys
 DEFAULT_GROUP = "物理"
 
 FIELD_TO_GROUP: dict[str, str] = {
+    "生物学": "生物・医学",
+    "医学": "生物・医学",
     "古典幾何": "数学",
     "数論／古典幾何": "数学",
     "古典幾何／解析": "数学",
@@ -175,6 +177,8 @@ FIELD_EN: dict[str, str] = {
     "計算機科学": "Computer Science",
     "人工知能／計算科学": "Artificial Intelligence / Computer Science",
     "実験物理": "Experimental Physics",
+    "生物学": "Biology",
+    "医学": "Medicine",
     "技術史／熱機関": "History of Technology / Heat Engines",
     "熱力学／熱機関": "Thermodynamics / Heat Engines",
     "原子核物理": "Nuclear Physics",

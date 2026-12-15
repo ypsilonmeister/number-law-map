@@ -160,6 +160,7 @@ const GROUP_LABELS = {
   '数秘術': { ja: '数秘術', en: 'Numerology' },
   '計測・実験': { ja: '計測・実験', en: 'Measurement & Experiment' },
   '技術': { ja: '技術', en: 'Technology' },
+  '生物・医学': { ja: '生物・医学', en: 'Biology & Medicine' },
 };
 
 const CONF_LABELS = {
