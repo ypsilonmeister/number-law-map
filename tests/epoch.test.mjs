@@ -56,7 +56,7 @@ test('playStartYear は下限・上限で最初から、途中や序章の途中
   assert.equal(playStartYear(1545, range), 1545);
 });
 
-test('nextPlayYear は序章をエポック年で進め、5年刻みでも次のエポック年で止まり、上限で止まる', () => {
+test('nextPlayYear は序章をエポック年で進め、PLAY_STEP 刻みでも次のエポック年で止まり、上限で止まる', () => {
   const tl = epochTimeline(data.nodes);
   const range = { min: 1600, max: 2026 };
   assert.equal(nextPlayYear(START_YEAR, tl, range), -2000);
@@ -66,7 +66,8 @@ test('nextPlayYear は序章をエポック年で進め、5年刻みでも次の
   assert.equal(nextPlayYear(-250, tl, range), 628);
   assert.equal(nextPlayYear(628, tl, range), 1545);
   assert.equal(nextPlayYear(1545, tl, range), 1600);
-  assert.equal(nextPlayYear(1600, tl, range), 1600 + PLAY_STEP);
+  // 1600 の次はエポック年 1611 が PLAY_STEP の範囲内にあるため、そこで止まる
+  assert.equal(nextPlayYear(1600, tl, range), 1611);
   // 1930→1935 の間に 1931・1933・1935 の3件があるため、順に止まってから進む
   assert.equal(nextPlayYear(1930, tl, range), 1931);
   assert.equal(nextPlayYear(1931, tl, range), 1933);

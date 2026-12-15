@@ -313,6 +313,14 @@ function renderDetailDefault() {
   detail.innerHTML = `<h2>${escHtml(t(lang, 'detailDefaultTitle'))}</h2><p>${escHtml(t(lang, 'detailDefaultBody'))}</p>`;
 }
 
+function stepLabelText(value) {
+  try {
+    return t(lang, `stepLabel${value}`);
+  } catch {
+    return `W-${value + 252}`;
+  }
+}
+
 function currentYear() {
   return prologueYear ?? Number(slider.value);
 }
@@ -336,9 +344,11 @@ function updatePlayBtnUI() {
 function setupSlider() {
   prologueYear = null;
   if (modeSel.value === 'science') {
-    slider.min = 1600; slider.max = 2026; slider.step = 1; slider.value = 2026;
+    const years = data.nodes.map(n => n.year).filter(y => y !== null && y !== undefined);
+    slider.min = Math.min(...years); slider.max = Math.max(...years); slider.step = 1; slider.value = slider.max;
   } else {
-    slider.min = 0; slider.max = 4; slider.step = 1; slider.value = 4;
+    const steps = data.nodes.map(n => n.step).filter(s => s !== null && s !== undefined);
+    slider.min = 0; slider.max = Math.max(...steps); slider.step = 1; slider.value = slider.max;
   }
   applyTime();
 }
@@ -390,7 +400,7 @@ function applyTime({ suppressSpawn = false } = {}) {
     rec.dim = dim;
   }
   const labelText = modeSel.value === 'science'
-    ? timeLabelText(currentYear(), lang) : t(lang, `stepLabel${Number(slider.value)}`);
+    ? timeLabelText(currentYear(), lang) : stepLabelText(Number(slider.value));
   timeLabel.textContent = labelText;
   slider.setAttribute('aria-valuetext', labelText);
   countLabel.textContent = t(lang, 'countLabel', shown, data.nodes.length);
