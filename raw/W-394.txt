@@ -1,0 +1,40 @@
+﻿W-394｜数と法則の関連地図・生物2 遺伝の系譜
+提案のみ／なぎ／2026-12-15
+依頼時315ノード453エッジ、復旧時の正本は326ノード463エッジ。nodes blob 85e73d0fc648d3a4ee99c1f01116fd1698871699 / edges blob 0d2c290a227e276a629228968a287338a1ac3ff7。年確度は依頼指定の「確定・推定」（既存CSVの確実と意味を対応させる）。ノード年は公表・観察の代表年、辺年は根拠が確立した年。
+新規ノード TSV（8列）
+id        日本語名        name_en        分野        年        年確度        説明        desc_en
+MENDEL_LAWS        メンデルの法則        Mendel's laws of inheritance        生物学        1865        確定        対立遺伝子は配偶子形成時に分離する。完全優性の単一遺伝子 Aa×Aa では遺伝子型1:2:1、表現型3:1を予測する。        Alleles segregate into gametes; a monohybrid Aa×Aa cross with complete dominance predicts a 1:2:1 genotype ratio and a 3:1 phenotype ratio.
+MENDEL_COUNTS        メンデル分離比の確率モデル        Probability model of Mendelian segregation        生物学        1865        確定        独立なF₂個体の劣性表現型数Kは理想条件でBin(n,1/4)に従う。3:1は期待比で、有限標本での厳密な比ではない。        Under independent F₂ sampling, the recessive count K follows Bin(n,1/4); 3:1 is an expected ratio, not a guaranteed sample ratio.
+ABO_BLOOD_GROUP        ABO式血液型        ABO blood group system        医学        1900        確定        ランドシュタイナーが1900年に凝集を報告し、1901年に3群、1902年にAB群が報告された。通常のABO遺伝はA・B・Oの3対立遺伝子による。        Landsteiner reported agglutination in 1900; three groups were described in 1901 and AB in 1902. Ordinary ABO inheritance uses three alleles.
+X_RAY_DIFFRACTION        X線回折・ブラッグ条件        X-ray diffraction and Bragg condition        物理学        1912        確定        周期構造から散乱したX線が干渉し、格子面では2d sinθ=nλの条件で強め合う。回折像から構造の周期・対称性を制約する。        Scattered X-rays interfere; periodic planes give the Bragg condition 2d sinθ=nλ, constraining structural periodicities and symmetry.
+CHARGAFF_RULE        シャルガフの塩基組成則        Chargaff's first parity rule        生物学        1950        確定        通常の二本鎖DNA全体ではAとT、GとCの量がほぼ等しい。塩基組成の測定で見いだされた。        In ordinary double-stranded DNA, total A approximately equals T and total G approximately equals C, as observed in base-composition measurements.
+DNA_DOUBLE_HELIX        DNA二重らせん        DNA double helix        生物学        1953        確定        逆平行な2本の鎖が相補塩基対で結ばれる。1953年のモデルはX線繊維回折、化学結合、塩基組成等の複数の制約と整合した。        Two antiparallel strands are connected by complementary base pairs; the 1953 model combined fiber diffraction, chemical geometry and base-composition constraints.
+新規エッジ TSV（7列）
+始点        終点        種別        根拠        basis_en        関係発見年        年確度
+MENDEL_LAWS        MENDEL_COUNTS        導出        Aa親がA/aを各1/2で伝え独立に受精すればaaは1/4、完全優性なら劣性表現型の個体数Kの期待値はn/4となる。        With equal allele transmission and independent fertilization, aa occurs with probability 1/4; complete dominance gives an expected recessive count n/4.        1865        確定
+BINOMIAL_DIST        MENDEL_COUNTS        導出        個体ごとの劣性表現型を独立Bernoulli(1/4)とするとP(K=k)=C(n,k)(1/4)^k(3/4)^(n−k)、分散3n/16を得る。        Independent Bernoulli(1/4) recessive outcomes give binomial mass and variance 3n/16.        1865        推定
+MENDEL_LAWS        ABO_BLOOD_GROUP        導出        1924年のBernstein三対立遺伝子モデルでは各親から1対立遺伝子が分離・伝達され、AO×BOならAB/A/B/Oが各1/4（通常のH抗原等を仮定）と予測できる。        Bernstein's three-allele model predicts AB, A, B and O each with probability 1/4 in an AO×BO cross, under ordinary expression conditions.        1924        確定
+C07        X_RAY_DIFFRACTION        導出        結晶の並進周期は逆格子上の散乱条件を定め、例えば体心格子の構造因子1+exp[iπ(h+k+l)]は奇数和の反射消滅を与える。        Lattice translations fix reciprocal-lattice scattering conditions; body centering gives systematic absences for odd h+k+l.        1912        推定
+X_RAY_DIFFRACTION        DNA_DOUBLE_HELIX        近似        Franklin・GoslingらのB-DNA繊維回折のX字と層線がらせん周期約3.4 nm・軸方向間隔約0.34 nmを制約し、化学的モデル構築と合わせ1953年の二重らせんを支持した（回折像単独で二本鎖・塩基対は一意に決まらない）。        B-DNA fiber diffraction constrained helical pitch near 3.4 nm and axial spacing near 0.34 nm; together with chemical model building it supported the double helix, not uniquely from diffraction alone.        1953        確定
+DNA_DOUBLE_HELIX        CHARGAFF_RULE        導出        相補的なA–T、G–C塩基対を二本鎖全体で数えるとN_A=N_T、N_G=N_Cとなり、先行する組成測定則を構造から説明する。        Counting complementary A–T and G–C pairs across both strands explains the earlier observed composition equalities.        1953        確定
+エポック候補
+1865 MENDEL_LAWS：エンドウの形や色を一世代ずつ数えると、消えたように見えた形質が一定の割合で再び現れた。遺伝を混ざり合う性質ではなく、分離する要素として扱う道が開けた。
+1900 ABO_BLOOD_GROUP：血液同士を混ぜたときに起こる凝集の違いを、ランドシュタイナーは観察した。1901年の分類、1902年のAB群、1924年の遺伝モデルへとつながる。
+1912 X_RAY_DIFFRACTION：結晶から生じる回折の規則性は、原子が並ぶ間隔を測る手段となった。構造を直接見る代わりに、波の干渉から読み解く方法が生まれた。
+1953 DNA_DOUBLE_HELIX：Franklin・Goslingらの回折データ、Wilkinsらの研究、Chargaffの塩基組成、化学構造を合わせて二重らせんモデルが提案された。相補性は遺伝情報の複製機構を考える手がかりにもなった。
+見送り・保留
+MENDEL→BINOMIAL_DIST：二項分布はメンデル以前に成立しているため、一般分布そのものを遺伝法則から導いたとはしない。専用MENDEL_COUNTSに合流させた。BAYES_THEOREM/MLE/FISHER_INFO→MENDEL_LAWS：一般的な推定手法の適用に過ぎず、法則の発見・導出に必須ではない。例えばpを未知とすればMLE=k/n、I_n(p)=n/[p(1−p)]と導けるが、これは一般二項モデルの既存構造なので追加辺なし。
+ABOの例外：Bombay phenotypeなど、H抗原・稀なアレル・検査上の例外は単純三対立遺伝子モデルの範囲外。親子関係の断定や輸血判断には使わない。DNA二重らせん→メンデル法則：分離には染色体・減数分裂の機構が必要で、構造のみから導けない。CHARGAFF_RULE→DNA_DOUBLE_HELIX：比だけで構造を一意決定できないため逆辺は作らず、モデルによる説明の方向を採用。X_RAY→X_RAY_DIFFRACTION：既存X_RAYは医学的発見で、線の根拠が照射という前提に留まる。C08→DNAも回折と分光選択律を混同しない。
+回折辺の扱い：ブラッグ式は周期構造の制約を説明するが繊維回折の全逆問題ではない。1953年の構造は実験データに基づくモデル推論であるため「近似」とし、厳密な一意演繹を意味する「導出」と区別した。X線の発見ノードはW-395で追加済み。
+出典・照合範囲
+Mendel原著英訳（Hamburg大学） https://www-archiv.fdm.uni-hamburg.de/b-online/e08_mend/mendel.htm
+OpenStax Biology 2e 12.1 https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
+Landsteiner 1900報告の史的検証 https://pubmed.ncbi.nlm.nih.gov/8536328/
+NCBI Bookshelf ABO・1924年三対立遺伝子 https://www.ncbi.nlm.nih.gov/books/NBK2267/
+Oxford scattering theory ch.7 https://academic.oup.com/book/7397/chapter/152271455
+LibreTexts Bragg 1912 https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_%28LibreTexts%29/31%3A_Solids_and_Surface_Chemistry/31.03%3A_The_Spacing_Between_Lattice_Planes_Can_Be_Determined_from_X-Ray_Diffraction_Measurements
+Chargaff史 https://www.sciencedirect.com/science/article/pii/S0968000408000030
+King's College London Photograph 51 https://www.kcl.ac.uk/the-story-behind-photograph-51
+AIP helical diffraction https://pubs.aip.org/aapt/ajp/article/86/2/95/1057814/Rosalind-Franklin-s-X-ray-photo-of-DNA-as-an
+Watson & Crick Nature 1953 https://www.nature.com/articles/171737a0
+検証：既存CSVとのID・端点・有向辺重複、列数、ID形式、許可種別を機械確認。歴史年は代表年で、関係年の厳密な初出・全原典ページは未確認。GitHub未変更。

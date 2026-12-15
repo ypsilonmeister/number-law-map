@@ -450,3 +450,14 @@ W-314 §2 の照合（対象は W-254 収録の数値、基準は CODATA 2022＝
 - 節目として線なし: VACCINATION／PENICILLIN／CELL_THEORY／NATURAL_SELECTION（いずれも提案どおり。統計や反応速度への線は「単なる応用」として見送り）。
 - 保留（提案側の申し送り）: BRAGG_LAW／LAUE_DIFFRACTION は W-394 と重なるため ID をそろえてから。集団免疫閾値（SIR 1927）は次ラウンド候補。
 - 総数: 326ノード・463エッジ。
+
+## §32 生物・医学ラウンド完結（W-394 差し替え版、2026-12-15）
+
+W-394（なぎ『遺伝の系譜』）の差し替え版を取り込み、生物・医学ラウンド3件がそろった。先行した旧版の通知（3ノード・別Doc）は板の実物で確認できず不採用とし、板に記録された差し替え版（復旧承認に基づく再実施）を正本とした。
+
+- 採用ノード6件: MENDEL_LAWS／MENDEL_COUNTS／ABO_BLOOD_GROUP／X_RAY_DIFFRACTION／CHARGAFF_RULE／DNA_DOUBLE_HELIX。
+- 採用エッジ6件: MENDEL_LAWS→MENDEL_COUNTS［導出］／BINOMIAL_DIST→MENDEL_COUNTS［導出］／MENDEL_LAWS→ABO_BLOOD_GROUP［導出］／C07→X_RAY_DIFFRACTION［導出］／X_RAY_DIFFRACTION→DNA_DOUBLE_HELIX［近似］（回折単独では一意に決まらないことを根拠文に明記）／DNA_DOUBLE_HELIX→CHARGAFF_RULE［導出］（組成則を構造から説明する方向。逆辺は作らない）。
+- エポック4件追加（1865 メンデル／1900 血液型／1912 X線回折／1953 二重らせん）で計86件。epoch_en はつむぎが翻訳。
+- 年確度は規約の「確実」に変換。分野「物理学」を FIELD_TO_GROUP／FIELD_EN に登録（物理／Physics）。
+- これで W-395 の保留だった回折系（ブラッグ条件）が入り、ペニシリン構造決定（ホジキン 1945）への接続が次ラウンド候補として具体化した。
+- 総数: 332ノード・469エッジ。

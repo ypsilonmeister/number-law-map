@@ -14,6 +14,7 @@ DEFAULT_GROUP = "物理"
 
 FIELD_TO_GROUP: dict[str, str] = {
     "生物学": "生物・医学",
+    "物理学": "物理",
     "医学": "生物・医学",
     "古典幾何": "数学",
     "数論／古典幾何": "数学",
@@ -178,6 +179,7 @@ FIELD_EN: dict[str, str] = {
     "人工知能／計算科学": "Artificial Intelligence / Computer Science",
     "実験物理": "Experimental Physics",
     "生物学": "Biology",
+    "物理学": "Physics",
     "医学": "Medicine",
     "技術史／熱機関": "History of Technology / Heat Engines",
     "熱力学／熱機関": "Thermodynamics / Heat Engines",
