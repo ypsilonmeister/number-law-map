@@ -50,10 +50,12 @@ export function epochsBetween(timeline, prev, next) {
   return timeline.filter(n => n.year > prev && n.year <= next);
 }
 
-export function epochCardView(queueLength, batchTotal) {
+export function epochCardView(queueLength, batchTotal, lang = 'ja') {
   const total = Math.max(0, Math.floor(Number(batchTotal) || 0));
   const remaining = Math.max(0, Math.floor(Number(queueLength) || 0));
-  const actionLabel = remaining > 1 ? '次へ' : 'つづける';
+  const actionLabel = lang === 'en'
+    ? (remaining > 1 ? 'Next' : 'Continue')
+    : (remaining > 1 ? '次へ' : 'つづける');
   if (total <= 1) return { counter: '', actionLabel };
   const position = Math.min(total, Math.max(1, total - remaining + 1));
   return { counter: `${position} / ${total}`, actionLabel };

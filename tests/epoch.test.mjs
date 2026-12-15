@@ -250,3 +250,10 @@ test('epochCardView の境界値・防御クランプ', () => {
   assert.deepEqual(epochCardView(0, 3), { counter: '3 / 3', actionLabel: 'つづける' });
   assert.deepEqual(epochCardView(5, 3), { counter: '1 / 3', actionLabel: '次へ' });
 });
+
+test('epochCardView は lang=en で Next / Continue を返す', () => {
+  assert.equal(epochCardView(1, 1, 'en').actionLabel, 'Continue');
+  assert.equal(epochCardView(2, 2, 'en').actionLabel, 'Next');
+  assert.equal(epochCardView(1, 2, 'en').actionLabel, 'Continue');
+  assert.equal(epochCardView(2, 2, 'en').counter, '1 / 2');
+});
