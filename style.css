@@ -69,6 +69,13 @@ header h1 {
 }
 .hdr-btn:hover:not(:disabled) { filter: brightness(1.08); }
 .hdr-btn:disabled { opacity: .45; cursor: not-allowed; }
+.hdr-lang {
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: rgba(232, 234, 242, .45);
+}
+.hdr-lang .lang-opt { opacity: .55; }
+.hdr-lang .lang-opt.is-active { opacity: 1; font-weight: 800; color: #fff; }
 .label-compact { display: none; }
 
 /* ---- 常設コントロール ---- */
@@ -648,6 +655,22 @@ dialog#epochDialog .dialog-actions {
     padding: 0 12px;
     font-size: 13px;
   }
+  .hdr-btn.hdr-lang {
+    width: 44px;
+    padding: 0;
+    font-size: 12px;
+  }
+  html[lang="en"] header h1 {
+    white-space: normal;
+    line-height: 1.15;
+    min-width: 0;
+  }
+  html[lang="en"] .settings-toggle {
+    white-space: normal;
+    width: min-content;
+    line-height: 1.2;
+    text-align: center;
+  }
   .label-wide { display: none; }
   .label-compact { display: inline; }
 
@@ -704,6 +727,12 @@ dialog#epochDialog .dialog-actions {
     bottom: 8px;
     max-height: calc(100% - 16px);
   }
+}
+
+@media (max-width: 359px) {
+  .header-actions { gap: 4px; }
+  .hdr-btn { padding: 0 6px; }
+  .hdr-btn.hdr-lang { padding: 0; }
 }
 
 /* モバイル詳細シート（720px以下） */

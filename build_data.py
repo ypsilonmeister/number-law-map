@@ -267,7 +267,9 @@ def main():
                 "field_en": FIELD_EN.get((r["分野"] or "").strip()),
                 "name_en": (r.get("name_en") or "").strip() or None,
                 "epoch": (r.get("epoch") or "").strip() or None,
+                "epoch_en": (r.get("epoch_en") or "").strip() or None,
                 "nobel": (r.get("nobel") or "").strip() or None,
+                "nobel_en": (r.get("nobel_en") or "").strip() or None,
                 "desc_en": (r.get("desc_en") or "").strip() or None,
             })
     if fallback_nodes:

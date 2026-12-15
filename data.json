@@ -15,7 +15,9 @@
    "field_en": "Number Theory",
    "name_en": "Bernoulli B₂ = 1/6",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Rational number from the second-order coefficient of the generating function (equivalent to W-255 Bernoulli_B2)"
   },
   {
@@ -33,7 +35,9 @@
    "field_en": "Number Theory",
    "name_en": "Bernoulli numbers Bₙ",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Coefficients of the exponential generating function t/(e^t − 1)"
   },
   {
@@ -51,7 +55,9 @@
    "field_en": "Analytic Number Theory",
    "name_en": "Riemann ζ(s)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Analytic continuation of the Dirichlet series"
   },
   {
@@ -69,7 +75,9 @@
    "field_en": "Analytic Number Theory",
    "name_en": "ζ(2) = π²/6",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Special value at a positive even integer (Basel problem)"
   },
   {
@@ -87,7 +95,9 @@
    "field_en": "Analytic Number Theory",
    "name_en": "ζ(−1) = −1/12",
    "epoch": "1859年、リーマンはゼータ関数を複素領域へ延長し、素数分布と複素解析を結びつけた。たとえば解析接続ではζ(−1)=−1/12となる。通常の無限和とは異なるこの値は、後の物理の正則化にも顔を出す。",
+   "epoch_en": "In 1859, Riemann extended the zeta function to the complex domain, linking the distribution of prime numbers with complex analysis. Under analytic continuation, for example, ζ(−1) = −1/12. Distinct from an ordinary infinite sum, this value also reappears later in regularization in physics.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Analytic continuation value, not an ordinary infinite sum (merged with W-255 Riemann zeta at negative integers, including ζ(−3) = 1/120)"
   },
   {
@@ -105,7 +115,9 @@
    "field_en": "Analysis",
    "name_en": "Euler–Maclaurin formula",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Expresses the difference between a sum and an integral using Bernoulli numbers"
   },
   {
@@ -123,7 +135,9 @@
    "field_en": "Quasimodular Forms",
    "name_en": "E₂",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Normalized Eisenstein series of weight 2"
   },
   {
@@ -141,7 +155,9 @@
    "field_en": "Modular Forms",
    "name_en": "E₄",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Eisenstein series of weight 4"
   },
   {
@@ -159,7 +175,9 @@
    "field_en": "Modular Forms",
    "name_en": "E₆",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Eisenstein series of weight 6"
   },
   {
@@ -177,7 +195,9 @@
    "field_en": "Number Theory",
    "name_en": "SL₂(Z) modular forms ring",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Ring of holomorphic integer-weight modular forms C[E₄, E₆]"
   },
   {
@@ -195,7 +215,9 @@
    "field_en": "Modular Forms",
    "name_en": "Dedekind η(τ)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "q^(1/24)∏(1−qⁿ), where q = e^(2πiτ)"
   },
   {
@@ -213,7 +235,9 @@
    "field_en": "Modular Forms",
    "name_en": "Order-24 T-phase of η",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Multiplied by exp(2πi/24) under τ → τ + 1"
   },
   {
@@ -231,7 +255,9 @@
    "field_en": "Modular Forms",
    "name_en": "Δ = η²⁴",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Cusp form of weight 12"
   },
   {
@@ -249,7 +275,9 @@
    "field_en": "Modular Functions",
    "name_en": "j(τ)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "E₄³/Δ = q⁻¹ + 744 + …"
   },
   {
@@ -267,7 +295,9 @@
    "field_en": "Conformal Field Theory",
    "name_en": "Free boson vacuum energy −1/24",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Cylinder normalization of a single chiral oscillator"
   },
   {
@@ -285,7 +315,9 @@
    "field_en": "Conformal Field Theory",
    "name_en": "24 free bosons / c = 24",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "24 oscillators and central charge c = 24"
   },
   {
@@ -303,7 +335,9 @@
    "field_en": "String Theory",
    "name_en": "Critical bosonic string D = 26",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Standard quantization in flat spacetime"
   },
   {
@@ -321,7 +355,9 @@
    "field_en": "String Theory",
    "name_en": "24 transverse modes of bosonic string",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "D − 2 in light-cone gauge"
   },
   {
@@ -339,7 +375,9 @@
    "field_en": "Coding Theory",
    "name_en": "Extended binary Golay code [24,12,8]",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Self-dual doubly even code of length 24"
   },
   {
@@ -357,7 +395,9 @@
    "field_en": "Lattice Theory",
    "name_en": "E₈ lattice",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Even unimodular lattice of rank 8"
   },
   {
@@ -375,7 +415,9 @@
    "field_en": "Lattice Theory",
    "name_en": "Niemeier lattices",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "24 isomorphism classes of positive-definite even unimodular lattices of rank 24"
   },
   {
@@ -393,7 +435,9 @@
    "field_en": "Lattice Theory",
    "name_en": "Leech lattice Λ₂₄",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Unique Niemeier lattice with no roots of norm 2"
   },
   {
@@ -411,7 +455,9 @@
    "field_en": "Lattices / Modular Forms",
    "name_en": "Leech theta series",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Σq^(||v||²/2) = E₄³ − 720Δ"
   },
   {
@@ -429,7 +475,9 @@
    "field_en": "Discrete Geometry",
    "name_en": "Optimality of 24-dimensional sphere packing",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The Leech lattice packing is optimal"
   },
   {
@@ -447,7 +495,9 @@
    "field_en": "Vertex Operator Algebras",
    "name_en": "Leech lattice VOA",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Central charge 24; character Θ_Λ / η²⁴"
   },
   {
@@ -465,7 +515,9 @@
    "field_en": "Vertex Operator Algebras",
    "name_en": "Moonshine VOA V♮",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Z₂-orbifold construction of the Leech lattice VOA"
   },
   {
@@ -483,7 +535,9 @@
    "field_en": "Finite Groups",
    "name_en": "Monster group",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Automorphism group of V♮"
   },
   {
@@ -501,7 +555,9 @@
    "field_en": "Stable Homotopy Theory",
    "name_en": "π₃ˢ ≅ Ω₃^fr ≅ Z/24",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "3D stable framed cobordism group (merged with W-255 stable homotopy group π₃ˢ)"
   },
   {
@@ -519,7 +575,9 @@
    "field_en": "Quantum Topology (Project)",
    "name_en": "HQC c₁ ∼ c₁ + n/24",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Normalization ambiguity of the k=1 perturbative coefficient (merged with W-255 HQC_24 hub, including c ∈ 24Z, (1/24)Z, etc.; HQC: Hyperbolic Quantum Consistency, an original project hypothesis)"
   },
   {
@@ -537,7 +595,9 @@
    "field_en": "Quantum Topology (Project)",
    "name_en": "HQC c₁ representative 1/6",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "One of the real-part representatives appearing in the figure-eight knot (HQC: Hyperbolic Quantum Consistency, an original project hypothesis)"
   },
   {
@@ -555,7 +615,9 @@
    "field_en": "Project Physics",
    "name_en": "Old B-branch perihelion ratio 1/6",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Weak-field ratio at β = 3/2, γ = 0 (merged with W-255 Haritsuke_1_6; Haritsuke Theory: Crucifixion-to-Time Theory, an original speculative physics model in this project)"
   },
   {
@@ -573,7 +635,9 @@
    "field_en": "Project Physics",
    "name_en": "New B-branch perihelion ratio 1/3",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Candidate specification at β = 1, γ = 0 (Haritsuke Theory: Crucifixion-to-Time Theory, an original speculative physics model in this project)"
   },
   {
@@ -591,7 +655,9 @@
    "field_en": "Numerical Reference",
    "name_en": "Integer 24",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Numerical hub to avoid conflating distinct types of 24 (display only)"
   },
   {
@@ -609,7 +675,9 @@
    "field_en": "Numerical Reference",
    "name_en": "Rational 1/6",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Hub recording value-only coincidences (display only)"
   },
   {
@@ -627,7 +695,9 @@
    "field_en": "Fundamental Constants",
    "name_en": "Speed of light c",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Exact defining constant in 2019 SI (defines m)"
   },
   {
@@ -645,7 +715,9 @@
    "field_en": "Fundamental Constants",
    "name_en": "Planck constant h (ħ = h/2π)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Exact defining constant in 2019 SI (defines kg)"
   },
   {
@@ -663,7 +735,9 @@
    "field_en": "Fundamental Constants",
    "name_en": "Gravitational constant G",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Measured value; coarsest relative uncertainty (~2e-5)"
   },
   {
@@ -681,7 +755,9 @@
    "field_en": "Fundamental Constants",
    "name_en": "Boltzmann constant k_B",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Exact defining constant in 2019 SI (defines K)"
   },
   {
@@ -699,7 +775,9 @@
    "field_en": "Fundamental Constants",
    "name_en": "Elementary charge e",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Exact defining constant in 2019 SI (defines A)"
   },
   {
@@ -717,7 +795,9 @@
    "field_en": "Electromagnetism",
    "name_en": "Vacuum permittivity ε₀",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Measured value since 2019 SI (determined via α)"
   },
   {
@@ -735,7 +815,9 @@
    "field_en": "Dimensionless Constants",
    "name_en": "Fine-structure constant α",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "e²/(4πε₀ħc) ≈ 1/137.036; measured value"
   },
   {
@@ -753,7 +835,9 @@
    "field_en": "Particle Physics",
    "name_en": "Electron mass m_e",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Measured value"
   },
   {
@@ -771,7 +855,9 @@
    "field_en": "Particle Physics",
    "name_en": "Proton mass m_p",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Measured value; mostly QCD binding energy"
   },
   {
@@ -789,7 +875,9 @@
    "field_en": "Dimensionless Constants",
    "name_en": "Proton-to-electron mass ratio μ = m_p/m_e",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "≈ 1836.15; no theoretical derivation"
   },
   {
@@ -807,7 +895,9 @@
    "field_en": "Dimensionless Constants",
    "name_en": "Gravitational coupling α_G = G m_p²/(ħc)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "≈ 5.9e-39"
   },
   {
@@ -825,7 +915,9 @@
    "field_en": "Atomic Physics",
    "name_en": "Bohr radius a₀",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "ħ/(m_e c α)"
   },
   {
@@ -843,7 +935,9 @@
    "field_en": "Atomic Physics",
    "name_en": "Rydberg constant R_∞",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "α² m_e c / (2h)"
   },
   {
@@ -861,7 +955,9 @@
    "field_en": "QED",
    "name_en": "Electron anomalous magnetic moment a_e",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Used for the most precise determination of α"
   },
   {
@@ -879,7 +975,9 @@
    "field_en": "Dimensional Analysis",
    "name_en": "Planck length l_P",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "√(ħG/c³)"
   },
   {
@@ -897,7 +995,9 @@
    "field_en": "Dimensional Analysis",
    "name_en": "Planck mass m_P",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "√(ħc/G)"
   },
   {
@@ -915,7 +1015,9 @@
    "field_en": "Cosmology",
    "name_en": "Cosmological constant Λ",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Observed value; ~120 orders of magnitude smaller than vacuum energy estimates"
   },
   {
@@ -933,7 +1035,9 @@
    "field_en": "Thermal Radiation",
    "name_en": "Stefan–Boltzmann constant σ",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "π² k_B⁴ / (60 ħ³ c²)"
   },
   {
@@ -951,7 +1055,9 @@
    "field_en": "Thermal Radiation",
    "name_en": "Planck's radiation law",
    "epoch": "1900年、プランクは黒体放射の新しい測定を説明する式を得た。その統計的な導出では、振動子のエネルギーをhνという単位で数えた。量子論の出発点となる発想だった。",
+   "epoch_en": "In 1900, Planck obtained a formula explaining new measurements of black-body radiation. In its statistical derivation, he counted the energy of oscillators in units of hν—an idea that became the starting point of quantum theory.",
    "nobel": "ノーベル賞: 1918年 物理学賞 マックス・プランク（エネルギー量子の発見による物理学の進展への貢献）",
+   "nobel_en": "Nobel Prize in Physics 1918: Max Planck (\"in recognition of the services he rendered to the advancement of Physics by his discovery of energy quanta\")",
    "desc_en": "Blackbody radiation spectrum"
   },
   {
@@ -969,7 +1075,9 @@
    "field_en": "Gravitation",
    "name_en": "Newton's law of gravitation",
    "epoch": "落下する物体と公転する月を、同じ重力法則で説明する。1687年の『プリンキピア』は、運動法則と万有引力によって地上と天上を一つの力学で記述した。",
+   "epoch_en": "Explaining a falling object and the orbiting Moon by the same law of gravity: the 1687 Principia described both terrestrial and celestial motion within a single mechanics through the laws of motion and universal gravitation.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "F = GMm/r²"
   },
   {
@@ -987,7 +1095,9 @@
    "field_en": "Gravitation",
    "name_en": "General relativity (Einstein field equations)",
    "epoch": "1915年、アインシュタインは重力を時空の幾何として記述する場の方程式を完成させた。水星の近日点移動を説明し、1919年の日食観測は光の偏向の予測を支持した。",
+   "epoch_en": "In 1915, Einstein completed the field equations describing gravity as the geometry of spacetime. They explained the perihelion precession of Mercury, and observations of the 1919 solar eclipse supported the predicted deflection of light.",
    "nobel": "ノーベル賞: 1921年 物理学賞 アルベルト・アインシュタイン（理論物理学への貢献、特に光電効果の法則の発見。一般相対論そのものへの授賞ではない）",
+   "nobel_en": "Nobel Prize in Physics 1921: Albert Einstein (\"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\"; not awarded for general relativity itself)",
    "desc_en": "Metric theory of gravity"
   },
   {
@@ -1005,7 +1115,9 @@
    "field_en": "Gravitation",
    "name_en": "Schwarzschild solution",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Spherically symmetric vacuum solution"
   },
   {
@@ -1023,7 +1135,9 @@
    "field_en": "Gravitation",
    "name_en": "Schwarzschild radius r_s = 2GM/c²",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Characteristic parameter of the Schwarzschild solution"
   },
   {
@@ -1041,7 +1155,9 @@
    "field_en": "Gravitation",
    "name_en": "PPN formalism",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Framework for comparing metric theories in the weak-field limit (merged with W-253 static weak-field PPN β,γ)"
   },
   {
@@ -1059,7 +1175,9 @@
    "field_en": "Gravitation",
    "name_en": "PPN γ",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Spatial curvature per unit mass; GR = 1"
   },
   {
@@ -1077,7 +1195,9 @@
    "field_en": "Gravitation",
    "name_en": "PPN β",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Nonlinearity of gravity; GR = 1"
   },
   {
@@ -1095,7 +1215,9 @@
    "field_en": "Gravitation",
    "name_en": "PPN α₁",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Preferred-frame effect; GR = 0"
   },
   {
@@ -1113,7 +1235,9 @@
    "field_en": "Gravitation",
    "name_en": "PPN ξ",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Preferred-location effect; GR = 0"
   },
   {
@@ -1131,7 +1255,9 @@
    "field_en": "Observables",
    "name_en": "Deflection of light",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "(1+γ)/2 × 4GM/(c²b)"
   },
   {
@@ -1149,7 +1275,9 @@
    "field_en": "Observables",
    "name_en": "Shapiro time delay",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "(1+γ)/2 × GR value"
   },
   {
@@ -1167,7 +1295,9 @@
    "field_en": "Observables",
    "name_en": "Perihelion precession",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "(2+2γ−β)/3 × 6πGM/(c²p) (merged with W-255 PPN perihelion formula)"
   },
   {
@@ -1185,7 +1315,9 @@
    "field_en": "Observables",
    "name_en": "Gravitational redshift",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "ΔU/c² at leading order; independent of β and γ"
   },
   {
@@ -1203,7 +1335,9 @@
    "field_en": "Gravitation",
    "name_en": "Nordtvedt parameter η_N",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "4β − γ − 3 − (10/3)ξ − α₁ + … (merged with W-255 PPN Nordtvedt formula)"
   },
   {
@@ -1221,7 +1355,9 @@
    "field_en": "Observables",
    "name_en": "Nordtvedt effect (Lunar Laser Ranging)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Violation of the strong equivalence principle"
   },
   {
@@ -1239,7 +1375,9 @@
    "field_en": "Observables",
    "name_en": "Geodetic precession & frame-dragging (GP-B)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Geodetic effect is (1+2γ)/3 × GR value"
   },
   {
@@ -1257,7 +1395,9 @@
    "field_en": "Electromagnetism",
    "name_en": "Maxwell's equations",
    "epoch": "1865年、マクスウェルは電気と磁気を一つの電磁場の理論にまとめた。理論から得られる波の速さは光速に近く、光そのものが電磁波だという見方を導いた。",
+   "epoch_en": "In 1865, Maxwell unified electricity and magnetism into a single theory of the electromagnetic field. The wave speed obtained from the theory was close to the speed of light, leading to the view that light itself is an electromagnetic wave.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Fundamental equations of electromagnetism"
   },
   {
@@ -1275,7 +1415,9 @@
    "field_en": "Electromagnetism",
    "name_en": "Coulomb's law",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Law of electrostatic force"
   },
   {
@@ -1293,7 +1435,9 @@
    "field_en": "Quantum Field Theory",
    "name_en": "Quantum electrodynamics (QED)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Quantum field theory of electromagnetic interactions"
   },
   {
@@ -1311,7 +1455,9 @@
    "field_en": "Numerology",
    "name_en": "Eddington \"1/α = 137\" integer conjecture",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Refuted"
   },
   {
@@ -1329,7 +1475,9 @@
    "field_en": "Numerology",
    "name_en": "μ ≈ 6π⁵ (Lenz 1951)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "1836.118 vs. 1836.153"
   },
   {
@@ -1347,7 +1495,9 @@
    "field_en": "Numerology",
    "name_en": "Dirac large numbers hypothesis",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Universe age / atomic time ~ force ratio ~ 1e39–40"
   },
   {
@@ -1365,7 +1515,9 @@
    "field_en": "Haritsuke Theory v2 (Project)",
    "name_en": "Haritsuke Theory 5/6",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A-branch (γ=1, β=3/2) perihelion precession ratio (2+2γ−β)/3 = 5/6 (Crucifixion-to-Time Theory, an original speculative physics model in this project)"
   },
   {
@@ -1383,7 +1535,9 @@
    "field_en": "Haritsuke Theory v2 (Project)",
    "name_en": "Haritsuke Theory 17/3",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "B-branch Nordtvedt parameter η_N = 17/3 under current M1–M4 (Crucifixion-to-Time Theory, an original speculative physics model in this project)"
   },
   {
@@ -1401,7 +1555,9 @@
    "field_en": "Haritsuke Theory v2 (Project)",
    "name_en": "Haritsuke Theory 29/3",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A-branch Nordtvedt parameter η_N = 29/3 under current M1–M4 (Crucifixion-to-Time Theory, an original speculative physics model in this project)"
   },
   {
@@ -1419,7 +1575,9 @@
    "field_en": "Haritsuke Theory v2 (Project)",
    "name_en": "Haritsuke Theory 0.893",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Central lapse N(0) ≈ 0.893 at m=0.3, σ=2 (coordinate speed upper bound; Crucifixion-to-Time Theory, an original speculative physics model in this project)"
   },
   {
@@ -1437,7 +1595,9 @@
    "field_en": "Kanjiron (Project)",
    "name_en": "Kanjiron Gamma 24.73",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Static buckling threshold Γ_cont ≈ 24.733414 for the soft core (Kanjiron: Winding-Time Theory, an original speculative physics model in this project)"
   },
   {
@@ -1455,7 +1615,9 @@
    "field_en": "Quantum Field Theory",
    "name_en": "Casimir effect",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Boundary-condition shift of vacuum energy (1D periodic −1/24; 3D parallel plates −π²ħc/(240d⁴))"
   },
   {
@@ -1473,7 +1635,9 @@
    "field_en": "Mathematical Physics / Topology",
    "name_en": "CS 2-framing phase",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Framing phase exp(2πics/24) of the 3D Chern–Simons partition function"
   },
   {
@@ -1491,7 +1655,9 @@
    "field_en": "Groups / CFT",
    "name_en": "Monster H³ anomaly",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Order-24 cohomology anomaly ω♮ ∈ H³(M, U(1)) of the Monster action on V♮ (distinct from MONSTER itself)"
   },
   {
@@ -1509,7 +1675,9 @@
    "field_en": "Mathematical Physics / Calculus of Variations",
    "name_en": "Noether's theorem",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Bridge theorem deriving conservation laws from continuous symmetries"
   },
   {
@@ -1527,7 +1695,9 @@
    "field_en": "Mathematical Physics / Geometric QFT",
    "name_en": "Atiyah–Singer index theorem",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Analytic index = topological index for elliptic operators (bridge to chiral anomaly)"
   },
   {
@@ -1545,7 +1715,9 @@
    "field_en": "Mathematical Physics / Statistical QFT",
    "name_en": "Path integral / Partition function",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Connects quantum mechanics and statistical mechanics via Wick rotation it/ħ ↔ β"
   },
   {
@@ -1563,7 +1735,9 @@
    "field_en": "Information Theory",
    "name_en": "Information & thermodynamic entropy",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Shannon entropy and Boltzmann–Gibbs entropy S = k_B ln W"
   },
   {
@@ -1581,7 +1755,9 @@
    "field_en": "Mathematical Physics / Topology",
    "name_en": "Witten CS knot invariants",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Wilson-loop expectation values in 3D CS theory = quantum knot invariants"
   },
   {
@@ -1599,7 +1775,9 @@
    "field_en": "Quantum Mechanics",
    "name_en": "Schrödinger equation",
    "epoch": "1926年、シュレーディンガーは波動関数によって量子状態を記述する方程式を発表した。水素原子のエネルギー準位が固有値として現れ、量子力学と量子化学の基礎になった。",
+   "epoch_en": "In 1926, Schrödinger published an equation describing quantum states by a wave function. The energy levels of the hydrogen atom emerged as eigenvalues, laying the foundation for quantum mechanics and quantum chemistry.",
    "nobel": "ノーベル賞: 1933年 物理学賞 エルヴィン・シュレーディンガー（ポール・ディラックと共同、原子論の新しい有用な形式の発見）",
+   "nobel_en": "Nobel Prize in Physics 1933: Erwin Schrödinger (shared with Paul Dirac, \"for the discovery of new productive forms of atomic theory\")",
    "desc_en": "Fundamental equation determining wavefunctions and energy eigenvalues of atoms and molecules"
   },
   {
@@ -1617,7 +1795,9 @@
    "field_en": "Quantum Chemistry",
    "name_en": "Quantum numbers (n, l, m_l, m_s)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Principal n, azimuthal l, magnetic m_l, and spin m_s (2(2l+1) degeneracy)"
   },
   {
@@ -1635,7 +1815,9 @@
    "field_en": "Quantum Mechanics",
    "name_en": "Pauli exclusion principle / Spin-statistics",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Antisymmetry of fermionic wavefunctions (no two identical fermions in the same state)"
   },
   {
@@ -1653,7 +1835,9 @@
    "field_en": "Inorganic Structure",
    "name_en": "Periodic table & block structure",
    "epoch": "1869年、メンデレーエフは元素の性質が周期的に現れることを表にした。空欄から未知の元素を予測し、後の量子力学が電子配置によって周期性の理由を説明した。",
+   "epoch_en": "In 1869, Mendeleev tabulated the periodic recurrence of the properties of the elements. He predicted undiscovered elements from the gaps, and quantum mechanics later explained the reason for this periodicity through electron configurations.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Periodic law of elements from s(2), p(6), d(10), f(14) shells (including Aufbau principle)"
   },
   {
@@ -1671,7 +1855,9 @@
    "field_en": "Quantum Chemistry",
    "name_en": "Born–Oppenheimer approximation",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Separation of nuclear and electronic motion via mass ratio (~1836× or greater)"
   },
   {
@@ -1689,7 +1875,9 @@
    "field_en": "Quantum Chemistry",
    "name_en": "Molecular orbital theory (LCAO / DFT)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Chemical bonding and energy calculations via linear combination of atomic orbitals or density functional theory"
   },
   {
@@ -1707,7 +1895,9 @@
    "field_en": "Algebra",
    "name_en": "Point groups & space groups",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Group structure, representation theory, and character tables of symmetry operations (including 230 crystallographic space groups)"
   },
   {
@@ -1725,7 +1915,9 @@
    "field_en": "Structural Spectroscopy",
    "name_en": "Spectroscopic selection rules & crystal symmetry",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "MO symmetry, IR/Raman selection rules, Woodward–Hoffmann rules, and crystal symmetry"
   },
   {
@@ -1743,7 +1935,9 @@
    "field_en": "Statistical Mechanics",
    "name_en": "Statistical mechanics partition function Z",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Boltzmann-weighted sum over microstates Z = Σ exp(−E_i / k_B T)"
   },
   {
@@ -1761,7 +1955,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Gibbs free energy",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Criterion for spontaneity and phase equilibrium via ΔG = ΔH − TΔS"
   },
   {
@@ -1779,7 +1975,9 @@
    "field_en": "Chemical Equilibrium",
    "name_en": "Chemical equilibrium constant K",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Equilibrium ratio of products to reactants via ΔG° = −RT ln K"
   },
   {
@@ -1797,7 +1995,9 @@
    "field_en": "Analysis",
    "name_en": "Exponential & logarithmic functions",
    "epoch": "1614年、ジョン・ネイピアは対数表を公刊した。掛け算や割り算を足し算や引き算に置き換える工夫は、ケプラーらの天文計算を助け、現代の指数・対数の利用にもつながる。",
+   "epoch_en": "In 1614, John Napier published tables of logarithms. Replacing multiplication and division with addition and subtraction aided the astronomical calculations of Kepler and others, and connects to the modern use of exponentials and logarithms.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "exp(x) and its inverse ln(x)/log₁₀(x); solutions to linear differential equations"
   },
   {
@@ -1815,7 +2015,9 @@
    "field_en": "Chemical Kinetics",
    "name_en": "Reaction rate laws (Arrhenius / Eyring)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "k = A exp(−E_a/RT) and first-order decay [A]_t = [A]₀ exp(−kt)"
   },
   {
@@ -1833,7 +2035,9 @@
    "field_en": "Solution Chemistry",
    "name_en": "pH & acid–base equilibrium",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Negative base-10 log of hydrogen ion activity pH = −log₁₀ a_{H+} and Henderson–Hasselbalch equation"
   },
   {
@@ -1851,7 +2055,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Electrochemistry (Nernst equation)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Connects electrode potential E = E° − (RT/nF) ln Q to redox reactions and free energy"
   },
   {
@@ -1869,7 +2075,9 @@
    "field_en": "Stable Homotopy Theory",
    "name_en": "Topological modular forms (tmf)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Connective E∞ ring spectrum with an edge homomorphism to classical integral modular forms"
   },
   {
@@ -1887,7 +2095,9 @@
    "field_en": "Stable Homotopy Theory",
    "name_en": "π₃ tmf ≅ Z/24",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Unit map from the sphere spectrum is an isomorphism in degree 3"
   },
   {
@@ -1905,7 +2115,9 @@
    "field_en": "Stable Homotopy / Number Theory",
    "name_en": "24-divisibility of Δ lift in tmf",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Image of π₂₄ tmf → MF₁₂ contains 24Δ but not Δ alone (integral connective tmf)"
   },
   {
@@ -1923,7 +2135,9 @@
    "field_en": "Stable Homotopy / Lattices",
    "name_en": "Topological theta of even unimodular lattices",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Existence theorem lifting the theta series of an even unimodular lattice L to an element of tmf"
   },
   {
@@ -1941,7 +2155,9 @@
    "field_en": "Stable Homotopy Theory",
    "name_en": "Adams e-invariant (3D)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Injection Ω₃^fr → Q/Z with image (1/24)Z/Z (3D real e-invariant convention)"
   },
   {
@@ -1959,7 +2175,9 @@
    "field_en": "Geometric Topology",
    "name_en": "Canonical 2-framing of 3-manifolds",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Homotopy class of trivializations of TM⊕TM; Atiyah canonical choice (distinct from stable framed cobordism)"
   },
   {
@@ -1977,7 +2195,9 @@
    "field_en": "Group Cohomology / TQFT",
    "name_en": "Anomaly inflow of Monster background bundle",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Evaluates exp(2πi〈f*ω♮, [Y]〉) for a closed 3-manifold Y and classifying map f: Y → BM (additive notation)"
   },
   {
@@ -1995,7 +2215,9 @@
    "field_en": "Mathematical Physics",
    "name_en": "tmf-type divisibility in Monster orbifolds",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Verification of partition-function divisibility in symmetric/subgroup orbifolds (not identifying ω♮ with π₃ tmf)"
   },
   {
@@ -2013,7 +2235,9 @@
    "field_en": "Quantum Topology",
    "name_en": "Normalization quotient of GSW complex CS series",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Additive (1/24)Z ambiguity in the 2-loop coefficient at k=1 for the specified formal series; general level/observables are separate"
   },
   {
@@ -2031,7 +2255,9 @@
    "field_en": "Quantum Field Theory",
    "name_en": "Quantum chromodynamics (QCD)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "SU(3) non-Abelian gauge theory of the strong interaction"
   },
   {
@@ -2049,7 +2275,9 @@
    "field_en": "Quantum Field Theory",
    "name_en": "Asymptotic freedom",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Coupling weakens at high energies when β₀ = 11 − 2n_f/3 > 0"
   },
   {
@@ -2067,7 +2295,9 @@
    "field_en": "Dimensionless Constants",
    "name_en": "Strong coupling α_s(M_Z)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "≈ 0.1180 (PDG 2024; to be verified); running coupling"
   },
   {
@@ -2085,7 +2315,9 @@
    "field_en": "Quantum Field Theory",
    "name_en": "Dimensional transmutation",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A mass scale emerges dynamically from a dimensionless coupling"
   },
   {
@@ -2103,7 +2335,9 @@
    "field_en": "Particle Physics",
    "name_en": "QCD scale Λ_QCD",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "≈ 0.2 GeV (MS-bar, n_f = 5; to be verified); scheme-dependent"
   },
   {
@@ -2121,7 +2355,9 @@
    "field_en": "Computational Physics",
    "name_en": "Lattice QCD",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Numerical QCD calculations on a discretized spacetime lattice"
   },
   {
@@ -2139,7 +2375,9 @@
    "field_en": "Quantum Field Theory",
    "name_en": "Electroweak theory SU(2)×U(1)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Glashow–Weinberg–Salam unified electroweak theory"
   },
   {
@@ -2157,7 +2395,9 @@
    "field_en": "Weak Interaction",
    "name_en": "Fermi four-fermion interaction",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Low-energy effective theory of beta decay"
   },
   {
@@ -2175,7 +2415,9 @@
    "field_en": "Fundamental Constants",
    "name_en": "Fermi coupling constant G_F",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "≈ 1.166379e-5 GeV⁻² (from muon lifetime; to be verified)"
   },
   {
@@ -2193,7 +2435,9 @@
    "field_en": "Dimensionless Constants",
    "name_en": "Weak mixing angle sin²θ_W",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "≈ 0.231 (MS-bar) / ≈ 0.223 (on-shell); to be verified"
   },
   {
@@ -2211,7 +2455,9 @@
    "field_en": "Particle Physics",
    "name_en": "W boson mass",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "≈ 80.37 GeV (to be verified)"
   },
   {
@@ -2229,7 +2475,9 @@
    "field_en": "Particle Physics",
    "name_en": "Z boson mass",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "≈ 91.188 GeV (to be verified)"
   },
   {
@@ -2247,7 +2495,9 @@
    "field_en": "Quantum Field Theory",
    "name_en": "Higgs mechanism",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Gauge bosons acquire mass via spontaneous symmetry breaking"
   },
   {
@@ -2265,7 +2515,9 @@
    "field_en": "Particle Physics",
    "name_en": "Higgs vacuum expectation value v",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "(√2 G_F)^(−1/2) ≈ 246.22 GeV"
   },
   {
@@ -2283,7 +2535,9 @@
    "field_en": "Particle Physics",
    "name_en": "Higgs boson mass",
    "epoch": "1964年に提案された質量生成機構の証拠を求め、2012年、LHCのATLASとCMSが約125 GeVの新粒子を発見した。後の測定でヒッグス粒子としての性質が確認され、標準模型の未発見粒子が埋まった。",
+   "epoch_en": "Seeking evidence for the mass-generation mechanism proposed in 1964, ATLAS and CMS at the LHC discovered a new particle at about 125 GeV in 2012. Subsequent measurements confirmed its properties as the Higgs boson, completing the undiscovered particles of the Standard Model.",
    "nobel": "ノーベル賞: 2013年 物理学賞 ピーター・ヒッグス、フランソワ・アングレール（素粒子の質量の起源の理解に寄与するメカニズムの理論的発見）",
+   "nobel_en": "Nobel Prize in Physics 2013: Peter Higgs and François Englert (\"for the theoretical discovery of a mechanism that contributes to our understanding of the origin of mass of subatomic particles\")",
    "desc_en": "≈ 125.2 GeV (to be verified)"
   },
   {
@@ -2301,7 +2555,9 @@
    "field_en": "Dimensionless Constants",
    "name_en": "Higgs self-coupling λ",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "M_H²/(2v²) ≈ 0.129 at tree level; not yet directly measured"
   },
   {
@@ -2319,7 +2575,9 @@
    "field_en": "Dimensionless Constants",
    "name_en": "Yukawa coupling y_f",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "m_f = y_f v / √2; input parameter for each fermion"
   },
   {
@@ -2337,7 +2595,9 @@
    "field_en": "Dimensionless Constants",
    "name_en": "Top Yukawa coupling y_t",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "≈ 0.99; why it is close to 1 remains unknown"
   },
   {
@@ -2355,7 +2615,9 @@
    "field_en": "Particle Physics",
    "name_en": "Neutrino mass",
    "epoch": "1998年、スーパーカミオカンデは大気ニュートリノが飛ぶ間に種類を変える証拠を得た。振動には質量差が必要で、少なくとも一部のニュートリノが質量を持つことを示した。",
+   "epoch_en": "In 1998, Super-Kamiokande obtained evidence that atmospheric neutrinos change flavor in flight. Oscillation requires mass differences, showing that at least some neutrinos have mass.",
    "nobel": "ノーベル賞: 2015年 物理学賞 梶田隆章（アーサー・マクドナルドと共同、ニュートリノが質量を持つことを示すニュートリノ振動の発見）",
+   "nobel_en": "Nobel Prize in Physics 2015: Takaaki Kajita (shared with Arthur McDonald, \"for the discovery of neutrino oscillations, which shows that neutrinos have mass\")",
    "desc_en": "Zero in the minimal SM; proven nonzero by oscillation; only upper bounds on absolute scale (KATRIN < 0.45 eV; to be verified)"
   },
   {
@@ -2373,7 +2635,9 @@
    "field_en": "Particle Physics",
    "name_en": "Mass-squared differences Δm²₂₁, Δm²₃₂",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "≈ 7.5e-5 and ≈ 2.5e-3 eV² (to be verified)"
   },
   {
@@ -2391,7 +2655,9 @@
    "field_en": "Particle Physics",
    "name_en": "PMNS mixing matrix",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Neutrino generation mixing matrix (Pontecorvo–Maki–Nakagawa–Sakata)"
   },
   {
@@ -2409,7 +2675,9 @@
    "field_en": "Theoretical Hypotheses",
    "name_en": "Seesaw mechanism",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Explains light neutrino masses via heavy right-handed neutrinos; unconfirmed"
   },
   {
@@ -2427,7 +2695,9 @@
    "field_en": "Numerology",
    "name_en": "Koide formula Q = 2/3",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "(m_e + m_μ + m_τ) / (√m_e + √m_μ + √m_τ)² ≈ 2/3"
   },
   {
@@ -2445,7 +2715,9 @@
    "field_en": "Open Problems",
    "name_en": "Hierarchy problem",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Why v ≪ m_P is maintained against quantum corrections"
   },
   {
@@ -2463,7 +2735,9 @@
    "field_en": "Number Theory",
    "name_en": "Place-value notation",
    "epoch": "紀元前2000年頃のメソポタミアには、60進法で桁の位置に重みを持たせる記数法があった。後にインドなどで十進位取りやゼロが発展し、現代の計算表記の土台となった。",
+   "epoch_en": "Around 2000 BCE in Mesopotamia, a base-60 numeral system assigned weights by digit position. Later, decimal place value and zero developed in India and elsewhere, forming the foundation of modern numerical notation.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Positional notation where a digit's weight depends on its place (foundation of modern decimal calculation)"
   },
   {
@@ -2481,7 +2755,9 @@
    "field_en": "Number Theory",
    "name_en": "Zero and negative numbers",
    "epoch": "628年、ブラーマグプタはゼロと正負の数の演算規則を体系的に記した。中国では既に負数の計算が行われており、ゼロを数として扱う規則も後世にさらに整備された。",
+   "epoch_en": "In 628, Brahmagupta systematically wrote down arithmetic rules for zero and positive and negative numbers. Calculations with negative numbers were already practiced in China, and the rules treating zero as a number were further refined in later centuries.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Incorporating \"nothing\" and \"the opposite direction\" into arithmetic as numbers with rules"
   },
   {
@@ -2499,7 +2775,9 @@
    "field_en": "Algebra",
    "name_en": "Imaginary numbers",
    "epoch": "1545年、カルダーノは『アルス・マグナ』で負の数の平方根を含む形式的な計算を示した。1572年にはボンベッリが複素数の計算法を整え、後に波や量子力学を表す道具へ発展した。",
+   "epoch_en": "In 1545, Cardano presented formal calculations involving square roots of negative numbers in Ars Magna. In 1572, Bombelli systematized arithmetic with complex numbers, which later developed into a tool for describing waves and quantum mechanics.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Introduction of i, whose square is −1, and the basis of the complex plane"
   },
   {
@@ -2517,7 +2795,9 @@
    "field_en": "Foundations of Mathematics",
    "name_en": "Gödel incompleteness theorems",
    "epoch": "1931年、ゲーデルは十分な算術を扱う形式体系に完全性の限界があることを示した。現代の形では、効果的に公理化され無矛盾なそのような体系には、証明も反証もできない命題が存在する。",
+   "epoch_en": "In 1931, Gödel showed that formal systems capable of expressing sufficient arithmetic face limits to completeness. In modern form, any effectively axiomatized and consistent such system contains statements that can neither be proved nor disproved.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Any consistent formal system rich enough for arithmetic contains statements it can neither prove nor disprove"
   },
   {
@@ -2535,7 +2815,9 @@
    "field_en": "Quantum Field Theory",
    "name_en": "Yukawa meson theory",
    "epoch": "1935年、湯川秀樹は短距離の核力を伝える質量のある粒子を予言した。力の到達距離から質量の規模を見積もり、1947年のパイ中間子の発見が予言を支持した。",
+   "epoch_en": "In 1935, Hideki Yukawa predicted a massive particle mediating the short-range nuclear force. He estimated its mass scale from the range of the force, and the 1947 discovery of the pion supported his prediction.",
    "nobel": "ノーベル賞: 1949年 物理学賞 湯川秀樹（核力の理論的研究に基づく中間子の存在の予想）",
+   "nobel_en": "Nobel Prize in Physics 1949: Hideki Yukawa (\"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces\")",
    "desc_en": "Prediction of a massive mediator particle from the range of the nuclear force"
   },
   {
@@ -2553,7 +2835,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Haber-Bosch process",
    "epoch": "1909年、ハーバーとル・ロシニョールは窒素と水素からアンモニアを連続合成する装置を実演した。1913年、ボッシュらが工業化し、窒素肥料の供給を一変させた。2008年の研究は、この合成窒素が世界人口の約48%を支えていると推計した。",
+   "epoch_en": "In 1909, Haber and Le Rossignol demonstrated an apparatus for the continuous synthesis of ammonia from nitrogen and hydrogen. In 1913, Bosch and colleagues industrialized the process, transforming the supply of nitrogen fertilizer. A 2008 study estimated that this synthetic nitrogen supports about 48% of the world's population.",
    "nobel": "ノーベル賞: 1918年 化学賞 フリッツ・ハーバー（元素からのアンモニア合成）／1931年 化学賞 カール・ボッシュ（フリードリヒ・ベルギウスと共同、化学的高圧法の発見と開発）",
+   "nobel_en": "Nobel Prize in Chemistry 1918: Fritz Haber (\"for the synthesis of ammonia from its elements\") / Nobel Prize in Chemistry 1931: Carl Bosch (shared with Friedrich Bergius, \"in recognition of their contributions to the invention and development of chemical high pressure methods\")",
    "desc_en": "Industrial synthesis of ammonia from nitrogen and hydrogen at high temperature and pressure with a catalyst"
   },
   {
@@ -2571,7 +2855,9 @@
    "field_en": "Thermodynamics",
    "name_en": "Carnot cycle",
    "epoch": "1824年、カルノーは熱機関の効率の限界を考察した。後の熱力学では高温と低温の絶対温度の比から最大効率が定まり、逆向きの可逆サイクルは冷凍機の理想限界を与える。",
+   "epoch_en": "In 1824, Carnot analyzed the limit of heat-engine efficiency. In later thermodynamics, the maximum efficiency is determined by the ratio of the high and low absolute temperatures, and running the reversible cycle in reverse gives the ideal limit of a refrigerator.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Reversible cycle that sets the maximum efficiency of heat engines (origin of the second law)"
   },
   {
@@ -2589,7 +2875,9 @@
    "field_en": "Thermodynamics",
    "name_en": "Refrigerator",
    "epoch": "1876年、リンデはアンモニア圧縮式冷凍機の特許を取り、醸造などの工業冷却を発展させた。1913年には初期の家庭用電気冷却機が登場し、1920年代末以降、米国などで家庭用製品が普及していった。実機の冷凍サイクルは熱力学の原理を応用する。",
+   "epoch_en": "In 1876, Linde patented an ammonia compression refrigerator, advancing industrial cooling such as brewing. Early domestic electric refrigerators appeared in 1913, and household models spread in the United States and elsewhere from the late 1920s onward. Real refrigeration cycles apply the principles of thermodynamics.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A device that pumps heat using thermodynamic cycles and transformed food preservation"
   },
   {
@@ -2607,7 +2895,9 @@
    "field_en": "Number Theory",
    "name_en": "Integers",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The set combining natural numbers with zero and the negatives"
   },
   {
@@ -2625,7 +2915,9 @@
    "field_en": "Algebra",
    "name_en": "Complex numbers",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Numbers of the form a + bi built from reals and the imaginary unit i"
   },
   {
@@ -2643,7 +2935,9 @@
    "field_en": "Analysis",
    "name_en": "Euler's formula",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "e^{iθ} = cos θ + i sin θ, linking exponentials and trigonometry through complex numbers"
   },
   {
@@ -2661,7 +2955,9 @@
    "field_en": "Analytic Number Theory",
    "name_en": "Prime numbers",
    "epoch": "紀元前300年頃、ユークリッドは『原論』で素数が無限に存在することを証明した。有限個しかないと仮定して矛盾を導く背理法で、今もほぼそのまま通用する証明である。",
+   "epoch_en": "Around 300 BCE, Euclid proved in the Elements that infinitely many prime numbers exist. Assuming there are only finitely many leads to a contradiction—a proof that still holds almost unchanged today.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Integers greater than 1 divisible only by 1 and themselves; Euclid proved there are infinitely many of them"
   },
   {
@@ -2679,7 +2975,9 @@
    "field_en": "Analytic Number Theory",
    "name_en": "Prime number theorem",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "π(x) ~ x/ln x: the distribution of the primes is approximated by the natural logarithm"
   },
   {
@@ -2697,7 +2995,9 @@
    "field_en": "Analysis",
    "name_en": "Pi (π)",
    "epoch": "紀元前250年頃、アルキメデスは正96角形で円を挟み、3.1408 < π < 3.1429 を示した。円周率はその後、級数・積・連分数など解析学の到達点を測る物差しになっていく。",
+   "epoch_en": "Around 250 BCE, Archimedes bounded a circle with regular 96-gons to show 3.1408 < π < 3.1429. Pi later became a yardstick for measuring the reach of analysis through series, products, and continued fractions.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The ratio of a circle’s circumference to its diameter; Archimedes bounded it with polygons"
   },
   {
@@ -2715,7 +3015,9 @@
    "field_en": "Geometric Topology",
    "name_en": "Hyperbolic geometry",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A geometry with infinitely many parallels through a point, built by Lobachevsky and Bolyai by dropping Euclid’s fifth postulate"
   },
   {
@@ -2733,7 +3035,9 @@
    "field_en": "Thermodynamics",
    "name_en": "Entropy",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A state function introduced by Clausius from his analysis of the Carnot cycle; dS = δQ/T for reversible processes"
   },
   {
@@ -2751,7 +3055,9 @@
    "field_en": "Classical geometry",
    "name_en": "Pythagorean theorem",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "In a Euclidean right triangle, the squared hypotenuse equals the sum of the squares of the legs"
   },
   {
@@ -2769,7 +3075,9 @@
    "field_en": "Number theory / Classical geometry",
    "name_en": "Irrationality of √2",
    "epoch": "正方形の辺と対角線には、単位をいくら細かくしても共通の整数比が見つからなかった。幾何の中に、整数比では記述できない長さが現れた瞬間である。発見者と年は不確かで、伝承として残る。",
+   "epoch_en": "No matter how finely the unit was subdivided, no common integer ratio could be found between a square's side and its diagonal—the moment a length that cannot be expressed as an integer ratio appeared in geometry. The discoverer and date remain uncertain, preserved only in tradition.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The diagonal of a unit square is √2, which cannot be expressed as a ratio of integers"
   },
   {
@@ -2787,7 +3095,9 @@
    "field_en": "Classical geometry",
    "name_en": "Euclidean geometry (Elements)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A deductive system for plane and solid geometry, including the parallel postulate"
   },
   {
@@ -2805,7 +3115,9 @@
    "field_en": "Classical geometry",
    "name_en": "Conic sections",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Nondegenerate plane sections of a cone give circles, ellipses, parabolas and hyperbolas"
   },
   {
@@ -2823,7 +3135,9 @@
    "field_en": "Classical geometry / Analysis",
    "name_en": "Trigonometric functions",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Unit-circle coordinates (cos θ, sin θ) extend right-triangle ratios to periodic functions"
   },
   {
@@ -2841,7 +3155,9 @@
    "field_en": "Classical geometry",
    "name_en": "Spherical geometry and trigonometry",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Great circles are geodesics; the area of a spherical triangle is R²(A+B+C−π)"
   },
   {
@@ -2859,7 +3175,9 @@
    "field_en": "Analytic geometry",
    "name_en": "Analytic geometry (Cartesian coordinates)",
    "epoch": "1637年、デカルトの『幾何学』は曲線を方程式で調べる方法を示した。フェルマーも独立に同じ方法を育てていた。図形と代数が行き来できるようになり、幾何は「描くもの」から「計算するもの」へ変わり始める。",
+   "epoch_en": "In 1637, Descartes's La Géométrie showed how to study curves using equations, a method Fermat was also developing independently. Figures and algebra could now translate back and forth, and geometry began shifting from something drawn to something calculated.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Represents geometric loci by coordinates and algebraic equations"
   },
   {
@@ -2877,7 +3195,9 @@
    "field_en": "Analytic geometry",
    "name_en": "Analytic equations of conics",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Focus–directrix loci become quadratic equations; in polar form r = p/(1 + e cos θ)"
   },
   {
@@ -2895,7 +3215,9 @@
    "field_en": "Classical mechanics / Geometry",
    "name_en": "Conic orbits in the Kepler problem",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Orbits under an attractive inverse-square central force are conics focused at the force center"
   },
   {
@@ -2913,7 +3235,9 @@
    "field_en": "Analysis",
    "name_en": "Euler's sine product",
    "epoch": "1735年、オイラーは正弦関数の零点に着目した無限積から、整数の逆二乗の和が π²/6 になることを見いだした。バーゼル問題の解決である。現代の意味での厳密化は、後の数学者たちの仕事になる。",
+   "epoch_en": "In 1735, Euler used an infinite product built from the zeros of the sine function to find that the sum of the reciprocals of the squares is π²/6, solving the Basel problem. Making the argument rigorous in the modern sense was left to later mathematicians.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "sin x/x equals the product over n≥1 of (1 − x²/(n²π²))"
   },
   {
@@ -2931,7 +3255,9 @@
    "field_en": "Analytic geometry / Complex analysis",
    "name_en": "Complex plane and modulus",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Maps a+bi to the point (a,b); the modulus is the distance √(a²+b²) from the origin"
   },
   {
@@ -2949,7 +3275,9 @@
    "field_en": "Geometry",
    "name_en": "Riemannian geometry",
    "epoch": "1854年、リーマンの就職講演。候補の題を3つ出したところ、ガウスが選んだのは本人がいちばん準備していなかった幾何の題だった。その場で語られた「多様体と計量」の考えが、曲がった空間の幾何すべての出発点になる。",
+   "epoch_en": "In 1854, for his habilitation lecture, Riemann submitted three candidate topics, and Gauss chose the geometry topic he had prepared the least. The ideas of \"manifold and metric\" presented there became the starting point for all geometry of curved spaces.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Geometry of spaces with a metric at each point, measuring curvature from the inside"
   },
   {
@@ -2967,7 +3295,9 @@
    "field_en": "Differential geometry",
    "name_en": "Gauss's Theorema Egregium",
    "epoch": "1827年、ハノーファーの測量を率いた経験を持つガウスは、「曲面の曲率は、曲面の外に出なくても、曲面の中の測量だけで決まる」と気づいた。驚異の定理である。曲がり方は、住人にも測れる。",
+   "epoch_en": "In 1827, drawing on his experience leading the survey of Hanover, Gauss realized that the curvature of a surface is determined solely by measurements within the surface, without leaving it—his Theorema Egregium. Even inhabitants of the surface can measure how it curves.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Gaussian curvature is determined by measurements within the surface alone"
   },
   {
@@ -2985,7 +3315,9 @@
    "field_en": "Differential geometry",
    "name_en": "Gauss–Bonnet theorem",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The total curvature of a closed surface equals 2π times its Euler characteristic"
   },
   {
@@ -3003,7 +3335,9 @@
    "field_en": "Topology",
    "name_en": "Euler characteristic",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "V − E + F, a number unchanged by continuous deformation"
   },
   {
@@ -3021,7 +3355,9 @@
    "field_en": "Geometry",
    "name_en": "Projective geometry",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Geometry with points at infinity, studying properties invariant under projection"
   },
   {
@@ -3039,7 +3375,9 @@
    "field_en": "Geometry",
    "name_en": "Erlangen program",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Klein's principle: a geometry is the study of invariants of a transformation group"
   },
   {
@@ -3057,7 +3395,9 @@
    "field_en": "Mathematical Physics",
    "name_en": "Minkowski spacetime",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Special relativity recast as the flat four-dimensional geometry of space and time"
   },
   {
@@ -3075,7 +3415,9 @@
    "field_en": "Differential geometry",
    "name_en": "Contracted Bianchi identity",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The divergence of the Einstein tensor vanishes identically"
   },
   {
@@ -3093,7 +3435,9 @@
    "field_en": "Gravity / Quantum field theory",
    "name_en": "Hawking radiation and black-hole entropy",
    "epoch": "1974年、ホーキングは「ブラックホールは爆発する？」と題した論文で、黒いはずの穴が量子効果で熱放射を放つという予想外の結論を発表した。地平面の面積がエントロピーに対応するという見方も、このときに形になった。",
+   "epoch_en": "In 1974, in a paper titled \"Black hole explosions?\", Hawking published the unexpected conclusion that black holes emit thermal radiation through quantum effects. The view that horizon area corresponds to entropy also took shape at this time.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Black holes radiate at a temperature set by surface gravity and carry entropy equal to a quarter of the horizon area"
   },
   {
@@ -3111,7 +3455,9 @@
    "field_en": "Algebraic geometry / Topology",
    "name_en": "K3 surface",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A basic compact complex surface; its Euler characteristic is 24"
   },
   {
@@ -3129,7 +3475,9 @@
    "field_en": "Group theory / Geometry",
    "name_en": "Icosahedral group and icosians",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The rotation group A₅ of the icosahedron and its binary double cover among the quaternions"
   },
   {
@@ -3147,7 +3495,9 @@
    "field_en": "Gravitation",
    "name_en": "Lovelock's theorem",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "In 4D, the only local second-order metric field equations are Einstein’s with a cosmological term"
   },
   {
@@ -3165,7 +3515,9 @@
    "field_en": "Geometric Topology",
    "name_en": "Buffon's needle",
    "epoch": "1777年、ビュフォンは「平行線の引かれた床に針を落とす」という遊びのような問題から、円周率 π が交差確率に現れることを示した。図形と確率が出会う幾何確率の幕開けで、後の乱数シミュレーション（モンテカルロ法）の先駆けでもある。",
+   "epoch_en": "In 1777, Buffon showed from a playful problem—dropping a needle onto a floor ruled with parallel lines—that π appears in the crossing probability. It marked the beginning of geometric probability, where figures meet chance, and foreshadowed later random-number simulations (Monte Carlo methods).",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Classical geometric probability problem where the needle-crossing probability 2l/(πd) yields π"
   },
   {
@@ -3183,7 +3535,9 @@
    "field_en": "Computational Physics",
    "name_en": "Monte Carlo method",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Numerical method using random sampling to evaluate integrals, probabilities, and statistical sums"
   },
   {
@@ -3201,7 +3555,9 @@
    "field_en": "Analytic Number Theory",
    "name_en": "Ramanujan’s π formulas",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Rapidly converging series for 1/π derived from modular forms and singular moduli"
   },
   {
@@ -3219,7 +3575,9 @@
    "field_en": "Number Theory",
    "name_en": "Golden ratio φ = (1+√5)/2",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Algebraic number defined by the extreme and mean ratio, the positive root of x² − x − 1 = 0"
   },
   {
@@ -3237,7 +3595,9 @@
    "field_en": "Number Theory",
    "name_en": "Fibonacci numbers F_n",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Integer sequence defined by F_{n+1} = F_n + F_{n−1}, whose consecutive ratios converge to φ"
   },
   {
@@ -3255,7 +3615,9 @@
    "field_en": "Discrete Geometry",
    "name_en": "Platonic solids",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The five convex regular polyhedra in 3D Euclidean space"
   },
   {
@@ -3273,7 +3635,9 @@
    "field_en": "Discrete Geometry",
    "name_en": "Kepler conjecture (3D sphere packing)",
    "epoch": "1611年、ケプラーは「八百屋のオレンジの積み方が一番密度が高いはずだ」という予想を記した。その証明には387年と計算機の力を要した（ヘールズ、1998／2017）。不思議なことに8次元と24次元では、モジュラー形式によってずっと美しく解かれている。",
+   "epoch_en": "In 1611, Kepler wrote down the conjecture that a greengrocer's stacking of oranges must be the densest possible. Its proof took 387 years and computer assistance (Hales, 1998/2017). Remarkably, in 8 and 24 dimensions, the problem is solved far more cleanly via modular forms.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Theorem that the densest 3D sphere packing has density π/(3√2)"
   },
   {
@@ -3291,7 +3655,9 @@
    "field_en": "Discrete Geometry",
    "name_en": "Fractals and self-similarity",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Geometric structures with self-similarity across scales and non-integer dimension"
   },
   {
@@ -3309,7 +3675,9 @@
    "field_en": "Analysis",
    "name_en": "Hausdorff dimension",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Measure-theoretic dimension rigorously extending dimension to non-integer values"
   },
   {
@@ -3327,7 +3695,9 @@
    "field_en": "Geometric Topology",
    "name_en": "Knot theory",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Study of topological equivalence classes and invariants of closed curves in 3-space"
   },
   {
@@ -3345,7 +3715,9 @@
    "field_en": "Geometric Topology",
    "name_en": "Figure-eight knot 4₁ and hyperbolic volume",
    "epoch": "1978年、サーストンは8の字結び目のまわりの空間に、双曲幾何という曲がった空間の物差しが入ることを示した。ただのひもの輪に見えた結び目が、双曲体積という厳密な数の不変量を持ち、やがて量子トポロジーの理論へ直結していく。",
+   "epoch_en": "In 1978, Thurston showed that the space around the figure-eight knot admits the curved geometry of hyperbolic space. What looked like a simple loop of string turned out to carry an exact numerical invariant—its hyperbolic volume—connecting directly to quantum topology.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The simplest hyperbolic knot, whose complement is a complete hyperbolic 3-manifold (volume ≈ 2.02988)"
   },
   {
@@ -3363,7 +3735,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Dalton's atomic theory (law of multiple proportions)",
    "epoch": "1803年、ドルトンは目に見えない原子に「重さの比」という数字を与えた。化合物を作る元素の質量比が簡単な整数になる事実から、原子の存在と結合の規則が一気に定量的な科学へ引き上げられた。",
+   "epoch_en": "In 1803 Dalton gave invisible atoms a number: relative weights. From the fact that elements combine in simple whole-number mass ratios, the existence of atoms and the rules of combination became quantitative science.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Matter consists of indivisible atoms with characteristic masses combining in simple integer ratios"
   },
   {
@@ -3381,7 +3755,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Avogadro's law",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules"
   },
   {
@@ -3399,7 +3775,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Ideal gas law",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Equation of state PV = nRT unifying Boyle's, Charles's, and Avogadro's laws"
   },
   {
@@ -3417,7 +3795,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Faraday's laws of electrolysis",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The amount of substance altered at an electrode is proportional to the total electric charge and the equivalent weight"
   },
   {
@@ -3435,7 +3815,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Atomic mass",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Relative atomic mass scaled to carbon-12 = 12, and the unified atomic mass unit u"
   },
   {
@@ -3453,7 +3835,9 @@
    "field_en": "Fundamental Constants",
    "name_en": "Avogadro constant N_A",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Number of constituent particles per mole (6.02214076×10²³ mol⁻¹), bridging micro and macro scales"
   },
   {
@@ -3471,7 +3855,9 @@
    "field_en": "Fundamental Constants",
    "name_en": "Gas constant R",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Molar proportionality constant in PV = nRT, equal to N_A k_B"
   },
   {
@@ -3489,7 +3875,9 @@
    "field_en": "Fundamental Constants",
    "name_en": "Faraday constant F",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Electric charge carried by one mole of electrons, F = N_A e"
   },
   {
@@ -3507,7 +3895,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Mole (SI base unit)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "SI base unit of amount of substance, defined since 2019 by fixing the numerical value of N_A"
   },
   {
@@ -3525,7 +3915,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Molar mass",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Mass per mole of a substance, M = N_A m_a = A_r M_u, converting atomic mass to macroscopic mass"
   },
   {
@@ -3543,7 +3935,9 @@
    "field_en": "Atomic Physics",
    "name_en": "Moseley's law",
    "epoch": "1913年、元素の順番は原子量の大小だけでは決まらなかった。モーズリーは特性X線の規則的な系列が原子番号を測る物差しになることを示し、周期表に物理的な順序を与えた。",
+   "epoch_en": "In 1913 the order of the elements turned out not to be set by atomic weight alone. Moseley showed that the regular series of characteristic X-rays measures atomic number, giving the periodic table a physical ordering.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The square root of characteristic X-ray frequency is approximately linear in atomic number"
   },
   {
@@ -3561,7 +3955,9 @@
    "field_en": "Quantum Chemistry",
    "name_en": "Electron configuration",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Ground-state orbital occupation subject to electron interactions and exclusion"
   },
   {
@@ -3579,7 +3975,9 @@
    "field_en": "Atomic Physics",
    "name_en": "Ionization energy",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Energy needed to remove an electron from a ground-state gas-phase atom"
   },
   {
@@ -3597,7 +3995,9 @@
    "field_en": "Atomic Physics",
    "name_en": "Electron affinity",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Energy released on adding an electron to a gas-phase neutral atom"
   },
   {
@@ -3615,7 +4015,9 @@
    "field_en": "Chemical Bonding",
    "name_en": "Covalent bond",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Bonding through shared or delocalized electrons"
   },
   {
@@ -3633,7 +4035,9 @@
    "field_en": "Chemical Bonding",
    "name_en": "Ionic bond",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Bonding dominated by electrostatic attraction between oppositely charged ions"
   },
   {
@@ -3651,7 +4055,9 @@
    "field_en": "Chemical Bonding",
    "name_en": "Octet rule",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Empirical tendency of many main-group atoms to attain eight valence electrons"
   },
   {
@@ -3669,7 +4075,9 @@
    "field_en": "Quantum Chemistry",
    "name_en": "Molecular-orbital bond order",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Half the difference between bonding and antibonding electron populations in the simple MO model"
   },
   {
@@ -3687,7 +4095,9 @@
    "field_en": "Chemical Bonding",
    "name_en": "Pauling electronegativity",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Relative electron-attracting ability inferred from excess bond dissociation energy"
   },
   {
@@ -3705,7 +4115,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Bond dissociation energy",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Energy for a specified gas-phase bond dissociation; distinguish electronic D_e from zero-point-corrected D_0"
   },
   {
@@ -3723,7 +4135,9 @@
    "field_en": "Quantum Chemistry",
    "name_en": "Mulliken electronegativity",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Electronegativity defined as the mean of ionization energy and electron affinity, χ = (I + EA)/2"
   },
   {
@@ -3741,7 +4155,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Born–Haber cycle",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Thermochemical cycle relating formation enthalpy to atomization, ionization, electron attachment and lattice enthalpy"
   },
   {
@@ -3759,7 +4175,9 @@
    "field_en": "Solid-State Physics",
    "name_en": "Electronic band theory",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Electronic states in a periodic potential form bands; their occupancy helps explain conduction"
   },
   {
@@ -3777,7 +4195,9 @@
    "field_en": "Chemical Bonding",
    "name_en": "Metallic bonding",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Cohesion associated with valence electrons delocalized over many atomic cores"
   },
   {
@@ -3795,7 +4215,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "van 't Hoff equation",
    "epoch": "1884年、ファントホッフは平衡定数が温度でどうずれるかを一本の式で決めた。化学に熱力学を持ち込んだ業績で、1901年、第1回のノーベル化学賞を受けている。",
+   "epoch_en": "In 1884 van 't Hoff wrote a single equation for how the equilibrium constant shifts with temperature. For bringing thermodynamics into chemistry, he received the first Nobel Prize in Chemistry in 1901.",
    "nobel": "ノーベル賞: 1901年 化学賞 ヤコブス・ヘンリクス・ファントホッフ（化学熱力学の法則と溶液の浸透圧の発見。第1回の化学賞）",
+   "nobel_en": "Nobel Prize: Chemistry 1901, Jacobus Henricus van 't Hoff (the laws of chemical dynamics and osmotic pressure in solutions; the first Chemistry prize)",
    "desc_en": "Temperature dependence of the equilibrium constant: d ln K/dT = ΔH°/(RT²)"
   },
   {
@@ -3813,7 +4235,9 @@
    "field_en": "Chemical Kinetics",
    "name_en": "Law of mass action",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "At equilibrium, forward and reverse rates balance, fixing a ratio of concentration products (Guldberg–Waage)"
   },
   {
@@ -3831,7 +4255,9 @@
    "field_en": "Thermodynamics",
    "name_en": "Third law of thermodynamics (Nernst heat theorem)",
    "epoch": "1906年、ネルンストは「熱を測るだけで化学反応の行き先を計算したい」と考えた。そのために絶対零度のエントロピーを0と定め、熱力学第三法則が生まれた。",
+   "epoch_en": "In 1906 Nernst wanted to compute the direction of chemical reactions from heat measurements alone. To do so he set the entropy at absolute zero to zero, and the third law of thermodynamics was born.",
    "nobel": "ノーベル賞: 1920年 化学賞 ヴァルター・ネルンスト（熱化学への貢献）",
+   "nobel_en": "Nobel Prize: Chemistry 1920, Walther Nernst (contributions to thermochemistry)",
    "desc_en": "As T → 0 the entropy of a perfect crystal approaches zero; lets equilibrium constants be computed from calorimetric data alone"
   },
   {
@@ -3849,7 +4275,9 @@
    "field_en": "Solution Chemistry",
    "name_en": "Ion product of water K_w",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Equilibrium constant of water autoionization; about 1.0×10⁻¹⁴ at 25 °C, which puts neutrality at pH 7"
   },
   {
@@ -3867,7 +4295,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Debye–Hückel theory",
    "epoch": null,
+   "epoch_en": null,
    "nobel": "ノーベル賞: 1936年 化学賞 ペーター・デバイ（双極子モーメントと、気体におけるX線・電子線回折の研究。デバイ・ヒュッケル理論そのものへの授賞ではない）",
+   "nobel_en": "Nobel Prize: Chemistry 1936, Peter Debye (dipole moments and the diffraction of X-rays and electrons in gases; not awarded for the Debye–Hückel theory itself)",
    "desc_en": "Computes activity coefficients from the ionic atmosphere obtained by combining the Boltzmann distribution with Poisson’s equation"
   },
   {
@@ -3885,7 +4315,9 @@
    "field_en": "Physical Chemistry",
    "name_en": "Butler–Volmer equation",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Electrode current depends exponentially on overpotential; where reaction kinetics meets electrochemistry"
   },
   {
@@ -3903,7 +4335,9 @@
    "field_en": "Structural Spectroscopy",
    "name_en": "Beer–Lambert law",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Absorbance is proportional to concentration and path length; transmitted light decays exponentially"
   },
   {
@@ -3921,7 +4355,9 @@
    "field_en": "Atomic Physics",
    "name_en": "Einstein coefficients A and B",
    "epoch": "1916年、アインシュタインは光について3つの過程を並べた。光を吸う、自然に光を出す、光に促されて出す。この釣り合いからプランクの放射則が導かれ、後のレーザーの種もここに現れた。",
+   "epoch_en": "In 1916 Einstein lined up three processes for light: absorbing it, emitting it spontaneously, and emitting it when prompted by light. From their balance Planck's radiation law follows, and the seed of the laser appears here too.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Coefficients of spontaneous emission, stimulated emission and absorption; tie spectral intensities to thermal radiation"
   },
   {
@@ -3939,7 +4375,9 @@
    "field_en": "Quantum Chemistry",
    "name_en": "Franck–Condon principle",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Nuclei barely move during an electronic transition; vibronic band intensities follow vibrational wavefunction overlaps"
   },
   {
@@ -3957,7 +4395,9 @@
    "field_en": "Probability Theory",
    "name_en": "Kolmogorov probability axioms",
    "epoch": "1933年、コルモゴロフは事象と確率を集合と測度の公理で書き直した。賭けの有限な計算から連続分布や確率過程まで、確率のすべてが共通の数学で扱えるようになった。",
+   "epoch_en": "In 1933 Kolmogorov rewrote events and probability in the axioms of sets and measure. From finite calculations of gambling to continuous distributions and stochastic processes, all of probability came to be handled by one mathematics.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A probability space has a nonnegative countably additive measure of total mass one"
   },
   {
@@ -3975,7 +4415,9 @@
    "field_en": "Probability Theory",
    "name_en": "Expected value",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Probability-weighted mean of an integrable random variable"
   },
   {
@@ -3993,7 +4435,9 @@
    "field_en": "Probability Theory",
    "name_en": "Variance",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Second central moment E[(X−E[X])²], when finite"
   },
   {
@@ -4011,7 +4455,9 @@
    "field_en": "Probability Theory",
    "name_en": "Bernoulli distribution",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A binary outcome with probabilities p and 1−p"
   },
   {
@@ -4029,7 +4475,9 @@
    "field_en": "Probability Theory",
    "name_en": "Binomial distribution",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Number of successes in n independent Bernoulli trials"
   },
   {
@@ -4047,7 +4495,9 @@
    "field_en": "Probability Theory",
    "name_en": "Poisson distribution",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Count distribution with mass e^(−λ) λ^k/k!"
   },
   {
@@ -4065,7 +4515,9 @@
    "field_en": "Analysis",
    "name_en": "Gaussian integral",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Integral of exp(−x²/2) over the real line equals √(2π)"
   },
   {
@@ -4083,7 +4535,9 @@
    "field_en": "Probability Theory",
    "name_en": "Normal distribution",
    "epoch": "1733年、ド・モアブルは二項分布の組合せ計算の中から釣鐘形の曲線を得た。後にラプラスが一般化し、ガウスが観測誤差の理論へ結びつけて、正規分布は「ありふれた分布」の王座につく。",
+   "epoch_en": "In 1733 de Moivre obtained the bell-shaped curve from the combinatorics of the binomial distribution. Laplace generalized it and Gauss tied it to the theory of observation errors, enthroning the normal distribution as the king of common distributions.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Bell-shaped continuous distribution with mean μ and variance σ²"
   },
   {
@@ -4101,7 +4555,9 @@
    "field_en": "Probability Theory",
    "name_en": "Law of large numbers",
    "epoch": "1713年、ヤコブ・ベルヌーイは『推測術』で、試行を増やせば経験の頻度は真の確率へ近づくことを示した。偶然のばらつきの中から法則を取り出す、統計学の出発点である。",
+   "epoch_en": "In 1713, in Ars Conjectandi, Jacob Bernoulli showed that as trials multiply, observed frequencies approach the true probability. It is the starting point of statistics: extracting law from the scatter of chance.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Sample means converge to the expectation under suitable iid integrability assumptions"
   },
   {
@@ -4119,7 +4575,9 @@
    "field_en": "Probability Theory",
    "name_en": "Central limit theorem",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Standardized iid sums converge in distribution to a standard normal law under finite positive variance"
   },
   {
@@ -4137,7 +4595,9 @@
    "field_en": "Probability / Number Theory",
    "name_en": "Zeta distribution",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A distribution on positive integers with mass n^(−s)/ζ(s), s>1"
   },
   {
@@ -4155,7 +4615,9 @@
    "field_en": "Probability / Number Theory",
    "name_en": "Coprime pair density",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Limiting probability 6/π² for two independent uniform integers to be coprime"
   },
   {
@@ -4173,7 +4635,9 @@
    "field_en": "Statistics",
    "name_en": "Theory of errors and least squares",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Estimation by minimising the sum of squared observational errors; published by Legendre (1805) and grounded in probability by Gauss (1809)"
   },
   {
@@ -4191,7 +4655,9 @@
    "field_en": "Statistics",
    "name_en": "Likelihood function and maximum likelihood estimation",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Estimation principle maximising the likelihood L(θ) = p(x|θ) over model parameters (Fisher)"
   },
   {
@@ -4209,7 +4675,9 @@
    "field_en": "Probability Theory",
    "name_en": "Markov chain",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A random process whose next state depends only on the current one; introduced to show the law of large numbers holds for dependent variables"
   },
   {
@@ -4227,7 +4695,9 @@
    "field_en": "Probability Theory",
    "name_en": "Random walk",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A process that adds an independent random step each time; after n steps the spread grows like √n"
   },
   {
@@ -4245,7 +4715,9 @@
    "field_en": "Statistical Mechanics",
    "name_en": "Brownian motion theory (Einstein relation)",
    "epoch": "1905年、花粉の中の粒がふらふらと動くのは、水の分子がぶつかっているからだ。アインシュタインの式を手にペランが粒の動きを追い、原子は仮説から測れる事実になった。",
+   "epoch_en": "In 1905 the jitter of grains in pollen turned out to be collisions with water molecules. With Einstein's equations in hand, Perrin tracked the grains' motion, and atoms passed from hypothesis to measurable fact.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A particle's mean squared displacement grows linearly in time with D = k_B T/(6πηa); made the reality of atoms measurable"
   },
   {
@@ -4263,7 +4735,9 @@
    "field_en": "Statistical Mechanics",
    "name_en": "Maxwell distribution",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Velocity distribution of gas molecules, each component normally distributed; the first statistical law in physics"
   },
   {
@@ -4281,7 +4755,9 @@
    "field_en": "Information Theory",
    "name_en": "Principle of maximum entropy",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Choose the least biased distribution consistent with the known constraints (Jaynes)"
   },
   {
@@ -4299,7 +4775,9 @@
    "field_en": "Probability Theory",
    "name_en": "Conditional probability",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Probability of event A given B has occurred, defined as P(A|B) = P(A∩B)/P(B)"
   },
   {
@@ -4317,7 +4795,9 @@
    "field_en": "Probability Theory",
    "name_en": "Bayes' theorem",
    "epoch": "1763年、「結果から原因の確率を逆算する」道が開かれた。ベイズの死後にプライスが公表したこの定理が、現代の統計・AI・科学的推論を支える逆確率の原点になった。",
+   "epoch_en": "In 1763 a path opened to work backward from results to the probability of causes. Published by Price after Bayes's death, this theorem became the origin of inverse probability, underpinning modern statistics, AI and scientific inference.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Identity relating conditional and marginal probabilities, P(A|B) = P(B|A)P(A)/P(B)"
   },
   {
@@ -4335,7 +4815,9 @@
    "field_en": "Statistics",
    "name_en": "Bayesian inference",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Statistical inference framework updating prior beliefs to a posterior distribution via Bayes’ theorem"
   },
   {
@@ -4353,7 +4835,9 @@
    "field_en": "Statistics",
    "name_en": "Fisher information",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Variance of the score function, measuring the information data carries about a parameter θ"
   },
   {
@@ -4371,7 +4855,9 @@
    "field_en": "Information Theory",
    "name_en": "Kullback–Leibler divergence",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Relative entropy D_KL(P||Q) measuring the directed information divergence between two distributions"
   },
   {
@@ -4389,7 +4875,9 @@
    "field_en": "Statistics",
    "name_en": "Cramér–Rao bound",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Fundamental lower bound: any unbiased estimator has variance at least 1/I(θ)"
   },
   {
@@ -4407,7 +4895,9 @@
    "field_en": "Computational Physics",
    "name_en": "Markov chain Monte Carlo (MCMC)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Sampling method constructing a Markov chain whose stationary distribution matches a target distribution"
   },
   {
@@ -4425,7 +4915,9 @@
    "field_en": "Measurement & Units",
    "name_en": "International System of Units (SI)",
    "epoch": "1960年に誕生した国際単位系は、2019年5月20日の全面改訂で7つの基本単位すべてを光速 c・プランク定数 h・素電荷 e・ボルツマン定数 k_B・アボガドロ定数 N_A など不変の自然定数に結びつけ、「すべての時代・すべての人のための単位」を完成させた。",
+   "epoch_en": "The International System of Units, born in 1960, completed its redefinition on 20 May 2019: all seven base units were tied to invariant constants of nature — c, h, e, k_B, N_A and others — realizing a system 'for all times, for all peoples'.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "International metric system named in 1960 and completely redefined in 2019 solely in terms of fundamental physical constants."
   },
   {
@@ -4443,7 +4935,9 @@
    "field_en": "Measurement & Units",
    "name_en": "Metre (unit of length)",
    "epoch": "フランス革命期に「地球の子午線の4000万分の1」という自然基準で生まれたメートルは、白金イリジウム原器と原子スペクトルを経て、1983年に宇宙の最高速度 c によって定義される普遍の物差しへと到達した。",
+   "epoch_en": "Born in the French Revolution as one forty-millionth of the Earth's meridian, the metre passed through a platinum-iridium prototype and atomic spectra before arriving, in 1983, at a universal measure defined by c, the universe's top speed.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Base unit of length evolving from the 1791 meridian survey and prototype bar to the 1983 definition via the speed of light c."
   },
   {
@@ -4461,7 +4955,9 @@
    "field_en": "Measurement & Units",
    "name_en": "Kilogram (unit of mass)",
    "epoch": "130年間パリ郊外の金庫に守られてきた「国際キログラム原器」は、わずかな質量変動が問題視され、2019年にプランク定数 h の固定値による定義へ交代した。人類史上初めて「人工物」に頼る基本単位が姿を消した。",
+   "epoch_en": "For 130 years the international prototype of the kilogram sat guarded in a vault near Paris. Its slight mass drift became a problem, and in 2019 it gave way to a definition fixing the Planck constant h — the last base unit defined by an artifact disappeared.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Base unit of mass transitioning from the 1889 international prototype to the 2019 definition fixing the Planck constant h."
   },
   {
@@ -4479,7 +4975,9 @@
    "field_en": "Measurement & Units",
    "name_en": "Second (unit of time)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Base unit of time redefined in 1967 from Earth's rotation to the hyperfine transition frequency of caesium-133."
   },
   {
@@ -4497,7 +4995,9 @@
    "field_en": "Measurement & Units",
    "name_en": "Atomic clock",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Precision timekeeping standard using atomic hyperfine transitions, enabling the 1967 definition of the second."
   },
   {
@@ -4515,7 +5015,9 @@
    "field_en": "Metrology",
    "name_en": "Kelvin",
    "epoch": "氷・水・水蒸気が共存する一点を温度の基準にした。2019年、基準は物質の状態から自然定数k_Bの固定値へ移った。",
+   "epoch_en": "A single point where ice, water and steam coexist became the reference for temperature. In 2019 the reference moved from a state of matter to a fixed value of the natural constant k_B.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "SI temperature unit: from the water triple point to fixed k_B in 2019."
   },
   {
@@ -4533,7 +5035,9 @@
    "field_en": "Metrology",
    "name_en": "Triple point of water (former kelvin reference)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Former defining reference at 273.16 K, now experimentally determined."
   },
   {
@@ -4551,7 +5055,9 @@
    "field_en": "Metrology",
    "name_en": "Ampere",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "SI current unit: from parallel-wire force to fixed elementary charge in 2019."
   },
   {
@@ -4569,7 +5075,9 @@
    "field_en": "Electromagnetism / Metrology",
    "name_en": "Parallel-wire force (former ampere reference)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Former current standard based on force per length between ideal parallel wires."
   },
   {
@@ -4587,7 +5095,9 @@
    "field_en": "Metrology",
    "name_en": "Candela",
    "epoch": "高温の標準光源から単色光の放射強度へ基準を移した。人の目の感度を反映する単位を物理的な放射パワーと結びつけた。",
+   "epoch_en": "The reference moved from a hot standard light source to the radiant intensity of monochromatic light. This unit, which reflects the sensitivity of the human eye, was tied to physical radiant power.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Luminous intensity of one candela at 540 THz corresponds to 1/683 W/sr."
   },
   {
@@ -4605,7 +5115,9 @@
    "field_en": "Photometry / Metrology",
    "name_en": "Luminous efficacy constant K_cd",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Exactly 683 lm/W at 540 THz; other wavelengths require photopic weighting."
   },
   {
@@ -4623,7 +5135,9 @@
    "field_en": "Metrology",
    "name_en": "Molar mass constant",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "M_u=N_A m_u; no longer exactly 1 g/mol since 2019."
   },
   {
@@ -4641,7 +5155,9 @@
    "field_en": "Metrology",
    "name_en": "Radian",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Plane angle s/r; a dimensionless derived SI unit since the 1995 classification."
   },
   {
@@ -4659,7 +5175,9 @@
    "field_en": "Metrology",
    "name_en": "Steradian",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Solid angle A/r² on a sphere; a dimensionless derived SI unit."
   },
   {
@@ -4677,7 +5195,9 @@
    "field_en": "Thermodynamics",
    "name_en": "First law of thermodynamics",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Heat and work are both transfers of energy; the change in internal energy is ΔU = Q − W"
   },
   {
@@ -4695,7 +5215,9 @@
    "field_en": "Experimental Physics",
    "name_en": "Joule's paddle-wheel experiment",
    "epoch": "ジュールはおもりの落下で羽根車を回し、水の温度が上がる量を測った。熱は物質ではなく、仕事と交換できるエネルギーだという見方がここで固まった。",
+   "epoch_en": "Joule turned a paddle wheel with falling weights and measured how much the water warmed. Here the view took hold that heat is not a substance but energy exchangeable with work.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Falling weights stir water; the ratio of work to temperature rise gives the mechanical equivalent of heat"
   },
   {
@@ -4713,7 +5235,9 @@
    "field_en": "Fundamental Constants",
    "name_en": "Mechanical equivalent of heat",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Work equivalent of one calorie; Joule's 1850 value ≈ 4.15 J/cal, now fixed by definition (1 cal_th = 4.184 J)"
   },
   {
@@ -4731,7 +5255,9 @@
    "field_en": "Experimental Physics",
    "name_en": "Cavendish torsion-balance experiment",
    "epoch": "キャヴェンディッシュは物置ほどの小屋で、鉛の球どうしのかすかな引力をねじれ秤で測った。彼が求めたのは「地球の重さ」で、そこから初めて重力定数 G に数字が付いた。",
+   "epoch_en": "In a shed-like room Cavendish measured the faint attraction between lead balls with a torsion balance. What he sought was 'the weight of the Earth'; from it, the gravitational constant G first received a number.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Measured the attraction between lead spheres with a torsion balance; gave Earth's mean density and the first experimental value of G"
   },
   {
@@ -4749,7 +5275,9 @@
    "field_en": "Experimental Physics",
    "name_en": "Millikan oil-drop experiment",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Showed that the charges on oil drops are integer multiples of one unit and measured that unit"
   },
   {
@@ -4767,7 +5295,9 @@
    "field_en": "Experimental Physics",
    "name_en": "Foucault pendulum",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Its plane of swing turns with period (1 sidereal day)/sin φ, showing Earth's rotation from the ground"
   },
   {
@@ -4785,7 +5315,9 @@
    "field_en": "Experimental Physics",
    "name_en": "Stern–Gerlach experiment",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A beam of silver atoms in an inhomogeneous magnetic field splits into two discrete beams rather than a continuum"
   },
   {
@@ -4803,7 +5335,9 @@
    "field_en": "Experimental Physics",
    "name_en": "Rutherford scattering",
    "epoch": "金箔に当てたα粒子が、まれに真後ろへはね返った。ラザフォードは「ティッシュペーパーに砲弾を撃ったら跳ね返ってきたようだ」と言い、原子の中心に小さく重い核があると結論した。",
+   "epoch_en": "Alpha particles fired at gold foil occasionally bounced straight back. Rutherford said it was like a shell rebounding from tissue paper, and concluded that the atom has a small, heavy nucleus at its center.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Large-angle scattering of alpha particles revealed a small heavy nucleus; cross section ∝ 1/sin⁴(θ/2)"
   },
   {
@@ -4821,7 +5355,9 @@
    "field_en": "History of Technology / Heat Engines",
    "name_en": "Watt steam engine",
    "epoch": "シリンダーを毎回冷やすという無駄を、別の凝縮器に蒸気を送ることで減らした。効率への工夫が、後の熱機関理論の問いを準備した。",
+   "epoch_en": "The waste of cooling the cylinder every stroke was cut by sending the steam to a separate condenser. This attention to efficiency prepared the questions that the theory of heat engines would later take up.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Separate condenser avoids repeated cooling of the working cylinder."
   },
   {
@@ -4839,7 +5375,9 @@
    "field_en": "Thermodynamics / Heat Engines",
    "name_en": "Otto cycle",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Air-standard cycle with isentropic compression and expansion and constant-volume heat transfer."
   },
   {
@@ -4857,7 +5395,9 @@
    "field_en": "History of Technology / Heat Engines",
    "name_en": "Otto four-stroke engine",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Practical four-stroke compression and spark-ignition engine demonstrated in 1876."
   },
   {
@@ -4875,7 +5415,9 @@
    "field_en": "History of Technology / Heat Engines",
    "name_en": "Diesel engine",
    "epoch": "カルノーが描いた理想効率を工学の目標にしたディーゼルは、空気を強く圧縮する新しい熱機関を構想した。1897年の成功機は最初の理想案とは異なる実用解だった。",
+   "epoch_en": "Diesel, who had taken Carnot's ideal efficiency as an engineering goal, conceived a new heat engine compressing air strongly. The successful engine of 1897 was a practical solution different from his first ideal plan.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Compression-ignition engine; patented in 1893 and demonstrated successfully in 1897."
   },
   {
@@ -4893,7 +5435,9 @@
    "field_en": "Thermodynamics / Heat Engines",
    "name_en": "Diesel cycle",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Air-standard cycle with isentropic compression/expansion, constant-pressure heat addition and constant-volume rejection."
   },
   {
@@ -4911,7 +5455,9 @@
    "field_en": "Thermodynamics / Heat Engines",
    "name_en": "Rankine cycle",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Vapor power cycle with liquid pumping, heat addition, expansion and condensation."
   },
   {
@@ -4929,7 +5475,9 @@
    "field_en": "History of Technology / Heat Engines",
    "name_en": "Parsons steam turbine generator",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The 1884 steam turbine generator developed by Charles Parsons."
   },
   {
@@ -4947,7 +5495,9 @@
    "field_en": "Relativity",
    "name_en": "Mass–energy equivalence",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The rest energy of a body is E = mc²; a loss of mass appears as released energy"
   },
   {
@@ -4965,7 +5515,9 @@
    "field_en": "Nuclear Physics",
    "name_en": "Semi-empirical mass formula",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Treats the nucleus as a charged liquid drop; binding energy from volume, surface, Coulomb, asymmetry and pairing terms"
   },
   {
@@ -4983,7 +5535,9 @@
    "field_en": "Nuclear Physics",
    "name_en": "Discovery of nuclear fission",
    "epoch": "ハーンとシュトラスマンはウランに中性子を当てた後にバリウムを見つけた。亡命中のマイトナーとフリッシュは雪の中を歩きながら、核が二つに割れ約200 MeVが出ると計算した。",
+   "epoch_en": "Hahn and Strassmann found barium after bombarding uranium with neutrons. In exile, Meitner and Frisch, walking in the snow, calculated that the nucleus had split in two, releasing about 200 MeV.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Barium found after neutron irradiation of uranium (Hahn & Strassmann, 1938); interpreted by Meitner & Frisch as splitting releasing ~200 MeV (1939)"
   },
   {
@@ -5001,7 +5555,9 @@
    "field_en": "Reactor Physics",
    "name_en": "Chain reaction and criticality (multiplication factor k)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Ratio k of neutrons in one generation to the previous; k = 1 is critical, k > 1 makes the chain reaction grow"
   },
   {
@@ -5019,7 +5575,9 @@
    "field_en": "History of Technology / Nuclear Power",
    "name_en": "Chicago Pile-1",
    "epoch": "シカゴ大学の観客席の下のスカッシュコートで、黒鉛とウランの山が臨界に達した。人類が初めて核の連鎖反応を制御した日だった。",
+   "epoch_en": "Beneath the stands of a University of Chicago squash court, a pile of graphite and uranium reached criticality. It was the day humanity first controlled a nuclear chain reaction.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Fermi's team stacked graphite and uranium and reached the first controlled criticality on 2 December 1942 (k ≈ 1.0006)"
   },
   {
@@ -5037,7 +5595,9 @@
    "field_en": "Electromagnetism",
    "name_en": "Faraday's law of induction",
    "epoch": "ファラデーは磁石を動かすとコイルに電流が流れることを見つけた。「それが何の役に立つのか」と聞かれた発見が、のちの発電機と変圧器のすべての出発点になった。",
+   "epoch_en": "Faraday found that moving a magnet makes current flow in a coil. Asked what use it was, this discovery became the starting point of every generator and transformer that followed.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A changing magnetic flux through a circuit induces an EMF, ℰ = −dΦ/dt; the principle of the generator"
   },
   {
@@ -5055,7 +5615,9 @@
    "field_en": "History of Technology / Electric Power",
    "name_en": "Transformer",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Two coils on a common iron core change AC voltage by the turns ratio (ZBD 1885, Stanley 1886)"
   },
   {
@@ -5073,7 +5635,9 @@
    "field_en": "History of Technology / Electric Power",
    "name_en": "High-voltage AC power transmission",
    "epoch": "電流戦争のさなか、ラウフェンからフランクフルトまで175 km、高電圧の三相交流で電気が送られた。電圧を上げれば損失が減る、という一行の式が電力網の形を決めた。",
+   "epoch_en": "In the midst of the war of the currents, electricity was sent 175 km from Lauffen to Frankfurt as high-voltage three-phase AC. One line of algebra — raise the voltage and the losses fall — decided the shape of the power grid.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Step voltage up with transformers to send power far, then step it down; demonstrated over 175 km Lauffen–Frankfurt in 1891"
   },
   {
@@ -5091,7 +5655,9 @@
    "field_en": "Classical Mechanics",
    "name_en": "Conservation of momentum",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Fundamental conservation law stating that the total momentum of an isolated system remains constant."
   },
   {
@@ -5109,7 +5675,9 @@
    "field_en": "Space Engineering / Classical Mechanics",
    "name_en": "Tsiolkovsky rocket equation",
    "epoch": "ロシアの教師ツィオルコフスキーが運動量保存則から導いたこの式は、真空の宇宙で進むには自らの質量を捨て続けるしかないという冷徹な現実と、多段式ロケットという突破口を同時に人類へ示した。",
+   "epoch_en": "From the conservation of momentum, the Russian schoolteacher Tsiolkovsky derived this equation. It showed humanity both the cold reality — to move through the vacuum of space you must keep shedding your own mass — and the way through it: the multi-stage rocket.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Fundamental equation Δv = v_e ln(m₀/m_f) governing rocket velocity change via propellant ejection."
   },
   {
@@ -5127,7 +5695,9 @@
    "field_en": "Computer Science",
    "name_en": "Turing machine",
    "epoch": "「計算とは何か」を紙のテープと単純な規則だけで定義し、ゲーデルに続いて「プログラムが止まるかどうかを判定する万能手順は存在しない」ことを証明した。現代のあらゆるコンピュータの理論的祖先である。",
+   "epoch_en": "Turing defined 'computation' with nothing but a paper tape and simple rules, and, following Gödel, proved that no universal procedure can decide whether a program halts. It is the theoretical ancestor of every modern computer.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Abstract mathematical model defining computability and proving the undecidability of the halting problem."
   },
   {
@@ -5145,7 +5715,9 @@
    "field_en": "Computer Science",
    "name_en": "Von Neumann architecture",
    "epoch": "チューリングの抽象機械を電子回路の現実へ落とし込み、「プログラムもデータも同じメモリに置く」という構造を定式化した。配線を組み替えずにソフトで何でも動く現代計算機の原型。",
+   "epoch_en": "Turing's abstract machine was brought down into electronic circuitry, formalizing the structure 'programs and data in the same memory'. It is the prototype of the modern computer, which runs anything as software without rewiring.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Stored-program computer architecture realizing the universal Turing machine in electronic hardware."
   },
   {
@@ -5163,7 +5735,9 @@
    "field_en": "Orbital Mechanics",
    "name_en": "Hohmann transfer orbit",
    "epoch": "円から円へ移る最短距離が最小燃料とは限らない。接する楕円の半周と二度の速度変更という設計が、軌道の幾何を航行計画へ変えた。",
+   "epoch_en": "The shortest path from circle to circle is not the least fuel. A tangent half-ellipse with two burns turned the geometry of orbits into a plan for navigation.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Two-impulse transfer between coplanar circular orbits using a tangent half ellipse."
   },
   {
@@ -5181,7 +5755,9 @@
    "field_en": "Orbital Mechanics / History of Technology",
    "name_en": "Geostationary orbit (Clarke's communication concept)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Prograde equatorial circular orbit with a sidereal-day period; Clarke's communication proposal appeared in 1945."
   },
   {
@@ -5199,7 +5775,9 @@
    "field_en": "Orbital Mechanics",
    "name_en": "Gravity assist",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Gravitational scattering by a moving body changes spacecraft velocity and energy in the central-body frame."
   },
   {
@@ -5217,7 +5795,9 @@
    "field_en": "History of Technology / Spaceflight",
    "name_en": "Sputnik 1",
    "epoch": "地上の受信機が、地球を回る人工物からの電波を捉えた。人類は初めて人工衛星を軌道に置いた。",
+   "epoch_en": "Ground receivers caught radio waves from an artificial object circling the Earth. Humanity had placed an artificial satellite in orbit for the first time.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "First artificial Earth satellite, launched on 4 October 1957."
   },
   {
@@ -5235,7 +5815,9 @@
    "field_en": "History of Technology / Spaceflight",
    "name_en": "Luna 1",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "First probe to reach Earth escape velocity and enter a heliocentric orbit in 1959."
   },
   {
@@ -5253,7 +5835,9 @@
    "field_en": "History of Technology / Spaceflight",
    "name_en": "Vostok 1",
    "epoch": "ガガーリンが地球を一周し、軌道力学は人間自身の移動を支える技術になった。",
+   "epoch_en": "Gagarin circled the Earth, and orbital mechanics became a technology carrying human beings themselves.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "First human spaceflight and orbital flight, on 12 April 1961."
   },
   {
@@ -5271,7 +5855,9 @@
    "field_en": "History of Technology / Spaceflight",
    "name_en": "Apollo 11",
    "epoch": "初の有人月面着陸。人間は地球以外の天体の地表に立ち、再び地球へ帰還した。",
+   "epoch_en": "The first crewed landing on the Moon. Humans stood on the surface of another world and returned to Earth.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "First crewed lunar landing, on 20 July 1969."
   },
   {
@@ -5289,7 +5875,9 @@
    "field_en": "History of Technology / Spaceflight",
    "name_en": "Mariner 10",
    "epoch": "金星の重力を利用して太陽を回る速度と方向を変え、水星へ向かった。別の惑星が航行経路そのものを変える資源となった。",
+   "epoch_en": "Using Venus's gravity to change its speed and direction around the Sun, Mariner 10 headed for Mercury. Another planet became a resource that reshapes the route itself.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Launched in 1973; a Venus gravity assist enabled the 1974 Mercury flyby."
   },
   {
@@ -5307,7 +5895,9 @@
    "field_en": "History of Technology / Positioning",
    "name_en": "Global Positioning System (GPS)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Satellite navigation with orbital and timing information and essential relativistic clock corrections."
   },
   {
@@ -5325,7 +5915,9 @@
    "field_en": "History of Technology / Observational Astronomy",
    "name_en": "Hubble Space Telescope",
    "epoch": "地球大気の外から宇宙を観測する大型望遠鏡が打ち上げられた。宇宙空間は移動先だけでなく観測のための場所となった。",
+   "epoch_en": "A large telescope was launched to observe the universe from outside Earth's atmosphere. Outer space became not only a destination but a place for observation.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Space observatory launched in 1990 for high-resolution ultraviolet, visible and near-infrared astronomy."
   },
   {
@@ -5343,7 +5935,9 @@
    "field_en": "Solid-State Physics",
    "name_en": "p–n junction and the Shockley diode equation",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "At the boundary of p- and n-type semiconductors current flows one way; I = I_s(e^(qV/k_BT) − 1)"
   },
   {
@@ -5361,7 +5955,9 @@
    "field_en": "History of Technology / Electronics",
    "name_en": "Transistor",
    "epoch": "ベル研究所でバーディーンとブラッテンが、ゲルマニウムの結晶に金箔の端を押し当てて信号を増幅させた。真空管に代わる小さな部品が、計算機の大きさと値段を一気に変えていく。",
+   "epoch_en": "At Bell Labs, Bardeen and Brattain pressed the edge of a gold foil against a germanium crystal and amplified a signal. A small part replacing the vacuum tube would transform the size and price of computers.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Point-contact transistor at Bell Labs (Bardeen & Brattain, 1947) and junction transistor (Shockley, conceived 1948, built 1951)"
   },
   {
@@ -5379,7 +5975,9 @@
    "field_en": "History of Technology / Electronics",
    "name_en": "Integrated circuit",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Many components and their wiring made together on one piece of semiconductor (Kilby 1958; Noyce's planar IC 1959)"
   },
   {
@@ -5397,7 +5995,9 @@
    "field_en": "History of Technology / Empirical Laws",
    "name_en": "Moore's law (empirical)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Observation that the number of components per integrated circuit doubles at a roughly fixed interval (yearly in 1965, revised to two years in 1975); not a law of physics"
   },
   {
@@ -5415,7 +6015,9 @@
    "field_en": "Information Theory / Thermodynamics",
    "name_en": "Landauer's principle",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Erasing one bit of information must dissipate at least k_B T ln 2 of heat; a bridge between computing and thermodynamics"
   },
   {
@@ -5433,7 +6035,9 @@
    "field_en": "Information Theory",
    "name_en": "Channel capacity (Shannon–Hartley theorem)",
    "epoch": "シャノンは「通信の数学的理論」で、情報をビットで量り、雑音のある回線にも誤りなく送れる速さの上限があると示した。符号の研究は以後、この上限へどこまで近づけるかの競争になった。",
+   "epoch_en": "In 'A Mathematical Theory of Communication', Shannon measured information in bits and showed that even a noisy channel has a maximum rate for error-free transmission. Coding research ever since has been a race toward that limit.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Maximum rate of error-free transmission over a noisy channel; C = B log₂(1 + S/N) for additive white Gaussian noise"
   },
   {
@@ -5451,7 +6055,9 @@
    "field_en": "Information Theory",
    "name_en": "Source coding theorem and Huffman coding",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "The average length of a lossless code cannot be below the entropy H and can approach it; Huffman coding (1952) is optimal symbol by symbol"
   },
   {
@@ -5469,7 +6075,9 @@
    "field_en": "Information Theory / Engineering",
    "name_en": "Error-correcting codes (channel coding)",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Redundant codes that correct errors caused by noise; from Hamming codes (1950) to turbo (1993) and LDPC codes approaching the Shannon limit"
   },
   {
@@ -5487,7 +6095,9 @@
    "field_en": "Probability / Engineering",
    "name_en": "Queueing theory",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Probabilistic theory of random arrivals and waiting for service, starting with Erlang's analysis of telephone exchanges (1909)"
   },
   {
@@ -5505,7 +6115,9 @@
    "field_en": "History of Technology / Networking",
    "name_en": "Packet switching and ARPANET",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Data split into small blocks sent over shared links (Baran 1964, Davies 1965); first deployed in ARPANET in 1969"
   },
   {
@@ -5523,7 +6135,9 @@
    "field_en": "History of Technology / Networking",
    "name_en": "TCP/IP",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Protocols for interconnecting different networks (Cerf & Kahn, 1974); became ARPANET's standard on 1 January 1983"
   },
   {
@@ -5541,7 +6155,9 @@
    "field_en": "History of Technology / Networking",
    "name_en": "World Wide Web",
    "epoch": "CERN のバーナーズ＝リーが文書をリンクでつなぐ仕組みを提案した。1991年に公開されると、インターネットは研究者のものから誰もが使う場所へ変わった。",
+   "epoch_en": "At CERN, Berners-Lee proposed a system linking documents with hyperlinks. Released publicly in 1991, it turned the internet from a researchers' tool into a place everyone uses.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "A web of documents connected by hyperlinks (Berners-Lee at CERN, proposed 1989, public 1991)"
   },
   {
@@ -5559,7 +6175,9 @@
    "field_en": "Probability / Information Retrieval",
    "name_en": "PageRank",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Ranks pages by the stationary distribution of a random surfer's Markov chain over links (1998)"
   },
   {
@@ -5577,7 +6195,9 @@
    "field_en": "Analysis",
    "name_en": "Chain rule",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Differentiation rule (f∘g)' = (f'∘g)·g' for composite functions, enabling gradient computation in layered models."
   },
   {
@@ -5595,7 +6215,9 @@
    "field_en": "Artificial Intelligence / Computer Science",
    "name_en": "Perceptron",
    "epoch": "脳の神経細胞を模した単純な線形分類器として登場し、「機械が経験から学ぶ」時代の幕を開けた。後に単層では XOR すら解けない限界が示されて一度は冬の時代を招くが、その壁が多層化への扉を開いた。",
+   "epoch_en": "Appearing as a simple linear classifier modeled on neurons, the perceptron opened the era of machines that learn from experience. Its single-layer limit — it cannot even solve XOR — later led to a winter, but that wall opened the door to multilayer networks.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Linear threshold classifier with weight-update learning, foundational to artificial neural networks."
   },
   {
@@ -5613,7 +6235,9 @@
    "field_en": "Artificial Intelligence / Computer Science",
    "name_en": "Backpropagation",
    "epoch": "17世紀の微積分の連鎖律を、多層ネットワークの「責任分配」の仕組みとして蘇らせた。隠れ層の重みをどう更新すればよいかという長年の難題が解かれ、現在のあらゆる深層学習の共通エンジンとなった。",
+   "epoch_en": "Backpropagation revived the 17th-century chain rule as a scheme for assigning responsibility across layers. The long-standing problem of how to update hidden-layer weights was solved, and it became the common engine of all modern deep learning.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Algorithm computing gradients across multilayer neural networks via reverse-mode application of the chain rule."
   },
   {
@@ -5631,7 +6255,9 @@
    "field_en": "Artificial Intelligence / Computer Science",
    "name_en": "Deep learning",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Multilayer representation learning framework popularized in 2012 via GPU-accelerated gradient optimization."
   },
   {
@@ -5649,7 +6275,9 @@
    "field_en": "Artificial Intelligence / Computer Science",
    "name_en": "Transformer (deep learning)",
    "epoch": "「文章を前から順番に読む」という従来の常識を捨て、全単語同士の関連を一度に照合する注意機構だけで言語を捉えた。GPUによる大規模並列学習が可能になり、数年後の大規模言語モデル爆発への導火線となった。",
+   "epoch_en": "The Transformer discarded the convention of reading text in sequence, capturing language with attention alone — every word checked against every other at once. Massively parallel training on GPUs became possible, lighting the fuse of the large language model explosion a few years later.",
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Neural architecture relying solely on self-attention to capture long-range dependencies with parallel training."
   },
   {
@@ -5667,7 +6295,9 @@
    "field_en": "Artificial Intelligence / Computer Science",
    "name_en": "Large language model",
    "epoch": null,
+   "epoch_en": null,
    "nobel": null,
+   "nobel_en": null,
    "desc_en": "Large-scale Transformer trained via next-token cross-entropy minimization exhibiting emergent language capabilities."
   }
  ],

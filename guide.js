@@ -32,7 +32,8 @@ export function stepDuration(story, step) {
     const s = story.text[idx];
     if (typeof s === 'string') chars += s.length;
   }
-  return Math.max(GUIDE_MIN_STEP_SEC, chars / GUIDE_CHARS_PER_SEC);
+  const rate = story.charsPerSec ?? GUIDE_CHARS_PER_SEC;
+  return Math.max(GUIDE_MIN_STEP_SEC, chars / rate);
 }
 
 export function start(state, stories, storyId) {
