@@ -294,7 +294,6 @@ renderLegend();
 // ---- 時間・モード・フィルタ・選択 ----
 const slider = document.getElementById('timeSlider');
 const timeLabel = document.getElementById('timeLabel');
-const modeSel = document.getElementById('modeSel');
 const typeSel = document.getElementById('typeSel');
 const searchBox = document.getElementById('searchBox');
 const countLabel = document.getElementById('countLabel');
@@ -311,14 +310,6 @@ let epochBatchTotal = 0;
 
 function renderDetailDefault() {
   detail.innerHTML = `<h2>${escHtml(t(lang, 'detailDefaultTitle'))}</h2><p>${escHtml(t(lang, 'detailDefaultBody'))}</p>`;
-}
-
-function stepLabelText(value) {
-  try {
-    return t(lang, `stepLabel${value}`);
-  } catch {
-    return `W-${value + 252}`;
-  }
 }
 
 function currentYear() {
@@ -343,26 +334,17 @@ function updatePlayBtnUI() {
 
 function setupSlider() {
   prologueYear = null;
-  if (modeSel.value === 'science') {
-    const years = data.nodes.map(n => n.year).filter(y => y !== null && y !== undefined);
-    slider.min = Math.min(...years); slider.max = Math.max(...years); slider.step = 1; slider.value = slider.max;
-  } else {
-    const steps = data.nodes.map(n => n.step).filter(s => s !== null && s !== undefined);
-    slider.min = 0; slider.max = Math.max(...steps); slider.step = 1; slider.value = slider.max;
-  }
+  const years = data.nodes.map(n => n.year).filter(y => y !== null && y !== undefined);
+  slider.min = Math.min(...years); slider.max = Math.max(...years); slider.step = 1; slider.value = slider.max;
   applyTime();
 }
 function nodeVisible(n) {
-  if (modeSel.value === 'science') {
-    return n.year === null || n.year <= currentYear();
-  }
-  return n.step <= Number(slider.value);
+  return n.year === null || n.year <= currentYear();
 }
 function edgeVisible(e) {
   if (typeSel.value && e.type !== typeSel.value) return false;
   if (!nodeVisible(byId.get(e.s)) || !nodeVisible(byId.get(e.t))) return false;
-  if (modeSel.value === 'science') return e.year === null || e.year <= currentYear();
-  return e.step <= Number(slider.value);
+  return e.year === null || e.year <= currentYear();
 }
 function neighborSet(id) {
   const set = new Set([id]);
@@ -399,8 +381,7 @@ function applyTime({ suppressSpawn = false } = {}) {
     if (selectedId) dim = (e.s === selectedId || e.t === selectedId) ? 1.5 : 0.06;
     rec.dim = dim;
   }
-  const labelText = modeSel.value === 'science'
-    ? timeLabelText(currentYear(), lang) : stepLabelText(Number(slider.value));
+  const labelText = timeLabelText(currentYear(), lang);
   timeLabel.textContent = labelText;
   slider.setAttribute('aria-valuetext', labelText);
   countLabel.textContent = t(lang, 'countLabel', shown, data.nodes.length);
@@ -430,7 +411,6 @@ introStartBtn.addEventListener('click', () => {
 });
 
 slider.addEventListener('input', () => { dismissIntro(); prologueYear = null; applyTime(); });
-modeSel.addEventListener('change', () => { dismissIntro(); setupSlider(); });
 typeSel.addEventListener('change', () => { dismissIntro(); applyTime(); });
 searchBox.addEventListener('input', () => { dismissIntro(); applyTime(); });
 
@@ -471,33 +451,19 @@ playBtn.addEventListener('click', () => {
   playing = !playing;
   updatePlayBtnUI();
   if (!playing) return;
-  if (modeSel.value === 'science') {
-    const min = Number(slider.min);
-    const max = Number(slider.max);
-    const start = playStartYear(currentYear(), { min, max });
-    setPlayYear(start);
-    if (start === START_YEAR) {
-      tickCount = 0;
-      applyTime();
-    }
-  } else if (Number(slider.value) >= Number(slider.max)) {
-    slider.value = slider.min;
+  const min = Number(slider.min);
+  const max = Number(slider.max);
+  const start = playStartYear(currentYear(), { min, max });
+  setPlayYear(start);
+  if (start === START_YEAR) {
+    tickCount = 0;
+    applyTime();
   }
 });
 let tickCount = 0;
 setInterval(() => {
   if (!playing || guideState.active || epochQueue.length > 0 || aboutDialog.open) return;
   tickCount++;
-  if (modeSel.value === 'project') {
-    if (tickCount % 6 !== 0) return;
-    slider.value = Math.min(Number(slider.max), Number(slider.value) + 1);
-    if (Number(slider.value) >= Number(slider.max)) {
-      playing = false;
-      updatePlayBtnUI();
-    }
-    applyTime();
-    return;
-  }
   const min = Number(slider.min);
   const max = Number(slider.max);
   const prev = currentYear();

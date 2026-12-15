@@ -175,13 +175,12 @@ test('app.js の文字列リテラルに内部キー以外の日本語が残っ�
   }
 });
 
-test('app.js の onLangChange 登録は1回のみで modeSel ハンドラにネストしていない', () => {
+test('app.js の onLangChange 登録は1回のみ', () => {
   const stripped = appJs
     .replace(/\/\*[\s\S]*?\*\//g, '')
     .replace(/(^|[^:])\/\/.*$/gm, '$1');
   const calls = stripped.match(/\bonLangChange\s*\(/g) ?? [];
   assert.equal(calls.length, 1, `expected exactly 1 onLangChange call in app.js, got ${calls.length}`);
-  assert.match(stripped, /modeSel\.addEventListener\(\s*'change'\s*,\s*\(\)\s*=>\s*\{\s*dismissIntro\(\)\s*;\s*setupSlider\(\)\s*;\s*\}\s*\)\s*;/);
 });
 
 test('sourceLabel: 全ノード・全エッジの出所が EN でかな・漢字を含まず、JA と W 番号は不変', () => {
