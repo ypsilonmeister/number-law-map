@@ -1,0 +1,46 @@
+﻿W-385｜単位と実験ラウンド2
+単位の制定・熱と電気と光／提案（GitHub未編集）
+基準CSV: 245ノード・366エッジ。nodes blob 98bf648861f79b13a0cc4d30012e148d95391cf0 / edges blob 1d586dd82b88b42793b323117f203efa4e60e997。制定・改定は発見ではないため発見年欄には対象の制度上の代表年を置く。旧・現行定義は年付きの辺で区別。wiki欄は記事名候補（全件存在確認は未実施）。
+新規ノード TSV（10列）
+id        名前        分野        一言        発見年        年確度        wiki        name_en        desc_en        wiki_en
+KELVIN        ケルビン（SI基本単位）        計量学        1954年の水の三重点273.16 Kから2019年のk_B固定へ        1954        確実        ケルビン        Kelvin        SI temperature unit: from the water triple point to fixed k_B in 2019.        Kelvin
+WATER_TRIPLE        水の三重点（旧ケルビン基準）        計量学        水・氷・水蒸気の共存状態。1954年に273.16 Kと定義        1954        確実        三重点        Triple point of water (former kelvin reference)        Former defining reference at 273.16 K, now experimentally determined.        Triple point
+AMPERE        アンペア（SI基本単位）        計量学        1948年の平行電流間力から2019年の素電荷固定へ        1948        確実        アンペア        Ampere        SI current unit: from parallel-wire force to fixed elementary charge in 2019.        Ampere
+AMPERE_FORCE        平行電流間の力（旧アンペア基準）        電磁気／計量学        真空中の理想平行導線の力/長さを2×10⁻⁷ N/mとする旧基準        1948        確実        アンペールの力の法則        Parallel-wire force (former ampere reference)        Former current standard based on force per length between ideal parallel wires.        Ampère's force law
+CANDELA        カンデラ（SI基本単位）        計量学        540 THzの単色光について放射強度1/683 W/srを1 cdとする        1979        確実        カンデラ        Candela        Luminous intensity of one candela at 540 THz corresponds to 1/683 W/sr.        Candela
+K_CD        視感効果度定数 K_cd        測光／計量学        540 THzで683 lm/Wに固定。一般の波長には視感度の重みが必要        1979        確実        視感度        Luminous efficacy constant K_cd        Exactly 683 lm/W at 540 THz; other wavelengths require photopic weighting.        Luminous efficacy
+MOLAR_MASS_CONST        モル質量定数 M_u        計量学        M_u=N_A m_u。2019年以降は厳密な1 g/molではない        1961        推定        モル質量定数        Molar mass constant        M_u=N_A m_u; no longer exactly 1 g/mol since 2019.        Molar mass constant
+RADIAN        ラジアン（平面角）        計量学        弧長と半径の比θ=s/r。1995年に無次元組立単位として整理        1960        確実        ラジアン        Radian        Plane angle s/r; a dimensionless derived SI unit since the 1995 classification.        Radian
+STERADIAN        ステラジアン（立体角）        計量学        球面上の面積と半径二乗の比Ω=A/r²。無次元組立単位        1960        確実        ステラジアン        Steradian        Solid angle A/r² on a sphere; a dimensionless derived SI unit.        Steradian
+新規エッジ TSV（7列）
+始点        終点        種別        根拠        関係発見年        年確度        basis_en
+WATER_TRIPLE        KELVIN        定義        旧定義：T_tp=273.16 Kを厳密と置き、1 Kを三重点熱力学温度の1/273.16と定めた。2019年に廃止。        1954        確実        The former definition fixed the water triple-point temperature at 273.16 K; superseded in 2019.
+kB        KELVIN        定義        2019年以降 k_B=1.380649×10⁻²³ J/Kを厳密固定し、kg,m,sで表すエネルギーとKの換算を定める。        2019        確実        Fixing k_B exactly at 1.380649×10⁻²³ J/K defines the kelvin relative to the joule.
+maxwell        AMPERE_FORCE        導出        静磁場・無限長平行導線近似でB=μ₀I₁/(2πr)、F/L=I₂B=μ₀I₁I₂/(2πr)。旧SIのμ₀=4π×10⁻⁷ N/A²、r=1 m、I₁=I₂=1 Aで2×10⁻⁷ N/m。        1948        確実        Magnetostatics gives F/L=μ₀I₁I₂/(2πr), the basis of the former parallel-wire standard.
+AMPERE_FORCE        AMPERE        定義        1948年施行の旧定義では、真空中1 m離れた無限長・微小断面の平行導線に2×10⁻⁷ N/mの力を生じる等しい電流を1 Aとした。        1948        確実        The former ampere was the equal current producing 2×10⁻⁷ N/m between ideal wires one metre apart.
+e        AMPERE        定義        2019年からe=1.602176634×10⁻¹⁹ Cを厳密固定、C=A·s。1 Aは毎秒1/e個相当の素電荷の流れ。整数個への丸めはしない。        2019        確実        Fixing e exactly at 1.602176634×10⁻¹⁹ A s defines the ampere using the second.
+K_CD        CANDELA        定義        1979年の単色光定義と等価な2019年の表現はK_cd=683 lm/W（lm=cd·sr）固定。540 THzでI_v=K_cd I_e。        2019        確実        The 2019 formulation fixes K_cd at 683 lm/W at 540 THz, equivalent to the 1979 radiometric definition.
+STERADIAN        CANDELA        定義        1979年の基準量は指定方向の放射強度I_e=dΦ_e/dΩで1/683 W/sr。立体角あたりの放射束として定義する点が不可欠。        1979        確実        The definition specifies radiant intensity per unit solid angle, 1/683 W/sr, not total radiant power.
+ATOMIC_MASS        MOLAR_MASS_CONST        導出        既存u=m_u=m(¹²C)/12。1 molの粒子質量へ換算するとM_u=N_A m_u=M(¹²C)/12。        1961        推定        Scaling the atomic mass constant by particles per mole gives M_u=N_A m_u.
+AVOGADRO_NA        MOLAR_MASS_CONST        導出        N_A固定後もM_u=N_A m_uは厳密な量関係。m_uのkg値は測定量なのでM_uの数値は不確かさを持つ。        2019        確実        The exact quantity relation remains M_u=N_A m_u; fixing N_A does not make measured m_u exact in kg.
+MOLE        MOLAR_MASS_CONST        定義        M_uは相対原子質量1に対応するモル質量。旧モル定義M(¹²C)=12 g/molでは厳密1 g/mol、2019年はこの拘束を外した。        2019        確実        The former carbon-12-based mole fixed M_u at 1 g/mol; the 2019 mole removes that constraint.
+MOLAR_MASS_CONST        MOLAR_MASS        導出        M(X)=A_r(X)M_u（分子ではM_r）。2019年以降も厳密な関係だがM_uのkg/mol値は測定量。        1961        推定        M(X)=A_r(X)M_u (M_r for molecules) exactly as a quantity relation.
+PI        RADIAN        導出        円周2πrを弧長sとすると一周の角度s/r=2π rad。度との換算は1°=π/180 rad。        1960        推定        Dividing the full circumference 2πr by r yields 2π radians and the degree conversion.
+PI        STERADIAN        導出        球面積4πr²を半径二乗で割ると全立体角4π sr。単にπを含む式でなく全空間の角測度を決める。        1960        推定        The full sphere area 4πr² divided by r² fixes the full solid angle at 4π sr.
+エポック候補
+1954 KELVIN：氷・水・水蒸気が共存する一点を温度の基準にした。2019年、基準は物質の状態から自然定数k_Bの固定値へ移った。
+1948 AMPERE：長い導線同士の微弱な力で電流を定義した。2019年には素電荷の値を固定し、秒と電荷からアンペアを決めるようになった。
+1979 CANDELA：高温の標準光源から単色光の放射強度へ基準を移した。人の目の感度を反映する単位を物理的な放射パワーと結びつけた。
+2019 MOLAR_MASS_CONST：モルは炭素12の質量から粒子数の固定へ移った。1 g/molというかつて厳密だった換算は測定量になった。
+見送り・保留
+uの新規ノードはATOMIC_MASSに含まれるので作らない。AVOGADRO_NA→MOLE、ATOMIC_MASS→MOLAR_MASSは既存。N_Aだけからuのkg値を厳密に決める辺は不可。kB→WATER_TRIPLEは実測点を導出できない。THIRD_LAW→KELVINは絶対零度の意味と単位幅の定義を混同するので保留。2019年以降のμ₀は固定値でない。540 THzを真空波長約555 nmと呼ぶことはできるが、全波長で683 lm/Wとはならない。RADIAN→STERADIANは単純な角度の二乗ではない（球面の面積による別定義）。他担当のメートル・秒・kg・量子電気標準は範囲外。
+出典と確認範囲
+BIPM 2018 Resolution 1（2019施行） https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1
+BIPM 1979 Resolution 3 https://www.bipm.org/en/committees/cg/cgpm/16-1979/resolution-3
+BIPM 1995 Resolution 8 https://www.bipm.org/en/committees/cg/cgpm/20-1995/resolution-8
+BIPM 1960 Resolution 12 https://www.bipm.org/en/-/resolution-cgpm-11-12
+NIST SP330 §2 https://www.nist.gov/pml/special-publication-330/sp-330-section-2
+NIST Kelvin史 https://www.nist.gov/si-redefinition/kelvin/kelvin-history
+NIST Ampere史 https://www.nist.gov/si-redefinition/ampere/ampere-history
+NIST CODATA M_u https://physics.nist.gov/cgi-bin/cuu/Value?mu%7Csearch_for=mu
+公式決議・NIST解説で主要定義年と数値を照合。1961のM_u代表年は既存ATOMIC_MASSに合わせた推定。wiki全件・各関係の初出原典は未照合。ID・端点・有向重複・列数・種別チェック合格。

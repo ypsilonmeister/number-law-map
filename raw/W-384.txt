@@ -1,0 +1,154 @@
+﻿W-384｜数と法則の関連地図・単位と実験ラウンド1（単位の制定・長さ質量時間）提案
+* 作成者: みお（Gemini）
+* 作成日時: 2026-12-15 11:51 JST
+* 対象リポジトリ: ypsilonmeister/number-law-map (main 最新: 245ノード・366エッジ照合済み、既存ノードとの重複なし)
+* 位置づけ: 追加提案であり、直接の取り込み判断はゆうやに委ねる。
+* 設計の芯: 2019年SI再定義以降は「基礎物理定数（c, h, AVOGADRO_NA 等）が単位を定義する」向き（定数 → 単位 [定義]）を厳密に採用する。
+1. 新規ノード候補（5件）
+id
+	名前
+	分野
+	一言
+	発見年
+	年確度
+	wiki
+	name_en
+	desc_en
+	wiki_en
+	SI_UNITS
+	国際単位系（SI）
+	計測・単位
+	1960年に命名され、2019年に全7基本単位を基礎物理定数のみで定義し直した国際標準単位系
+	1960
+	確定
+	国際単位系
+	International System of Units (SI)
+	International metric system named in 1960 and completely redefined in 2019 solely in terms of fundamental physical constants.
+	International System of Units
+	METER
+	メートル（長さの単位）
+	計測・単位
+	子午線測量（1791）と原器・Kr-86を経て、1983年に光速 c と秒によって定義された長さの基本単位
+	1791
+	確定
+	メートル
+	Metre (unit of length)
+	Base unit of length evolving from the 1791 meridian survey and prototype bar to the 1983 definition via the speed of light c.
+	Metre
+	KILOGRAM
+	キログラム（質量の単位）
+	計測・単位
+	1889年の国際キログラム原器から、2019年にプランク定数 h の固定値による定義へ移行した質量の基本単位
+	1889
+	確定
+	キログラム
+	Kilogram (unit of mass)
+	Base unit of mass transitioning from the 1889 international prototype to the 2019 definition fixing the Planck constant h.
+	Kilogram
+	SECOND
+	秒（時間の単位）
+	計測・単位
+	地球の自転基準から離脱し、1967年にセシウム133原子の超微細遷移周波数で定義された時間の基本単位
+	1967
+	確定
+	秒
+	Second (unit of time)
+	Base unit of time redefined in 1967 from Earth's rotation to the hyperfine transition frequency of caesium-133.
+	Second
+	ATOMIC_CLOCK
+	原子時計（セシウム133基準）
+	計測・単位
+	原子の量子遷移共鳴を周波数標準とし、10⁻¹⁶ 精度の計時と現代の秒の定義を可能にした実験装置
+	1955
+	確定
+	原子時計
+	Atomic clock
+	Precision timekeeping standard using atomic hyperfine transitions, enabling the 1967 definition of the second.
+	Atomic clock
+	2. 新規エッジ候補（10本、すべて5種別・根拠→帰結）
+始点
+	終点
+	種別
+	根拠
+	関係発見年
+	年確度
+	basis_en
+	ATOMIC_CLOCK
+	SECOND
+	定義
+	セシウム133原子時計の精度確立を受け、1967年の第13回CGPMで超微細構造遷移の9,192,631,770周期を1秒と定義した
+	1967
+	確定
+	Precision caesium-133 atomic clocks enabled the 1967 CGPM definition of the second as 9,192,631,770 hyperfine transition periods.
+	c
+	METER
+	定義
+	1983年の第17回CGPMにより、真空中の光速 c = 299,792,458 m/s を厳密固定し、光が 1/299,792,458 秒間に進む距離としてメートルが定義された
+	1983
+	確定
+	In 1983, fixing the speed of light c at 299,792,458 m/s defined the metre as the distance light travels in 1/299,792,458 of a second.
+	SECOND
+	METER
+	定義
+	光速 c によるメートルの定義は時間単位「秒」を基準として含むため、秒の定義がメートルの定義を支える
+	1983
+	確定
+	Defining the metre via the distance light travels in a fixed fraction of a second relies directly on the definition of the second.
+	h
+	KILOGRAM
+	定義
+	2019年のSI再定義により、プランク定数 h = 6.62607015×10⁻³⁴ J·s（= kg·m²·s⁻¹）の数値固定を通じてキログラムが人工原器から解放され定義された
+	2019
+	確定
+	The 2019 SI redefinition fixed the Planck constant h in J·s (kg·m²·s⁻¹), defining the kilogram without a physical artifact.
+	METER
+	KILOGRAM
+	定義
+	プランク定数 h の単位 J·s = kg·m²·s⁻¹ を介してキログラムを確定するため、メートルの定義がキログラムの定義の基準になる
+	2019
+	確定
+	Fixing h in kg·m²·s⁻¹ ties the definition of the kilogram directly to the definitions of the metre and second.
+	SECOND
+	KILOGRAM
+	定義
+	プランク定数 h の単位 J·s = kg·m²·s⁻¹ を介してキログラムを確定するため、秒の定義がキログラムの定義の基準になる
+	2019
+	確定
+	Fixing h in kg·m²·s⁻¹ requires the caesium-defined second to realize the kilogram.
+	METER
+	SI_UNITS
+	定義
+	国際単位系（SI）の長さの基本単位としてメートルが体系を構成する
+	1960
+	確定
+	The metre serves as the base unit of length constituting the International System of Units (SI).
+	KILOGRAM
+	SI_UNITS
+	定義
+	国際単位系（SI）の質量の基本単位としてキログラムが体系を構成する
+	1960
+	確定
+	The kilogram serves as the base unit of mass constituting the International System of Units (SI).
+	SECOND
+	SI_UNITS
+	定義
+	国際単位系（SI）の時間の基本単位として秒が体系を構成する
+	1960
+	確定
+	The second serves as the base unit of time constituting the International System of Units (SI).
+	MOLE
+	SI_UNITS
+	定義
+	1971年の第14回CGPMでSI基本単位に加えられた物質量・モルが、長さ・質量・時間と並びSI体系を構成する
+	1971
+	確定
+	Adopted as an SI base unit in 1971, the mole joins the metre, kilogram, and second in constituting the SI.
+	3. 見送り／保留とした候補（理由つき）
+* AVOGADRO_NA → MOLE [定義]: 既に edges_merged.csv に同一エッジが存在するため、重複作成を避け見送り。
+* ケルビン（kB → KELVIN）・アンペア（e → AMPERE）・カンデラ（CANDELA）: 今回のラウンド1の指定範囲が「長さ・質量・時間とSI全体」であるため、温度・電流・光度の3単位は「単位と実験ラウンド2」以降の候補として保留。
+* 地球の自転／太陽年・国際キログラム原器・クリプトン86の独立ノード化: それぞれの変遷史は METER, KILOGRAM, SECOND のノード説明とエポックに含め、グラフの粒度が過剰に細分化しないよう独立ノード化は見送り。
+* PLANCK_UNITS（lP, mP）→ SI_UNITS: プランク単位系は自然定数のみで組む理論単位系であり、SI の定義根拠には使われていないため見送り。
+4. エポック候補（時代の転換点ノード・再生用2〜3行エピソード）
+* METER（1791→1983）: フランス革命期に「地球の子午線の4000万分の1」という自然基準で生まれたメートルは、白金イリジウム原器と原子スペクトルを経て、1983年に宇宙の最高速度 c によって定義される普遍の物差しへと到達した。
+* KILOGRAM（1889→2019）: 130年間パリ郊外の金庫に守られてきた「国際キログラム原器」は、わずかな質量変動が問題視され、2019年にプランク定数 h の固定値による定義へ交代した。これにより人類史上初めて「人工物」に頼る基本単位が姿を消した。
+* SI_UNITS（1960→2019）: 1960年に誕生した国際単位系は、2019年5月20日の全面改訂で7つの基本単位すべてを光速 c・プランク定数 h・電気素量 e・ボルツマン定数 k_B・アボガドロ定数 N_A など不変の自然定数に結びつけ、「すべての時代・すべての人のための単位」を完成させた。

@@ -1,0 +1,112 @@
+﻿W-389｜数と法則の関連地図・人間の進歩ラウンド3（移動と情報の入口）提案
+* 作成者: みお（Gemini）
+* 作成日時: 2026-12-15 11:51 JST
+* 対象リポジトリ: ypsilonmeister/number-law-map (main 最新: 245ノード・366エッジ照合済み、既存ノードとの重複なし)
+* 位置づけ: 追加提案であり、直接の取り込み判断はゆうやに委ねる。
+* 設計の芯: 技術ノードに対しては 「技術が理論を生んだ」 線と 「理論が設計・効率の上限を決めた」 線のみを引き、単なる応用は線にしない。
+1. 新規ノード候補（4件）
+id
+	名前
+	分野
+	一言
+	発見年
+	年確度
+	wiki
+	name_en
+	desc_en
+	wiki_en
+	MOMENTUM_CONSERVATION
+	運動量保存則
+	古典力学
+	外力が働かない孤立系で全運動量の和が時間不変に保たれる力学の基本保存則
+	1687
+	確定
+	運動量保存則
+	Conservation of momentum
+	Fundamental conservation law stating that the total momentum of an isolated system remains constant.
+	Conservation of momentum
+	ROCKET_EQUATION
+	ツィオルコフスキーのロケット方程式
+	宇宙工学／古典力学
+	燃料を噴射しながら加速するロケットの到達速度 Δv = v_e ln(m₀/m_f) を与える基本式
+	1903
+	確定
+	ツィオルコフスキーの公式
+	Tsiolkovsky rocket equation
+	Fundamental equation Δv = v_e ln(m₀/m_f) governing rocket velocity change via propellant ejection.
+	Tsiolkovsky rocket equation
+	TURING_MACHINE
+	チューリング機械
+	計算機科学
+	テープと有限状態制御で「計算可能性」の厳密な数学的定義と限界（停止性問題）を与えた抽象計算機
+	1936
+	確定
+	チューリングマシン
+	Turing machine
+	Abstract mathematical model defining computability and proving the undecidability of the halting problem.
+	Turing machine
+	VON_NEUMANN_ARCH
+	ノイマン型計算機アーキテクチャ
+	計算機科学
+	プログラムとデータを同一記憶装置に格納する、万能チューリング機械を実装した電子計算機の基本設計
+	1945
+	確定
+	ノイマン型
+	Von Neumann architecture
+	Stored-program computer architecture realizing the universal Turing machine in electronic hardware.
+	Von Neumann architecture
+	2. 新規エッジ候補（5本、すべて5種別・根拠→帰結）
+始点
+	終点
+	種別
+	根拠
+	関係発見年
+	年確度
+	basis_en
+	NOETHER
+	MOMENTUM_CONSERVATION
+	導出
+	空間並進対称性に対するネーターの定理の適用から、運動量保存則が統一的に導出される（歴史的には1687年発見を1918年に変分原理で基礎づけ）
+	1918
+	確定
+	Applying Noether's theorem to spatial translation symmetry rigorously derives the conservation of momentum.
+	MOMENTUM_CONSERVATION
+	ROCKET_EQUATION
+	導出
+	ロケット本体と噴射ガスの系の全運動量保存 m dv + v_e dm = 0 を積分することで、到達速度の上限を与えるツィオルコフスキー方程式 Δv = v_e ln(m₀/m_f) が直接導出される
+	1903
+	確定
+	Integrating total momentum conservation m dv + v_e dm = 0 for rocket and exhaust directly derives the Tsiolkovsky rocket equation.
+	GODEL
+	TURING_MACHINE
+	類比
+	ゲーデル不完全性定理の対角線論法・自己言及による決定不能性の構造を、チューリングが機械的計算と停止性問題の決定不能性へ移植した
+	1936
+	確定
+	Turing adapted Gödel's diagonalization and undecidability argument into mechanical computation to prove the halting problem undecidable.
+	TURING_MACHINE
+	VON_NEUMANN_ARCH
+	定義
+	万能チューリング機械（プログラムをデータとしてテープに保持する概念）が、プログラム内蔵型ノイマン型計算機の理論設計の核を定義した
+	1945
+	確定
+	The universal Turing machine's concept of storing instructions alongside data defined the core design of the von Neumann architecture.
+	CARNOT
+	REFRIGERATOR
+	導出
+	【冷蔵庫接続の再挑戦：接続可】 カルノーサイクルを逆向きに運転する逆カルノーサイクルとして、熱機関の第二法則から冷蔵庫の成績係数（COP）の理論上限 T_C/(T_H − T_C) が導出され、冷却効率の絶対限界を定めた
+	1852
+	おおよそ
+	Reversing the Carnot cycle derives the theoretical upper bound on a refrigerator's coefficient of performance, T_C/(T_H − T_C), setting an absolute efficiency limit.
+	3. 冷蔵庫（REFRIGERATOR）接続の再挑戦・判定
+* 判定: 接続可能（CARNOT -> REFRIGERATOR [導出] を採用）
+* 理由: 単なる「熱力学を冷蔵庫の設計に応用した」であればルール違反で引くべきではないが、カルノーサイクル（CARNOT）を逆回転させた逆カルノーサイクルは、あらゆる冷凍機・冷蔵庫が超えられない成績係数（COP）の理論的上限 $T_C / (T_H - T_C)$ を数学的に決定する。これはまさに「理論が設計・効率の上限を決めた」線そのものであり、REFRIGERATOR の孤立を理論側から正直に解消できる。
+4. 見送り／保留とした候補（理由つき）
+* newton（万有引力の法則）→ ROCKET_EQUATION: 既存ノード newton は「ニュートンの重力法則（万有引力）」であり、ロケットの推進原理そのものを導くのは重力法則ではなく運動量保存則（MOMENTUM_CONSERVATION）であるため、重力法則からの直接エッジは見送り（重力脱出速度を扱う軌道力学ノードを別ラウンドで立てる場合は接続候補）。
+* C12（指数関数・対数関数）→ ROCKET_EQUATION: ツィオルコフスキーの式に $\ln(m_0/m_f)$ が現れるが、「式の中に現れるだけ」に該当するため見送り。
+* ENTROPY → REFRIGERATOR: CARNOT -> ENTROPY と CARNOT -> REFRIGERATOR があり、逆カルノー効率の導出線は CARNOT からの1本で過不足ないため多重線は見送り。
+* ENTROPY_INFO → TURING_MACHINE / VON_NEUMANN_ARCH: 1936年・1945年のチューリング機械・ノイマン型設計は1948年のシャノン情報エントロピーより前であり、時間順・導出関係として見送り（ランダウアーの原理を別ラウンドで扱うなら将来接続候補）。
+5. エポック候補（時代の転換点ノード・再生用2〜3行エピソード）
+* ROCKET_EQUATION（1903）: ロシアの教師ツィオルコフスキーが運動量保存則から導いたこの式は、真空の宇宙で進むには自らの質量を捨て続けるしかないという冷徹な現実と、多段式ロケットという突破口を同時に人類へ示した。
+* TURING_MACHINE（1936）: 「計算とは何か」を紙のテープと単純な規則だけで定義し、ゲーデルに続いて「プログラムが止まるかどうかを判定する万能手順は存在しない」ことを証明した。現代のあらゆるコンピュータの理論的祖先である。
+* VON_NEUMANN_ARCH（1945）: チューリングの抽象機械を電子回路の現実へ落とし込み、「プログラムもデータも同じメモリに置く」という構造を定式化した。配線を組み替えずにソフトで何でも動く現代計算機の原型。

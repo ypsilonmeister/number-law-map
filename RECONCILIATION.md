@@ -408,3 +408,10 @@ W-314 §2 の照合（対象は W-254 収録の数値、基準は CODATA 2022＝
 - エポックは10件採用（DALTON_ATOMIC 1803／VANT_HOFF 1884／THIRD_LAW 1906／BROWNIAN 1905／MOSELEY 1913／EINSTEIN_AB 1916／BAYES_THEOREM 1763／LLN 1713／NORMAL_DIST 1733／PROB_AXIOMS 1933）。見送り: AVOGADRO_NA 1909（HABER_BOSCH と同年衝突）／COVALENT 1916（EINSTEIN_AB と同年）／MARKOV_CHAIN 1913（MOSELEY と同年）／MOLE（エピソードが2019年再定義の話でノード年1971とずれる）／LEAST_SQUARES（同、ケレス1801とノード年1805のずれ）／BAND_METAL 1928・COPRIME_PROB 1881・POISSON_DIST 1837・EXPECTATION 1657・MCMC 1953・CLT（密度調整）。
 - ノーベル賞欄: VANT_HOFF（1901 化学賞）／THIRD_LAW（1920 化学賞 ネルンスト）／DEBYE_HUCKEL（1936 化学賞 デバイ、理論そのものへの授賞ではない旨を明記）を収録。
 - 残る意図的孤立は PLACE_VALUE（土台）／GODEL／REFRIGERATOR の3件になった。
+
+## §29 グループ新設「計測・実験」「技術」（2026-12-15、ゆうや決定）
+単位と実験／人間の進歩ラウンド（W-384〜W-392）の取り込みに先立ち、新グループ2つを新設した。境界の規則: 現象・法則は科学側（数学・物理・化学）、人工物・制度・実験は新しい側。例: 核分裂の発見は物理のまま、原子炉は技術。
+- map_style.js GROUP_COLORS: 計測・実験=0xf2e394（淡い黄色）、技術=0x9d6bff（紫）。凡例・クラスタ中心は GROUP_COLORS から自動生成されるため app.js の変更は不要。
+- build_data.py: FIELD_TO_GROUP に 計測・単位／計量学／測光／計量学／電磁気／計量学→計測・実験、宇宙工学／古典力学／計算機科学／人工知能／計算科学→技術 を登録。FIELD_EN にも対応する英訳を登録。
+- CI の許可グループ集合に 計測・実験・技術 を追加。
+- 既存ノードの振り分けは変更しない（グループは分野で決まる。例: REFRIGERATOR は分野「熱力学」のため物理のまま）。

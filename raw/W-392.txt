@@ -1,0 +1,169 @@
+﻿W-392｜数と法則の関連地図・人間の進歩ラウンド6（AIの系譜）提案
+* 作成者: みお（Gemini）
+* 作成日時: 2026-12-15 11:51 JST
+* 対象リポジトリ: ypsilonmeister/number-law-map (main 最新: 245ノード・366エッジ照合済み、既存ノードとの重複なし)
+* 位置づけ: 追加提案であり、直接の取り込み判断はゆうやに委ねる。
+* 設計の芯: 単なる「AIが数式を使った」応用線は引かず、確率統計・情報理論・解析学から 「理論が学習則・目的関数・設計を決めた」 線のみを引く。
+1. 新規ノード候補（6件）
+id
+	名前
+	分野
+	一言
+	発見年
+	年確度
+	wiki
+	name_en
+	desc_en
+	wiki_en
+	CHAIN_RULE
+	微積分の連鎖律（合成関数の微分）
+	解析
+	合成関数の微分 (f∘g)' = (f'∘g)·g'。多層ネットワークの勾配計算を支える基礎定理
+	1676
+	おおよそ
+	連鎖律
+	Chain rule
+	Differentiation rule (f∘g)' = (f'∘g)·g' for composite functions, enabling gradient computation in layered models.
+	Chain rule
+	PERCEPTRON
+	パーセプトロン
+	人工知能／計算科学
+	重み付き線形和と閾値関数で二値分類を学習する、ニューラルネットの原点モデル
+	1958
+	確定
+	パーセプトロン
+	Perceptron
+	Linear threshold classifier with weight-update learning, foundational to artificial neural networks.
+	Perceptron
+	BACKPROPAGATION
+	誤差逆伝播法
+	人工知能／計算科学
+	出力層の誤差勾配を連鎖律で各層へ逆向きに伝播させ、多層重みを効率学習する計算法
+	1986
+	確定
+	バックプロパゲーション
+	Backpropagation
+	Algorithm computing gradients across multilayer neural networks via reverse-mode application of the chain rule.
+	Backpropagation
+	DEEP_LEARNING
+	深層学習（ディープラーニング）
+	人工知能／計算科学
+	多層表現学習とGPU計算・確率的勾配降下の結合により視覚・音声・言語認識を飛躍させた枠組み
+	2012
+	確定
+	ディープラーニング
+	Deep learning
+	Multilayer representation learning framework popularized in 2012 via GPU-accelerated gradient optimization.
+	Deep learning
+	TRANSFORMER
+	トランスフォーマー（注意機構）
+	人工知能／計算科学
+	再帰を廃し自己注意機構（Self-Attention）のみで長距離依存と並列学習を実現した構造
+	2017
+	確定
+	Transformer (機械学習モデル)
+	Transformer (deep learning)
+	Neural architecture relying solely on self-attention to capture long-range dependencies with parallel training.
+	Transformer (deep learning)
+	LLM
+	大規模言語モデル（LLM）
+	人工知能／計算科学
+	巨大データ上の次トークン予測（交差エントロピー最小化）とスケーリング則で汎用言語能力を獲得したモデル
+	2020
+	おおよそ
+	大規模言語モデル
+	Large language model
+	Large-scale Transformer trained via next-token cross-entropy minimization exhibiting emergent language capabilities.
+	Large language model
+	
+
+（注：CHAIN_RULE の 1676 はライプニッツによる微分記法・連鎖律の初期定式化年、LLM の 2020 は GPT-3 / スケーリング則による転換年とした。）
+2. 新規エッジ候補（10本、すべて5種別・根拠→帰結）
+始点
+	終点
+	種別
+	根拠
+	関係発見年
+	年確度
+	basis_en
+	PERCEPTRON
+	BACKPROPAGATION
+	導出
+	単層パーセプトロンの線形分離限界（XOR問題）を超えるため、微分可能な活性化関数と多層化・勾配更新へ拡張して誤差逆伝播法が導かれた
+	1986
+	確定
+	Overcoming the linear separability limit of the perceptron led to multilayer differentiable networks trained by backpropagation.
+	CHAIN_RULE
+	BACKPROPAGATION
+	導出
+	合成関数としての多層ネットワークの損失関数に対し、微積分の連鎖律を逆向きに再帰適用することで誤差逆伝播法の更新式が厳密に導出される
+	1986
+	確定
+	Applying the calculus chain rule recursively in reverse mode directly derives the backpropagation gradient algorithm.
+	BACKPROPAGATION
+	DEEP_LEARNING
+	導出
+	多層ニューラルネットの全パラメータ勾配を O(1) 回の順逆計算で求める誤差逆伝播法が、深層学習の学習可能性と設計基盤を定めた
+	2012
+	確定
+	Backpropagation provides tractable gradient computation across deep architectures, underpinning modern deep learning.
+	KL_DIVERGENCE
+	DEEP_LEARNING
+	定義
+	深層学習の分類・生成モデルにおいて、データ分布とモデル分布の交差エントロピー（KL情報量）最小化が標準の目的関数として設計を定義する
+	2012
+	確定
+	Minimizing cross-entropy (KL divergence between data and model distributions) defines the standard training objective of deep learning.
+	MLE
+	DEEP_LEARNING
+	導出
+	最尤推定（対数尤度最大化）が交差エントロピー損失や二乗誤差損失の確率的根拠を与え、深層学習のパラメータ推定則を導く
+	2012
+	確定
+	Maximum likelihood estimation derives the standard loss functions (cross-entropy, MSE) governing deep neural network parameter fitting.
+	BAYESIAN_INFERENCE
+	DEEP_LEARNING
+	近似
+	変分オートエンコーダ（ELBO）やドロップアウトの変分解釈など、計算不能なベイズ事後分布の近似枠組みが深層生成モデルの設計を決めた
+	2013
+	確定
+	Approximate Bayesian inference (variational lower bounds / ELBO) directly shaped the design of deep generative models.
+	FISHER_INFO
+	DEEP_LEARNING
+	導出
+	パラメータ空間上のフィッシャー情報計量を用いた自然勾配法・K-FAC が、深層学習の曲率を考慮した二次最適化設計を導出した
+	1998
+	確定
+	Using the Fisher information matrix as a Riemannian metric yields natural gradient optimization methods for neural networks.
+	DEEP_LEARNING
+	TRANSFORMER
+	導出
+	深層学習における RNN の逐次計算ボトルネックを解消するため、全結合・正規化・残差接続を自己注意機構へ再構成しトランスフォーマーが導かれた
+	2017
+	確定
+	Addressing sequential bottlenecks in deep RNNs led to the Transformer architecture combining self-attention with residual deep layers.
+	TRANSFORMER
+	LLM
+	導出
+	並列化可能なトランスフォーマー構造と自己回帰の次トークン予測を組み合わせることで、スケーリング則に従う大規模言語モデルが成立した
+	2020
+	確定
+	Scaling parallelizable autoregressive Transformers with next-token prediction directly produced modern large language models.
+	ENTROPY_INFO
+	LLM
+	定義
+	情報エントロピーとパープレキシティ（exp(H)）が大規模言語モデルの予測不確実性・圧縮効率・学習評価指標を直接定義する
+	2020
+	確定
+	Information entropy and perplexity exp(H) directly define the pretraining evaluation metric and compression limit of large language models.
+	3. 「AIの冬（停滞期）」のノード化判断と理由
+* 判断: 見送り（ノード化しない）
+* 理由: number-law-map は「数・法則・設計原理の導出・定義・近似・類比」を繋ぐ地図であり、AIの冬（1970年代や1980年代後半の研究資金縮小・期待冷却）は研究史・社会経済史の局面であって、独立した数理法則や計算アーキテクチャではないため。なお、第一次AIの冬の直接的契機となった「単層パーセプトロンが XOR を表現できない数学的限界」は、PERCEPTRON -> BACKPROPAGATION の動機・エポックの中で事実として扱う方が地図の構造に馴染む。
+4. 見送り／保留とした候補（理由つき）
+* MCMC → DEEP_LEARNING / LLM: 大規模深層学習の標準学習は確率的勾配降下法（SGD / Adam）であり、厳密な MCMC サンプリングは計算コスト上ほとんど使われない（一部に SGLD 等の研究はあるが本流の設計決定線とは言えないため見送り）。
+* KL_DIVERGENCE → LLM: 既に KL_DIVERGENCE -> MLE と KL_DIVERGENCE -> DEEP_LEARNING、さらに ENTROPY_INFO -> LLM があり、情報理論から LLM への接続は ENTROPY_INFO と DEEP_LEARNING 経由で表現できるため、冗長なバイパス線は見送り。
+* VON_NEUMANN_ARCH → DEEP_LEARNING: 計算機ハードウェア（GPU等）は実行基盤だが、「理論が設計を決めた」線というより実行インフラの前提条件に近いため見送り。
+5. エポック候補（時代の転換点ノード・再生用2〜3行エピソード）
+* PERCEPTRON（1958）: 脳の神経細胞を模した単純な線形分類器として登場し、「機械が経験から学ぶ」時代の幕を開けた。後に単層では XOR すら解けない限界が示されて一度は冬の時代を招くが、その壁が多層化への扉を開いた。
+* BACKPROPAGATION（1986）: 17世紀の微積分の連鎖律を、多層ネットワークの「責任分配」の仕組みとして蘇らせた。隠れ層の重みをどう更新すればよいかという長年の難題が解かれ、現在のあらゆる深層学習の共通エンジンとなった。
+* TRANSFORMER（2017）: 「文章を前から順番に読む」という従来の常識を捨て、全単語同士の関連を一度に照合する注意機構だけで言語を捉えた。GPUによる大規模並列学習が可能になり、数年後の大規模言語モデル爆発への導火線となった。
