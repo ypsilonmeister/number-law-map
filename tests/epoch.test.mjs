@@ -173,7 +173,7 @@ test('同年複数件の通し再生（合成データ N=2, N=3）: 各年1回�
     assert.ok(steps < 500, 'playback did not terminate');
   }
 
-  assert.deepEqual(hitsByYear.get(1884), ['VANT_HOFF', 'PARSONS_X']);
+  assert.deepEqual(hitsByYear.get(1884), ['VANT_HOFF', 'PARSONS_TURBINE', 'PARSONS_X']);
   assert.deepEqual(hitsByYear.get(1909), ['HABER_BOSCH', 'X1', 'X2']);
   assert.deepEqual(fired.map(n => n.id), tl.map(n => n.id));
   assert.equal(new Set(fired.map(n => n.id)).size, tl.length);
