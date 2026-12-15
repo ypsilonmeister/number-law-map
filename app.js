@@ -17,11 +17,20 @@ import {
   nextPlayYear,
   epochsBetween,
 } from './epoch.js';
-
-const STEP_LABELS = ['（まだ何もない）', 'W-253 数学の棚卸し', 'W-254 物理の棚卸し',
-  'W-255 橋とプロジェクト内部の数', 'W-256 化学の棚卸し'];
+import { getLang, onLangChange } from './lang.js';
+import {
+  t,
+  typeLabel,
+  groupLabel,
+  confLabel,
+  nodeText,
+  edgeBasis,
+  localizeStories,
+} from './i18n.js';
 
 const data = await (await fetch('data.json')).json();
+let lang = getLang();
+let stories = localizeStories(STORIES, lang);
 const byId = new Map(data.nodes.map(n => [n.id, n]));
 const epochs = epochTimeline(data.nodes);
 const degree = new Map(data.nodes.map(n => [n.id, 0]));
@@ -161,18 +170,36 @@ scene.add(rimLight);
   scene.add(stars);
 }
 
-function makeLabel(text) {
-  const c = document.createElement('canvas'); const ctx = c.getContext('2d');
+function createLabelTexture(text) {
+  const c = document.createElement('canvas');
+  const ctx = c.getContext('2d');
   ctx.font = '28px sans-serif';
-  c.width = Math.ceil(ctx.measureText(text).width) + 16; c.height = 40;
+  c.width = Math.ceil(ctx.measureText(text).width) + 16;
+  c.height = 40;
   const g = c.getContext('2d');
-  g.font = '28px sans-serif'; g.fillStyle = '#e8eaf2'; g.textBaseline = 'middle';
-  g.shadowColor = 'rgba(0,0,0,0.85)'; g.shadowBlur = 6;
+  g.font = '28px sans-serif';
+  g.fillStyle = '#e8eaf2';
+  g.textBaseline = 'middle';
+  g.shadowColor = 'rgba(0,0,0,0.85)';
+  g.shadowBlur = 6;
   g.fillText(text, 8, 21);
-  const tex = new THREE.CanvasTexture(c);
+  return { tex: new THREE.CanvasTexture(c), width: c.width / 14, height: c.height / 14 };
+}
+
+function makeLabel(text) {
+  const { tex, width, height } = createLabelTexture(text);
   const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, opacity: 0.95, depthWrite: false }));
-  sp.scale.set(c.width / 14, c.height / 14, 1);
+  sp.scale.set(width, height, 1);
   return sp;
+}
+
+function setLabelText(sprite, text) {
+  const { tex, width, height } = createLabelTexture(text);
+  const prev = sprite.material.map;
+  sprite.material.map = tex;
+  sprite.material.needsUpdate = true;
+  if (prev) prev.dispose();
+  sprite.scale.set(width, height, 1);
 }
 
 function makeGlowTexture() {
@@ -204,7 +231,7 @@ for (const n of data.nodes) {
   m.scale.setScalar(0.0001);
   m.userData.node = n;
   grp.add(m);
-  const label = makeLabel(n.name);
+  const label = makeLabel(nodeText(lang, n).name);
   label.position.set(0, baseR + 1.5, 0);
   label.material.opacity = 0;
   grp.add(label);
@@ -243,19 +270,23 @@ for (const e of data.edges) {
 
 // ---- 凡例 ----
 const legend = document.getElementById('legend');
-for (const [g, col] of Object.entries(GROUP_COLORS)) {
-  const s = document.createElement('span');
-  s.className = 'chip';
-  s.innerHTML = `<span class="sw" style="background:${hexColor(col)}"></span>${g}`;
-  legend.appendChild(s);
+function renderLegend() {
+  legend.innerHTML = '';
+  for (const [g, col] of Object.entries(GROUP_COLORS)) {
+    const s = document.createElement('span');
+    s.className = 'chip';
+    s.innerHTML = `<span class="sw" style="background:${hexColor(col)}"></span>${escHtml(groupLabel(lang, g))}`;
+    legend.appendChild(s);
+  }
+  for (const [typeKey, st] of Object.entries(EDGE_STYLES)) {
+    const s = document.createElement('span');
+    s.className = 'chip';
+    const cls = st.lineStyle === 'dotted' ? 'ln dot' : (st.lineStyle === 'dashed' ? 'ln dash' : 'ln');
+    s.innerHTML = `<span class="${cls}" style="border-top-color:${hexColor(st.color)}"></span>${escHtml(typeLabel(lang, typeKey))}`;
+    legend.appendChild(s);
+  }
 }
-for (const [t, st] of Object.entries(EDGE_STYLES)) {
-  const s = document.createElement('span');
-  s.className = 'chip';
-  const cls = st.lineStyle === 'dotted' ? 'ln dot' : (st.lineStyle === 'dashed' ? 'ln dash' : 'ln');
-  s.innerHTML = `<span class="${cls}" style="border-top-color:${hexColor(st.color)}"></span>${t}`;
-  legend.appendChild(s);
-}
+renderLegend();
 
 // ---- 時間・モード・フィルタ・選択 ----
 const slider = document.getElementById('timeSlider');
@@ -265,7 +296,6 @@ const typeSel = document.getElementById('typeSel');
 const searchBox = document.getElementById('searchBox');
 const countLabel = document.getElementById('countLabel');
 const detail = document.getElementById('detail');
-const detailDefault = detail.innerHTML;
 const playBtn = document.getElementById('playBtn');
 const playIconEl = playBtn.querySelector('.play-icon');
 const playTextEl = playBtn.querySelector('.play-text');
@@ -274,6 +304,10 @@ let selectedId = null;
 let simStarted = false;
 let prologueYear = null;
 const epochQueue = [];
+
+function renderDetailDefault() {
+  detail.innerHTML = `<h2>${escHtml(t(lang, 'detailDefaultTitle'))}</h2><p>${escHtml(t(lang, 'detailDefaultBody'))}</p>`;
+}
 
 function currentYear() {
   return prologueYear ?? Number(slider.value);
@@ -291,8 +325,8 @@ function setPlayYear(y) {
 
 function updatePlayBtnUI() {
   playIconEl.textContent = playing ? '⏸' : '▶';
-  playTextEl.textContent = playing ? ' 停止' : ' 再生';
-  playBtn.setAttribute('aria-label', playing ? '停止' : '再生');
+  playTextEl.textContent = t(lang, playing ? 'pauseText' : 'playText');
+  playBtn.setAttribute('aria-label', t(lang, playing ? 'pauseAria' : 'playAria'));
 }
 
 function setupSlider() {
@@ -338,7 +372,7 @@ function applyTime({ suppressSpawn = false } = {}) {
     }
     if (o.timeVisible) shown++;
     else o.spawnLeft = 0;
-    const hit = !q || n.name.toLowerCase().includes(q) || n.id.toLowerCase().includes(q);
+    const hit = !q || nodeText(lang, n).name.toLowerCase().includes(q) || n.id.toLowerCase().includes(q);
     o.searchHit = q !== '' && hit;
     let dim = hit ? 1 : 0.18;
     if (nbrs) dim = nbrs.has(n.id) ? 1 : 0.1;
@@ -352,10 +386,10 @@ function applyTime({ suppressSpawn = false } = {}) {
     rec.dim = dim;
   }
   const labelText = modeSel.value === 'science'
-    ? timeLabelText(currentYear()) : STEP_LABELS[Number(slider.value)];
+    ? timeLabelText(currentYear(), lang) : t(lang, `stepLabel${Number(slider.value)}`);
   timeLabel.textContent = labelText;
   slider.setAttribute('aria-valuetext', labelText);
-  countLabel.textContent = `ノード ${shown} / ${data.nodes.length}`;
+  countLabel.textContent = t(lang, 'countLabel', shown, data.nodes.length);
   simStarted = true;
 }
 
@@ -382,18 +416,51 @@ introStartBtn.addEventListener('click', () => {
 });
 
 slider.addEventListener('input', () => { dismissIntro(); prologueYear = null; applyTime(); });
-modeSel.addEventListener('change', () => { dismissIntro(); setupSlider(); });
+modeSel.addEventListener('change', () => { dismissIntro(); updatePlayBtnUI();
+setupSlider();
+
+onLangChange(nextLang => {
+  lang = nextLang;
+  stories = localizeStories(STORIES, lang);
+  for (const n of data.nodes) {
+    const o = nodeObjs.get(n.id);
+    if (o) setLabelText(o.label, nodeText(lang, n).name);
+  }
+  renderLegend();
+  updatePlayBtnUI();
+  applyTime({ suppressSpawn: true });
+  if (selectedId && byId.has(selectedId)) {
+    const n = byId.get(selectedId);
+    renderDetail(n);
+    loadWiki(n);
+  } else {
+    renderDetailDefault();
+  }
+  if (guideState.active) {
+    guideState = { ...guideState, elapsed: 0 };
+    renderGuideUI();
+    resize();
+    if (guideState.overview) {
+      guideLive.textContent = '';
+    } else {
+      announceStep();
+    }
+  } else {
+    guideLive.textContent = '';
+  }
+}); });
 typeSel.addEventListener('change', () => { dismissIntro(); applyTime(); });
 searchBox.addEventListener('input', () => { dismissIntro(); applyTime(); });
 
 function showNextEpoch() {
   const n = epochQueue[0];
   if (!n) return;
-  epochYearEl.textContent = formatYear(n.year);
-  epochTitleEl.textContent = n.name;
-  epochTextEl.textContent = n.epoch;
-  if (n.nobel) {
-    epochNobelEl.textContent = `🏅 ${n.nobel}`;
+  const nt = nodeText(lang, n);
+  epochYearEl.textContent = formatYear(n.year, lang);
+  epochTitleEl.textContent = nt.name;
+  epochTextEl.textContent = nt.epoch ?? '';
+  if (nt.nobel) {
+    epochNobelEl.textContent = `🏅 ${nt.nobel}`;
     epochNobelEl.hidden = false;
   } else {
     epochNobelEl.textContent = '';
@@ -540,7 +607,7 @@ function measureFocusInset() {
 
 function getActiveStoryAndStep() {
   if (!guideState.active) return null;
-  const story = Guide.getStory(STORIES, guideState.storyId);
+  const story = Guide.getStory(stories, guideState.storyId);
   if (!story) return null;
   const idA = story.nodeIds[guideState.step];
   const idB = story.nodeIds[guideState.step + 1];
@@ -636,7 +703,7 @@ function moveCameraToOverview({ instant = false } = {}) {
 
 function styleEdgeBadge(el, type) {
   const st = EDGE_STYLES[type] ?? EDGE_STYLES['導出'];
-  el.textContent = type;
+  el.textContent = typeLabel(lang, type);
   el.style.borderColor = hexColor(st.color);
   el.style.borderStyle = st.lineStyle;
   el.style.color = type === '数字の一致のみ' ? '#cfd6ea' : '#f4f6fc';
@@ -647,10 +714,10 @@ function announceStep() {
   const cur = getActiveStoryAndStep();
   if (!cur || guideState.overview) return;
   const total = Guide.storyStepCount(cur.story);
-  const nameA = byId.get(cur.idA)?.name ?? cur.idA;
-  const nameB = byId.get(cur.idB)?.name ?? cur.idB;
+  const nameA = nodeText(lang, byId.get(cur.idA)).name || cur.idA;
+  const nameB = nodeText(lang, byId.get(cur.idB)).name || cur.idB;
   const type = cur.edge?.type ?? cur.story.edgeTypes[cur.step];
-  guideLive.textContent = `${cur.step + 1} / ${total}、${type}、${nameA}と${nameB}`;
+  guideLive.textContent = t(lang, 'guideAnnounce', cur.step + 1, total, typeLabel(lang, type), nameA, nameB);
 }
 
 function renderGuideUI() {
@@ -680,8 +747,8 @@ function renderGuideUI() {
   guideStepMeta.textContent = `${step + 1} / ${total}`;
   guideHeading.textContent = `${story.id}: ${story.title}`;
 
-  const nameA = byId.get(idA)?.name ?? idA;
-  const nameB = byId.get(idB)?.name ?? idB;
+  const nameA = nodeText(lang, byId.get(idA)).name || idA;
+  const nameB = nodeText(lang, byId.get(idB)).name || idB;
   guidePair.textContent = `${nameA} — ${nameB}`;
 
   const type = edge?.type ?? story.edgeTypes[step];
@@ -691,16 +758,25 @@ function renderGuideUI() {
   const focusSet = new Set(story.focus[step] ?? []);
   guideText.innerHTML = story.text
     .map((sent, idx) => `<span class="guide-sent${focusSet.has(idx) ? ' is-focus' : ''}">${escHtml(sent)}</span>`)
-    .join('');
+    .join(lang === 'en' ? ' ' : '');
 
-  guideBasis.textContent = edge?.basis ? `根拠: ${edge.basis}` : '';
+  const basis = edgeBasis(lang, edge);
+  guideBasis.textContent = basis ? t(lang, 'guideBasis', basis) : '';
 
   guidePrev.disabled = step <= 0;
   guideNext.disabled = step >= total - 1;
   if (guideState.overview) {
-    guidePause.textContent = '再開';
+    guidePause.textContent = t(lang, 'guideResume');
   } else {
-    guidePause.textContent = guideState.paused ? '再開' : '一時停止';
+    guidePause.textContent = guideState.paused ? t(lang, 'guideResume') : t(lang, 'guidePause');
+  }
+
+  if (lang === 'en' && !guideState.overview) {
+    const guideBodyEl = guidePanel.querySelector('.guide-body');
+    const firstFocus = guideText.querySelector('.is-focus');
+    if (guideBodyEl && firstFocus) {
+      guideBodyEl.scrollTop = Math.max(0, firstFocus.offsetTop - guideBodyEl.offsetTop - 8);
+    }
   }
 
   if (guideState.overview) {
@@ -735,7 +811,7 @@ function startGuide(storyId, triggerEl) {
     controls.autoRotate = false;
   }
 
-  guideState = Guide.start(guideState, STORIES, storyId);
+  guideState = Guide.start(guideState, stories, storyId);
   renderGuideUI();
   announceStep();
   focusCurrentStep();
@@ -748,7 +824,7 @@ function selectGuideStory(storyId) {
     startGuide(storyId, guideBtn);
     return;
   }
-  guideState = Guide.select(guideState, STORIES, storyId);
+  guideState = Guide.select(guideState, stories, storyId);
   renderGuideUI();
   announceStep();
   focusCurrentStep();
@@ -757,7 +833,7 @@ function selectGuideStory(storyId) {
 function onGuidePrev() {
   if (!guideState.active) return;
   const prevState = guideState;
-  guideState = Guide.prev(guideState, STORIES);
+  guideState = Guide.prev(guideState, stories);
   if (guideState === prevState) return;
   renderGuideUI();
   announceStep();
@@ -767,7 +843,7 @@ function onGuidePrev() {
 function onGuideNext() {
   if (!guideState.active) return;
   const prevState = guideState;
-  guideState = Guide.next(guideState, STORIES);
+  guideState = Guide.next(guideState, stories);
   if (guideState === prevState) return;
   renderGuideUI();
   announceStep();
@@ -933,10 +1009,14 @@ function escHtml(s) {
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
   }[c]));
 }
-function wikiSearchUrl(name) {
-  return 'https://ja.wikipedia.org/w/index.php?search=' + encodeURIComponent(name);
+function wikiHost(reqLang) {
+  return reqLang === 'en' ? 'en.wikipedia.org' : 'ja.wikipedia.org';
 }
-function renderWiki(section, n, result) {
+function wikiSearchUrl(name, reqLang = lang) {
+  return `https://${wikiHost(reqLang)}/w/index.php?search=${encodeURIComponent(name)}`;
+}
+function renderWiki(section, n, result, reqLang = lang) {
+  const nt = nodeText(reqLang, n);
   if (result.status === 'found') {
     let extract = result.extract;
     if (extract.length > 320) extract = extract.slice(0, 320) + '…';
@@ -944,21 +1024,23 @@ function renderWiki(section, n, result) {
       ? `<img class="wiki-thumb" src="${escHtml(result.thumb)}" alt="">` : '';
     section.innerHTML = `<div class="wiki-head">Wikipedia</div>${thumb}
       <p class="wiki-extract">${escHtml(extract)}</p>
-      <p class="wiki-links"><a href="${escHtml(result.url)}">Wikipediaで読む</a></p>`;
+      <p class="wiki-links"><a href="${escHtml(result.url)}">${escHtml(t(reqLang, 'wikiRead'))}</a></p>`;
   } else if (result.status === 'notfound') {
     section.innerHTML = `<div class="wiki-head">Wikipedia</div>
-      <p class="wiki-none">Wikipediaでは見つかりませんでした</p>
-      <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(n.name))}">Wikipediaで『${escHtml(n.name)}』を検索</a></p>`;
+      <p class="wiki-none">${escHtml(t(reqLang, 'wikiNotFound'))}</p>
+      <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(nt.name, reqLang))}">${escHtml(t(reqLang, 'wikiSearchLink', nt.name))}</a></p>`;
   } else {
     section.innerHTML = `<div class="wiki-head">Wikipedia</div>
-      <p class="wiki-none">Wikipediaの要約を取得できませんでした</p>
-      <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(n.name))}">Wikipediaで『${escHtml(n.name)}』を検索</a></p>`;
+      <p class="wiki-none">${escHtml(t(reqLang, 'wikiError'))}</p>
+      <p class="wiki-links"><a href="${escHtml(wikiSearchUrl(nt.name, reqLang))}">${escHtml(t(reqLang, 'wikiSearchLink', nt.name))}</a></p>`;
   }
 }
-async function fetchWikiByTitle(title) {
-  const api = 'https://ja.wikipedia.org/api/rest_v1/page/summary/'
+async function fetchWikiByTitle(title, reqLang = 'ja') {
+  const host = wikiHost(reqLang);
+  const api = `https://${host}/api/rest_v1/page/summary/`
     + encodeURIComponent(title.replace(/ /g, '_'));
   const res = await fetch(api);
+  if (reqLang === 'en' && res.status === 404) return { status: 'notfound' };
   if (!res.ok) throw new Error('HTTP ' + res.status);
   const json = await res.json();
   if (json && json.extract) {
@@ -966,7 +1048,7 @@ async function fetchWikiByTitle(title) {
       status: 'found', extract: json.extract,
       url: json.content_urls && json.content_urls.desktop
         ? json.content_urls.desktop.page
-        : 'https://ja.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')),
+        : `https://${host}/wiki/` + encodeURIComponent(title.replace(/ /g, '_')),
       thumb: json.thumbnail ? json.thumbnail.source : null,
     };
   }
@@ -993,16 +1075,20 @@ async function fetchWikiBySearch(n) {
 }
 async function loadWiki(n) {
   const seq = ++wikiSeq;
+  const reqLang = lang;
+  const cacheKey = `${reqLang}:${n.id}`;
   const section = document.getElementById('wikiSection');
   if (!section) return;
-  const cached = wikiCache.get(n.id);
-  if (cached) { renderWiki(section, n, cached); return; }
-  section.innerHTML = '<p class="wiki-loading">Wikipediaを検索中…</p>';
+  const cached = wikiCache.get(cacheKey);
+  if (cached) { renderWiki(section, n, cached, reqLang); return; }
+  section.innerHTML = `<p class="wiki-loading">${escHtml(t(reqLang, 'wikiLoading'))}</p>`;
   let result;
   try {
-    if (n.wiki) {
+    if (reqLang === 'en') {
+      result = n.wiki_en ? await fetchWikiByTitle(n.wiki_en, 'en') : { status: 'notfound' };
+    } else if (n.wiki) {
       try {
-        result = await fetchWikiByTitle(n.wiki);
+        result = await fetchWikiByTitle(n.wiki, 'ja');
       } catch {
         result = await fetchWikiBySearch(n);
       }
@@ -1012,10 +1098,10 @@ async function loadWiki(n) {
   } catch {
     result = { status: 'error' };
   }
-  if (result.status !== 'error') wikiCache.set(n.id, result);
-  if (seq !== wikiSeq || selectedId !== n.id) return;
+  if (result.status !== 'error') wikiCache.set(cacheKey, result);
+  if (seq !== wikiSeq || selectedId !== n.id || lang !== reqLang) return;
   const el = document.getElementById('wikiSection');
-  if (el) renderWiki(el, n, result);
+  if (el) renderWiki(el, n, result, reqLang);
 }
 
 // ---- クリックで詳細＋選択ハイライト ----
@@ -1036,10 +1122,33 @@ function pickNode(ev) {
     [...nodeObjs.values()].filter(o => o.appear > 0.3 && o.group.visible).map(o => o.mesh));
   return hits.length ? hits[0].object.userData.node : null;
 }
+function renderDetail(n) {
+  const nt = nodeText(lang, n);
+  const rel = data.edges.filter(e => e.s === n.id || e.t === n.id)
+    .map(e => {
+      const other = byId.get(e.s === n.id ? e.t : e.s);
+      const otherName = nodeText(lang, other).name;
+      const basis = edgeBasis(lang, e);
+      return `<li>${escHtml(t(lang, 'detailRelItem', typeLabel(lang, e.type), otherName, basis))}</li>`;
+    }).join('');
+  const yearLabel = formatYear(n.year, lang);
+  const conf = n.yearConf ? confLabel(lang, n.yearConf) : '';
+  detail.innerHTML = `<button id="detailClose" class="close-btn" aria-label="${escHtml(t(lang, 'closeBtn'))}">×</button>
+    <h2>${escHtml(nt.name)}</h2>
+    <p>${escHtml(nt.desc)}</p>
+    ${nt.epoch ? `<p class="epoch">📖 ${escHtml(nt.epoch)}</p>` : ''}
+    ${nt.nobel ? `<p class="nobel">🏅 ${escHtml(nt.nobel)}</p>` : ''}
+    <p>${escHtml(t(lang, 'detailFieldLine', nt.field, groupLabel(lang, n.group)))}<br>
+    ${escHtml(t(lang, 'detailYearLine', yearLabel, conf))}<br>${escHtml(t(lang, 'detailSourceLine', nt.source, n.id))}</p>
+    <p>${escHtml(t(lang, 'detailRelHeading', Boolean(rel)))}</p><ul>${rel}</ul>
+    <div id="wikiSection" class="wiki"></div>`;
+  detail.classList.add('open');
+  document.getElementById('detailClose').addEventListener('click', clearSelection);
+}
 function clearSelection() {
   selectedId = null;
   wikiSeq++;
-  detail.innerHTML = detailDefault;
+  renderDetailDefault();
   detail.classList.remove('open');
   applyTime();
 }
@@ -1050,23 +1159,7 @@ renderer.domElement.addEventListener('click', ev => {
   if (!picked) { clearSelection(); return; }
   const n = picked;
   selectedId = n.id;
-  const rel = data.edges.filter(e => e.s === n.id || e.t === n.id)
-    .map(e => {
-      const other = byId.get(e.s === n.id ? e.t : e.s);
-      return `<li>${escHtml(e.type)} — ${escHtml(other.name)}（${escHtml(e.basis)}）</li>`;
-    }).join('');
-  const yearLabel = formatYear(n.year);
-  detail.innerHTML = `<button id="detailClose" class="close-btn" aria-label="閉じる">×</button>
-    <h2>${escHtml(n.name)}</h2>
-    <p>${escHtml(n.desc)}</p>
-    ${n.epoch ? `<p class="epoch">📖 ${escHtml(n.epoch)}</p>` : ''}
-    ${n.nobel ? `<p class="nobel">🏅 ${escHtml(n.nobel)}</p>` : ''}
-    <p>分野: ${escHtml(n.field)}（${escHtml(n.group)}）<br>
-    発見年: ${escHtml(yearLabel)}（${escHtml(n.yearConf)}）<br>出所: ${escHtml(n.source)} / ID: ${escHtml(n.id)}</p>
-    <p>関係 ${rel ? '' : 'なし'}</p><ul>${rel}</ul>
-    <div id="wikiSection" class="wiki"></div>`;
-  detail.classList.add('open');
-  document.getElementById('detailClose').addEventListener('click', clearSelection);
+  renderDetail(n);
   loadWiki(n);
   applyTime();
 });
@@ -1088,7 +1181,39 @@ window.addEventListener('pointerup', ev => { pointerButtons = ev.buttons; });
 renderer.domElement.addEventListener('pointerleave', () => { hoverPointer = null; });
 renderer.domElement.addEventListener('pointercancel', () => { hoverPointer = null; pointerButtons = 0; });
 
+updatePlayBtnUI();
 setupSlider();
+
+onLangChange(nextLang => {
+  lang = nextLang;
+  stories = localizeStories(STORIES, lang);
+  for (const n of data.nodes) {
+    const o = nodeObjs.get(n.id);
+    if (o) setLabelText(o.label, nodeText(lang, n).name);
+  }
+  renderLegend();
+  updatePlayBtnUI();
+  applyTime({ suppressSpawn: true });
+  if (selectedId && byId.has(selectedId)) {
+    const n = byId.get(selectedId);
+    renderDetail(n);
+    loadWiki(n);
+  } else {
+    renderDetailDefault();
+  }
+  if (guideState.active) {
+    guideState = { ...guideState, elapsed: 0 };
+    renderGuideUI();
+    resize();
+    if (guideState.overview) {
+      guideLive.textContent = '';
+    } else {
+      announceStep();
+    }
+  } else {
+    guideLive.textContent = '';
+  }
+});
 
 // ---- 物理シミュレーション ----
 const PHYS = {
@@ -1428,7 +1553,7 @@ renderer.setAnimationLoop(() => {
   // 3. ガイド自動送り（タブ非表示中は rAF が止まるため進まない）
   if (guideState.active && !guideState.paused && !guideState.overview) {
     const prevStep = guideState.step;
-    guideState = Guide.tick(guideState, STORIES, realDt);
+    guideState = Guide.tick(guideState, stories, realDt);
     if (guideState.step !== prevStep) {
       renderGuideUI();
       announceStep();

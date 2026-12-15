@@ -31,42 +31,45 @@
 </head>
 <body>
 <header>
-  <h1>数と法則の関連地図</h1>
+  <h1 data-i18n="siteTitle">数と法則の関連地図</h1>
   <div class="header-actions">
-    <button id="guideBtn" type="button" class="hdr-btn hdr-guide" disabled>ガイド</button>
-    <button id="aboutBtn" type="button" class="hdr-btn hdr-about" aria-label="この地図について">
-      <span class="label-wide">この地図について</span>
-      <span class="label-compact" aria-hidden="true">説明</span>
+    <button id="langBtn" type="button" class="hdr-btn hdr-lang" lang="en" aria-label="JA/EN: Switch to English">
+      <span class="lang-opt is-active" data-lang="ja">JA</span>/<span class="lang-opt" data-lang="en">EN</span>
+    </button>
+    <button id="guideBtn" type="button" class="hdr-btn hdr-guide" data-i18n="guideBtn" disabled>ガイド</button>
+    <button id="aboutBtn" type="button" class="hdr-btn hdr-about" aria-label="この地図について" data-i18n-aria-label="aboutBtnLabel">
+      <span class="label-wide" data-i18n="aboutBtnLabel">この地図について</span>
+      <span class="label-compact" aria-hidden="true" data-i18n="aboutBtnCompact">説明</span>
     </button>
   </div>
 </header>
 
 <div id="controls">
   <div class="row controls-main">
-    <button id="playBtn" type="button" aria-label="再生">
-      <span class="play-icon" aria-hidden="true">▶</span><span class="play-text"> 再生</span>
+    <button id="playBtn" type="button" aria-label="再生" data-i18n-aria-label="playAria">
+      <span class="play-icon" aria-hidden="true">▶</span><span class="play-text" data-i18n="playText"> 再生</span>
     </button>
-    <input id="timeSlider" type="range" min="0" max="1000" value="1000" aria-label="表示する時期">
+    <input id="timeSlider" type="range" min="0" max="1000" value="1000" aria-label="表示する時期" data-i18n-aria-label="timeSliderAria">
     <span id="timeLabel"></span>
-    <button id="settingsBtn" type="button" class="settings-toggle" aria-expanded="false" aria-controls="controlsExtra">表示設定</button>
+    <button id="settingsBtn" type="button" class="settings-toggle" aria-expanded="false" aria-controls="controlsExtra" data-i18n="settingsBtn">表示設定</button>
   </div>
   <div id="controlsExtra" class="controls-extra">
     <div class="row">
-      <label>モード:
+      <label><span data-i18n="modeLabel">モード:</span>
         <select id="modeSel">
-          <option value="science">科学史（発見年順）</option>
-          <option value="project">プロジェクト史（棚卸し順）</option>
+          <option value="science" data-i18n="modeScience">科学史（発見年順）</option>
+          <option value="project" data-i18n="modeProject">プロジェクト史（棚卸し順）</option>
         </select>
       </label>
-      <label>種別フィルタ:
+      <label><span data-i18n="typeFilterLabel">種別フィルタ:</span>
         <select id="typeSel">
-          <option value="">すべて</option>
-          <option>導出</option><option>定義</option><option>近似</option>
-          <option>類比</option><option>数字の一致のみ</option>
+          <option value="" data-i18n="typeFilterAll">すべて</option>
+          <option value="導出" data-i18n="typeDerivation">導出</option><option value="定義" data-i18n="typeDefinition">定義</option><option value="近似" data-i18n="typeApprox">近似</option>
+          <option value="類比" data-i18n="typeAnalogy">類比</option><option value="数字の一致のみ" data-i18n="typeCoincidence">数字の一致のみ</option>
         </select>
       </label>
-      <input id="searchBox" type="search" placeholder="ノード検索（名前・ID）" aria-label="ノード検索">
-      <label class="epoch-toggle"><input id="epochOffChk" type="checkbox"> エポックダイアログを表示しない</label>
+      <input id="searchBox" type="search" placeholder="ノード検索（名前・ID）" aria-label="ノード検索" data-i18n-placeholder="searchPlaceholder" data-i18n-aria-label="searchAria">
+      <label class="epoch-toggle"><input id="epochOffChk" type="checkbox"> <span data-i18n="epochOffLabel">エポックダイアログを表示しない</span></label>
       <span id="countLabel"></span>
     </div>
     <div class="row legend" id="legend"></div>
@@ -76,24 +79,24 @@
 <main id="mapArea">
   <div id="stage"></div>
 
-  <button id="overviewBtn" type="button" class="map-btn">全体へ戻る</button>
+  <button id="overviewBtn" type="button" class="map-btn" data-i18n="overviewBtn">全体へ戻る</button>
 
-  <div id="guideError" role="alert" hidden>ガイドのデータが地図と一致しません</div>
+  <div id="guideError" role="alert" hidden data-i18n="guideError">ガイドのデータが地図と一致しません</div>
 
   <div id="edgeTag" hidden aria-hidden="true"></div>
 
-  <section id="intro" aria-label="導入">
-    <p class="intro-title" aria-hidden="true">数と法則の関連地図</p>
-    <p class="intro-copy">離れた数が、法則でつながる。</p>
-    <p class="intro-sub">同じ数字でも、理由が違えば点線で。</p>
+  <section id="intro" aria-label="導入" data-i18n-aria-label="introAria">
+    <p class="intro-title" aria-hidden="true" data-i18n="siteTitle">数と法則の関連地図</p>
+    <p class="intro-copy" data-i18n="introCopy">離れた数が、法則でつながる。</p>
+    <p class="intro-sub" data-i18n="introSub">同じ数字でも、理由が違えば点線で。</p>
     <div class="intro-actions">
-      <button id="introStartBtn" type="button" class="btn-primary" disabled>発端の鎖を見る</button>
-      <button id="introExploreBtn" type="button" class="btn-secondary" disabled>自由に探索</button>
+      <button id="introStartBtn" type="button" class="btn-primary" data-i18n="introStartBtn" disabled>発端の鎖を見る</button>
+      <button id="introExploreBtn" type="button" class="btn-secondary" data-i18n="introExploreBtn" disabled>自由に探索</button>
     </div>
   </section>
 
-  <section id="guidePanel" aria-label="ストーリーガイド" hidden>
-    <div class="guide-stories" role="group" aria-label="ストーリー選択">
+  <section id="guidePanel" aria-label="ストーリーガイド" data-i18n-aria-label="guidePanelAria" hidden>
+    <div class="guide-stories" role="group" aria-label="ストーリー選択" data-i18n-aria-label="guideStoriesAria">
       <button type="button" class="story-tab" data-story="S1" aria-pressed="false">S1</button>
       <button type="button" class="story-tab" data-story="S2" aria-pressed="false">S2</button>
       <button type="button" class="story-tab" data-story="S3" aria-pressed="false">S3</button>
@@ -109,29 +112,29 @@
       <p id="guideBasis" class="guide-basis"></p>
     </div>
     <div class="guide-nav">
-      <button id="guidePrev" type="button">前へ</button>
-      <button id="guidePause" type="button">一時停止</button>
-      <button id="guideNext" type="button">次へ</button>
-      <button id="guideExit" type="button">終了</button>
+      <button id="guidePrev" type="button" data-i18n="guidePrev">前へ</button>
+      <button id="guidePause" type="button" data-i18n="guidePause">一時停止</button>
+      <button id="guideNext" type="button" data-i18n="guideNext">次へ</button>
+      <button id="guideExit" type="button" data-i18n="guideExit">終了</button>
     </div>
   </section>
 
   <aside id="detail">
-    <h2>ノードを選んでください</h2>
-    <p>球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小。</p>
+    <h2 data-i18n="detailDefaultTitle">ノードを選んでください</h2>
+    <p data-i18n="detailDefaultBody">球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小。</p>
   </aside>
 </main>
 
 <div id="guideLive" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
 <dialog id="aboutDialog" closedby="any" aria-labelledby="aboutTitle">
-  <h2 id="aboutTitle">この地図について</h2>
-  <p>数学・化学・物理学の数・定数・法則をノードに、関係をエッジに結んだ 3D 関連地図です。数字が同じでも仕組みが別のものは点線で正直に引き、つながりの根拠を見分けられるようにしています。</p>
-  <p>エッジは関係の種別ごとに描き分けています：<strong>導出</strong>（白・実線）／<strong>定義</strong>（青緑・実線）／<strong>近似</strong>（黄・破線）／<strong>類比</strong>（紫・破線）／<strong>数字の一致のみ</strong>（灰・点線）。</p>
-  <p class="note">エッジは関係発見年に到達し、かつ両端のノードが出現した後に表示されます。関係発見年がノード発見年より先行する場合も、このルールで安全に扱います。「推定」の年は文献照合前の候補です。</p>
-  <p class="note">操作: 球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小、球をドラッグして離すとバネで戻ります。「ガイド」では有名な鎖を順になぞれます。</p>
+  <h2 id="aboutTitle" data-i18n="aboutBtnLabel">この地図について</h2>
+  <p data-i18n="aboutBody1">数学・化学・物理学の数・定数・法則をノードに、関係をエッジに結んだ 3D 関連地図です。数字が同じでも仕組みが別のものは点線で正直に引き、つながりの根拠を見分けられるようにしています。</p>
+  <p data-i18n-html="aboutBody2Html">エッジは関係の種別ごとに描き分けています：<strong>導出</strong>（白・実線）／<strong>定義</strong>（青緑・実線）／<strong>近似</strong>（黄・破線）／<strong>類比</strong>（紫・破線）／<strong>数字の一致のみ</strong>（灰・点線）。</p>
+  <p class="note" data-i18n="aboutNote1">エッジは関係発見年に到達し、かつ両端のノードが出現した後に表示されます。関係発見年がノード発見年より先行する場合も、このルールで安全に扱います。「推定」の年は文献照合前の候補です。</p>
+  <p class="note" data-i18n="aboutNote2">操作: 球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小、球をドラッグして離すとバネで戻ります。「ガイド」では有名な鎖を順になぞれます。</p>
   <form method="dialog" class="dialog-actions">
-    <button type="submit" class="btn-primary" autofocus>閉じる</button>
+    <button type="submit" class="btn-primary" data-i18n="closeBtn" autofocus>閉じる</button>
   </form>
 </dialog>
 
@@ -143,10 +146,11 @@
     <p id="epochNobel" class="nobel" hidden></p>
   </div>
   <form method="dialog" class="dialog-actions">
-    <button type="submit" class="btn-primary" autofocus>つづける</button>
+    <button type="submit" class="btn-primary" data-i18n="epochContinue" autofocus>つづける</button>
   </form>
 </dialog>
 
+<script type="module" src="lang.js"></script>
 <script type="module" src="app.js"></script>
 </body>
 </html>

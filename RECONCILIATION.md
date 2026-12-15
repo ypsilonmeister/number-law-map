@@ -388,3 +388,9 @@ W-314 §2 の照合（対象は W-254 収録の数値、基準は CODATA 2022＝
 - エポックは9件採用（SQRT2_IRR -500／ANALYTIC_GEOM 1637／SIN_PRODUCT 1735／BUFFON 1777／KEPLER_CONJ 1611／EGREGIUM 1827／RIEMANN_GEOM 1854／HAWKING 1974／FIGURE_EIGHT 1978）。見送った候補と理由: PYTHAGORAS -1800・EUCLID_GEOM -300・GOLDEN_RATIO -300（PRIMES の -300 と同年衝突、または序章が間延びする）、KEPLER_CONIC_ORBIT 1687（newton のエポックと同年）、PROJECTIVE 1822（近接する EGREGIUM 1827 を優先）。
 - 新規分野12種（古典幾何・解析幾何・幾何学・微分幾何・トポロジー等）を FIELD_TO_GROUP（数学。古典力学／幾何と重力／場の量子論のみ物理）と FIELD_EN へ登録。fallback 警告ゼロ、field_en 欠損ゼロ。
 - かなめ・みおの保留分（RIEMANN_GEOM→gr 直接線、ERLANGEN→NOETHER、K3→GOLAY のマシュー・ムーンシャイン、PROJECTIVE→GOLAY 等）は提案どおり保留のまま記録する。
+
+## 28. 追記（2026-12-15）: Issue #9 英語版 UI 切替向けの `epoch_en`・`nobel_en` 追加
+
+- 英語版 UI 切替の実装に伴い、`nodes_merged.csv` の末尾へ `epoch_en`（29件）と `nobel_en`（7件）の2列を追加し、`build_data.py` から `data.json` へ出力するようにした（既存列・CRLF は不変）。
+- `epoch_en` は原文（`epoch`）の記述と限定表現（「約」「頃」「一部」など）および年を忠実に英訳した。
+- `nobel_en` はノーベル財団（nobelprize.org）の公式英文授賞理由を照合して収録し、`gr` の「一般相対論そのものへの授賞ではない」の注記および共同受賞者の注記も保持した。

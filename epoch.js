@@ -4,13 +4,22 @@ export const START_YEAR = -Infinity; // 何も発見されていない状態
 export const PROLOGUE_TICKS = 20;    // 60ms × 20 ≒ 1.2秒
 export const PLAY_STEP = 5;
 
-export function formatYear(year) {
+export function formatYear(year, lang = 'ja') {
   if (year === null || year === undefined) return '—';
+  if (lang === 'en') {
+    if (year < 0) return `${-year} BCE`;
+    return `${year}`;
+  }
   if (year < 0) return `紀元前${-year}年`;
   return `${year}`;
 }
 
-export function timeLabelText(year) {
+export function timeLabelText(year, lang = 'ja') {
+  if (lang === 'en') {
+    if (year === START_YEAR) return 'Beginnings';
+    if (year < 0) return `${-year} BCE`;
+    return `Up to ${year}`;
+  }
   if (year === START_YEAR) return 'はじまり';
   if (year < 0) return `紀元前${-year}年`;
   return `${year} 年まで`;
