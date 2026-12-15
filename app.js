@@ -438,7 +438,7 @@ function showNextEpoch() {
     epochNobelEl.textContent = '';
     epochNobelEl.hidden = true;
   }
-  const { counter, actionLabel } = epochCardView(epochQueue.length, epochBatchTotal);
+  const { counter, actionLabel } = epochCardView(epochQueue.length, epochBatchTotal, lang);
   epochCountEl.textContent = counter;
   epochCountEl.hidden = !counter;
   epochActionBtn.textContent = actionLabel;
