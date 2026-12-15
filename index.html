@@ -137,13 +137,14 @@
 
 <dialog id="epochDialog" closedby="any" aria-labelledby="epochYear epochTitle">
   <div class="epoch-body">
+    <p id="epochCount" class="epoch-count" hidden></p>
     <p id="epochYear"></p>
     <h2 id="epochTitle"></h2>
     <p id="epochText" class="epoch"></p>
     <p id="epochNobel" class="nobel" hidden></p>
   </div>
   <form method="dialog" class="dialog-actions">
-    <button type="submit" class="btn-primary" autofocus>つづける</button>
+    <button id="epochAction" type="submit" class="btn-primary" autofocus>つづける</button>
   </form>
 </dialog>
 
