@@ -66,9 +66,10 @@ test('nextPlayYear は序章をエポック年で進め、5年刻みでも次の
   assert.equal(nextPlayYear(628, tl, range), 1545);
   assert.equal(nextPlayYear(1545, tl, range), 1600);
   assert.equal(nextPlayYear(1600, tl, range), 1600 + PLAY_STEP);
-  // 1930→1935 の間に 1931 と 1935 の2件があるため、1931 で止まってから 1935 へ進む
+  // 1930→1935 の間に 1931・1933・1935 の3件があるため、順に止まってから進む
   assert.equal(nextPlayYear(1930, tl, range), 1931);
-  assert.equal(nextPlayYear(1931, tl, range), 1935);
+  assert.equal(nextPlayYear(1931, tl, range), 1933);
+  assert.equal(nextPlayYear(1933, tl, range), 1935);
   // 上限で止まる
   assert.equal(nextPlayYear(2025, tl, range), 2026);
   assert.equal(nextPlayYear(2026, tl, range), 2026);
@@ -116,7 +117,7 @@ test('実データ通し再生: 全エポックが年代順に1回ずつ発火�
   }
 });
 
-test('途中再開: 1900年から再生すると 1909年以降のエポックのみ年代順に発火する', () => {
+test('途中再開: 1900年から再生すると 1900年より後のエポックのみ年代順に発火する', () => {
   const tl = epochTimeline(data.nodes);
   const range = { min: 1600, max: 2026 };
 
@@ -131,7 +132,7 @@ test('途中再開: 1900年から再生すると 1909年以降のエポックの
   }
 
   const expected = tl.filter(n => n.year > 1900);
-  assert.equal(fired[0].year, 1909);
-  assert.equal(fired[0].id, 'HABER_BOSCH');
+  assert.equal(fired[0].year, 1905);
+  assert.equal(fired[0].id, 'BROWNIAN');
   assert.deepEqual(fired.map(n => n.id), expected.map(n => n.id));
 });
