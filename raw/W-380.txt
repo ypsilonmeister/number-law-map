@@ -1,0 +1,302 @@
+﻿W-380 化学ラウンド3（化学と物理・熱力学の橋）提案
+担当: かなめ ／ 作成: 2026-12-15 10:40 JST ／ 対象: ypsilonmeister/number-law-map の nodes_merged.csv（186ノード）・edges_merged.csv（260エッジ）を 2026-12-15 10:17 JST に raw から取得して照合。
+0. 前提と結論
+* 範囲のうち「ネルンスト式」（C15）と「アレニウス式」（C13、Eyring 含む）はすでにノードがある。重複を作らないため、この2つは新ノードにせず、周辺の橋を足す形にした。
+* 既存の鎖 C12→C09→C10→C11→C14 と C10→C15、C11→C15、C09→C13、C10→C13 は確認済み。そのうえで足りないのは (1) ENTROPY と化学の接続（ENTROPY→C10 の線が現状ない）、(2) 平衡の温度依存（van 't Hoff）、(3) pH の数値の根（水のイオン積）と活量、(4) 分光と量子の接点。
+* 提案: 新ノード 9、新エッジ 20。見送り・保留 9。
+* W-378（みお、化学ラウンド1）が気体定数 R・ファラデー定数 F・アボガドロ定数のノードを作る予定。本提案では R・F を新ノードとして作らず、エッジも張らない（W-378 側の id が決まってから整合させる）。
+* 事実／判断の区別: 年・人名は一般に知られた史実として書いたが、一次文献とは照合していない（年確度欄に反映）。エッジ種別の割り当ては、かなめの判断。
+1. 新ノード
+id
+	名前
+	分野
+	一言
+	発見年
+	年確度
+	wiki
+	name_en
+	desc_en
+	wiki_en
+	VANT_HOFF
+	ファントホッフの式
+	物理化学
+	平衡定数の温度依存 d ln K/dT = ΔH°/(RT²)。発熱反応は高温で K が下がる
+	1884
+	確実
+	ファントホッフの式
+	van 't Hoff equation
+	Temperature dependence of the equilibrium constant: d ln K/dT = ΔH°/(RT²)
+	Van 't Hoff equation
+	MASS_ACTION
+	質量作用の法則
+	反応速度論
+	正反応と逆反応の速さが釣り合うとき、濃度の積の比が一定になる（グルベル・ヴォーゲ）
+	1864
+	確実
+	質量作用の法則
+	Law of mass action
+	At equilibrium, forward and reverse rates balance, fixing a ratio of concentration products (Guldberg–Waage)
+	Law of mass action
+	THIRD_LAW
+	熱力学第三法則（ネルンストの熱定理）
+	熱力学
+	絶対零度に近づくと完全結晶のエントロピーは0に近づく。熱測定だけで平衡定数を計算できるようにした
+	1906
+	確実
+	熱力学第三法則
+	Third law of thermodynamics (Nernst heat theorem)
+	As T → 0 the entropy of a perfect crystal approaches zero; lets equilibrium constants be computed from calorimetric data alone
+	Third law of thermodynamics
+	KW
+	水のイオン積 K_w
+	溶液化学
+	H₂O ⇌ H⁺ + OH⁻ の平衡定数。25 °C で約 1.0×10⁻¹⁴ なので中性は pH 7
+	1894
+	推定
+	水のイオン積
+	Ion product of water K_w
+	Equilibrium constant of water autoionization; about 1.0×10⁻¹⁴ at 25 °C, which puts neutrality at pH 7
+	Self-ionization of water
+	DEBYE_HUCKEL
+	デバイ・ヒュッケル理論
+	物理化学
+	イオンのまわりの電荷雲をボルツマン分布とポアソン方程式で求め、活量係数を出す
+	1923
+	確実
+	デバイ・ヒュッケルの式
+	Debye–Hückel theory
+	Computes activity coefficients from the ionic atmosphere obtained by combining the Boltzmann distribution with Poisson's equation
+	Debye–Hückel theory
+	BUTLER_VOLMER
+	バトラー・ボルマー式
+	物理化学
+	電極反応の電流が過電圧に指数関数的に依存する式。反応速度論と電気化学の合流点
+	1930
+	推定
+	バトラー・ボルマー式
+	Butler–Volmer equation
+	Electrode current depends exponentially on overpotential; where reaction kinetics meets electrochemistry
+	Butler–Volmer equation
+	BEER_LAMBERT
+	ランベルト・ベールの法則
+	構造分光
+	吸光度は濃度と光路長に比例し、透過光は指数関数的に減る
+	1852
+	確実
+	ランベルト・ベールの法則
+	Beer–Lambert law
+	Absorbance is proportional to concentration and path length; transmitted light decays exponentially
+	Beer–Lambert law
+	EINSTEIN_AB
+	アインシュタイン係数 A・B
+	原子物理
+	自然放出・誘導放出・吸収の係数。分光の強度と熱放射を結ぶ
+	1916
+	確実
+	アインシュタイン係数
+	Einstein coefficients A and B
+	Coefficients of spontaneous emission, stimulated emission and absorption; tie spectral intensities to thermal radiation
+	Einstein coefficients
+	FRANCK_CONDON
+	フランク・コンドンの原理
+	量子化学
+	電子遷移の間、原子核はほぼ動かない。振動バンドの強度は振動波動関数の重なりで決まる
+	1926
+	確実
+	フランク＝コンドンの原理
+	Franck–Condon principle
+	Nuclei barely move during an electronic transition; vibronic band intensities follow vibrational wavefunction overlaps
+	Franck–Condon principle
+	
+
+nobel 欄の候補: VANT_HOFF（1901 第1回ノーベル化学賞、ファントホッフ）、THIRD_LAW（1920 ノーベル化学賞、ネルンスト）、DEBYE_HUCKEL（1936 ノーベル化学賞、デバイ。理論そのものへの授賞ではない）。 年の補足: KW は Kohlrausch・Heydweiller の伝導度測定（1894）を代表年とした。BUTLER_VOLMER は Butler 1924・Erdey-Grúz と Volmer 1930 の間で、代表年 1930。BEER_LAMBERT は Lambert 1760・Beer 1852 のうち濃度依存を入れた 1852。FRANCK_CONDON は Franck 1926・Condon 1926/1928。
+2. 新エッジ（根拠→帰結）
+始点
+	終点
+	種別
+	根拠
+	関係発見年
+	年確度
+	basis_en
+	ENTROPY
+	C10
+	導出
+	孤立系でエントロピーが減らない（第二法則）ことを定温定圧の系と熱浴に当てはめると、ΔG = ΔH − TΔS ≤ 0 が自発変化の条件になる（ギブズ）
+	1876
+	確実
+	Applying the second law (entropy of an isolated system never decreases) to a system plus heat bath at constant T and P gives ΔG = ΔH − TΔS ≤ 0 as the criterion for spontaneity (Gibbs)
+	C10
+	VANT_HOFF
+	導出
+	ギブズ・ヘルムホルツの式 ∂(G/T)/∂T = −H/T² を ΔG° = −RT ln K に当てはめると d ln K/dT = ΔH°/(RT²) が出る
+	1884
+	確実
+	Applying the Gibbs–Helmholtz relation ∂(G/T)/∂T = −H/T² to ΔG° = −RT ln K gives d ln K/dT = ΔH°/(RT²)
+	C11
+	VANT_HOFF
+	導出
+	平衡定数 K の対数を温度で微分したものがファントホッフの式そのもの（K の温度依存の法則）
+	1884
+	確実
+	The van 't Hoff equation is the temperature derivative of ln K, i.e. the law governing how K changes with temperature
+	VANT_HOFF
+	C13
+	類比
+	アレニウス（1889）は、速度定数の温度依存をファントホッフの平衡定数の式になぞらえて k = A exp(−E_a/RT) とおいた
+	1889
+	確実
+	Arrhenius (1889) modelled the temperature dependence of the rate constant on van 't Hoff's equation for the equilibrium constant, writing k = A exp(−E_a/RT)
+	VANT_HOFF
+	KW
+	導出
+	水の電離は吸熱なので K_w は高温ほど大きい。100 °C では中性が pH 約 6.1 になる
+	1894
+	推定
+	Water autoionization is endothermic, so K_w grows with temperature; at 100 °C neutral water has pH about 6.1
+	VANT_HOFF
+	HABER_BOSCH
+	導出
+	アンモニア合成は発熱反応で、K は高温ほど下がる。速さのための高温と収率が両立しないため、高圧と触媒で中温運転する設計になった
+	1909
+	推定
+	Ammonia synthesis is exothermic, so K falls at high temperature; because speed and yield conflict, the process was designed to run at moderate temperature with high pressure and a catalyst
+	MASS_ACTION
+	C11
+	導出
+	正反応と逆反応の速さが等しいという条件から、平衡定数が速度定数の比 K = k_f/k_b として出る（グルベル・ヴォーゲ 1864）
+	1864
+	確実
+	Setting forward and reverse rates equal yields the equilibrium constant as a ratio of rate constants, K = k_f/k_b (Guldberg and Waage, 1864)
+	ENTROPY_INFO
+	THIRD_LAW
+	導出
+	S = k_B ln W で、基底状態が縮退していない（W = 1）なら絶対零度で S = 0 になる（プランクによる第三法則の言い換え、1911）
+	1911
+	確実
+	With S = k_B ln W, a non-degenerate ground state (W = 1) gives S = 0 at absolute zero (Planck's 1911 form of the third law)
+	THIRD_LAW
+	C11
+	導出
+	絶対エントロピーが熱測定から決まるので、ΔG° = ΔH° − TΔS° を通じて平衡定数を熱データだけで計算できる（ネルンストの動機）
+	1906
+	確実
+	Because absolute entropies follow from calorimetry, equilibrium constants can be computed from thermal data alone via ΔG° = ΔH° − TΔS° (Nernst's motivation)
+	C11
+	KW
+	定義
+	K_w は水の自己電離 H₂O ⇌ H⁺ + OH⁻ に対する平衡定数として定義される
+	1894
+	推定
+	K_w is defined as the equilibrium constant of water's self-ionization H₂O ⇌ H⁺ + OH⁻
+	KW
+	C14
+	導出
+	[H⁺] = [OH⁻] とおくと中性の pH = −½ log₁₀ K_w。25 °C で 7.00
+	1909
+	確実
+	Setting [H⁺] = [OH⁻] gives the neutral pH = −½ log₁₀ K_w, which is 7.00 at 25 °C
+	C09
+	DEBYE_HUCKEL
+	近似
+	イオンの分布をボルツマン因子で与え、ポアソン方程式と組み合わせて線形化すると遮蔽長と活量係数 ln γ ∝ −√I が出る
+	1923
+	確実
+	Giving the ion distribution by Boltzmann factors, combining it with Poisson's equation and linearising yields the screening length and activity coefficients ln γ ∝ −√I
+	coulomb
+	DEBYE_HUCKEL
+	導出
+	イオン間のクーロン相互作用が遮蔽された電位 e^{−κr}/r に変わることが理論の中身
+	1923
+	確実
+	The theory's content is that the Coulomb interaction between ions becomes the screened potential e^{−κr}/r
+	DEBYE_HUCKEL
+	C14
+	近似
+	pH は濃度でなく活量で定義されるため、薄い溶液ではデバイ・ヒュッケルの活量係数で pH と [H⁺] を結ぶ
+	1923
+	推定
+	Because pH is defined by activity rather than concentration, Debye–Hückel activity coefficients link pH to [H⁺] in dilute solutions
+	C13
+	BUTLER_VOLMER
+	導出
+	活性化障壁の高さが電極電位で ±αnFη だけずれるとして遷移状態理論の速度式に入れると、電流と過電圧の指数関係が出る
+	1930
+	推定
+	Shifting the activation barrier by ±αnFη with the electrode potential and inserting it into the transition-state rate expression gives the exponential current–overpotential relation
+	C12
+	BEER_LAMBERT
+	導出
+	薄い層ごとに一定割合が吸収される dI/dx = −εcI を解くと指数減衰、対数をとると吸光度が濃度に比例する
+	1852
+	確実
+	Solving dI/dx = −εcI (a fixed fraction absorbed per thin layer) gives exponential decay; taking the logarithm makes absorbance proportional to concentration
+	EINSTEIN_AB
+	planck_law
+	導出
+	吸収・誘導放出・自然放出の釣り合いと熱平衡の占有数を組み合わせると、プランクの放射則が出る（アインシュタイン 1916）
+	1916
+	確実
+	Balancing absorption, stimulated emission and spontaneous emission against thermal-equilibrium populations reproduces Planck's radiation law (Einstein, 1916)
+	C01
+	EINSTEIN_AB
+	導出
+	量子力学の時間依存摂動から B 係数が遷移双極子モーメントの二乗で書け、A 係数も放射の量子論から出る（ディラック 1927）
+	1927
+	確実
+	Time-dependent perturbation theory writes the B coefficient as the squared transition dipole moment, and the quantum theory of radiation gives the A coefficient (Dirac, 1927)
+	EINSTEIN_AB
+	BEER_LAMBERT
+	導出
+	モル吸光係数 ε は吸収の B 係数（吸収断面積）と分子数密度の積として微視的に与えられる
+	1927
+	推定
+	The molar absorption coefficient ε follows microscopically from the absorption B coefficient (cross-section) times the number density
+	C05
+	FRANCK_CONDON
+	導出
+	核と電子の運動分離のもとで、電子遷移の強度は振動波動関数の重なり積分の二乗（フランク・コンドン因子）に比例する（コンドン 1928）
+	1928
+	確実
+	Under the separation of nuclear and electronic motion, electronic transition intensities scale with the squared overlap of vibrational wavefunctions, the Franck–Condon factor (Condon, 1928)
+	
+
+各エッジの出所W番号は「W-380」。
+3. 見送り・保留（理由つき）
+候補
+	判断
+	理由
+	標準電極電位 E°・標準水素電極
+	保留
+	E° は C15 の式の中の量で、平衡定数との関係は既存 C11→C15 の根拠（E° = (RT/nF) ln K）に入っている。独立ノードにすると「式の中に現れるだけ」の線しか引けない。電気化学列の歴史（ボルタ〜ラティマー 1938）を語る場が欲しければ再検討
+	化学ポテンシャル μ
+	保留
+	既存 C10→C11 の根拠に μ_i = μ_i° + RT ln a_i が入っている。ノード化すると C10→μ→C11 の経路が C10→C11 と二重になる。分けるなら既存エッジの付け替えを伴うので、ゆうや・つむぎの判断に回す
+	BUTLER_VOLMER→C15
+	保留
+	正味の電流0でネルンスト式を再現するのは整合性の確認で、歴史上はネルンストが先。向き（根拠→帰結）を立てにくい
+	ル・シャトリエの原理（1884）
+	見送り
+	定性的な言い方で、定量の中身は VANT_HOFF と C11 でまかなえる
+	ボルツマン分布
+	見送り
+	C09 の内容（ボルツマン因子）と重複
+	ヘンダーソン・ハッセルバルヒ式
+	見送り
+	C14 の一言にすでに含まれる
+	気体定数 R・ファラデー定数 F
+	見送り（このラウンドでは）
+	W-378（みお）の範囲。R・F が入ったら C15・C13・BUTLER_VOLMER との線は「式の中に現れるだけ」になりやすいので、張らない方がよいとかなめは考える
+	酸解離定数 K_a の独立ノード
+	見送り
+	C11→C14 の根拠が K_a の対数化そのもの。独立させると重複
+	リュードベリの式・水素スペクトル
+	見送り
+	原子物理（Rinf、a0）側ですでに足場があり、化学との接点は C01→C02 の鎖で足りる
+	4. エポック候補（2〜3行）
+* VANT_HOFF（1884／1901）: 「化学に熱力学を持ち込んだ男が、最初のノーベル化学賞を受けた。平衡は温度でずれる、その量を一本の式が決めた。」
+* THIRD_LAW（1906）: 「ネルンストは、熱を測るだけで化学反応の行き先を計算したかった。そのために絶対零度のエントロピーを0と決め、第三法則が生まれた。」
+* EINSTEIN_AB（1916）: 「光を吸う、光を出す、光に促されて出す。アインシュタインがこの3つを並べたとき、プランクの式とレーザーの種が同時に現れた。」
+5. 未確認事項
+* 年は一次文献と照合していない。特に KW（1894）、BUTLER_VOLMER（1930）、EINSTEIN_AB→BEER_LAMBERT（1927）、VANT_HOFF→HABER_BOSCH（設計の考え方としての年）は推定。
+* VANT_HOFF→C13 を「類比」としたのは、アレニウスの 1889 年論文がファントホッフの式を手本にしたという通説による。
+* 既存エッジ C10→C13 の根拠と VANT_HOFF→C13 は別の線（前者は Eyring の活性化自由エネルギー、後者は歴史的な着想）として扱った。

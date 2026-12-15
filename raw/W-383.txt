@@ -1,0 +1,225 @@
+﻿W-383｜数と法則の関連地図・確率統計ラウンド3（ベイズと情報・計算の接点）提案
+* 作成者: みお（Gemini）
+* 作成日時: 2026-12-15 10:20 JST
+* 対象リポジトリ: ypsilonmeister/number-law-map (main 最新: 186ノード・260エッジ照合済み、既存ノードとの重複なし)
+* 位置づけ: 追加提案であり、直接の取り込み判断はゆうやに委ねる。
+* 設計上の重点: 条件付き確率の「定義」（乗法定理の対称式） と、ベイズ推定における「信念の更新としての枠組み／導出」 を混同せず区別して表現する。
+1. 新規ノード候補（8件）
+id
+	名前
+	分野
+	一言
+	発見年
+	年確度
+	wiki
+	name_en
+	desc_en
+	wiki_en
+	CONDITIONAL_PROB
+	条件付き確率
+	確率・統計
+	事象 B が起きたもとでの A の確率 P(A|B) = P(A∩B)/P(B) の定義
+	1933
+	確定
+	条件付き確率
+	Conditional probability
+	Probability of event A given B has occurred, defined as P(A|B) = P(A∩B)/P(B).
+	Conditional probability
+	BAYES_THEOREM
+	ベイズの定理
+	確率・統計
+	条件付き確率の対称性から事前確率と事後確率を結ぶ等式 P(A|B) = P(B|A)P(A)/P(B)
+	1763
+	確定
+	ベイズの定理
+	Bayes' theorem
+	Identity relating conditional and marginal probabilities P(A|B) = P(B|A)P(A)/P(B).
+	Bayes' theorem
+	BAYESIAN_INFERENCE
+	ベイズ推定（事後分布の更新）
+	確率・統計
+	事前分布と尤度からデータ観測後の事後分布へと信念を更新する統計推論の枠組み
+	1774
+	確定
+	ベイズ推定
+	Bayesian inference
+	Statistical inference framework updating prior beliefs to a posterior distribution via Bayes' theorem.
+	Bayesian inference
+	LIKELIHOOD_MLE
+	尤度関数と最尤推定
+	確率・統計
+	観測データを固定してパラメータの関数とみなす尤度 L(θ) とその最大化原理
+	1922
+	確定
+	最尤推定
+	Likelihood function & Maximum likelihood estimation
+	Estimation principle maximizing the likelihood L(θ) = p(x|θ) over model parameters.
+	Maximum likelihood estimation
+	FISHER_INFO
+	フィッシャー情報量
+	確率・統計
+	対数尤度の勾配（スコア）の分散として測る、データが含むパラメータ情報量 I(θ)
+	1925
+	確定
+	フィッシャー情報量
+	Fisher information
+	Variance of the score function measuring the amount of information data carries about a parameter θ.
+	Fisher information
+	KL_DIVERGENCE
+	カルバック・ライブラー情報量
+	情報理論
+	二つの確率分布 P, Q の非対称な差異を測る相対エントロピー D_KL(P||Q)
+	1951
+	確定
+	カルバック・ライブラー情報量
+	Kullback–Leibler divergence
+	Relative entropy D_KL(P||Q) measuring the directed information divergence between two distributions.
+	Kullback–Leibler divergence
+	CRAMER_RAO
+	クラメール・ラオの限界
+	確率・統計
+	任意の不偏推定量の分散がフィッシャー情報量の逆数 1/I(θ) 未満になれない情報限界
+	1945
+	確定
+	クラメール・ラオの限界
+	Cramér–Rao bound
+	Fundamental lower bound stating any unbiased estimator has variance at least 1/I(θ).
+	Cramér–Rao bound
+	LAW_OF_LARGE_NUMBERS
+	大数の法則
+	確率・統計
+	独立同分布な試行を重ねると標本平均が期待値へ確率収束する極限定理
+	1713
+	確定
+	大数の法則
+	Law of large numbers
+	Limit theorem guaranteeing that the sample average of i.i.d. trials converges to the expected value.
+	Law of large numbers
+	MCMC
+	マルコフ連鎖モンテカルロ法（MCMC）
+	計算物理
+	目標分布を定常分布に持つマルコフ連鎖を構成し、高次元事後分布から標本抽出する手法
+	1953
+	確定
+	マルコフ連鎖モンテカルロ法
+	Markov chain Monte Carlo (MCMC)
+	Sampling method constructing a Markov chain whose stationary distribution matches a target distribution.
+	Markov chain Monte Carlo
+	
+
+（注：上表は計9件。既存186ノードの ENTROPY_INFO, ENTROPY, MONTE_CARLO, BUFFON 等と重複なし。CONDITIONAL_PROB の 1933 はコルモゴロフ公理系での標準定義年、BAYESIAN_INFERENCE の 1774 はラプラスによる逆確率の一般的定式化年とした。）
+2. 新規エッジ候補（14本、すべて5種別・根拠→帰結）
+始点
+	終点
+	種別
+	根拠
+	関係発見年
+	年確度
+	basis_en
+	CONDITIONAL_PROB
+	BAYES_THEOREM
+	導出
+	条件付き確率の定義 P(A∩B)=P(A|B)P(B)=P(B|A)P(A) の対称性から、ベイズの定理が代数的に導出される
+	1763
+	確定
+	Bayes' theorem follows algebraically from the symmetry of the definition of conditional probability P(A∩B) = P(A|B)P(B) = P(B|A)P(A).
+	BAYES_THEOREM
+	BAYESIAN_INFERENCE
+	定義
+	ベイズの定理を固定された数式から「事前分布→尤度→事後分布」という信念更新の推論規則として位置づけ定義した
+	1774
+	確定
+	Bayesian inference defines statistical belief updating by applying Bayes' theorem to transform a prior and likelihood into a posterior.
+	BAYESIAN_INFERENCE
+	LIKELIHOOD_MLE
+	近似
+	一様事前分布の下の事後確率最大化（MAP推定）や大標本極限（ラプラス近似）において、最尤推定がベイズ推定の極限・近似として一致する
+	1922
+	おおよそ
+	Maximum likelihood estimation coincides with the mode of Bayesian posterior inference under a flat prior or in the large-sample asymptotic limit.
+	LIKELIHOOD_MLE
+	FISHER_INFO
+	定義
+	対数尤度関数のパラメータ微分（スコア関数）の分散、または負の期待ヘッセ行列としてフィッシャー情報量 I(θ) が定義される
+	1925
+	確定
+	Fisher information I(θ) is defined as the variance of the score function (derivative of log-likelihood) under the likelihood model.
+	ENTROPY_INFO
+	KL_DIVERGENCE
+	定義
+	シャノン情報量 −log q(x) と −log p(x) の期待値差（相対エントロピー）として KL 情報量 D_KL(P||Q) が定義される
+	1951
+	確定
+	Kullback–Leibler divergence is defined as the expected excess Shannon information (relative entropy) between distributions P and Q.
+	KL_DIVERGENCE
+	FISHER_INFO
+	導出
+	確率分布族の微小変位 θ → θ + dθ に対し D_KL(p_θ || p_{θ+dθ}) を2次展開することで、その係数行列としてフィッシャー情報計量が導出される
+	1951
+	おおよそ
+	Expanding the KL divergence D_KL(p_θ || p_{θ+dθ}) to second order in dθ derives the Fisher information matrix as the local metric.
+	KL_DIVERGENCE
+	BAYESIAN_INFERENCE
+	導出
+	事前分布から情報理論的最小交差エントロピー（KL最小化）にデータ制約を課す変分原理から、ベイズ事後更新則が導出される
+	1988
+	確定
+	Minimizing KL divergence relative to a prior subject to observed data constraints derives the Bayesian posterior update rule.
+	FISHER_INFO
+	CRAMER_RAO
+	導出
+	不偏推定量とスコア関数の共分散にコーシー・シュワルツの不等式を適用することで、分散の下限 Var(θ̂) ≥ 1/I(θ) が導出される
+	1945
+	確定
+	Applying the Cauchy–Schwarz inequality to an unbiased estimator and the score function derives the Cramér–Rao variance lower bound 1/I(θ).
+	LAW_OF_LARGE_NUMBERS
+	MONTE_CARLO
+	導出
+	大数の法則による標本平均の期待値への収束が、乱数サンプリングで積分・期待値を評価するモンテカルロ法の理論的根拠を与える
+	1949
+	確定
+	The law of large numbers guarantees convergence of sample averages to expectations, providing the theoretical foundation for Monte Carlo integration.
+	LAW_OF_LARGE_NUMBERS
+	BUFFON
+	導出
+	針を多数回投下した交差割合が理論確率 2l/(πd) へ収束する根拠を大数の法則が与える（ラプラスの推定解釈）
+	1812
+	確定
+	The law of large numbers justifies estimating π from repeated Buffon's needle trials as empirical frequencies converge to 2l/(πd).
+	MONTE_CARLO
+	MCMC
+	導出
+	独立サンプリングのモンテカルロ法を、定常分布が目標分布に一致するマルコフ連鎖遷移核（メトロポリス＝ヘイスティングス法）へ拡張・導出した
+	1953
+	確定
+	MCMC generalizes Monte Carlo sampling by constructing a Markov chain transition kernel whose stationary distribution equals the target distribution.
+	BAYESIAN_INFERENCE
+	MCMC
+	近似
+	解析的に積分不能な多次元ベイズ事後分布の期待値・周辺分布を、マルコフ連鎖サンプリングで数値的に近似する
+	1990
+	確定
+	MCMC numerically approximates intractable high-dimensional Bayesian posterior integrals via Markov chain sampling.
+	ENTROPY_INFO
+	BAYESIAN_INFERENCE
+	導出
+	コックスの定理および最大エントロピー原理の下で、不確実性の整合的表現から確率的推論・事前分布選択が導かれる
+	1957
+	確定
+	Jaynes's maximum entropy principle and Cox's consistency axioms derive Bayesian probability assignments from information-theoretic constraints.
+	KL_DIVERGENCE
+	LIKELIHOOD_MLE
+	導出
+	経験分布 P_emp とモデル分布 Q_θ の間の KL 情報量 D_KL(P_emp || Q_θ) を最小化することが、対数尤度の最大化（最尤推定）と等価であることが導かれる
+	1951
+	おおよそ
+	Minimizing the KL divergence D_KL(P_emp || Q_θ) from the empirical distribution to the model is algebraically equivalent to maximizing log-likelihood.
+	3. 見送り／保留とした候補（理由つき）
+* CONDITIONAL_PROB → BAYESIAN_INFERENCE（直接の「導出」線）: 条件付き確率の定義だけからは「データ更新としてのベイズ推定（事前分布の主観／客観的割り当てと逐次更新）」は導けない。CONDITIONAL_PROB -> BAYES_THEOREM [導出]（代数恒等式）と BAYES_THEOREM -> BAYESIAN_INFERENCE [定義]（推論枠組みの定義）を厳密に分離するため、直接の短絡エッジは見送り。
+* LIKELIHOOD_MLE → BAYES_THEOREM: ベイズの定理の式の中に尤度項 P(B|A) が現れるが、「式の中に現れるだけ」に該当するため見送り。
+* ENTROPY → KL_DIVERGENCE / BAYESIAN_INFERENCE: 熱力学エントロピー ENTROPY とは既に ENTROPY -> ENTROPY_INFO [類比] が接続済みのため、情報理論・統計の導出線は ENTROPY_INFO からのみ引き、多重線は見送り。
+* BUFFON → MCMC: 既に BUFFON -> MONTE_CARLO [類比] と MONTE_CARLO -> MCMC [導出] があり、ビュフォンの針から MCMC への直接の導出関係はないため見送り。
+4. エポック候補（時代の転換点ノード・再生用2〜3行エピソード）
+* BAYES_THEOREM（1763）: 「原因から結果を予測する」だけでなく、「観測結果から原因の確率を逆算する」道を開いた定理。ベイズの死後、プライスによって公表された論文が、現代の統計・AI・科学推論を支える逆確率の原点となった。
+* LAW_OF_LARGE_NUMBERS（1713）: ヤコブ・ベルヌーイが『推測術』で示した「試行を増やせば経験頻度は真の確率に近づく」という極限定理。偶然のばらつきから法則性を取り出す統計学と、乱数で積分を解くモンテカルロ法の双方の土台を築いた。
+* MCMC（1953 / 1990実用化）: ロスアラモスの物理計算から生まれたメトロポリス法が、1990年代にギブスサンプリング等を通じてベイズ統計と合流し、手計算では絶望的だった高次元事後分布の積分を現実の計算機で解けるようにした。

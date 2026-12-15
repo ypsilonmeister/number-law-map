@@ -388,3 +388,23 @@ W-314 §2 の照合（対象は W-254 収録の数値、基準は CODATA 2022＝
 - エポックは9件採用（SQRT2_IRR -500／ANALYTIC_GEOM 1637／SIN_PRODUCT 1735／BUFFON 1777／KEPLER_CONJ 1611／EGREGIUM 1827／RIEMANN_GEOM 1854／HAWKING 1974／FIGURE_EIGHT 1978）。見送った候補と理由: PYTHAGORAS -1800・EUCLID_GEOM -300・GOLDEN_RATIO -300（PRIMES の -300 と同年衝突、または序章が間延びする）、KEPLER_CONIC_ORBIT 1687（newton のエポックと同年）、PROJECTIVE 1822（近接する EGREGIUM 1827 を優先）。
 - 新規分野12種（古典幾何・解析幾何・幾何学・微分幾何・トポロジー等）を FIELD_TO_GROUP（数学。古典力学／幾何と重力／場の量子論のみ物理）と FIELD_EN へ登録。fallback 警告ゼロ、field_en 欠損ゼロ。
 - かなめ・みおの保留分（RIEMANN_GEOM→gr 直接線、ERLANGEN→NOETHER、K3→GOLAY のマシュー・ムーンシャイン、PROJECTIVE→GOLAY 等）は提案どおり保留のまま記録する。
+
+## 28. 化学＋確率統計ラウンド（W-378〜W-383）の突き合わせ（2026-12-15）
+
+提案: ノード62・エッジ108 → 採用: ノード59・エッジ106。総数 245ノード・366エッジ（数学101・物理94・化学35・プロジェクト9・数秘術4・ハブ2）。エポック10件追加（計39件）。
+
+重複の統合（ラウンド間で同じ概念が別提案されたもの）:
+- 中心極限定理 CLT: W-381（なぎ）と W-382（かなめ）が同IDで提案 → なぎ側のノードを採用。CLT→NORMAL_DIST［導出］も重複したため、なぎ側（1810 推定）を採用し、かなめ側は落とした。
+- 大数の法則: W-381 は LLN、W-383 は LAW_OF_LARGE_NUMBERS と別IDで提案 → LLN に統一。W-383 の LLN→MONTE_CARLO・LLN→BUFFON は W-381 側と同一ペアのため落とした（内容は W-381 側が精密）。
+- 最尤推定: W-382 の MLE と W-383 の LIKELIHOOD_MLE が重複 → id は MLE、名前・説明は「尤度関数と最尤推定」（みお側の記述を採用）。W-383 の3エッジ（BAYESIAN_INFERENCE→／→FISHER_INFO／KL_DIVERGENCE→）は MLE へ付け替えた。
+
+裁定で変えた点:
+- W-378 の C10→IDEAL_GAS_LAW［定義］は不採用（化学ポテンシャルの基準極限という位置づけは、理想気体そのものの定義ではない。C09→IDEAL_GAS_LAW［導出］が本線）。
+- W-380 の ENTROPY_INFO→THIRD_LAW は ENTROPY→THIRD_LAW へ付け替え（S = k ln W はシャノン情報量ではなくボルツマン＝プランクのエントロピーの読みのため）。
+- W-380 の VANT_HOFF→HABER_BOSCH［導出］を採用し、HABER_BOSCH の孤立が解消した。従来の不採用は「物質の供給」という応用型の接続だったが、今回は発熱反応の平衡が運転条件（高圧・中温・触媒）を熱力学から決めるという導出型のため。
+- MAXENT→C09 の追加に伴い、既存 C12→C09 の根拠を「最大エントロピー原理の解として」を外し、指数関数の級数形の側へ絞った（W-382 の提案どおり）。
+- 分野は正規化した: 確率・統計／確率統計は作らず、純粋系は「確率論」、推測系は「統計学」に寄せた。新規分野は 化学結合（化学）／固体物理（物理）／確率論・確率論／数論・統計学（数学）の5種。
+- 年確度は みお の表記（確定／おおよそ）を 確実／推定 に読み替えた。
+- エポックは10件採用（DALTON_ATOMIC 1803／VANT_HOFF 1884／THIRD_LAW 1906／BROWNIAN 1905／MOSELEY 1913／EINSTEIN_AB 1916／BAYES_THEOREM 1763／LLN 1713／NORMAL_DIST 1733／PROB_AXIOMS 1933）。見送り: AVOGADRO_NA 1909（HABER_BOSCH と同年衝突）／COVALENT 1916（EINSTEIN_AB と同年）／MARKOV_CHAIN 1913（MOSELEY と同年）／MOLE（エピソードが2019年再定義の話でノード年1971とずれる）／LEAST_SQUARES（同、ケレス1801とノード年1805のずれ）／BAND_METAL 1928・COPRIME_PROB 1881・POISSON_DIST 1837・EXPECTATION 1657・MCMC 1953・CLT（密度調整）。
+- ノーベル賞欄: VANT_HOFF（1901 化学賞）／THIRD_LAW（1920 化学賞 ネルンスト）／DEBYE_HUCKEL（1936 化学賞 デバイ、理論そのものへの授賞ではない旨を明記）を収録。
+- 残る意図的孤立は PLACE_VALUE（土台）／GODEL／REFRIGERATOR の3件になった。
