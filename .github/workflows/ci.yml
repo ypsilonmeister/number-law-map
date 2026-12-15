@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          submodules: true
 
       - uses: actions/setup-python@v5
         with:
@@ -17,7 +19,7 @@ jobs:
 
       - name: Build data.json (fail on unregistered field labels)
         run: |
-          python3 build_data.py 2> build-stderr.txt
+          python3 engine/build_data.py 2> build-stderr.txt
           if [ -s build-stderr.txt ]; then
             echo "build_data.py reported fallback nodes:"
             cat build-stderr.txt
@@ -73,6 +75,6 @@ jobs:
 
       - name: JS syntax (ESM)
         run: |
-          for f in *.js; do
+          for f in *.js engine/*.js; do
             node --input-type=module --check < "$f" || exit 1
           done

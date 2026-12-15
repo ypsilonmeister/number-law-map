@@ -17,7 +17,7 @@ import {
   computeOverviewCamera,
   isOccludingNode,
   computeEdgeTagPos,
-} from '../guide.js';
+} from '../engine/guide.js';
 
 // ---- 状態遷移 ----
 

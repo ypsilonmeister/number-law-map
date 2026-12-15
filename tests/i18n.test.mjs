@@ -14,15 +14,15 @@ import {
   nodeText,
   edgeBasis,
   localizeStories,
-} from '../i18n.js';
-import { START_YEAR, formatYear, timeLabelText } from '../epoch.js';
-import { EDGE_STYLES } from '../map_style.js';
+} from '../engine/i18n.js';
+import { START_YEAR, formatYear, timeLabelText } from '../engine/epoch.js';
+import { EDGE_STYLES } from '../engine/map_style.js';
 import { STORIES, validateStories } from '../stories.js';
-import { stepDuration } from '../guide.js';
+import { stepDuration } from '../engine/guide.js';
 
 const data = JSON.parse(fs.readFileSync(new URL('../data.json', import.meta.url), 'utf8'));
 const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-const appJs = fs.readFileSync(new URL('../app.js', import.meta.url), 'utf8');
+const appJs = fs.readFileSync(new URL('../engine/app.js', import.meta.url), 'utf8');
 
 const JP_RE = /[\u3040-\u30ff\u3400-\u9fff]/;
 
@@ -160,15 +160,14 @@ test('index.html の data-i18n* キーが STRINGS.ja と一致し、#typeSel の
 });
 
 test('app.js の文字列リテラルに内部キー以外の日本語が残っていない', () => {
-  const allowed = new Set(['導出', '数字の一致のみ']);
+  // エンジン化で既定種別は config.js へ移ったため、app.js 本体に日本語リテラルは残らない
   const stripped = appJs
     .replace(/\/\*[\s\S]*?\*\//g, '')
     .replace(/(^|[^:])\/\/.*$/gm, '$1');
   for (const [idx, line] of stripped.split('\n').entries()) {
     if (!JP_RE.test(line)) continue;
-    const withoutAllowed = line.replace(/'導出'|'数字の一致のみ'/g, '');
     assert.equal(
-      JP_RE.test(withoutAllowed),
+      JP_RE.test(line),
       false,
       `Unexpected Japanese text in app.js line ${idx + 1}: ${line.trim()}`,
     );

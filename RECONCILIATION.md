@@ -473,3 +473,7 @@ W-394（なぎ『遺伝の系譜』）の差し替え版を取り込み、生物
 
 「プロジェクトの履歴」モードを両地図から外した（ゆうや「プロジェクト履歴いるかなあ」→ つむぎの意見を聞いて「両方の地図から外す」と決定）。理由: 両地図で黙って壊れていたのに誰も気づかなかった＝使われていなかった。追加順の記録は RECONCILIATION.md と git 履歴に残る。data.json の step フィールドは生成側に残置（UI は参照しない）。
 - app.js からモード分岐・セレクタ・stepLabel を除去し、年代モード単独に簡素化。i18n の modeLabel／modeScience／modeProject／stepLabel 群も除去。テストは modeSel 前提の1件を書き換え、全49件通過。
+
+## §35 エンジン共通化（map-engine submodule）移行（2026-12-15）
+
+描画・再生エンジンを ypsilonmeister/map-engine の submodule に移行した（音楽§3・様式§12に続く3地図目）。地図ごとの差分は config.js（色・線種・文案・ラベル表・PLAY_STEP 20・既定種別 導出／弱表示種別 数字の一致のみ）と map_config.json（分野→グループ対応表）へ。本マップ固有の事情として、step の決め方が他地図と違った（W番号−252 の offset 方式）ため、エンジン側に step_mode=offset を新設し map_config.json で選択した。テストは import 先を engine 配下へ付け替え、app.js の日本語リテラル検査は「エンジン本体に日本語リテラルなし（既定種別は config 側）」に改めた。受け入れ条件「再生成 data.json が移行前とバイト同一」と単体テスト全通過を満たした。

@@ -12,7 +12,7 @@ import {
   nextPlayYear,
   epochsBetween,
   epochCardView,
-} from '../epoch.js';
+} from '../engine/epoch.js';
 
 const data = JSON.parse(fs.readFileSync(new URL('../data.json', import.meta.url), 'utf8'));
 

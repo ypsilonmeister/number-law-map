@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { LABEL, isMajor, labelEmphasis, labelOpacity } from '../label_opacity.js';
+import { LABEL, isMajor, labelEmphasis, labelOpacity } from '../engine/label_opacity.js';
 
 const data = JSON.parse(readFileSync(new URL('../data.json', import.meta.url), 'utf8'));
 const DISTS = [0, 49, 60, 90, 118, 150, 170, 205, 500];
