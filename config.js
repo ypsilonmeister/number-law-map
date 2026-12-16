@@ -1,5 +1,6 @@
 // 数と法則の関連地図の設定: 色・線種・文案・ラベルはここに寄せ、描画エンジンは engine/ (map-engine) が持つ。
 export const PLAY_STEP = 20;
+export const INTRO_HIGHLIGHT_NODE = 'B2';
 export const EDGE_DEFAULT = '導出';
 export const EDGE_DIMMED = '数字の一致のみ';
 
