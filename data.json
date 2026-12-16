@@ -561,66 +561,6 @@
    "desc_en": "3D stable framed cobordism group (merged with W-255 stable homotopy group π₃ˢ)"
   },
   {
-   "id": "HQC",
-   "name": "HQC c₁∼c₁+n/24",
-   "field": "量子トポロジー（プロジェクト）",
-   "group": "プロジェクト",
-   "desc": "k=1の摂動係数の規格化不定性（W-255のHQC_24集約ノードを統合、c∈24Z・(1/24)Z等を含む）",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "source": "W-253;W-255",
-   "step": 1,
-   "wiki": null,
-   "wiki_en": null,
-   "field_en": "Quantum Topology (Project)",
-   "name_en": "HQC c₁ ∼ c₁ + n/24",
-   "epoch": null,
-   "epoch_en": null,
-   "nobel": null,
-   "nobel_en": null,
-   "desc_en": "Normalization ambiguity of the k=1 perturbative coefficient (merged with W-255 HQC_24 hub, including c ∈ 24Z, (1/24)Z, etc.; HQC: Hyperbolic Quantum Consistency, an original project hypothesis)"
-  },
-  {
-   "id": "HQC6",
-   "name": "HQC c₁代表元1/6",
-   "field": "量子トポロジー（プロジェクト）",
-   "group": "プロジェクト",
-   "desc": "図8結び目で現れた実部の代表元の一つ",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "source": "W-253",
-   "step": 1,
-   "wiki": null,
-   "wiki_en": null,
-   "field_en": "Quantum Topology (Project)",
-   "name_en": "HQC c₁ representative 1/6",
-   "epoch": null,
-   "epoch_en": null,
-   "nobel": null,
-   "nobel_en": null,
-   "desc_en": "One of the real-part representatives appearing in the figure-eight knot (HQC: Hyperbolic Quantum Consistency, an original project hypothesis)"
-  },
-  {
-   "id": "BNEW",
-   "name": "新B枝の近日点比1/3",
-   "field": "プロジェクト物理",
-   "group": "プロジェクト",
-   "desc": "β=1,γ=0の候補仕様",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "source": "W-253",
-   "step": 1,
-   "wiki": null,
-   "wiki_en": null,
-   "field_en": "Project Physics",
-   "name_en": "New B-branch perihelion ratio 1/3",
-   "epoch": null,
-   "epoch_en": null,
-   "nobel": null,
-   "nobel_en": null,
-   "desc_en": "Candidate specification at β = 1, γ = 0 (Haritsuke Theory: Crucifixion-to-Time Theory, an original speculative physics model in this project)"
-  },
-  {
    "id": "NUM24",
    "name": "整数24",
    "field": "数値参照",
@@ -1479,26 +1419,6 @@
    "nobel": null,
    "nobel_en": null,
    "desc_en": "Universe age / atomic time ~ force ratio ~ 1e39–40"
-  },
-  {
-   "id": "KANJIRON_GAMMA",
-   "name": "巻時論_Gamma24_73",
-   "field": "巻時論（プロジェクト）",
-   "group": "プロジェクト",
-   "desc": "Soft核の静的座屈臨界 Γ_cont ≈ 24.733414",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "source": "W-255",
-   "step": 3,
-   "wiki": null,
-   "wiki_en": null,
-   "field_en": "Kanjiron (Project)",
-   "name_en": "Kanjiron Gamma 24.73",
-   "epoch": null,
-   "epoch_en": null,
-   "nobel": null,
-   "nobel_en": null,
-   "desc_en": "Static buckling threshold Γ_cont ≈ 24.733414 for the soft core (Kanjiron: Winding-Time Theory, an original speculative physics model in this project)"
   },
   {
    "id": "CASIMIR",
@@ -6555,17 +6475,6 @@
   },
   {
    "s": "B2",
-   "t": "HQC",
-   "type": "導出",
-   "basis": "境界CFTの-c/24や摂動規格化不定性(1/24)Zの算術的源泉",
-   "basis_en": "Arithmetic origin of boundary CFT -c/24 and the perturbative normalization ambiguity (1/24)Z",
-   "source": "W-255",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "step": 1
-  },
-  {
-   "s": "B2",
    "t": "NUM6",
    "type": "定義",
    "basis": "値1/6",
@@ -6884,17 +6793,6 @@
    "step": 4
   },
   {
-   "s": "CASIMIR",
-   "t": "HQC",
-   "type": "導出",
-   "basis": "1D周期ボソンの基底エネルギー-c/24(ただし境界条件・規格化依存)",
-   "basis_en": "Ground-state energy −c/24 of a 1D periodic boson (dependent on boundary conditions and normalization)",
-   "source": "W-255",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "step": 3
-  },
-  {
    "s": "CFTRANK",
    "t": "NUM24",
    "type": "定義",
@@ -7104,50 +7002,6 @@
    "step": 1
   },
   {
-   "s": "HQC",
-   "t": "HQC6",
-   "type": "導出",
-   "basis": "1/6=4/24は同じ商類の代表元の一つ；数値は不変でない",
-   "basis_en": "1/6 = 4/24 is one representative of the same quotient class; the numerical value is not invariant",
-   "source": "W-253",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "step": 1
-  },
-  {
-   "s": "HQC",
-   "t": "NUM24",
-   "type": "定義",
-   "basis": "規格化不定性の単位1/24の分母",
-   "basis_en": "Denominator 24 of the normalization ambiguity unit 1/24",
-   "source": "W-253",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "step": 1
-  },
-  {
-   "s": "HQC6",
-   "t": "NUM6",
-   "type": "定義",
-   "basis": "代表元の値1/6",
-   "basis_en": "Representative value 1/6",
-   "source": "W-253",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "step": 1
-  },
-  {
-   "s": "KANJIRON_GAMMA",
-   "t": "HQC",
-   "type": "数字の一致のみ",
-   "basis": "Soft核座屈の数値近似約24.73と24は無関係",
-   "basis_en": "Soft-core buckling numerical approximation ≈ 24.73 is unrelated to 24",
-   "source": "W-255",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "step": 3
-  },
-  {
    "s": "LATCFT",
    "t": "MOON",
    "type": "導出",
@@ -7258,17 +7112,6 @@
    "step": 1
   },
   {
-   "s": "NOETHER",
-   "t": "KANJIRON_GAMMA",
-   "type": "定義",
-   "basis": "巻時論の保存則(n;k)自体は対称性由来だが座屈数値24.73とは直接無関係",
-   "basis_en": "The conservation law (n; k) in Kanjiron comes from symmetry, but is not directly tied to the buckling value 24.73",
-   "source": "W-255",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "step": 3
-  },
-  {
    "s": "PATH_INTEGRAL",
    "t": "CASIMIR",
    "type": "類比",
@@ -7289,17 +7132,6 @@
    "year": 2026,
    "yearConf": "プロジェクト",
    "step": 3
-  },
-  {
-   "s": "PI3",
-   "t": "HQC",
-   "type": "数字の一致のみ",
-   "basis": "Z/24と(1/24)Zの異なる構造；商の同一視禁止",
-   "basis_en": "Distinct structures Z/24 vs. (1/24)Z; conflating the quotients is invalid",
-   "source": "W-253",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "step": 1
   },
   {
    "s": "PI3",
@@ -7398,17 +7230,6 @@
    "source": "W-255",
    "year": 1989,
    "yearConf": "確実",
-   "step": 3
-  },
-  {
-   "s": "WITTEN_CS",
-   "t": "HQC",
-   "type": "導出",
-   "basis": "複素CS摂動展開の2ループ不定性(1/24)Zの文脈(W-195/W-196)",
-   "basis_en": "Context of the 2-loop ambiguity (1/24)Z in complex CS perturbation theory (W-195/W-196)",
-   "source": "W-255",
-   "year": 2026,
-   "yearConf": "プロジェクト",
    "step": 3
   },
   {
@@ -7820,17 +7641,6 @@
   },
   {
    "s": "ppn",
-   "t": "BNEW",
-   "type": "近似",
-   "basis": "弱場1PN、β=1 γ=0より(2−1)/3",
-   "basis_en": "Weak-field 1PN, β = 1, γ = 0 gives (2 − 1)/3",
-   "source": "W-253",
-   "year": 2026,
-   "yearConf": "プロジェクト",
-   "step": 1
-  },
-  {
-   "s": "ppn",
    "t": "alpha1",
    "type": "定義",
    "basis": "同上",
@@ -8201,17 +8011,6 @@
    "source": "W-315",
    "year": 2002,
    "yearConf": "確実",
-   "step": 63
-  },
-  {
-   "s": "GSW_NORM",
-   "t": "HQC",
-   "type": "定義",
-   "basis": "GSW 2023の規格化不定性をW-195でk=1のc₁商として採用しW-196で再現",
-   "basis_en": "Normalization ambiguity of GSW (2023) adopted as the k=1 c₁-quotient in W-195 and reproduced in W-196",
-   "source": "W-315",
-   "year": 2026,
-   "yearConf": "プロジェクト",
    "step": 63
   },
   {
@@ -9268,17 +9067,6 @@
    "source": "W-362/W-363/W-364",
    "year": 1978,
    "yearConf": "確実",
-   "step": 110
-  },
-  {
-   "s": "FIGURE_EIGHT",
-   "t": "HQC6",
-   "type": "導出",
-   "basis": "8の字結び目補空間の複素チャーン・サイモンズ理論で計算される摂動展開の代表元が 1/6。HQC の 1/6 はこの上で計算された",
-   "basis_en": "The perturbative expansion of complex Chern–Simons theory on the figure-eight knot complement has 1/6 as its leading representative; the HQC 1/6 was computed on this space",
-   "source": "W-362/W-363/W-364",
-   "year": 2026,
-   "yearConf": "プロジェクト",
    "step": 110
   },
   {

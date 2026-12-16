@@ -1,6 +1,5 @@
 始点,終点,種別,根拠,出所W番号,関係発見年,年確度（エッジ）,basis_en
 ATIYAH_SINGER,PI3,導出,APS η不変量と転送項∫Â~を介してAdams e不変量(∈(1/24)Z/Z)を計算,W-255,1975,確実,Computes the Adams e-invariant (∈ (1/24)Z/Z) via the APS η-invariant and transgression term ∫Â~
-B2,HQC,導出,境界CFTの-c/24や摂動規格化不定性(1/24)Zの算術的源泉,W-255,2026,プロジェクト,Arithmetic origin of boundary CFT -c/24 and the perturbative normalization ambiguity (1/24)Z
 B2,NUM6,定義,値1/6,W-253,1713,推定,Value 1/6
 B2,PI3,導出,Adams J(X) IVにより位数=B2/4=1/24の分母24,W-255,1966,確実,"Adams J(X) IV gives order = B2/4 = 1/24, hence denominator 24"
 B2,ZETA2,導出,ζ(2)=π²B₂,W-253,1735,確実,ζ(2) = π²B₂
@@ -30,7 +29,6 @@ C12,C09,導出,指数関数 exp の級数形が、Boltzmann 因子 exp(−βE) �
 C12,C11,導出,化学ポテンシャルの対数項 ln a_i と平衡定数 K の指数関係,W-256,1884,推定,Logarithmic term ln a_i in chemical potential and its exponential relation to equilibrium constant K
 C12,C13,導出,一次反応 d[A]/dt = −k[A] の厳密解および活性化因子の exp,W-256,1889,確実,Exact solution of first-order kinetics d[A]/dt = −k[A] and the exponential activation factor
 C12,C14,定義,pH = −log₁₀ a_{H+}（何桁もの濃度変化を扱いやすい数値へ写す人間の定義）,W-256,1909,確実,pH = −log₁₀ a_{H+} (human convention mapping orders-of-magnitude concentration changes to a compact scale)
-CASIMIR,HQC,導出,1D周期ボソンの基底エネルギー-c/24(ただし境界条件・規格化依存),W-255,2026,プロジェクト,Ground-state energy −c/24 of a 1D periodic boson (dependent on boundary conditions and normalization)
 CFTRANK,NUM24,定義,中心電荷24,W-253,1985,推定,Central charge 24
 CFTVAC,CFTRANK,導出,24本の自由ボソンの円筒真空エネルギーは−1；本数自体は仮定,W-253,1985,推定,Cylinder vacuum energy of 24 free bosons is −1; the count 24 itself is an assumption
 CFTVAC,ETA,導出,円筒振動子指標q^(−1/24)∏(1−qⁿ)⁻¹=1/η,W-253,1971,推定,Cylinder oscillator character q^(−1/24) ∏(1−qⁿ)⁻¹ = 1/η
@@ -50,10 +48,6 @@ ETA,LATCFT,導出,振動子部分η⁻²⁴を含む指標ΘΛ/η²⁴,W-253,198
 ETA24,NUM24,定義,位相の位数24,W-253,1877,推定,Order 24 of the phase
 ETA24,PI3,数字の一致のみ,位数が一致；この台帳では自然写像・共通生成機構を示していない,W-253,2026,プロジェクト,Orders match (24); this catalog shows no natural map or shared generating mechanism
 GOLAY,LEECH,導出,Golay符号からの格子構成；追加のtwist等が必要,W-253,1965,確実,Lattice construction from the Golay code; requires an additional twist etc.
-HQC,HQC6,導出,1/6=4/24は同じ商類の代表元の一つ；数値は不変でない,W-253,2026,プロジェクト,1/6 = 4/24 is one representative of the same quotient class; the numerical value is not invariant
-HQC,NUM24,定義,規格化不定性の単位1/24の分母,W-253,2026,プロジェクト,Denominator 24 of the normalization ambiguity unit 1/24
-HQC6,NUM6,定義,代表元の値1/6,W-253,2026,プロジェクト,Representative value 1/6
-KANJIRON_GAMMA,HQC,数字の一致のみ,Soft核座屈の数値近似約24.73と24は無関係,W-255,2026,プロジェクト,Soft-core buckling numerical approximation ≈ 24.73 is unrelated to 24
 LATCFT,MOON,導出,Z₂オービフォールド構成,W-253,1988,確実,Z₂ orbifold construction
 LEECH,LATCFT,導出,格子VOA構成；c=rank Λ,W-253,1988,推定,Lattice VOA construction; c = rank Λ
 LEECH,NUM24,定義,格子ランク24,W-253,1967,推定,Lattice rank 24
@@ -64,10 +58,8 @@ MOD,THETA,導出,重み12空間と定数項・根なし条件から一意に決�
 MOON,MONSTER,導出,自己同型群の同定定理,W-253,1988,確実,Automorphism group identification theorem
 NIEM,LEECH,定義,根なしの唯一の同型類として特徴づける,W-253,1973,確実,Characterized as the unique rootless isomorphism class
 NIEM,NUM24,定義,同型類の個数24；ランクとは別の事実,W-253,1973,確実,Number of isomorphism classes is 24; a distinct fact from the lattice rank
-NOETHER,KANJIRON_GAMMA,定義,巻時論の保存則(n;k)自体は対称性由来だが座屈数値24.73とは直接無関係,W-255,2026,プロジェクト,"The conservation law (n; k) in Kanjiron comes from symmetry, but is not directly tied to the buckling value 24.73"
 PATH_INTEGRAL,CASIMIR,類比,虚時間周期トーラス上の分配関数として2D CFT真空シフトと接続,W-255,1986,推定,Connects to the 2D CFT vacuum shift as a partition function on an imaginary-time periodic torus
 PI3,CS_FRAMING,類比,W-193検証: 2倍写像でWの符号数補正σ(W)/8が入りc∈8Z以外で同型にならない,W-255,2026,プロジェクト,"W-193 check: doubling map introduces signature correction σ(W)/8, not isomorphic unless c ∈ 8Z"
-PI3,HQC,数字の一致のみ,Z/24と(1/24)Zの異なる構造；商の同一視禁止,W-253,2026,プロジェクト,Distinct structures Z/24 vs. (1/24)Z; conflating the quotients is invalid
 PI3,MONSTER_ANOMALY,数字の一致のみ,W-192/W-197検証: ともに位数24だが自然な写像・同型は未確認,W-255,2026,プロジェクト,"W-192/W-197 check: both have order 24, but no natural map or isomorphism is established"
 PI3,NUM24,定義,群の位数24；次元ではない,W-253,1952,推定,"Group order 24, not a dimension"
 alpha,Rinf,定義,R∞=α²m_e c/(2h),W-254,1916,確実,R∞ = α² m_e c / (2h)
@@ -77,7 +69,6 @@ STRING24,NUM24,定義,横方向の数24,W-253,1973,確実,Number of transverse d
 STRING26,STRING24,導出,光円錐でD−2=24,W-253,1973,確実,D − 2 = 24 in light-cone gauge
 THETA,LATCFT,導出,指標=j−720,W-253,1988,推定,Character equals j − 720
 WITTEN_CS,CS_FRAMING,導出,3次元CS分配関数の位相不変性を保つために2-framing補正が必要,W-255,1989,確実,2-framing correction is required to preserve topological invariance of the 3D CS partition function
-WITTEN_CS,HQC,導出,複素CS摂動展開の2ループ不定性(1/24)Zの文脈(W-195/W-196),W-255,2026,プロジェクト,Context of the 2-loop ambiguity (1/24)Z in complex CS perturbation theory (W-195/W-196)
 ZETA,ZETA2,定義,s=2での値,W-253,1859,推定,Value at s = 2
 ZETA,ZETAM1,定義,解析接続のs=−1での値,W-253,1859,確実,Analytic continuation value at s = −1
 ZETAM1,CASIMIR,導出,ゼロ点エネルギー和のゼータ正則化(1D: ζ(-1)/2=-1/24; 3D: ζ(-3)=1/120),W-255,1976,推定,Zeta regularization of zero-point energy sums (1D: ζ(−1)/2 = −1/24; 3D: ζ(−3) = 1/120)
@@ -115,7 +106,6 @@ betaPPN,peri,導出,同上,W-254,1968,推定,Enters (2 + 2γ − β)/3
 gammaPPN,peri,導出,(2+2γ−β)/3,W-254,1968,推定,(2 + 2γ − β)/3
 gr,peri,導出,GR では比 1（水星43″/世紀）,W-254,1915,確実,Ratio equals 1 in GR (Mercury: 43″/century)
 planck_law,h,定義,式に ħ が入る,W-254,1900,確実,ħ enters the formula
-ppn,BNEW,近似,弱場1PN、β=1 γ=0より(2−1)/3,W-253,2026,プロジェクト,"Weak-field 1PN, β = 1, γ = 0 gives (2 − 1)/3"
 ppn,alpha1,定義,同上,W-254,1972,推定,Parameter of the PPN framework
 ppn,betaPPN,定義,同上,W-254,1968,推定,Parameter of the PPN framework
 ppn,gammaPPN,定義,枠組みのパラメータ,W-254,1968,推定,Parameter of the PPN framework
@@ -150,7 +140,6 @@ MOON,MOON_TMF_DIV,導出,Lin 2022の対称オービフォールド・部分群�
 TMF_DELTA,MOON_TMF_DIV,類比,同じ可除性の物差しで比較する研究。実際のtmfクラスやω♮→π₃tmfの写像をこの辺で主張しない,W-315,2022,確実,Research comparing against the same divisibility yardstick; does not claim an actual tmf class or ω♮ → π₃ tmf map
 TMF_PI3,NUM24,定義,π₃tmfの位数24,W-315,2002,確実,Order 24 of π₃ tmf
 TMF_DELTA,NUM24,定義,Δ純項の持ち上げに必要な最小正係数24（k=1）,W-315,2002,確実,Minimum positive coefficient 24 required to lift a pure Δ term (k = 1)
-GSW_NORM,HQC,定義,GSW 2023の規格化不定性をW-195でk=1のc₁商として採用しW-196で再現,W-315,2026,プロジェクト,Normalization ambiguity of GSW (2023) adopted as the k=1 c₁-quotient in W-195 and reproduced in W-196
 qcd,asymfree,導出,SU(3) と n_f≤16 の1ループ β 関数から出る,W-314,1973,確実,Follows from the 1-loop β-function for SU(3) with n_f ≤ 16
 asymfree,alphas,導出,αs の走り方を与える,W-314,1973,確実,Governs the running of αs
 alphas,LQCD,定義,ΛQCD は αs の走りの積分定数（スキーム込み）,W-314,1973,推定,ΛQCD is the integration constant of the running of αs (scheme-dependent)
@@ -247,7 +236,6 @@ HAUSDORFF_DIM,FRACTAL,定義,マンデルブロは、ハウスドルフ次元が
 KNOT_THEORY,WITTEN_CS,導出,結び目の位相不変量（ジョーンズ多項式など）を、3次元チャーン・サイモンズ理論のウィルソンループ期待値として導出する,W-362/W-363/W-364,1989,確実,Knot invariants such as the Jones polynomial are derived as Wilson-loop expectation values in 3D Chern–Simons theory
 KNOT_THEORY,FIGURE_EIGHT,定義,交点数4の、最小の非自明な交代・双曲結び目 4₁ としての分類定義,W-362/W-363/W-364,1877,確実,"Classified as the smallest nontrivial alternating hyperbolic knot, with crossing number 4"
 HYPERBOLIC,FIGURE_EIGHT,導出,サーストンが、8の字結び目補空間 S³\4₁ が完備双曲3多様体（体積 ≈ 2.02988）であることを示した（1978）,W-362/W-363/W-364,1978,確実,"Thurston showed the figure-eight knot complement S³∖4₁ is a complete hyperbolic 3-manifold (volume ≈ 2.02988), 1978"
-FIGURE_EIGHT,HQC6,導出,8の字結び目補空間の複素チャーン・サイモンズ理論で計算される摂動展開の代表元が 1/6。HQC の 1/6 はこの上で計算された,W-362/W-363/W-364,2026,プロジェクト,The perturbative expansion of complex Chern–Simons theory on the figure-eight knot complement has 1/6 as its leading representative; the HQC 1/6 was computed on this space
 FIGURE_EIGHT,GSW_NORM,導出,8の字結び目などの複素CS形式級数における、規格化商の研究対象,W-362/W-363/W-364,2023,確実,A subject of the normalization-quotient study for complex Chern–Simons formal series such as that of the figure-eight knot
 DALTON_ATOMIC,ATOMIC_MASS,定義,原子ごとに固有の相対質量があるという原子説に基づき、基準原子に対する相対原子量の尺度が定義された,W-378,1803,確実,Atomic theory established a relative atomic mass scale by assigning characteristic masses to atoms of each element
 DALTON_ATOMIC,AVOGADRO_LAW,導出,整数比結合の原子説とゲー＝リュサックの気体反応の法則を両立させるため、二原子分子の概念と等体積・等分子数が導かれた,W-378,1811,確実,Reconciling Dalton's integer-ratio atoms with Gay-Lussac's gas volume ratios led Avogadro to diatomic molecules and equal numbers in equal volumes
