@@ -4,6 +4,8 @@
 
 **公開ページ（GitHub Pages）: https://ypsilonmeister.github.io/number-law-map/**
 
+シリーズの他の地図：[様式と人の関連地図](https://ypsilonmeister.github.io/art-architecture-map/)／[音楽の関連地図](https://ypsilonmeister.github.io/music-map/)。描画・再生エンジンは3地図共通の [map-engine](https://github.com/ypsilonmeister/map-engine) を `engine/` に submodule として取り込んでいます。
+
 発端は「（近日点の）6 って 24 と繋がってる？」という問いと、「数学、化学、物理学が繋がる感じが見たい」「発見の歴史を再生ボタンで再生したい」という発想です。
 
 ## 原則
@@ -32,11 +34,11 @@ python3 -m http.server 8000
 
 - `nodes_merged.csv`：統合ノード（id／名前／分野／一言／発見年／年確度／出所／wiki／`name_en`／`desc_en`／`epoch`／`nobel`／`wiki_en`／`epoch_en`／`nobel_en`）
 - `edges_merged.csv`：統合エッジ（始点／終点／種別／根拠／`basis_en`／出所／関係発見年／年確度（エッジ）。関係発見年は W-316 で全件付与、§4 接続候補4件も正式エッジ化済み。W-314 の新規34件にも一次付与済み）
-- `data.json`：上記 CSV から `build_data.py` で生成する表示用データ（`FIELD_EN` により `field_en` も付与）。ノードやエッジを足すときは英訳列（`name_en` / `desc_en` / `basis_en` / 必要に応じて `epoch_en`・`nobel_en` および `FIELD_EN`）も必須です（CI で検査）
+- `data.json`：上記 CSV から `engine/build_data.py`（map-engine）で生成する表示用データ（`FIELD_EN` により `field_en` も付与）。ノードやエッジを足すときは英訳列（`name_en` / `desc_en` / `basis_en` / 必要に応じて `epoch_en`・`nobel_en` および `FIELD_EN`）も必須です（CI で検査）
 - エッジの向きの規約（2026-12-14 決定）: **根拠 → 帰結**。定義エッジでは「定義に使われる側 → 定義される側」。定義エッジ66件は点検・反転済み（RECONCILIATION.md §16）
 - 「数字の一致」を主張するノード（エディントンの137など4件）は独立グループ「数秘術」に分け、本物の数学・物理と色でも見分けられるようにしている
-- `RECONCILIATION.md`：突き合わせ第1稿（統合の判断記録、種別の食い違いと下書き判定、未解決事項）＋第2稿追記（W-316 取り込み §9／W-315 取り込み §10／W-314 取り込み §11）
-- `raw/`：棚卸し4件（AI仕事板 W-253〜W-256）と第2ラウンド（W-314〜W-316）の成果物からの抽出テキスト
+- `RECONCILIATION.md`：統合の判断記録（種別の食い違いと裁定、未解決事項、各ラウンドの取り込み記録。§36まで。エンジン共通化と配色のデータ側指定を含む）
+- `raw/`：AI仕事板の各ラウンド成果物からの抽出テキスト（棚卸し W-253〜W-256、第2ラウンド W-314〜W-316、その後の監査・追加ラウンド分）
 
 材料は4分野の棚卸しです：W-253 数学（なぎ）／W-254 物理（かなめ）／W-255 分野を跨ぐ橋とプロジェクト内部の数（みお）／W-256 化学（みお）。
 
@@ -50,7 +52,7 @@ python3 -m http.server 8000
 ## 再生成
 
 ```sh
-python3 build_data.py   # CSV → data.json
+python3 engine/build_data.py   # CSV → data.json
 ```
 
 OGP 画像（`og.png`、1200×630）は `tools/og.html` から `data.json` を読み込んで再生成します。
