@@ -104,7 +104,10 @@
     "量子力学": "物理",
     "量子化学": "化学",
     "離散幾何": "数学",
-    "頂点作用素代数": "数学"
+    "頂点作用素代数": "数学",
+    "集団遺伝学": "生物・医学",
+    "数理疫学": "生物・医学",
+    "顕微鏡学": "計測・実験"
   },
   "field_en": {
     "古典幾何": "Classical geometry",
@@ -211,7 +214,10 @@
     "量子力学": "Quantum Mechanics",
     "量子化学": "Quantum Chemistry",
     "離散幾何": "Discrete Geometry",
-    "頂点作用素代数": "Vertex Operator Algebras"
+    "頂点作用素代数": "Vertex Operator Algebras",
+    "集団遺伝学": "Population genetics",
+    "数理疫学": "Mathematical epidemiology",
+    "顕微鏡学": "Microscopy"
   },
   "step_mode": "offset",
   "step_offset": 252
