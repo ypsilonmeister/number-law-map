@@ -59,8 +59,8 @@ MOON,MONSTER,導出,自己同型群の同定定理,W-253,1988,確実,Automorphis
 NIEM,LEECH,定義,根なしの唯一の同型類として特徴づける,W-253,1973,確実,Characterized as the unique rootless isomorphism class
 NIEM,NUM24,定義,同型類の個数24；ランクとは別の事実,W-253,1973,確実,Number of isomorphism classes is 24; a distinct fact from the lattice rank
 PATH_INTEGRAL,CASIMIR,類比,虚時間周期トーラス上の分配関数として2D CFT真空シフトと接続,W-255,1986,推定,Connects to the 2D CFT vacuum shift as a partition function on an imaginary-time periodic torus
-PI3,CS_FRAMING,類比,W-193検証: 2倍写像でWの符号数補正σ(W)/8が入りc∈8Z以外で同型にならない,W-255,2026,プロジェクト,"W-193 check: doubling map introduces signature correction σ(W)/8, not isomorphic unless c ∈ 8Z"
-PI3,MONSTER_ANOMALY,数字の一致のみ,W-192/W-197検証: ともに位数24だが自然な写像・同型は未確認,W-255,2026,プロジェクト,"W-192/W-197 check: both have order 24, but no natural map or isomorphism is established"
+PI3,CS_FRAMING,類比,2倍写像で符号数補正 σ(W)/8 が入り、c∈8Z 以外で同型にならない,W-255,2026,プロジェクト,"Doubling map introduces signature correction σ(W)/8, not isomorphic unless c ∈ 8Z"
+PI3,MONSTER_ANOMALY,数字の一致のみ,ともに位数24だが、自然な写像・同型は未確認,W-255,2026,プロジェクト,"Both have order 24, but no natural map or isomorphism is established"
 PI3,NUM24,定義,群の位数24；次元ではない,W-253,1952,推定,"Group order 24, not a dimension"
 alpha,Rinf,定義,R∞=α²m_e c/(2h),W-254,1916,確実,R∞ = α² m_e c / (2h)
 me,Rinf,定義,同上,W-254,1913,確実,Same as above (R∞ = α² m_e c / (2h))
@@ -119,10 +119,10 @@ gammaPPN,shapiro,導出,(1+γ)/2 倍,W-254,1968,推定,Factor of (1 + γ)/2
 kB,sigmaSB,導出,同上（k_B⁴ を含む）,W-254,1900,推定,Includes k_B⁴ in the Stefan–Boltzmann constant
 planck_law,sigmaSB,導出,プランク則を全周波数で積分,W-254,1900,確実,Integrating Planck's law over all frequencies
 newton,zgrav,導出,一次では等価原理とニュートンポテンシャルだけで決まる,W-254,1907,確実,"To first order, determined solely by the equivalence principle and Newtonian potential"
-mu,C05,近似,C05の根拠「核-電子質量比 ~1836倍以上」は μ=m_p/m_e そのもの。Born & Oppenheimer (1927) が (m_e/M)^(1/4) を小パラメータ展開の根拠に用いた近似関係（W-316で検証・正式エッジ可）,W-316,1927,確実,C05 relies on nuclear-to-electron mass ratio > ~1836 (μ = m_p/m_e); Born & Oppenheimer (1927) used (m_e/M)^(1/4) as small expansion parameter (verified in W-316)
-C09,kB,定義,C09の式 Z=Σ exp(-E_i/k_B T) および F=-k_B T ln Z に k_B が定数として直接入る（W-316で検証・正式エッジ可）,W-316,1902,推定,k_B appears directly as a constant in Z = Σ exp(−E_i/k_B T) and F = −k_B T ln Z (verified in W-316)
-C09,ENTROPY_INFO,導出,分配関数 Z から統計エントロピー S=k_B(ln Z + β) が導出される（W-316で検証・正式エッジ可。ENTROPY_INFO側の年は統計熱力学側の接続として1902年）,W-316,1902,推定,Statistical entropy S = k_B(ln Z + β) is derived from partition function Z (verified in W-316; 1902 marks the statistical-thermodynamic link)
-CASIMIR,CFTVAC,導出,CFTVAC（1D円筒自由ボソンの -1/24）は Casimir 効果（境界条件依存の真空エネルギーシフト全般）の1D特殊形。Blöte-Cardy-Nightingale / Affleck (1986) 頃の -c/24 同定（W-316で検証・正式エッジ可（強く推奨））,W-316,1986,推定,CFTVAC (−1/24 for a 1D cylindrical free boson) is a 1D special case of the Casimir vacuum shift; −c/24 identification by Blöte–Cardy–Nightingale / Affleck (1986) (verified in W-316)
+mu,C05,近似,C05の根拠「核-電子質量比 ~1836倍以上」は μ=m_p/m_e そのもの。Born & Oppenheimer (1927) が (m_e/M)^(1/4) を小パラメータ展開の根拠に用いた近似関係,W-316,1927,確実,C05 relies on nuclear-to-electron mass ratio > ~1836 (μ = m_p/m_e); Born & Oppenheimer (1927) used (m_e/M)^(1/4) as small expansion parameter
+C09,kB,定義,C09の式 Z=Σ exp(-E_i/k_B T) および F=-k_B T ln Z に k_B が定数として直接入る,W-316,1902,推定,k_B appears directly as a constant in Z = Σ exp(−E_i/k_B T) and F = −k_B T ln Z
+C09,ENTROPY_INFO,導出,分配関数 Z から統計エントロピー S=k_B(ln Z + β) が導出される（ENTROPY_INFO側の年は統計熱力学側の接続として1902年）,W-316,1902,推定,Statistical entropy S = k_B(ln Z + β) is derived from partition function Z (1902 marks the statistical-thermodynamic link)
+CASIMIR,CFTVAC,導出,CFTVAC（1D円筒自由ボソンの -1/24）は Casimir 効果（境界条件依存の真空エネルギーシフト全般）の1D特殊形。Blöte-Cardy-Nightingale / Affleck (1986) 頃の -c/24 同定,W-316,1986,推定,CFTVAC (−1/24 for a 1D cylindrical free boson) is a 1D special case of the Casimir vacuum shift; −c/24 identification by Blöte–Cardy–Nightingale / Affleck (1986)
 TMF,TMF_PI3,導出,Hopkins 2002 §4.3の低次ホモトピー群計算,W-315,2002,確実,Low-degree homotopy group computation in Hopkins (2002) §4.3
 PI3,TMF_PI3,導出,球スペクトラムS→tmfの単位写像は次元≤6で同型（§4.3）。単なる位数一致でない,W-315,2002,確実,"Unit map S → tmf from sphere spectrum is an isomorphism in degrees ≤ 6 (§4.3), not a mere order coincidence"
 TMF,TMF_DELTA,導出,"Hopkins–Mahowald像定理 Prop.4.6；Δ^kの純項の最小係数24/gcd(24,k)",W-315,2002,確実,"Hopkins–Mahowald image theorem Prop. 4.6; minimum coefficient of pure Δ^k term is 24/gcd(24, k)"
@@ -130,8 +130,8 @@ DELTA,TMF_DELTA,定義,c₄=E₄、c₆=E₆、c₄³−c₆²=1728Δ。同じ�
 TMF,TMF_THETA,導出,Hopkins Prop.5.12、偶ユニモジュラー格子のtheta級数の持ち上げ存在,W-315,2002,確実,Hopkins Prop. 5.12: existence of lifts for theta series of even unimodular lattices
 THETA,TMF_THETA,導出,Leechは正定値偶ユニモジュラー格子。E₄³−720Δの720=30×24は像条件を満たす,W-315,2002,確実,Leech is a positive-definite even unimodular lattice; 720 = 30×24 in E₄³ − 720Δ satisfies the image condition
 TMF_DELTA,TMF_THETA,導出,Prop.4.6とThm.5.10の可除性を用いるProp.5.12；格子の仮定が必要,W-315,2002,確実,Prop. 5.12 uses divisibility from Prop. 4.6 and Thm. 5.10; requires the lattice hypothesis
-PI3,ADAMS_E,導出,3次元の実eはZ/24をQ/Zの24分点へ単射。W-193とAdams J(X) IV,W-315,1966,確実,3D real e-invariant injects Z/24 into the 24-torsion of Q/Z (W-193 and Adams J(X) IV)
-ADAMS_E,CS_FRAMING,類比,W-193では2倍フレーミングに符号数補正が入り一般にはボルディズム不変でない。c∈8Zの条件付き比較も同型ではない,W-315,2026,プロジェクト,W-193 shows doubled framing picks up a signature correction and is not bordism-invariant in general; conditional comparison for c ∈ 8Z is not an isomorphism
+PI3,ADAMS_E,導出,3次元の実eはZ/24をQ/Zの24分点へ単射（Adams J(X) IV）,W-315,1966,確実,3D real e-invariant injects Z/24 into the 24-torsion of Q/Z (Adams J(X) IV)
+ADAMS_E,CS_FRAMING,類比,2倍フレーミングに符号数補正が入り一般にはボルディズム不変でない。c∈8Zの条件付き比較も同型ではない,W-315,2026,プロジェクト,Doubled framing picks up a signature correction and is not bordism-invariant in general; conditional comparison for c ∈ 8Z is not an isomorphism
 CS_2FRAME,CS_FRAMING,定義,2-framingの単位変更に対するWittenの位相。Atiyahは正準選択を与える,W-315,1990,確実,Witten's phase under change of 2-framing; Atiyah provides the canonical choice
 MOON,MONSTER_ANOMALY,導出,V♮上のMonster作用の異常類、Johnson-Freydの位数24の定理（2017初稿）,W-315,2017,確実,Anomaly class of the Monster action on V♮; Johnson-Freyd's order-24 theorem (2017 preprint)
 MONSTER_ANOMALY,DW_MONSTER,導出,背景束fの引き戻しを閉3多様体で評価。境界では異常流入のため相対理論として扱う,W-315,2017,推定,Pullback of background bundle f evaluated on closed 3-manifolds; treated as a relative theory on boundaries due to anomaly inflow
