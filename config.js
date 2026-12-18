@@ -5,7 +5,7 @@ export const EDGE_DEFAULT = '導出';
 export const EDGE_DIMMED = '数字の一致のみ';
 
 // 背景の質感（map-engine #12）: 夜空の観測所——経緯線の地球儀のような罫と星図の点（512×512・継ぎ目なしタイル）
-export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.06, tile: 256 };
+export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 256 };
 
 export const GROUP_COLORS = {
   '数学': 0x4da3ff,
