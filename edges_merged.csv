@@ -178,16 +178,16 @@ ZERO_NEG,IMAGINARY,類比,数の範囲を広げる拡張という概念的な対
 YUKAWA_MESON,yukawa,類比,湯川の名を冠する相互作用という形式的な関連（対象は核力とヒッグス結合で異なる）,W-344,1967,推定,Formal link as interactions named after Yukawa (nuclear force vs. Higgs coupling)
 qcd,YUKAWA_MESON,近似,QCDの低エネルギー有効記述として中間子交換描像が現れる（核子間・長距離の範囲）,W-344,1991,推定,Meson-exchange picture emerges as a low-energy effective description of QCD (long-range nucleon–nucleon regime)
 fermi4,YUKAWA_MESON,類比,媒介粒子交換は低エネルギーでは点状の4体相互作用のように見えるという形式的な対応,W-344,1935,推定,Formal parallel where mediator exchange looks like a point-like 4-body interaction at low energy
-ZERO_NEG,INTEGERS,定義,0と負の数を自然数に加えた集合として整数が定まる,2026-12-14補遺,628,推定,Integers are defined by adjoining 0 and negative numbers to the natural numbers
-IMAGINARY,COMPLEX,定義,"複素数は実数 a,b と虚数単位 i を使って a+bi と定義される",2026-12-14補遺,1831,推定,"Complex numbers are defined as a + bi using real a, b and imaginary unit i"
-COMPLEX,EULER_FORMULA,導出,複素数の範囲で指数関数を級数展開すると三角関数と結びつく,2026-12-14補遺,1748,確実,Power-series expansion of the exponential function over complex numbers links it to trigonometric functions
-C12,EULER_FORMULA,導出,実指数関数の級数を複素引数へ拡張して得られる,2026-12-14補遺,1748,確実,Obtained by extending the real exponential power series to complex arguments
-PRIMES,ZETA,導出,オイラー積: ζ(s) = ∏_p (1 − p^−s)^−1。ゼータ関数の値は素数全体にわたる積で表される,2026-12-14補遺,1737,確実,Euler product: ζ(s) = the product over all primes p of (1 − p^−s)^−1
-ZETA,PNT,導出,素数定理の証明は、ζ(s) が Re(s)=1 の直線上に零点を持たないことを使う（アダマール／ド・ラ・ヴァレ＝プーサン）,2026-12-14補遺,1896,確実,The proof of the prime number theorem uses that ζ(s) has no zeros on the line Re(s) = 1 (Hadamard / de la Vallée Poussin)
-PI,ZETA2,導出,オイラーは sin x の無限積表示を使って ζ(2) = π²/6 を導いた（バーゼル問題の解法）,2026-12-14補遺,1735,確実,Euler derived ζ(2) = π²/6 using the infinite product expansion of sin x (the Basel problem)
-CARNOT,ENTROPY,導出,クラウジウスはカルノーサイクルの解析（クラウジウスの定理）から、可逆過程で dS = δQ/T となる状態量エントロピーを導いた,2026-12-15補遺,1865,確実,"Clausius derived entropy, a state function with dS = δQ_rev/T, from his analysis of the Carnot cycle (the Clausius theorem)"
-ENTROPY,kB,定義,ボルツマンの S = k ln W が、エントロピーと微視的状態の数 W を結ぶ定数 k を導入した,2026-12-15補遺,1877,推定,Boltzmann's S = k ln W introduced the constant k linking entropy to the number of microstates W
-ENTROPY,ENTROPY_INFO,類比,シャノンの情報エントロピー −Σp log p は熱力学エントロピーと同型の形を持ち、フォン・ノイマンの助言で「エントロピー」と名付けられた,2026-12-15補遺,1948,確実,Shannon's information entropy −Σp log p has the same form as thermodynamic entropy and was named 'entropy' on von Neumann's advice
+ZERO_NEG,INTEGERS,定義,0と負の数を自然数に加えた集合として整数が定まる,,628,推定,Integers are defined by adjoining 0 and negative numbers to the natural numbers
+IMAGINARY,COMPLEX,定義,"複素数は実数 a,b と虚数単位 i を使って a+bi と定義される",,1831,推定,"Complex numbers are defined as a + bi using real a, b and imaginary unit i"
+COMPLEX,EULER_FORMULA,導出,複素数の範囲で指数関数を級数展開すると三角関数と結びつく,,1748,確実,Power-series expansion of the exponential function over complex numbers links it to trigonometric functions
+C12,EULER_FORMULA,導出,実指数関数の級数を複素引数へ拡張して得られる,,1748,確実,Obtained by extending the real exponential power series to complex arguments
+PRIMES,ZETA,導出,オイラー積: ζ(s) = ∏_p (1 − p^−s)^−1。ゼータ関数の値は素数全体にわたる積で表される,,1737,確実,Euler product: ζ(s) = the product over all primes p of (1 − p^−s)^−1
+ZETA,PNT,導出,素数定理の証明は、ζ(s) が Re(s)=1 の直線上に零点を持たないことを使う（アダマール／ド・ラ・ヴァレ＝プーサン）,,1896,確実,The proof of the prime number theorem uses that ζ(s) has no zeros on the line Re(s) = 1 (Hadamard / de la Vallée Poussin)
+PI,ZETA2,導出,オイラーは sin x の無限積表示を使って ζ(2) = π²/6 を導いた（バーゼル問題の解法）,,1735,確実,Euler derived ζ(2) = π²/6 using the infinite product expansion of sin x (the Basel problem)
+CARNOT,ENTROPY,導出,クラウジウスはカルノーサイクルの解析（クラウジウスの定理）から、可逆過程で dS = δQ/T となる状態量エントロピーを導いた,,1865,確実,"Clausius derived entropy, a state function with dS = δQ_rev/T, from his analysis of the Carnot cycle (the Clausius theorem)"
+ENTROPY,kB,定義,ボルツマンの S = k ln W が、エントロピーと微視的状態の数 W を結ぶ定数 k を導入した,,1877,推定,Boltzmann's S = k ln W introduced the constant k linking entropy to the number of microstates W
+ENTROPY,ENTROPY_INFO,類比,シャノンの情報エントロピー −Σp log p は熱力学エントロピーと同型の形を持ち、フォン・ノイマンの助言で「エントロピー」と名付けられた,,1948,確実,Shannon's information entropy −Σp log p has the same form as thermodynamic entropy and was named 'entropy' on von Neumann's advice
 EUCLID_GEOM,PYTHAGORAS,導出,『原論』I.47 は、直角三角形の三辺上の正方形を合同な三角形と等積関係に分解して、平方和を証明する。既知の定理の体系内証明,W-362/W-363/W-364,-300,推定,Elements I.47 proves the square relation by decomposing the squares on the three sides into congruent triangles and equal areas
 PYTHAGORAS,SQRT2_IRR,導出,単位正方形の対角線 d について d²=1²+1²=2。既約な整数比 m/n と仮定すると偶奇の矛盾が出て、無理性が従う,W-362/W-363/W-364,-500,推定,"For the diagonal d of a unit square, d² = 2; assuming a reduced ratio m/n leads to a parity contradiction, proving irrationality"
 PRIMES,SQRT2_IRR,導出,"2は素数なので 2|m² なら 2|m（『原論』VII.30 の素数の割り切り性）。m²=2n² から m,n ともに偶数となり、既約性に反する。素数性を実際に使う再構成",W-362/W-363/W-364,-300,推定,"Since 2 is prime, 2|m² implies 2|m (Elements VII.30); then m² = 2n² forces both m and n even, contradicting reducedness"
@@ -446,11 +446,11 @@ MENDEL_LAWS,ABO_BLOOD_GROUP,導出,1924年のBernstein三対立遺伝子モデ�
 C07,X_RAY_DIFFRACTION,導出,結晶の並進周期は逆格子上の散乱条件を定め、例えば体心格子の構造因子は奇数和の反射消滅を与える。,W-394,1912,推定,Lattice translations fix reciprocal-lattice scattering conditions; body centering gives systematic absences for odd h+k+l.
 X_RAY_DIFFRACTION,DNA_DOUBLE_HELIX,近似,Franklin・GoslingらのB-DNA繊維回折のX字と層線がらせん周期約3.4 nm・軸方向間隔約0.34 nmを制約し、化学的モデル構築と合わせ1953年の二重らせんを支持した（回折像単独で二本鎖・塩基対は一意に決まらない）。,W-394,1953,確実,"B-DNA fiber diffraction constrained helical pitch near 3.4 nm and axial spacing near 0.34 nm; together with chemical model building it supported the double helix, not uniquely from diffraction alone."
 DNA_DOUBLE_HELIX,CHARGAFF_RULE,導出,相補的なA–T、G–C塩基対を二本鎖全体で数えるとN_A=N_T、N_G=N_Cとなり、先行する組成測定則を構造から説明する。,W-394,1953,確実,Counting complementary A–T and G–C pairs across both strands explains the earlier observed composition equalities.
-MENDEL_LAWS,HARDY_WEINBERG,導出,メンデルの分離のもとで無作為交配すると、遺伝子型頻度は p²:2pq:q² になる,2026-12-17補遺,1908,確実,"Under Mendelian segregation and random mating, genotype frequencies become p²:2pq:q²"
-BINOMIAL_DIST,HARDY_WEINBERG,導出,(p+q)² の二項展開が、そのまま遺伝子型頻度 p²+2pq+q² を与える,2026-12-17補遺,1908,確実,The binomial expansion of (p+q)² directly gives the genotype frequencies p²+2pq+q²
-HARDY_WEINBERG,NATURAL_SELECTION,定義,この平衡は自然選択・突然変異・移住がないことを前提とし、自然選択は対立遺伝子頻度を平衡から動かす要因として位置づけられる,2026-12-17補遺,1908,確実,"The equilibrium assumes no selection, mutation, or migration; natural selection is thereby positioned as a force moving allele frequencies away from equilibrium"
-C12,SIR_R0,導出,流行初期の感染者数は指数関数的に増え、その増加率と感染期間から R₀ が決まる,2026-12-17補遺,1927,確実,Early epidemic growth is exponential; its growth rate and the infectious period determine R₀
-SIR_R0,VACCINATION,導出,集団免疫の閾値 1−1/R₀ が、流行を抑えるために必要な免疫保持者の割合を与える,2026-12-17補遺,1927,推定,The herd-immunity threshold 1−1/R₀ gives the immune fraction needed to suppress an epidemic
-ABBE_LIMIT,CELL_THEORY,定義,顕微鏡で細胞を観察できる分解能の下限を与え、細胞説の観察基盤の到達範囲を定める,2026-12-17補遺,1873,確実,"It sets the resolution floor for observing cells under a microscope, defining the reach of cell theory's observational basis"
-ABBE_LIMIT,X_RAY_DIFFRACTION,類比,どちらも波の回折が、構造を読み取る条件と限界を決める（分解能限界とブラッグ条件）,2026-12-17補遺,1912,確実,"In both, wave diffraction determines the conditions and limits of reading structure (resolution limit and Bragg condition)"
-C12,PENICILLIN,近似,細菌の増殖は対数期に指数関数で近似され、ペニシリンの作用はその増殖の停止として観察・評価された,2026-12-17補遺,1928,推定,Bacterial growth in the log phase is approximated by an exponential; penicillin's action was observed and assessed as halting that growth
+MENDEL_LAWS,HARDY_WEINBERG,導出,メンデルの分離のもとで無作為交配すると、遺伝子型頻度は p²:2pq:q² になる,,1908,確実,"Under Mendelian segregation and random mating, genotype frequencies become p²:2pq:q²"
+BINOMIAL_DIST,HARDY_WEINBERG,導出,(p+q)² の二項展開が、そのまま遺伝子型頻度 p²+2pq+q² を与える,,1908,確実,The binomial expansion of (p+q)² directly gives the genotype frequencies p²+2pq+q²
+HARDY_WEINBERG,NATURAL_SELECTION,定義,この平衡は自然選択・突然変異・移住がないことを前提とし、自然選択は対立遺伝子頻度を平衡から動かす要因として位置づけられる,,1908,確実,"The equilibrium assumes no selection, mutation, or migration; natural selection is thereby positioned as a force moving allele frequencies away from equilibrium"
+C12,SIR_R0,導出,流行初期の感染者数は指数関数的に増え、その増加率と感染期間から R₀ が決まる,,1927,確実,Early epidemic growth is exponential; its growth rate and the infectious period determine R₀
+SIR_R0,VACCINATION,導出,集団免疫の閾値 1−1/R₀ が、流行を抑えるために必要な免疫保持者の割合を与える,,1927,推定,The herd-immunity threshold 1−1/R₀ gives the immune fraction needed to suppress an epidemic
+ABBE_LIMIT,CELL_THEORY,定義,顕微鏡で細胞を観察できる分解能の下限を与え、細胞説の観察基盤の到達範囲を定める,,1873,確実,"It sets the resolution floor for observing cells under a microscope, defining the reach of cell theory's observational basis"
+ABBE_LIMIT,X_RAY_DIFFRACTION,類比,どちらも波の回折が、構造を読み取る条件と限界を決める（分解能限界とブラッグ条件）,,1912,確実,"In both, wave diffraction determines the conditions and limits of reading structure (resolution limit and Bragg condition)"
+C12,PENICILLIN,近似,細菌の増殖は対数期に指数関数で近似され、ペニシリンの作用はその増殖の停止として観察・評価された,,1928,推定,Bacterial growth in the log phase is approximated by an exponential; penicillin's action was observed and assessed as halting that growth
