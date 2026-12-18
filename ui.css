@@ -1,0 +1,38 @@
+/* 数と法則の UI 上書き（map-engine #49）: テーマ「夜空の観測所」
+   基調は観測機器の真鍮と星明かり。エンジンの style.css の後に読み込まれる。
+   この地図には palette.theme が無いため applyTheme のインライン指定は無く、
+   :root の変数再定義がそのまま効く。 */
+
+:root {
+  /* 真鍮ゴールドを主アクセントに、星明かりの淡青を副アクセントに */
+  --accent: #e0a83e;
+  --accent-rgb: 224, 168, 62;
+  --accent-2: #8fd0ff;
+  --accent-2-rgb: 143, 208, 255;
+  --on-accent: #171106;
+
+  /* 罫とパネルは夜の観測所の色: 枠は真鍮寄りの灰、面は紫寄りの濃紺 */
+  --line-rgb: 150, 140, 110;
+  --line-2-rgb: 168, 156, 120;
+  --surface-rgb: 31, 29, 46;
+  --panel-rgb: 21, 20, 35;
+  --surface-deep-rgb: 16, 15, 27;
+  --sheet-rgb: 16, 15, 29;
+  --field-rgb: 12, 11, 21;
+  --intro-rgb: 14, 13, 25;
+  --tag-rgb: 12, 12, 23;
+
+  /* タイトルは星の青から真鍮の金へ */
+  --title-a: #a9c9ff;
+  --title-b: #f7c873;
+}
+
+/* ヘッダ下端に真鍮の細線を引く */
+header {
+  border-bottom: 1px solid rgba(224, 168, 62, .38);
+}
+
+/* 地図上の小ボタンも真鍮の枠でそろえる */
+.map-btn {
+  border-color: rgba(224, 168, 62, .4);
+}
