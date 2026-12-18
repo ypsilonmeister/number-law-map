@@ -184,7 +184,7 @@ test('app.js の onLangChange 登録は1回のみ', () => {
 
 test('sourceLabel: 全ノード・全エッジの出所が EN でかな・漢字を含まず、JA と W 番号は不変', () => {
   for (const n of data.nodes) {
-    assert.equal(sourceLabel('ja', n.source), n.source);
+    assert.equal(sourceLabel('ja', n.source), n.source ?? '');
     const enSrc = sourceLabel('en', n.source);
     assert.equal(JP_RE.test(enSrc), false, `JP in sourceLabel en for ${n.id}: ${enSrc}`);
     if (/^W-/.test(n.source)) assert.equal(enSrc, n.source);
