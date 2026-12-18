@@ -11526,6 +11526,83 @@
    "year": 1928,
    "yearConf": "推定",
    "step": 143
+  },
+  {
+   "s": "ROCKET_EQUATION",
+   "t": "SPUTNIK1",
+   "type": "導出",
+   "basis": "スプートニクを打ち上げたR-7は、多段化で到達Δvを稼ぐロケット方程式の帰結そのもの。第一宇宙速度（約7.9 km/s）への到達が衛星軌道を可能にした",
+   "basis_en": "The R-7 that launched Sputnik embodied the rocket equation: staging accumulated the delta-v needed to reach first cosmic velocity (about 7.9 km/s) and enter orbit.",
+   "source": null,
+   "year": 1957,
+   "yearConf": "確実",
+   "step": 138
+  },
+  {
+   "s": "ROCKET_EQUATION",
+   "t": "LUNA1",
+   "type": "導出",
+   "basis": "ルナ1号は第二宇宙速度（約11.2 km/s）を超えるΔvを要し、その到達もロケット方程式の多段構成で初めて可能になった",
+   "basis_en": "Exceeding second cosmic velocity (about 11.2 km/s) required a delta-v that only the multistage configuration dictated by the rocket equation could deliver.",
+   "source": null,
+   "year": 1959,
+   "yearConf": "確実",
+   "step": 138
+  },
+  {
+   "s": "SPUTNIK1",
+   "t": "VOSTOK1",
+   "type": "類比",
+   "basis": "ボストークの打上げ機（8K72K）はスプートニクを上げたR-7系の発展型で、初の人工衛星の周回技術が初の有人周回へそのまま伸びた",
+   "basis_en": "Vostok's 8K72K launcher was a direct descendant of the R-7 family that orbited Sputnik; the first satellite's orbital flight extended directly to the first crewed orbit.",
+   "source": null,
+   "year": 1961,
+   "yearConf": "確実",
+   "step": 138
+  },
+  {
+   "s": "HOHMANN_TRANSFER",
+   "t": "APOLLO11",
+   "type": "近似",
+   "basis": "アポロの月遷移は自由帰還軌道で、地球周回から月へ移る最小エネルギー楕円遷移という点でホーマン遷移の近似になっている",
+   "basis_en": "Apollo's translunar free-return trajectory approximates a Hohmann-style minimum-energy elliptical transfer from Earth orbit toward the Moon.",
+   "source": null,
+   "year": 1969,
+   "yearConf": "確実",
+   "step": 138
+  },
+  {
+   "s": "ABBE_LIMIT",
+   "t": "HUBBLE_TELESCOPE",
+   "type": "定義",
+   "basis": "ハッブルの角分解能は主鏡口径2.4 mの回折限界（可視光で約0.05秒角）で定まる。大気の外に出ても回折限界そのものは残る",
+   "basis_en": "Hubble's angular resolution is set by the diffraction limit of its 2.4 m mirror (about 0.05 arcsec in visible light); leaving the atmosphere removes seeing, not diffraction.",
+   "source": null,
+   "year": 1990,
+   "yearConf": "確実",
+   "step": 138
+  },
+  {
+   "s": "PACKET_SWITCHING",
+   "t": "TCP_IP",
+   "type": "定義",
+   "basis": "TCP/IPはパケット交換網同士を相互接続する標準プロトコルとして定義され、1983年1月1日にARPANETの標準となった",
+   "basis_en": "TCP/IP was defined as the standard protocol suite for interconnecting packet-switched networks and became ARPANET's standard on 1 January 1983.",
+   "source": null,
+   "year": 1983,
+   "yearConf": "確実",
+   "step": 139
+  },
+  {
+   "s": "PLACE_VALUE",
+   "t": "FIBONACCI",
+   "type": "定義",
+   "basis": "フィボナッチ『算盤の書』（1202）はインド・アラビア式の位取り記数法とその計算法を欧州に定義・導入した書で、フィボナッチ数の提示もこの記数法の上で行われた",
+   "basis_en": "Fibonacci's Liber Abaci (1202) defined and introduced Hindu-Arabic place-value notation and its arithmetic to Europe; the Fibonacci sequence was presented within that notation.",
+   "source": null,
+   "year": 1202,
+   "yearConf": "確実",
+   "step": 110
   }
  ],
  "palette": {
