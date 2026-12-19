@@ -2861,7 +2861,7 @@
    "desc_en": "A state function introduced by Clausius from his analysis of the Carnot cycle; dS = δQ/T for reversible processes"
   },
   {
-   "id": "PYTHAGORAS",
+   "id": "PYTHAGOREAN_THEOREM",
    "name": "ピタゴラスの定理",
    "field": "古典幾何",
    "group": "数学",
@@ -9403,7 +9403,7 @@
   },
   {
    "s": "EUCLID_GEOM",
-   "t": "PYTHAGORAS",
+   "t": "PYTHAGOREAN_THEOREM",
    "type": "導出",
    "basis": "『原論』I.47 は、直角三角形の三辺上の正方形を合同な三角形と等積関係に分解して、平方和を証明する。既知の定理の体系内証明",
    "basis_en": "Elements I.47 proves the square relation by decomposing the squares on the three sides into congruent triangles and equal areas",
@@ -9413,7 +9413,7 @@
    "step": 110
   },
   {
-   "s": "PYTHAGORAS",
+   "s": "PYTHAGOREAN_THEOREM",
    "t": "SQRT2_IRR",
    "type": "導出",
    "basis": "単位正方形の対角線 d について d²=1²+1²=2。既約な整数比 m/n と仮定すると偶奇の矛盾が出て、無理性が従う",
@@ -9435,7 +9435,7 @@
    "step": 110
   },
   {
-   "s": "PYTHAGORAS",
+   "s": "PYTHAGOREAN_THEOREM",
    "t": "PI",
    "type": "近似",
    "basis": "内接・外接する正多角形の周長を直角三角形の辺の計算で挟み撃ちし、π の上下界を得る（アルキメデス『円の計測』命題3、正96角形で 223/71<π<22/7）",
@@ -9446,7 +9446,7 @@
    "step": 110
   },
   {
-   "s": "PYTHAGORAS",
+   "s": "PYTHAGOREAN_THEOREM",
    "t": "TRIG",
    "type": "導出",
    "basis": "単位円上の点 (cos θ, sin θ) の原点からの距離は1。平方和の定理から sin²θ+cos²θ=1 が得られる",
@@ -9523,7 +9523,7 @@
    "step": 110
   },
   {
-   "s": "PYTHAGORAS",
+   "s": "PYTHAGOREAN_THEOREM",
    "t": "COMPLEX_PLANE",
    "type": "導出",
    "basis": "原点・(a,0)・(a,b) の直角三角形から距離 √(a²+b²) が得られ、これが複素数の絶対値になる",
