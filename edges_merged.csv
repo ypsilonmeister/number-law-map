@@ -37,7 +37,7 @@ DELTA,J,定義,j=E₄³/Δ,W-253,1879,推定,j = E₄³/Δ
 DELTA,THETA,導出,E₄³−720Δ；両項が必要,W-253,1965,推定,E₄³ − 720Δ; both terms are required
 E4,DELTA,導出,Δ=(E₄³−E₆²)/1728,W-253,1877,推定,Δ = (E₄³ − E₆²)/1728
 E4,MOD,定義,環の生成元の一つ,W-253,1877,推定,One of the generators of the modular form ring
-E6,DELTA,導出,同上；E₄とE₆の両方を要する,W-253,1877,推定,Same as above (Δ = (E₄³ − E₆²)/1728); requires both E₄ and E₆
+E6,DELTA,導出,判別式 Δ=(E₄³−E₆²)/1728 の定義には E₄ と E₆ の両方が必要で、E₆ がその一方を担う,W-253,1877,推定,The discriminant is defined as Δ = (E₄³ − E₆²)/1728 from both E₄ and E₆
 E6,MOD,定義,環の生成元の一つ,W-253,1877,推定,One of the generators of the modular form ring
 E8,NIEM,導出,E₈の3直和はNiemeier格子の一例でLeechではない,W-253,1973,確実,The direct sum of three E₈ lattices is one example of a Niemeier lattice (distinct from the Leech lattice)
 PATH_INTEGRAL,ENTROPY_INFO,導出,統計力学的分配関数Zからカノニカル分布・エントロピーを導出,W-255,1948,推定,Derives the canonical distribution and entropy from the statistical-mechanical partition function Z
@@ -63,7 +63,7 @@ PI3,CS_FRAMING,類比,2倍写像で符号数補正 σ(W)/8 が入り、c∈8Z �
 PI3,MONSTER_ANOMALY,数字の一致のみ,ともに位数24だが、自然な写像・同型は未確認,W-255,2026,プロジェクト,"Both have order 24, but no natural map or isomorphism is established"
 PI3,NUM24,定義,群の位数24；次元ではない,W-253,1952,推定,"Group order 24, not a dimension"
 alpha,Rinf,定義,R∞=α²m_e c/(2h),W-254,1916,確実,R∞ = α² m_e c / (2h)
-me,Rinf,定義,同上,W-254,1913,確実,Same as above (R∞ = α² m_e c / (2h))
+me,Rinf,定義,リュードベリ定数の定義式 R∞=α²m_e c/(2h) に電子質量 m_e が含まれる,W-254,1913,確実,The Rydberg constant is defined as R∞ = α² m_e c / (2h) with the electron mass m_e as one of its factors
 STRING24,CFTRANK,類比,同じ24本の自由横振動子のCFT；コンパクト化やカイラルVOAとの同一視不可,W-253,1985,推定,Same CFT of 24 free transverse oscillators; cannot be identified with compactification or chiral VOA
 STRING24,NUM24,定義,横方向の数24,W-253,1973,確実,Number of transverse directions is 24
 STRING26,STRING24,導出,光円錐でD−2=24,W-253,1973,確実,D − 2 = 24 in light-cone gauge
@@ -74,49 +74,49 @@ ZETA,ZETAM1,定義,解析接続のs=−1での値,W-253,1859,確実,Analytic con
 ZETAM1,CASIMIR,導出,ゼロ点エネルギー和のゼータ正則化(1D: ζ(-1)/2=-1/24; 3D: ζ(-3)=1/120),W-255,1976,推定,Zeta regularization of zero-point energy sums (1D: ζ(−1)/2 = −1/24; 3D: ζ(−3) = 1/120)
 ZETAM1,CFTVAC,導出,標準の振動子正則化で½ζ(−1)=−1/24,W-253,1971,推定,Standard oscillator regularization gives ½ζ(−1) = −1/24
 alpha,a0,定義,a0=ħ/(m_e c α),W-254,1916,確実,a0 = ħ / (m_e c α)
-me,a0,定義,同上,W-254,1913,確実,Same as above (a0 = ħ / (m_e c α))
+me,a0,定義,ボーア半径の定義式 a0=ħ/(m_e c α) に電子質量 m_e が含まれる,W-254,1913,確実,The Bohr radius is defined as a0 = ħ / (m_e c α) with the electron mass m_e as one of its factors
 G,aG,定義,α_G=Gm_p²/(ħc),W-254,1937,推定,α_G = G m_p² / (ħc)
-mp,aG,定義,同上,W-254,1937,推定,Same as above (α_G = G m_p² / (ħc))
+mp,aG,定義,重力の微細構造定数の定義 α_G=G m_p²/(ħc) に陽子質量 m_p が含まれる,W-254,1937,推定,The gravitational fine-structure constant is defined as α_G = G m_p² / (ħc) with the proton mass m_p as one of its factors
 ae,alpha,導出,QED 摂動級数 a_e=α/2π+… から α を逆算,W-254,1948,確実,Infers α from the QED perturbation series a_e = α/2π + …
-c,alpha,定義,同上,W-254,1916,確実,Same as below (α = e² / (4πε0ħc))
+c,alpha,定義,微細構造定数の定義式 α=e²/(4πε₀ħc) に光速 c が含まれる,W-254,1916,確実,The fine-structure constant is defined as α = e² / (4πε₀ħc) with the speed of light c as one of its factors
 e,alpha,定義,α=e²/(4πε0ħc),W-254,1916,確実,α = e² / (4πε0ħc)
 alpha,eps0,定義,2019 SI 以降 ε0 は α の測定から決まる,W-254,2019,確実,"Since the 2019 SI redefinition, ε0 is determined from measurements of α"
-h,alpha,定義,同上（ħ を含む）,W-254,1916,確実,Same as α = e² / (4πε0ħc) (includes ħ)
+h,alpha,定義,微細構造定数の定義式 α=e²/(4πε₀ħc) にプランク定数（ħ）が含まれる,W-254,1916,確実,The fine-structure constant is defined as α = e² / (4πε₀ħc) and contains the Planck constant through ħ
 gammaPPN,defl,導出,(1+γ)/2 倍,W-254,1968,推定,Factor of (1 + γ)/2
 gr,defl,導出,GR では比 1,W-254,1915,確実,Ratio equals 1 in GR
 dirac_ln,aG,数字の一致のみ,1/α_G と宇宙年齢の比がともに~1e39〜40。G の時間変化は観測で否定,W-254,1937,確実,Both 1/α_G and the age-of-universe ratio are ~1e39–40; time variation of G is ruled out by observation
 eddington137,alpha,数字の一致のみ,1/α=137.036 で整数ではない,W-254,1929,確実,"1/α = 137.036, not an integer"
-alpha1,etaN,導出,同上（一般の形で入る）,W-254,1972,推定,Enters the general PPN expression for η_N
+alpha1,etaN,導出,ノルトヴェート・パラメータ η_N の一般形には、優先フレーム・パラメータ α₁ が追加項として入る,W-254,1972,推定,The general expression for the Nordtvedt parameter η_N contains the preferred-frame parameter α₁
 betaPPN,etaN,導出,η_N=4β−γ−3−…（完全保存理論の形）,W-254,1968,確実,η_N = 4β − γ − 3 − … (fully conservative theory form)
-gammaPPN,etaN,導出,同上,W-254,1968,確実,Same as above (η_N = 4β − γ − 3 − …)
-xi,etaN,導出,同上,W-254,1971,推定,Same as above (η_N = 4β − γ − 3 − …)
+gammaPPN,etaN,導出,ノルトヴェート・パラメータは η_N=4β−γ−3−… と書け、PPNパラメータ γ を含む,W-254,1968,確実,The Nordtvedt parameter is written η_N = 4β − γ − 3 − … and contains the PPN parameter γ
+xi,etaN,導出,ノルトヴェート・パラメータ η_N=4β−γ−3−… の一般形には、優先位置パラメータ ξ が追加項として入る,W-254,1971,推定,In its general form the Nordtvedt parameter η_N = 4β − γ − 3 − … also contains the preferred-location parameter ξ
 gammaPPN,gpb,導出,測地歳差は (1+2γ)/3 倍,W-254,1968,推定,Geodetic precession scales as (1 + 2γ)/3
 gr,newton,近似,弱場・低速極限,W-254,1915,確実,"Weak-field, slow-motion limit"
 gr,schw,導出,真空・球対称の厳密解,W-254,1916,確実,Exact vacuum spherically symmetric solution
 G,lP,定義,次元解析で組んだ量,W-254,1899,確実,Quantity built by dimensional analysis
-h,lP,定義,同上,W-254,1899,確実,Same as above (dimensional analysis)
+h,lP,定義,プランク長 l_P=√(ħG/c³) は次元解析によりプランク定数を含む組み合わせとして定まる,W-254,1899,確実,The Planck length l_P = √(ħG/c³) is fixed by dimensional analysis as a combination containing the Planck constant
 lenz,mu,数字の一致のみ,6π⁵=1836.118、6桁目（小数第2位）でずれる。導出なし,W-254,1951,確実,"6π⁵ = 1836.118, differing at the 6th digit (2nd decimal place); no derivation"
-G,mP,定義,同上,W-254,1899,確実,Same as above (dimensional analysis)
+G,mP,定義,プランク質量 m_P=√(ħc/G) は次元解析により重力定数 G を含む組み合わせとして定まる,W-254,1899,確実,The Planck mass m_P = √(ħc/G) is fixed by dimensional analysis as a combination containing the gravitational constant G
 maxwell,coulomb,導出,静電場の場合,W-254,1865,確実,Electrostatic case
 mp,qed,類比,陽子質量の大半は QCD 由来で、QED とは同じゲージ理論の型というだけ,W-254,1973,推定,Most of the proton mass comes from QCD; shares only the gauge-theory framework with QED
 me,mu,定義,比の定義,W-254,1929,推定,Definition of the mass ratio
 mp,mu,定義,比の定義,W-254,1929,推定,Definition of the mass ratio
 etaN,nordt,導出,月の軌道の分極量は η_N に比例,W-254,1968,確実,Lunar orbit polarization amplitude is proportional to η_N
-betaPPN,peri,導出,同上,W-254,1968,推定,Enters (2 + 2γ − β)/3
+betaPPN,peri,導出,近日点移動の PPN 式には係数 (2+2γ−β)/3 が現れ、パラメータ β が入る,W-254,1968,推定,The PPN expression for perihelion shift contains the factor (2 + 2γ − β)/3 and therefore the parameter β
 gammaPPN,peri,導出,(2+2γ−β)/3,W-254,1968,推定,(2 + 2γ − β)/3
 gr,peri,導出,GR では比 1（水星43″/世紀）,W-254,1915,確実,Ratio equals 1 in GR (Mercury: 43″/century)
 planck_law,h,定義,式に ħ が入る,W-254,1900,確実,ħ enters the formula
-ppn,alpha1,定義,同上,W-254,1972,推定,Parameter of the PPN framework
-ppn,betaPPN,定義,同上,W-254,1968,推定,Parameter of the PPN framework
+ppn,alpha1,定義,α₁ は PPN 形式のパラメータの一つ（優先フレーム・パラメータ）である,W-254,1972,推定,α₁ is one of the parameters of the PPN framework (a preferred-frame parameter)
+ppn,betaPPN,定義,β は PPN 形式のパラメータの一つ（非線形パラメータ）である,W-254,1968,推定,β is one of the parameters of the PPN framework (the nonlinearity parameter)
 ppn,gammaPPN,定義,枠組みのパラメータ,W-254,1968,推定,Parameter of the PPN framework
 gr,ppn,近似,GR を弱場で展開すると γ=β=1,W-254,1968,推定,Weak-field expansion of GR gives γ = β = 1
-ppn,xi,定義,同上,W-254,1971,推定,Parameter of the PPN framework
+ppn,xi,定義,ξ は PPN 形式のパラメータの一つ（優先位置パラメータ）である,W-254,1971,推定,ξ is one of the parameters of the PPN framework (the preferred-location parameter)
 qed,ae,導出,ループ計算で a_e を予言,W-254,1948,確実,Loop calculations predict a_e
 qed,maxwell,近似,古典極限,W-254,1948,推定,Classical limit
 G,rs,定義,r_s=2GM/c²,W-254,1916,確実,r_s = 2GM/c²
 schw,rs,定義,解のパラメータ,W-254,1916,確実,Parameter of the Schwarzschild solution
 gammaPPN,shapiro,導出,(1+γ)/2 倍,W-254,1968,推定,Factor of (1 + γ)/2
-kB,sigmaSB,導出,同上（k_B⁴ を含む）,W-254,1900,推定,Includes k_B⁴ in the Stefan–Boltzmann constant
+kB,sigmaSB,導出,シュテファン・ボルツマン定数 σ=2π⁵k_B⁴/(15c²h³) はボルツマン定数の4乗 k_B⁴ を含む,W-254,1900,推定,The Stefan-Boltzmann constant σ = 2π⁵k_B⁴ / (15c²h³) contains the fourth power of the Boltzmann constant k_B⁴
 planck_law,sigmaSB,導出,プランク則を全周波数で積分,W-254,1900,確実,Integrating Planck's law over all frequencies
 newton,zgrav,導出,一次では等価原理とニュートンポテンシャルだけで決まる,W-254,1907,確実,"To first order, determined solely by the equivalence principle and Newtonian potential"
 mu,C05,近似,C05の根拠「核-電子質量比 ~1836倍以上」は μ=m_p/m_e そのもの。Born & Oppenheimer (1927) が (m_e/M)^(1/4) を小パラメータ展開の根拠に用いた近似関係,W-316,1927,確実,C05 relies on nuclear-to-electron mass ratio > ~1836 (μ = m_p/m_e); Born & Oppenheimer (1927) used (m_e/M)^(1/4) as small expansion parameter
@@ -163,7 +163,7 @@ ew,qed,導出,破れずに残る U(1) が QED。e=g sinθ_W,W-314,1967,推定,Un
 thetaW,alpha,定義,α=g² sin²θ_W/(4π),W-314,1967,推定,α = g² sin²θ_W / (4π)
 higgsmech,ew,定義,電弱理論はヒッグス機構で破れる形で定める,W-314,1967,推定,Electroweak theory is defined via symmetry breaking by the Higgs mechanism
 MH,lamH,定義,木レベルで λ=M_H²/(2v²),W-314,1964,推定,"At tree level, λ = M_H² / (2v²)"
-vev,lamH,定義,同上,W-314,1964,推定,Same as above (λ = M_H² / (2v²))
+vev,lamH,定義,ヒッグス自己結合は木レベルで λ=M_H²/(2v²) と書け、真空期待値 v を含む,W-314,1964,推定,At tree level the Higgs self-coupling reads λ = M_H² / (2v²) and contains the vacuum expectation value v
 yukawa,me,定義,m_e=y_e v/√2。y_e は入力値,W-314,1967,推定,m_e = y_e v / √2; y_e is an input parameter
 ytop,yukawa,定義,y_t はトップの湯川結合,W-314,1995,推定,y_t is the top-quark Yukawa coupling
 koide,me,数字の一致のみ,Q が 2/3 に約1e-5で合う。導出なし,W-314,1983,推定,Q matches 2/3 to ~1e-5; no derivation
@@ -173,7 +173,7 @@ seesaw,numass,近似,m_ν~y²v²/M_R。M_R 未知の仮説,W-314,1977,確実,m_�
 numass,ew,類比,湯川の拡張で入るが標準模型には無い,W-314,1998,推定,"Enters via Yukawa extension, absent from the minimal Standard Model"
 vev,Lambda,近似,ヒッグス真空エネルギーの見積もりは観測 Λ を約55桁上回る,W-314,1989,推定,Higgs vacuum energy estimate exceeds observed Λ by ~55 orders of magnitude
 hierarchy,vev,定義,v/m_P の小ささを指す問い,W-314,1979,推定,Asks why v/m_P is so small
-hierarchy,mP,定義,同上,W-314,1979,推定,Same as above (why v/m_P is so small)
+hierarchy,mP,定義,階層問題は、真空期待値 v とプランク質量 m_P の比 v/m_P がなぜ極端に小さいのかを問う問題である,W-314,1979,推定,The hierarchy problem asks why the ratio v/m_P of the vacuum expectation value to the Planck mass is so small
 ZERO_NEG,IMAGINARY,類比,数の範囲を広げる拡張という概念的な対応（0と負の受容が先行例）,W-344,1545,推定,Conceptual parallel of extending the number system (acceptance of 0 and negatives preceded imaginary numbers)
 YUKAWA_MESON,yukawa,類比,湯川の名を冠する相互作用という形式的な関連（対象は核力とヒッグス結合で異なる）,W-344,1967,推定,Formal link as interactions named after Yukawa (nuclear force vs. Higgs coupling)
 qcd,YUKAWA_MESON,近似,QCDの低エネルギー有効記述として中間子交換描像が現れる（核子間・長距離の範囲）,W-344,1991,推定,Meson-exchange picture emerges as a low-energy effective description of QCD (long-range nucleon–nucleon regime)
