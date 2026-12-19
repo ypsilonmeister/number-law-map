@@ -494,3 +494,22 @@ EUCLID_GEOM,ALHAYTHAM_SPECULAR_PROBLEM,導出,反射の等角条件を仮定し�
 EUCLID_GEOM,ALHAYTHAM_ECLIPSE_APERTURE,導出,理想的な十分小さい開口では、開口を通る直線光線と相似で像の向きと倍率が説明できる。原著の有限開口の議論を置換しない。資料L。,W-577,1020,推定,Straight rays and similar triangles explain ideal small-aperture projection; finite apertures are a separate issue.
 FARISI_DROPLET_RAINBOW,THEODORIC_RAINBOW,類比,どちらも一滴に当たる屈折→内部反射→再屈折を扱う。実験条件や伝播の一致は主張しない。資料M。,W-577,1307,推定,"Both accounts use refraction and internal reflection in one drop, without implying transmission."
 FARISI_DROPLET_RAINBOW,RAINBOW_42,類比,一滴内の光路は共通だが、主虹42°の後世の定量値を本人の結果とはしない。資料M。,W-577,1637,確実,"A shared single-drop mechanism, not attribution of the later quantitative angle."
+EUCLID_GEOM,ARCHIMEDES_LEVER,導出,アルキメデスは『平面のつり合いについて』で幾何学的公理系からてこの原理を導出した。,W-576,-250,推定,Archimedes derived the law of the lever axiomatically using Euclidean geometry.
+EUCLID_GEOM,ARCHIMEDES_BUOYANCY,導出,『浮いている物体について』で流体静力学の公準と幾何学から浮力の原理を導出した。,W-576,-250,推定,Archimedes derived buoyancy rigorously from hydrostatic postulates and Euclidean geometry.
+EUCLID_GEOM,ARCHIMEDES_METHOD,導出,ユークリッド幾何の内接・外接多角形の議論を極限評価（取り尽くし法）へ発展させた。,W-576,-250,推定,The method of exhaustion extends Euclidean polygon comparison to rigorous area and volume bounds.
+ARCHIMEDES_METHOD,ARCHIMEDES_PI_BOUNDS,導出,取り尽くし法を正96角形に適用して 223/71 < π < 22/7 を導出した。,W-576,-250,推定,Applying exhaustion to 96-gons yielded the bounds 223/71 < π < 22/7.
+ARCHIMEDES_PI_BOUNDS,PI,近似,アルキメデスの上下限は円周率 π の初めての厳密な有理数近似を与えた。,W-576,-250,推定,Archimedes' inequalities gave the first rigorous rational approximations to π.
+EUCLID_GEOM,ERATOSTHENES_EARTH,導出,平行線の錯角と円の弧長比例から地球の周囲長を幾何学的に導出した。,W-576,-240,推定,Earth's circumference was derived geometrically using alternate interior angles and arc proportionality.
+EUCLID_GEOM,HERO_REFLECTION,導出,直線距離が最短である幾何学的性質から反射の法則（入射角=反射角）を導出した。,W-576,60,推定,Hero derived the law of reflection from Euclidean shortest-path geometry.
+TRIG,HIPPARCHUS_CHORD_TABLE,導出,角度と弦の長さの対応を定量化する弦の表は三角関数（正弦）の前身をなす。,W-576,-140,推定,The table of chords quantified angle-length relations and preceded the modern sine function.
+HIPPARCHUS_CHORD_TABLE,PTOLEMY_ALMAGEST,導出,プトレマイオスはヒッパルコスの弦の表を継承・精緻化し『アルマゲスト』第1巻に組み込んだ。,W-576,150,推定,Ptolemy refined and incorporated Hipparchus's chord table into Book I of the Almagest.
+SPHERICAL_GEOM,PTOLEMY_ALMAGEST,導出,天球上の星・惑星位置の計算には球面幾何・球面三角法（メネラウスの定理）が不可欠だった。,W-576,150,推定,Spherical trigonometry underpinned positional astronomy calculations in the Almagest.
+HIPPARCHUS_PRECESSION,PTOLEMY_ALMAGEST,導出,プトレマイオスはヒッパルコスが発見した歳差運動を天体カタログと惑星理論に組み込んだ。,W-576,150,推定,Ptolemy integrated Hipparchus's discovery of axial precession into the Almagest star catalog.
+CONICS,EPICYCLE_MODEL,類比,古代の幾何学天文学では円錐曲線（特に楕円）ではなく円の重ね合わせ（周転円）で軌道変化をモデル化した。,W-576,150,推定,"Unlike later Keplerian conic orbits, the epicycle model approximated non-uniform motion via circular superposition."
+EPICYCLE_MODEL,PTOLEMY_ALMAGEST,定義,『アルマゲスト』は惑星運動を周転円・離心円・エカントの幾何モデルで定式化した。,W-576,150,推定,"The Almagest formalized planetary motion using epicycles, deferents, and equants."
+PLACE_VALUE,NINE_CHAPTERS,導出,算木による十進位取り記数法が『九章算術』の筆算・開平・連立計算を可能にした。,W-576,100,推定,Decimal place-value counting rods enabled the arithmetic and algebraic algorithms of the Nine Chapters.
+NINE_CHAPTERS,FANGCHENG_METHOD,定義,『九章算術』第8章「方程」は算木を正負の行列として扱う消去法を定式化した。,W-576,100,推定,Chapter 8 (Fangcheng) defined systematic elimination using counting rods for linear systems.
+FANGCHENG_METHOD,ZERO_NEG,定義,「方程」の消去手続きの中で正負数（正負術）が歴史上最初期に体系的に導入・運用された。,W-576,100,推定,Systematic rules for positive and negative numbers were formalized inside the Fangcheng elimination procedure.
+NINE_CHAPTERS,LIU_HUI_COMMENTARY,導出,劉徽は『九章算術』の面積・体積公式に割円術などの厳密な論証と注釈を与えた。,W-576,263,確実,Liu Hui supplied rigorous geometric proofs and the circle-cutting algorithm in his commentary on the Nine Chapters.
+LIU_HUI_COMMENTARY,ZU_CHONGZHI_PI,導出,祖沖之は劉徽の割円術を極めて高い正多角形（24576角形まで）へ適用して 355/113 と7桁上下限を求めた。,W-576,480,推定,Zu Chongzhi extended Liu Hui's polygon-doubling method to deduce 355/113 and seven-digit bounds for π.
+ZU_CHONGZHI_PI,PI,近似,祖沖之の密率 355/113 は約1000年間にわたり世界最高精度の円周率近似だった。,W-576,480,推定,Zu Chongzhi's 355/113 remained the most accurate known rational approximation to π for roughly a millennium.
