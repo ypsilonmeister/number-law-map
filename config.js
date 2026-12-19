@@ -9,6 +9,7 @@ export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 
 
 // UI の色上書き（map-engine #49）: 夜空の観測所——真鍮と星明かりの基調色（ui.css）
 export const UI_CSS = 'ui.css';
+export const LINEAGE_TYPES = ['導出', '定義']; // 系譜の道でたどる辺の種別
 
 export const GROUP_COLORS = {
   '数学': 0x4da3ff,
