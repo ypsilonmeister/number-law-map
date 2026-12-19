@@ -513,3 +513,9 @@ FANGCHENG_METHOD,ZERO_NEG,定義,「方程」の消去手続きの中で正負�
 NINE_CHAPTERS,LIU_HUI_COMMENTARY,導出,劉徽は『九章算術』の面積・体積公式に割円術などの厳密な論証と注釈を与えた。,W-576,263,確実,Liu Hui supplied rigorous geometric proofs and the circle-cutting algorithm in his commentary on the Nine Chapters.
 LIU_HUI_COMMENTARY,ZU_CHONGZHI_PI,導出,祖沖之は劉徽の割円術を極めて高い正多角形（24576角形まで）へ適用して 355/113 と7桁上下限を求めた。,W-576,480,推定,Zu Chongzhi extended Liu Hui's polygon-doubling method to deduce 355/113 and seven-digit bounds for π.
 ZU_CHONGZHI_PI,PI,近似,祖沖之の密率 355/113 は約1000年間にわたり世界最高精度の円周率近似だった。,W-576,480,推定,Zu Chongzhi's 355/113 remained the most accurate known rational approximation to π for roughly a millennium.
+newton,MOMENTUM_CONSERVATION,導出,運動量保存則は『プリンキピア』の運動の第2・第3法則（作用・反作用の法則）から導かれる,,1687,確実,Conservation of momentum is derived from Newton's second and third laws of motion (action and reaction) in the Principia.
+FIRST_LAW,C10,導出,ギブズ自由エネルギー G=H−TS は、熱力学第一法則に基づくエンタルピー H を基礎として構築される,,1876,確実,"Gibbs free energy, G = H - TS, is constructed on enthalpy H, which rests on the first law of thermodynamics."
+PRIMES,GODEL,導出,不完全性定理の証明は、命題と証明を素数の冪の積で符号化するゲーデル数化に基づく,,1931,確実,"The proof of the incompleteness theorem rests on Goedel numbering, which encodes formulas and proofs as products of prime powers."
+C12,HAUSDORFF_DIM,定義,ハウスドルフ次元 D は、被覆に必要な球の個数 N(r) が冪乗則 N(r) ∝ r^(−D) に従うことから、対数比として定義される,,1918,確実,"Hausdorff dimension D is defined through the power-law scaling of covering numbers, N(r) proportional to r^(-D), as a ratio of logarithms."
+TRANSISTOR,INTEGRATED_CIRCUIT,定義,集積回路は、複数のトランジスタなどの素子を単一の半導体基板上に集積した回路として定義される,,1958,確実,An integrated circuit is defined as a circuit in which multiple transistors and other elements are integrated on a single semiconductor substrate.
+C12,MOORES_LAW,近似,ムーアの法則は、集積回路のトランジスタ数が約2年ごとに倍増する指数関数的な増加の経験則である,,1965,確実,"Moore's law is the empirical observation that the number of transistors in an integrated circuit grows exponentially, doubling roughly every two years."

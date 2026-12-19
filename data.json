@@ -12975,6 +12975,72 @@
    "year": 480,
    "yearConf": "推定",
    "step": 324
+  },
+  {
+   "s": "newton",
+   "t": "MOMENTUM_CONSERVATION",
+   "type": "導出",
+   "basis": "運動量保存則は『プリンキピア』の運動の第2・第3法則（作用・反作用の法則）から導かれる",
+   "basis_en": "Conservation of momentum is derived from Newton's second and third laws of motion (action and reaction) in the Principia.",
+   "source": null,
+   "year": 1687,
+   "yearConf": "確実",
+   "step": 137
+  },
+  {
+   "s": "FIRST_LAW",
+   "t": "C10",
+   "type": "導出",
+   "basis": "ギブズ自由エネルギー G=H−TS は、熱力学第一法則に基づくエンタルピー H を基礎として構築される",
+   "basis_en": "Gibbs free energy, G = H - TS, is constructed on enthalpy H, which rests on the first law of thermodynamics.",
+   "source": null,
+   "year": 1876,
+   "yearConf": "確実",
+   "step": 134
+  },
+  {
+   "s": "PRIMES",
+   "t": "GODEL",
+   "type": "導出",
+   "basis": "不完全性定理の証明は、命題と証明を素数の冪の積で符号化するゲーデル数化に基づく",
+   "basis_en": "The proof of the incompleteness theorem rests on Goedel numbering, which encodes formulas and proofs as products of prime powers.",
+   "source": null,
+   "year": 1931,
+   "yearConf": "確実",
+   "step": 87
+  },
+  {
+   "s": "C12",
+   "t": "HAUSDORFF_DIM",
+   "type": "定義",
+   "basis": "ハウスドルフ次元 D は、被覆に必要な球の個数 N(r) が冪乗則 N(r) ∝ r^(−D) に従うことから、対数比として定義される",
+   "basis_en": "Hausdorff dimension D is defined through the power-law scaling of covering numbers, N(r) proportional to r^(-D), as a ratio of logarithms.",
+   "source": null,
+   "year": 1918,
+   "yearConf": "確実",
+   "step": 110
+  },
+  {
+   "s": "TRANSISTOR",
+   "t": "INTEGRATED_CIRCUIT",
+   "type": "定義",
+   "basis": "集積回路は、複数のトランジスタなどの素子を単一の半導体基板上に集積した回路として定義される",
+   "basis_en": "An integrated circuit is defined as a circuit in which multiple transistors and other elements are integrated on a single semiconductor substrate.",
+   "source": null,
+   "year": 1958,
+   "yearConf": "確実",
+   "step": 139
+  },
+  {
+   "s": "C12",
+   "t": "MOORES_LAW",
+   "type": "近似",
+   "basis": "ムーアの法則は、集積回路のトランジスタ数が約2年ごとに倍増する指数関数的な増加の経験則である",
+   "basis_en": "Moore's law is the empirical observation that the number of transistors in an integrated circuit grows exponentially, doubling roughly every two years.",
+   "source": null,
+   "year": 1965,
+   "yearConf": "確実",
+   "step": 139
   }
  ],
  "palette": {
