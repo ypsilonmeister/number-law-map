@@ -78,3 +78,6 @@ jobs:
           for f in *.js engine/*.js; do
             node --input-type=module --check < "$f" || exit 1
           done
+
+      - name: Stories match data.json (Issue #63)
+        run: node engine/tools/validate_stories.mjs
