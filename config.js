@@ -11,6 +11,15 @@ export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 
 export const UI_CSS = 'ui.css';
 export const LINEAGE_TYPES = ['導出', '定義']; // 系譜の道でたどる辺の種別
 
+// 地図間リンク（map-engine #59）: AIの関連地図への錨
+export const CROSS_MAP_LINKS = {
+  'PERCEPTRON': { map: 'ai-map', node: 'PERCEPTRON' },
+  'TURING_MACHINE': { map: 'ai-map', node: 'TURING' },
+};
+export const CROSS_MAP_NAMES = {
+  'ai-map': { ja: 'AIの関連地図', en: 'Map of AI' },
+};
+
 export const GROUP_COLORS = {
   '数学': 0x4da3ff,
   '物理': 0xffb84d,
