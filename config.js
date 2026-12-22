@@ -20,6 +20,99 @@ export const CROSS_MAP_NAMES = {
   'ai-map': { ja: 'AIの関連地図', en: 'Map of AI' },
 };
 
+// ノード種別ごとの形状（map-engine Issue #27）。この地図には人物ノードが無く、種別は
+// 「定数・数値／法則・定理・著作／到達点・観測・技術／理論・概念」の4つに読み替える。
+// 種別はデータ側に列が無いため、分野・グループ・名前の規則＋明示の例外表で決める（§54）。
+export const TYPE_SHAPES = {
+  '定数': { shape: 'octahedron', ja: '定数・数値', en: 'Constants & numbers' },
+  '法則・定理': { shape: 'plate', ja: '法則・定理・著作', en: 'Laws, theorems & works' },
+  '到達点': { shape: 'ring', ja: '到達点・観測・技術', en: 'Milestones, observations & technology' },
+  '理論・概念': { shape: 'sphere', ja: '理論・概念', en: 'Theories & concepts' },
+};
+// 規則だけでは決まらないノードの明示分類（§54で全397件を点検済み）
+const TYPE_OVERRIDES = {
+  "ABBE_LIMIT": "法則・定理",
+  "ABU_ALWAFA_TANGENT": "法則・定理",
+  "ARYABHATA_SINE_TABLE": "法則・定理",
+  "BACKPROPAGATION": "理論・概念",
+  "BHASKARA_I_SINE_APPROX": "法則・定理",
+  "BIRUNI_HORIZON_DIP": "到達点",
+  "BRAHMAGUPTA_CYCLIC_AREA": "法則・定理",
+  "C13": "法則・定理",
+  "CHAIN_RULE": "法則・定理",
+  "DEEP_LEARNING": "理論・概念",
+  "DELTA": "理論・概念",
+  "E2": "理論・概念",
+  "E4": "理論・概念",
+  "E6": "理論・概念",
+  "ETA": "理論・概念",
+  "ETA24": "理論・概念",
+  "EUCLID_GEOM": "法則・定理",
+  "FANGCHENG_METHOD": "理論・概念",
+  "FLYSPECK_CERTIFICATE": "到達点",
+  "HABER_BOSCH": "到達点",
+  "HIPPARCHUS_CHORD_TABLE": "法則・定理",
+  "IBN_SAHL_REFRACTION": "法則・定理",
+  "IRON_SUPERCONDUCTOR_2008": "到達点",
+  "J": "理論・概念",
+  "KEPLER_CONIC_ORBIT": "法則・定理",
+  "KHAYYAM_CUBIC_CONICS": "理論・概念",
+  "LIBER_ABACI": "法則・定理",
+  "LIU_HUI_COMMENTARY": "法則・定理",
+  "LI_ION_BATTERY": "到達点",
+  "LLM": "理論・概念",
+  "MADHAVA_PI_SERIES": "法則・定理",
+  "MADHAVA_SINCOS_SERIES": "法則・定理",
+  "MAYNARD_PRIME_CLUSTERS": "法則・定理",
+  "MENDEL_COUNTS": "理論・概念",
+  "MOD": "理論・概念",
+  "MOLE": "到達点",
+  "MOON_TMF_DIV": "法則・定理",
+  "MOORES_LAW": "法則・定理",
+  "NEG_INDEX_METAMATERIAL": "到達点",
+  "NINE_CHAPTERS": "法則・定理",
+  "ORESME_HARMONIC": "法則・定理",
+  "PACK": "法則・定理",
+  "PERCEPTRON": "理論・概念",
+  "POINCARE_VERIFIED": "到達点",
+  "POLYMATH8_GAP_246": "法則・定理",
+  "PTOLEMY_ALMAGEST": "法則・定理",
+  "REFRIGERATOR": "到達点",
+  "REGIO_TRIG": "法則・定理",
+  "ROCKET_EQUATION": "法則・定理",
+  "SIN_PRODUCT": "法則・定理",
+  "SPHERE_PACKING_8D": "法則・定理",
+  "SQRT2_IRR": "法則・定理",
+  "TMF_DELTA": "法則・定理",
+  "TMF_THETA": "理論・概念",
+  "TRANSFORMER": "理論・概念",
+  "TRIANGULAR_CRITICAL_CROSSING": "法則・定理",
+  "TURING_MACHINE": "理論・概念",
+  "VON_NEUMANN_ARCH": "理論・概念",
+  "X_RAY_DIFFRACTION": "法則・定理",
+  "ZETA": "理論・概念",
+  "gr": "理論・概念",
+  "ppn": "理論・概念"
+};
+// 特定の数・値を指すノード（分野・名前の規則で拾えないもの）
+const CONSTANT_IDS = new Set(["ADAMS_E", "ARCHIMEDES_PI_BOUNDS", "ATOMIC_MASS", "B2", "BERN", "BOND_DISS_EN", "CFTRANK", "CFTVAC", "COPRIME_PROB", "EINSTEIN_AB", "ELEC_AFF", "EN_MULLIKEN", "EN_PAULING", "FIBONACCI", "HONEYCOMB_CONNECTIVE_CONSTANT", "ION_ENERGY", "KW", "LQCD", "MH", "MOLAR_MASS", "MW", "MZ", "PI3", "SLE_TRACE_DIMENSION", "STRING24", "STRING26", "TMF_PI3", "ZETA2", "ZETAM1", "ZU_CHONGZHI_PI", "aG", "ae", "alpha1", "betaPPN", "dmsq", "eddington137", "eps0", "etaN", "gammaPPN", "koide", "lenz", "me", "mp", "numass", "rs", "vev", "xi", "ytop"]);
+const LAW_NAME = /(定理|法則|方程式|公式|不等式|予想|原理|仮説|公理|限界|保存則|減弱則|組成則|放射則|の式|式\)|式（|式$|解$|等価性|選択律|オクテット則)/;
+const MILESTONE_NAME = /(検出|撮影|観測|実験|望遠鏡|衛星|発見|測定|点火|解読完了|の確立|統計の確立|実証|単離|確定)/;
+export const NODE_TYPE_OF = node => {
+  const over = TYPE_OVERRIDES[node.id];
+  if (over) return over;
+  const name = node.name || '';
+  if (node.field === '数値参照') return '定数';
+  if (CONSTANT_IDS.has(node.id)) return '定数';
+  if (node.field === '基本定数' || node.field === '無次元定数') return '定数';
+  if (/(定数|プランク長|プランク質量|プランク時間|ボーア半径|シュワルツシルト半径|原子質量定数|円周率|黄金比)/.test(name)) return '定数';
+  if (node.group === '技術' || node.group === '計測・実験') return '到達点';
+  if (node.field === '観測量') return '到達点';
+  if (MILESTONE_NAME.test(name)) return '到達点';
+  if (LAW_NAME.test(name)) return '法則・定理';
+  return '理論・概念';
+};
+
 export const GROUP_COLORS = {
   '数学': 0x4da3ff,
   '物理': 0xffb84d,
